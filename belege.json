@@ -7,7 +7,7 @@
     "@id": "https://robert-haase.de/#person"
   },
   "datePublished": "2026-08-28",
-  "dateModified": "2026-11-28T15:21:07+01:00",
+  "dateModified": "2026-11-30T11:38:12+01:00",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "citationNote": "Bitte die Primärquelle zitieren, nicht diese Seite.",
   "note": "Aus der Seite erzeugt; weichen beide voneinander ab, gilt die Seite. Das Datum eines Eintrags steht in appearance.name und sourceText, weil die Einträge verschiedene Datumsarten tragen: Veröffentlichung, Erhebungszeitraum, Abruf. sourceText enthält auch die Linktexte, die appearance.name auslässt.",
@@ -652,7 +652,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#pew-klicks",
-      "text": "Erscheint eine KI-Zusammenfassung, klicken Nutzer bei 8 Prozent der Besuche auf ein klassisches Suchergebnis. Ohne Zusammenfassung sind es 15 Prozent.",
+      "text": "Erscheint eine KI-Zusammenfassung, klicken Nutzer bei 8 Prozent der Besuche auf ein klassisches Suchergebnis. Ohne Zusammenfassung sind es 15 Prozent. Verglichen werden dabei verschiedene Suchanfragen, eine Ursache belegt die Zahl nicht.",
       "appearance": {
         "@type": "CreativeWork",
         "name": "Pew Research Center, passives Browser-Tracking bei 900 US-Erwachsenen, 68.879 Google-Suchen im März 2025 · Juli 2025",
@@ -674,7 +674,7 @@
           "url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
         }
       ],
-      "citationText": "Erscheint eine KI-Zusammenfassung, klicken Nutzer bei 8 Prozent der Besuche auf ein klassisches Suchergebnis. Ohne Zusammenfassung sind es 15 Prozent. (Pew Research Center, passives Browser-Tracking bei 900 US-Erwachsenen, 68.879 Google-Suchen im März 2025 · Juli 2025). https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/ · via https://robert-haase.de/belege.html#pew-klicks"
+      "citationText": "Erscheint eine KI-Zusammenfassung, klicken Nutzer bei 8 Prozent der Besuche auf ein klassisches Suchergebnis. Ohne Zusammenfassung sind es 15 Prozent. Verglichen werden dabei verschiedene Suchanfragen, eine Ursache belegt die Zahl nicht. (Pew Research Center, passives Browser-Tracking bei 900 US-Erwachsenen, 68.879 Google-Suchen im März 2025 · Juli 2025). https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/ · via https://robert-haase.de/belege.html#pew-klicks"
     },
     {
       "@type": "Claim",
@@ -4876,13 +4876,13 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#chatgpt-verweise-konversion",
-      "text": "Über zwölf Monate und 973 Onlineshops mit zusammen 20 Milliarden Dollar Umsatz konvertierte Verkehr aus organischen ChatGPT-Links seltener als jeder klassische Kanal außer bezahltem Social; auch der Umsatz je Sitzung lag darunter. Adobe meldet für US-Händler im Mai 2026 das Gegenteil, 54 Prozent mehr Konversion als Nicht-KI-Verkehr.",
+      "text": "Über zwölf Monate und 973 Onlineshops mit zusammen 20 Milliarden Dollar Umsatz konvertierte Verkehr aus organischen ChatGPT-Links seltener als jeder klassische Kanal außer bezahltem Social; auch der Umsatz je Sitzung lag darunter. Besser als die Suche kaufte ChatGPT-Verkehr in dieser Studie also nicht.",
       "appearance": {
         "@type": "CreativeWork",
         "name": "Maximilian Kaiser und Christian Schulze, „Frontiers: ChatGPT Referrals to E-Commerce Websites: How Do LLMs Compare Against Traditional Channels?“, Marketing Science 45 (4), online am 21. April 2026, Open Access, begutachtet im Frontiers-Verfahren der Zeitschrift · 973 Websites, zwölf Monate eigene Daten der Shops · Adobe Digital Insights, Vivek Pandya, 17. Juni 2026, über eine Billion Besuche auf US-Handelsseiten, und 21. August 2025, Konversion im Juli 2025 · abgerufen am 1. November 2026",
         "url": "https://doi.org/10.1287/mksc.2025.0489"
       },
-      "disambiguatingDescription": "Was die Zahlen nicht sagen: Die Studie beschreibt das erste Jahr nach dem Start der Kauflinks in ChatGPT im August 2024, mit gut 50.000 Transaktionen aus ChatGPT gegen 164 Millionen aus klassischen Kanälen; sie misst Zusammenhänge, keine Ursachen. Adobe misst gegen allen Nicht-KI-Verkehr zusammen, also bezahlte und organische Suche, Affiliates, E-Mail und Social, und wertet die Daten der eigenen Kunden aus, unabhängig geprüft ist das nicht. Im Juli 2025, im Zeitraum der Studie, meldete Adobe selbst noch das Gegenteil: KI-Verkehr konvertierte 23 Prozent schlechter. Was daraus folgt: Ob KI-Verkehr besser kauft, hängt vom Zeitraum und vom Vergleich ab. Der einzige begutachtete Wert ordnet ihn in seinem ersten Jahr unter der organischen Suche ein, mit steigender Konversion und sinkendem Warenkorb. Im Einzelnen: In komplexen Produktkategorien schneidet ChatGPT-Verkehr besser ab; Besucher springen seltener ab, bleiben aber kürzer und sehen weniger Seiten. Die Autoren sehen darin einen Kanal für informierte Nutzer, noch keinen breiten Verkaufskanal.",
+      "disambiguatingDescription": "Was die Zahlen nicht sagen: Die Studie beschreibt das erste Jahr nach dem Start der Kauflinks in ChatGPT im August 2024, mit gut 50.000 Transaktionen aus ChatGPT gegen 164 Millionen aus klassischen Kanälen; sie misst Zusammenhänge, keine Ursachen. Adobe meldet für US-Händler im Mai 2026 54 Prozent mehr Konversion als Nicht-KI-Verkehr, misst dabei aber gegen allen Nicht-KI-Verkehr zusammen, also bezahlte und organische Suche, Affiliates, E-Mail und Social, und wertet die Daten der eigenen Kunden aus, unabhängig geprüft ist das nicht. Im Juli 2025, im Zeitraum der Studie, meldete Adobe selbst noch das Gegenteil: KI-Verkehr konvertierte 23 Prozent schlechter. Was daraus folgt: Ob KI-Verkehr besser kauft, hängt vom Zeitraum und vom Vergleich ab. Der einzige begutachtete Wert ordnet ihn in seinem ersten Jahr unter der organischen Suche ein, mit steigender Konversion und sinkendem Warenkorb. Im Einzelnen: In komplexen Produktkategorien schneidet ChatGPT-Verkehr besser ab; Besucher springen seltener ab, bleiben aber kürzer und sehen weniger Seiten. Die Autoren sehen darin einen Kanal für informierte Nutzer, noch keinen breiten Verkaufskanal.",
       "position": 146,
       "id": "chatgpt-verweise-konversion",
       "url": "https://robert-haase.de/belege.html#chatgpt-verweise-konversion",
@@ -4906,7 +4906,7 @@
           "url": "https://doi.org/10.1287/mksc.2025.0489"
         }
       ],
-      "citationText": "Über zwölf Monate und 973 Onlineshops mit zusammen 20 Milliarden Dollar Umsatz konvertierte Verkehr aus organischen ChatGPT-Links seltener als jeder klassische Kanal außer bezahltem Social; auch der Umsatz je Sitzung lag darunter. Adobe meldet für US-Händler im Mai 2026 das Gegenteil, 54 Prozent mehr Konversion als Nicht-KI-Verkehr. (Kaiser und Schulze, Marketing Science, 21. April 2026; Adobe Digital Insights, 17. Juni 2026). https://doi.org/10.1287/mksc.2025.0489 · via https://robert-haase.de/belege.html#chatgpt-verweise-konversion"
+      "citationText": "Über zwölf Monate und 973 Onlineshops mit zusammen 20 Milliarden Dollar Umsatz konvertierte Verkehr aus organischen ChatGPT-Links seltener als jeder klassische Kanal außer bezahltem Social; auch der Umsatz je Sitzung lag darunter. Besser als die Suche kaufte ChatGPT-Verkehr in dieser Studie also nicht. (Kaiser und Schulze, Marketing Science, 21. April 2026; Adobe Digital Insights, 17. Juni 2026). https://doi.org/10.1287/mksc.2025.0489 · via https://robert-haase.de/belege.html#chatgpt-verweise-konversion"
     },
     {
       "@type": "Claim",

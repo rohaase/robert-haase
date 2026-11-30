@@ -1,6 +1,6 @@
 # Evidence: AI search
 
-30 of 165 entries in the collection “Evidence” by Robert Haase, as of 28 November 2026.
+30 of 165 entries in the collection “Evidence” by Robert Haase, as of 30 November 2026.
 
 Page: https://robert-haase.de/en/evidence.html · Overview of all claims: https://robert-haase.de/en/evidence.md · JSON: https://robert-haase.de/en/evidence.json · Deutsch: https://robert-haase.de/belege-ki-suche.md
 
@@ -114,7 +114,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## pew-klicks
 
-**Claim:** When an AI summary appears, users click a traditional search result on 8 percent of visits. Without a summary it is 15 percent.
+**Claim:** When an AI summary appears, users click a traditional search result on 8 percent of visits. Without a summary it is 15 percent. The comparison runs between different queries, so the figure shows no cause.
 
 **What the number does not say:** It establishes no cause. Queries that trigger an AI summary are systematically different from those that do not, so the comparison runs between query types, not within the same query. It also shows no revenue loss and says nothing about commercial queries. Only a field experiment with random assignment establishes a cause, and it does so for Google’s AI Mode; its reverse test, removing AI Overviews and AI Mode, came out weaker, as the entry on the field experiment shows. **The harder number sits beside it:** a link *inside* the summary was clicked on one percent of visits. And the mix of sources in the summaries resembled ordinary search, which contradicts the popular story about concentration on Reddit and Wikipedia.
 

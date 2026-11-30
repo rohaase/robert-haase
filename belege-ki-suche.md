@@ -1,6 +1,6 @@
 # Belege: KI-Suche
 
-30 von 165 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 28. November 2026.
+30 von 165 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 30. November 2026.
 
 Seite: https://robert-haase.de/belege.html · Übersicht aller Aussagen: https://robert-haase.de/belege.md · JSON: https://robert-haase.de/belege.json · English: https://robert-haase.de/en/evidence-ai-search.md
 
@@ -114,7 +114,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## pew-klicks
 
-**Aussage:** Erscheint eine KI-Zusammenfassung, klicken Nutzer bei 8 Prozent der Besuche auf ein klassisches Suchergebnis. Ohne Zusammenfassung sind es 15 Prozent.
+**Aussage:** Erscheint eine KI-Zusammenfassung, klicken Nutzer bei 8 Prozent der Besuche auf ein klassisches Suchergebnis. Ohne Zusammenfassung sind es 15 Prozent. Verglichen werden dabei verschiedene Suchanfragen, eine Ursache belegt die Zahl nicht.
 
 **Was die Zahl nicht sagt:** Sie belegt keine Ursache. Anfragen, die eine KI-Zusammenfassung auslösen, sind systematisch andere als solche ohne, der Vergleich läuft also zwischen Anfragetypen, nicht innerhalb derselben Anfrage. Sie belegt auch keinen Umsatzverlust und nichts über kommerzielle Anfragen. Eine Ursache belegt erst ein Feldexperiment mit zufälliger Zuteilung, und zwar für Googles KI-Modus; der Gegenversuch, KI-Übersichten und KI-Modus auszublenden, fiel dort schwächer aus, wie der Eintrag zum Feldexperiment zeigt. **Die härtere Zahl steht daneben:** Auf einen Link *innerhalb* der Zusammenfassung wurde in einem Prozent der Besuche geklickt. Und die Quellenmischung der Zusammenfassungen ähnelte der normalen Suche, was der verbreiteten Erzählung von der Konzentration auf Reddit und Wikipedia widerspricht.
 

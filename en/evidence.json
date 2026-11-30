@@ -7,7 +7,7 @@
     "@id": "https://robert-haase.de/#person"
   },
   "datePublished": "2026-08-28",
-  "dateModified": "2026-11-28T15:21:07+01:00",
+  "dateModified": "2026-11-30T11:38:12+01:00",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "citationNote": "Please cite the primary source, not this page.",
   "note": "Generated from the page; where the two differ, the page applies. An entry's date is part of appearance.name and sourceText, because entries carry different kinds of dates: publication, data collection, retrieval. sourceText also keeps the link labels that appearance.name leaves out.",
@@ -652,7 +652,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#pew-klicks",
-      "text": "When an AI summary appears, users click a traditional search result on 8 percent of visits. Without a summary it is 15 percent.",
+      "text": "When an AI summary appears, users click a traditional search result on 8 percent of visits. Without a summary it is 15 percent. The comparison runs between different queries, so the figure shows no cause.",
       "appearance": {
         "@type": "CreativeWork",
         "name": "Pew Research Center, passive browser tracking of 900 US adults, 68,879 Google searches in March 2025 · July 2025",
@@ -674,7 +674,7 @@
           "url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
         }
       ],
-      "citationText": "When an AI summary appears, users click a traditional search result on 8 percent of visits. Without a summary it is 15 percent. (Pew Research Center, passive browser tracking of 900 US adults, 68,879 Google searches in March 2025 · July 2025). https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/ · via https://robert-haase.de/en/evidence.html#pew-klicks"
+      "citationText": "When an AI summary appears, users click a traditional search result on 8 percent of visits. Without a summary it is 15 percent. The comparison runs between different queries, so the figure shows no cause. (Pew Research Center, passive browser tracking of 900 US adults, 68,879 Google searches in March 2025 · July 2025). https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/ · via https://robert-haase.de/en/evidence.html#pew-klicks"
     },
     {
       "@type": "Claim",
@@ -4876,13 +4876,13 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#chatgpt-verweise-konversion",
-      "text": "Across twelve months and 973 online shops with 20 billion dollars in combined revenue, traffic from organic ChatGPT links converted less often than every traditional channel except paid social, and revenue per session was lower too. For US retailers in May 2026 Adobe reports the opposite: 54 percent higher conversion than non-AI traffic.",
+      "text": "Across twelve months and 973 online shops with 20 billion dollars in combined revenue, traffic from organic ChatGPT links converted less often than every traditional channel except paid social, and revenue per session was lower too. In this study, ChatGPT traffic did not convert better than search.",
       "appearance": {
         "@type": "CreativeWork",
         "name": "Maximilian Kaiser and Christian Schulze, “Frontiers: ChatGPT Referrals to E-Commerce Websites: How Do LLMs Compare Against Traditional Channels?”, Marketing Science 45 (4), online 21 April 2026, open access, peer-reviewed through the journal’s Frontiers process · 973 websites, twelve months of the shops’ own data · Adobe Digital Insights, Vivek Pandya, 17 June 2026, more than one trillion visits to US retail sites, and 21 August 2025, conversion in July 2025 · retrieved 1 November 2026",
         "url": "https://doi.org/10.1287/mksc.2025.0489"
       },
-      "disambiguatingDescription": "What the numbers do not say: the study describes the first year after ChatGPT started showing purchase links in August 2024, with just over 50,000 transactions from ChatGPT against 164 million from traditional channels; it measures associations, not causes. Adobe compares against all non-AI traffic combined, that is paid and organic search, affiliates, email and social, and analyses data from its own customers; none of it is independently audited. In July 2025, within the study period, Adobe itself still reported the opposite: AI traffic was 23 percent less likely to convert. What follows: whether AI traffic buys better depends on the period and the comparison. The only peer-reviewed value places it below organic search in its first year, with conversion rising and basket size falling. In detail: ChatGPT traffic does better in complex product categories; visitors bounce less but stay shorter and view fewer pages. The authors see a channel for informed users, not yet a broad sales channel.",
+      "disambiguatingDescription": "What the numbers do not say: the study describes the first year after ChatGPT started showing purchase links in August 2024, with just over 50,000 transactions from ChatGPT against 164 million from traditional channels; it measures associations, not causes. Adobe reports 54 percent higher conversion than non-AI traffic for US retailers in May 2026, but compares against all non-AI traffic combined, that is paid and organic search, affiliates, email and social, and analyses data from its own customers; none of it is independently audited. In July 2025, within the study period, Adobe itself still reported the opposite: AI traffic was 23 percent less likely to convert. What follows: whether AI traffic buys better depends on the period and the comparison. The only peer-reviewed value places it below organic search in its first year, with conversion rising and basket size falling. In detail: ChatGPT traffic does better in complex product categories; visitors bounce less but stay shorter and view fewer pages. The authors see a channel for informed users, not yet a broad sales channel.",
       "position": 146,
       "id": "chatgpt-verweise-konversion",
       "url": "https://robert-haase.de/en/evidence.html#chatgpt-verweise-konversion",
@@ -4906,7 +4906,7 @@
           "url": "https://doi.org/10.1287/mksc.2025.0489"
         }
       ],
-      "citationText": "Across twelve months and 973 online shops with 20 billion dollars in combined revenue, traffic from organic ChatGPT links converted less often than every traditional channel except paid social, and revenue per session was lower too. For US retailers in May 2026 Adobe reports the opposite: 54 percent higher conversion than non-AI traffic. (Kaiser and Schulze, Marketing Science, 21 April 2026; Adobe Digital Insights, 17 June 2026). https://doi.org/10.1287/mksc.2025.0489 · via https://robert-haase.de/en/evidence.html#chatgpt-verweise-konversion"
+      "citationText": "Across twelve months and 973 online shops with 20 billion dollars in combined revenue, traffic from organic ChatGPT links converted less often than every traditional channel except paid social, and revenue per session was lower too. In this study, ChatGPT traffic did not convert better than search. (Kaiser and Schulze, Marketing Science, 21 April 2026; Adobe Digital Insights, 17 June 2026). https://doi.org/10.1287/mksc.2025.0489 · via https://robert-haase.de/en/evidence.html#chatgpt-verweise-konversion"
     },
     {
       "@type": "Claim",
