@@ -3,7 +3,7 @@ title: "Wie KI den Brandingprozess umdreht."
 description: "Sichtbarkeit in KI-Suchen ist nur die erste Stufe. Warum die Prüfung, wie Maschinen die Marke heute lesen, an den Anfang des Brandingprozesses rückt."
 author: ["Robert Haase", "Tabea Otto"]
 datePublished: 2026-09-09
-dateModified: 2026-11-01T21:49:24+01:00
+dateModified: 2026-12-01T16:24:03+01:00
 inLanguage: de
 url: https://robert-haase.de/wie-ki-den-brandingprozess-umdreht.html
 canonical: https://www.horizont.net/marketing/kommentare/markenfuehrung-wie-ki-den-brandingprozess-umdreht-235739
@@ -46,7 +46,7 @@ Dieser Ablauf dreht sich gerade um. Eine Prüfung wird zum ersten Schritt des Pr
 
 Und es braucht eine Stelle, die entscheidet. Wenn Maschinen ausliefern, muss jemand festlegen, was sie ausliefern dürfen, und für das Ergebnis geradestehen. Das ist keine technische Rolle, sondern eine Markenführungs-Rolle, und in den meisten Organisationen ist sie heute nicht besetzt.
 
-Dazu kommt eine Pflicht von außen: Der [EU AI Act](https://robert-haase.de/belege.html#ai-act) verlangt seit August 2026 die maschinenlesbare Kennzeichnung KI-erzeugter Inhalte. Man kann das als lästige Auflage behandeln, oder als Anlass, die eigene Marke insgesamt maschinenfest zu machen.
+Dazu kommt eine Pflicht von außen: Der [EU AI Act](https://robert-haase.de/belege.html#ai-act) verlangt seit August 2026 die maschinenlesbare Kennzeichnung KI-erzeugter Inhalte. (Wen die Pflicht trifft, präzisiert die [Anmerkung am Ende](https://robert-haase.de/wie-ki-den-brandingprozess-umdreht.html#anmerkung-ai-act).) Man kann das als lästige Auflage behandeln, oder als Anlass, die eigene Marke insgesamt maschinenfest zu machen.
 
 ## Was man über die eigene Marke wissen sollte
 

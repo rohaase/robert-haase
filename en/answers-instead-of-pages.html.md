@@ -3,7 +3,7 @@ title: "Answers Instead of Pages: A Website May Contradict Itself. An Answer May
 description: "When all that is left at the front is a field, the answer is the brand experience. Structured content is not enough. The brand has to commit to which of its statements applies."
 author: "Robert Haase"
 datePublished: 2026-10-02
-dateModified: 2026-11-04T19:43:18+01:00
+dateModified: 2026-12-01T16:24:03+01:00
 inLanguage: en
 url: https://robert-haase.de/en/answers-instead-of-pages.html
 translation: https://robert-haase.de/antworten-statt-seiten.html.md
@@ -79,7 +79,7 @@ You take the twenty questions customers ask most often, from customer service an
 
 For each contradiction you then commit to what applies, including the exceptions that beat the newest version, such as a court ruling or a recall. Every commitment gets a date and a sender, as I proposed for brand rules in [Open Brand Repo](https://robert-haase.de/en/open-brand-repo.html). It is stored so that a machine can act on it: since when it applies, what it replaces and what it overrides. Structured data so far mostly marks up what something is, a return period for instance. That it replaces an older one is not stated there. With [Machine Readable Brands](https://robert-haase.de/en/machine-readable-brands.html), a brand exists as a specification that can be applied, and that includes which of its statements applies.
 
-One commitment is missing at america.gov: that the answer says so of its own accord, every time, when its own sources contradict each other. In the CBS test it did; with me, only when I asked. Testing uses the same twenty questions, before launch and after every change of model. The UK took seven weeks for that.
+One commitment is missing at america.gov: that the answer says so of its own accord, every time, when its own sources contradict each other. In the CBS test it did; with me, only when I asked. Testing uses the same twenty questions, before launch and after every change of model. The UK let its service run for seven weeks without an announcement before making it public.
 
 ---
 

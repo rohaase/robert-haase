@@ -3,7 +3,7 @@ title: "Agentic Brand Readiness"
 description: "Agentic Brand Readiness is the ability of a brand to be found, described correctly, and recommended by AI systems and agents. It takes a brand that states unambiguously what it is, and third parties that describe it the same way."
 author: "Robert Haase"
 datePublished: 2026-03-27
-dateModified: 2026-11-01T22:23:25+01:00
+dateModified: 2026-12-01T16:24:03+01:00
 inLanguage: en
 url: https://robert-haase.de/en/agentic-brand-readiness.html
 translation: https://robert-haase.de/agentic-brand-readiness.html.md
@@ -23,11 +23,11 @@ A brand that does not reach this stage is assembled by AI systems from [what thi
 
 ## Why does my brand need this?
 
-**A brand that is not machine-readable leaves its description to AI systems and is named far less often wherever recommendations are made without brand names. How well its identity works for human audiences does not change that.**
+**A brand that is not machine-readable leaves its description to AI systems, and wherever recommendations are made without brand names, the brands that appear are above all those third parties write a lot about. How well its identity works for human audiences does not change that.**
 
 AI agents recommend, filter, and compare brands by what they can read about them, on the brand's own site and above all on third-party sites.
 
-In September 2026 OpenAI cited 1.2 billion weekly users, added up across all its offerings. On volume, only an older in-house measurement exists: in June 2025, ChatGPT received 2.6 billion messages a day, counted across the Free, Plus and Pro consumer plans. Google's AI Mode counts more than one billion monthly users a year after launch. These figures come from the vendors themselves, are counted differently and are not independently verified; their limits are in the [evidence collection](https://robert-haase.de/en/evidence.html#marktgroesse). According to a [Bain survey from November 2025](https://www.bain.com/about/media-center/press-releases/20252/agentic-ai-poised-to-disrupt-retail-even-with-50-of-consumers-cautious-of-fully-autonomous-purchasesbain--company/), 30 to 45 percent of US consumers use generative AI for product research and comparison, and the May 2026 insights page states around 30 percent. The figure is self-reported, was not collected for German-speaking markets, and Bain names no survey basis. It is in the [evidence collection](https://robert-haase.de/en/evidence.html#journey-start) as well.
+In September 2026 OpenAI cited 1.2 billion weekly users, added up across all its offerings. On volume, only an older measurement by OpenAI itself exists: in June 2025, ChatGPT received 2.6 billion messages a day, counted across the Free, Plus and Pro consumer plans. Google's AI Mode counts more than one billion monthly users a year after launch. These figures come from the vendors themselves, are counted differently and are not independently verified; their limits are in the [evidence collection](https://robert-haase.de/en/evidence.html#marktgroesse). According to a [Bain survey from November 2025](https://www.bain.com/about/media-center/press-releases/20252/agentic-ai-poised-to-disrupt-retail-even-with-50-of-consumers-cautious-of-fully-autonomous-purchasesbain--company/), 30 to 45 percent of US consumers use generative AI for product research and comparison, and the May 2026 insights page states around 30 percent. The figure is self-reported, was not collected for German-speaking markets, and Bain names no survey basis. It is in the [evidence collection](https://robert-haase.de/en/evidence.html#journey-start) as well.
 
 ## How does this differ from SEO?
 
@@ -49,7 +49,7 @@ Open ChatGPT and Perplexity and ask three questions, the way a customer would:
 
 Read the answers on four points. Is the brand named? Is the description accurate or outdated? Which sources does the system cite, your own site or third parties? And does the brand appear in the open recommendation, or only when you supply its name?
 
-The result usually follows a pattern. On the direct question the brand is almost always recognised, as long as the website provides the basics; recognised does not automatically mean described correctly. In the open recommendation, prominence decides: in a [study covering 102 brands, five systems and 102,025 answers gathered between March and May 2026](https://arxiv.org/abs/2606.20065), globally known brands appeared in 73 percent of unbranded category answers on their first measured run, established mid-sized brands in 44 percent, and small or niche brands in 11 percent. A brand that is not already well known is missing from roughly nine out of ten answers. The study comes from a vendor of AI visibility tracking, it is a June 2026 preprint without peer review, the field of well-known brands is small at eleven, and each figure rests on a single run per brand. The reason is the fourth building block: there it is not your own site that decides, but the consensus of third-party sources.
+The result usually follows a pattern. On the direct question the brand is almost always recognised, as long as the website provides the basics; recognised does not automatically mean described correctly. In the open recommendation, the well-known lead: in a [study covering 102 brands, five systems and 102,025 answers gathered between March and May 2026](https://arxiv.org/abs/2606.20065) by Pratyush Kumar, co-founder of the tracking vendor Ranqo, globally known brands appeared in 73 percent of unbranded category answers on their first measured run, established mid-sized brands in 44 percent, and small or niche brands in 11 percent. Small and niche brands are thus missing on average from almost nine out of ten answers, established mid-sized brands from more than half. The brands examined are customers of that platform, the study is a June 2026 preprint without peer review, the field of well-known brands is small at eleven, and each figure rests on a single run per brand; it proves no cause, because the tiers themselves were assigned by web prominence. My explanation is the fourth building block: there it is not your own site that decides, but the consensus of third-party sources.
 
 ## The four building blocks
 

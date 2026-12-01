@@ -3,7 +3,7 @@ title: "Brand as an MCP Server: How a Brand Answers When an Agent Asks"
 description: "An MCP server makes a brand queryable and solves consistency. Whether a statement may be made in its name, it does not decide. That stays with brand management."
 author: "Robert Haase"
 datePublished: 2026-09-21
-dateModified: 2026-11-01T22:23:25+01:00
+dateModified: 2026-12-01T16:24:03+01:00
 inLanguage: en
 url: https://robert-haase.de/en/brand-as-mcp-server.html
 translation: https://robert-haase.de/marke-als-mcp-server.html.md
@@ -55,7 +55,7 @@ It is worth a lot all the same. Build twelve formats today and you are working f
 
 Pulumi’s list holds no tool that checks a statement. The server makes a judgement of its own only on colours. For copy, images and designs there are three prompts a human has to trigger. Ask it to check a headline and you get back a prepared request of around 33,000 characters, the guidelines in full, and the deciding is left to the model that reads them. Pulumi’s own rules are honest about it: nothing goes out without a human having checked it.
 
-The picture is the same elsewhere. Frontify’s server for brand portals carries a good fifty tools. They read, write and manage what sits in the portal, and Frontify itself advises checking every result before publishing. Through Canva’s server agents create designs and reach brand kits. Monotype has been testing a connector since July 2026 that detects unlicensed fonts. It flags them, nothing more.
+The picture is the same elsewhere. Frontify’s server for brand portals carries about fifty tools. They read, write and manage what sits in the portal, and Frontify itself advises checking every result before publishing. Through Canva’s server agents create designs and reach brand kits. Monotype has been testing a connector since July 2026 that detects unlicensed fonts. It flags them, nothing more.
 
 This is not a reproach to the vendors. They built the part that can be built for everyone. Handing out rules works the same way for every brand. Deciding statements is something every brand has to do for itself.
 

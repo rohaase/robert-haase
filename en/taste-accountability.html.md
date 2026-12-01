@@ -3,7 +3,7 @@ title: "Taste Won't Save Brand Work. Accountability Will."
 description: "AI is taking over execution, and the industry consoles itself with taste. But trainable taste is consensus taste. What remains is the party that stands behind the decisions."
 author: "Robert Haase"
 datePublished: 2026-07-10
-dateModified: 2026-11-01T21:49:24+01:00
+dateModified: 2026-12-01T16:24:03+01:00
 inLanguage: en
 url: https://robert-haase.de/en/taste-accountability.html
 translation: https://robert-haase.de/taste-accountability.html.md
@@ -25,7 +25,7 @@ It sounds reassuring. It has just two problems: it underestimates the machine, a
 
 Taste is not a talent that falls from the sky. Taste is a trained muscle: you see a lot, compare a lot, discard a lot, and develop a judgment from it. That is exactly why the position is fragile. What emerges through exposure to many examples is precisely what language models are built on. They have seen more than any creative director who ever lived.
 
-Today, the models are strong in execution and weak in taste. Ask ChatGPT or Claude about design, strategy, or your own brand, and you get the average of every answer ever given: competent, plausible, interchangeable. Seven language models faced seven fundamental strategic choices and picked the same side regardless of vendor on six of them. On two of those, even more elaborate prompting barely helped. The figures and their limits are in the [evidence collection](https://robert-haase.de/en/evidence.html#strategie-trendslop). But this state is a snapshot, not a protective wall. The trainable part of taste will be learned.
+Today, the models are strong in execution and weak in taste. Ask ChatGPT or Claude about design, strategy, or your own brand, and you get the average of every answer ever given: competent, plausible, interchangeable. In a non-peer-reviewed experiment that Angelo Romasanta, Llewellyn Thomas and Natalia Levina described in Harvard Business Review, seven language models faced seven fundamental strategic choices and picked the same side regardless of vendor on six of them. On two of those, even more elaborate prompting of ChatGPT-5 barely helped. The figures and their limits are in the [evidence collection](https://robert-haase.de/en/evidence.html#strategie-trendslop). But this state is a snapshot, not a protective wall. The trainable part of taste will be learned.
 
 And here lies the uncomfortable core: taste that can be learned from data is consensus taste. It is the middle of what many consider good. When that middle comes from the machine, we call it slop. When it comes from the agency, we call it experience. The mechanism is the same; only the sender differs.
 

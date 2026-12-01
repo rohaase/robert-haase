@@ -3,7 +3,7 @@ title: "Antworten statt Seiten: Eine Website darf sich widersprechen. Eine Antwo
 description: "Wenn vorne nur noch ein Feld steht, ist die Antwort das Markenerlebnis. Strukturierte Inhalte reichen dafür nicht. Die Marke muss festlegen, welche ihrer Aussagen gilt."
 author: "Robert Haase"
 datePublished: 2026-10-02
-dateModified: 2026-11-04T19:43:18+01:00
+dateModified: 2026-12-01T16:24:03+01:00
 inLanguage: de
 url: https://robert-haase.de/antworten-statt-seiten.html
 translation: https://robert-haase.de/en/answers-instead-of-pages.html.md
@@ -79,7 +79,7 @@ Man nimmt die zwanzig Fragen, die Kunden am häufigsten stellen, aus dem Service
 
 Für jeden Widerspruch legt man dann fest, was gilt, samt den Ausnahmen, die das Neueste schlagen, etwa einem Gerichtsbeschluss oder einem Rückruf. Jede Festlegung bekommt ein Datum und einen Absender, wie ich es in [Open Brand Repo](https://robert-haase.de/open-brand-repo.html) für Markenregeln vorgeschlagen habe. Abgelegt wird sie so, dass eine Maschine danach handeln kann: seit wann sie gilt, was sie ersetzt und was sie schlägt. Strukturierte Daten zeichnen bisher vor allem aus, was etwas ist, etwa eine Rückgabefrist. Dass sie eine ältere ersetzt, steht dort nicht. Bei [Machine Readable Brands](https://robert-haase.de/machine-readable-brands.html) liegt eine Marke als Spezifikation vor, die sich anwenden lässt, und dazu gehört auch, welche ihrer Aussagen gilt.
 
-Eine Festlegung fehlt america.gov: dass die Antwort jedes Mal von sich aus sagt, wenn sich eigene Quellen widersprechen. Bei CBS tat sie es, bei mir erst auf Nachfrage. Getestet wird mit denselben zwanzig Fragen, vor dem Start und nach jedem Wechsel des Modells. Großbritannien hat sich dafür sieben Wochen genommen.
+Eine Festlegung fehlt america.gov: dass die Antwort jedes Mal von sich aus sagt, wenn sich eigene Quellen widersprechen. Bei CBS tat sie es, bei mir erst auf Nachfrage. Getestet wird mit denselben zwanzig Fragen, vor dem Start und nach jedem Wechsel des Modells. Großbritannien hat seinen Dienst sieben Wochen ohne Ankündigung laufen lassen, bevor es ihn bekannt gemacht hat.
 
 ---
 

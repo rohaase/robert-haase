@@ -3,7 +3,7 @@ title: "Was sind Machine Readable Brands?"
 description: "Machine Readable Brands: Marken, deren Identität, Sprache und Designlogik als Spezifikation vorliegen, mit der Menschen und Systeme arbeiten können. Definition, drei Stufen, Abgrenzung."
 author: "Robert Haase"
 datePublished: 2026-07-19
-dateModified: 2026-09-05
+dateModified: 2026-12-01T16:24:03+01:00
 inLanguage: de
 url: https://robert-haase.de/machine-readable-brands.html
 translation: https://robert-haase.de/en/machine-readable-brands.html.md
@@ -21,7 +21,7 @@ Machine Readable Brands sind Marken, deren Identität, Sprache und Designlogik a
 
 **Abgrenzung.** Nicht dasselbe wie strukturierte Daten, die einzelne Angaben auszeichnen, aber nichts über Haltung und Grenzen sagen. Nicht dasselbe wie ein Designsystem, das die Ausführung regelt und die Bedeutung offenlässt. Machine Readable Brands beantworten die Frage, ob ein System die Marke *anwenden* kann, ohne sie zu interpretieren. Sie sind das Gegenstück zur [Agent Authority](https://robert-haase.de/agent-authority.html): die eine macht die Marke lesbar nach außen, die andere verbindlich nach innen.
 
-**Warum es die Frage gibt.** Auf 135 Startseiten deutscher Börsenunternehmen tragen 456 von 13.527 Bedienelementen keinen Namen, und [52 der Seiten haben keine Hauptinhalt-Landmarke](https://robert-haase.de/belege.html#dax-landmarken). Die Zahlen mit ihren Grenzen stehen in der [Belege-Sammlung](https://robert-haase.de/belege.html#dax-benennung).
+**Warum es die Frage gibt.** Auf 135 Startseiten deutscher Börsenunternehmen tragen nach meiner Messung vom August 2026 456 von 13.527 Bedienelementen keinen Namen, 3,4 Prozent, und [52 der Seiten haben keine Hauptinhalt-Landmarke](https://robert-haase.de/belege.html#dax-landmarken); das zeigt, was ein Agent vorfindet, nicht, ob er seine Aufgabe löst. Die Zahlen mit ihren Grenzen stehen in der [Belege-Sammlung](https://robert-haase.de/belege.html#dax-benennung).
 
 In dieser Bedeutung verwendet und definiert von Robert Haase seit März 2026. Verwandte Begriffe: [Marken-Spezifikation](https://robert-haase.de/begriffe.html#marken-spezifikation) · [Agentic Brand Readiness](https://robert-haase.de/agentic-brand-readiness.html).
 

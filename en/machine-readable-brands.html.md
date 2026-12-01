@@ -3,7 +3,7 @@ title: "What Are Machine Readable Brands?"
 description: "Machine Readable Brands: brands whose identity, language, and design logic exist as a specification that people and systems can work with. Definition, three stages, boundaries."
 author: "Robert Haase"
 datePublished: 2026-07-19
-dateModified: 2026-09-05
+dateModified: 2026-12-01T16:24:03+01:00
 inLanguage: en
 url: https://robert-haase.de/en/machine-readable-brands.html
 translation: https://robert-haase.de/machine-readable-brands.html.md
@@ -21,7 +21,7 @@ Machine Readable Brands are brands whose identity, language, and design logic ex
 
 **Distinctions.** Not the same as structured data, which marks up individual facts but says nothing about stance and limits. Not the same as a design system, which governs execution and leaves meaning open. Machine Readable Brands answer whether a system can *apply* the brand without interpreting it. They are the counterpart to [Agent Authority](https://robert-haase.de/en/agent-authority.html): one makes the brand legible outward, the other binding inward.
 
-**Why the question exists.** Across 135 home pages of German listed companies, 456 of 13,527 controls carry no name, and [52 of those pages have no main-content landmark](https://robert-haase.de/en/evidence.html#dax-landmarken). The figures, with their limits, are in the [evidence collection](https://robert-haase.de/en/evidence.html#dax-benennung).
+**Why the question exists.** Across 135 home pages of German listed companies, 456 of 13,527 controls carry no name in my own measurement from August 2026, 3.4 percent, and [52 of those pages have no main-content landmark](https://robert-haase.de/en/evidence.html#dax-landmarken); that shows what an agent finds, not whether it completes its task. The figures, with their limits, are in the [evidence collection](https://robert-haase.de/en/evidence.html#dax-benennung).
 
 Used and defined in this sense by Robert Haase since March 2026. Related terms: [Brand Specification](https://robert-haase.de/en/glossary.html#brand-specification) · [Agentic Brand Readiness](https://robert-haase.de/en/agentic-brand-readiness.html).
 

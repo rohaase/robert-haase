@@ -3,7 +3,7 @@ title: "Taste rettet die Markenarbeit nicht. Accountability schon."
 description: "KI übernimmt die Ausführung, die Branche tröstet sich mit Geschmack. Aber trainierbarer Geschmack ist Konsens-Geschmack. Was bleibt, ist die Instanz, die für Entscheidungen geradesteht."
 author: "Robert Haase"
 datePublished: 2026-07-10
-dateModified: 2026-11-01T21:49:24+01:00
+dateModified: 2026-12-01T16:24:03+01:00
 inLanguage: de
 url: https://robert-haase.de/taste-accountability.html
 translation: https://robert-haase.de/en/taste-accountability.html.md
@@ -25,7 +25,7 @@ Das klingt beruhigend. Es hat nur zwei Probleme: Es unterschätzt die Maschine, 
 
 Taste ist kein Talent, das vom Himmel fällt. Taste ist ein trainierter Muskel: Man sieht viel, vergleicht viel, verwirft viel und entwickelt daraus ein Urteil. Genau deshalb ist die Position brüchig. Was durch Exposition gegenüber vielen Beispielen entsteht, ist exakt das, worauf Sprachmodelle gebaut sind. Sie haben mehr gesehen als jeder Kreativdirektor, der je gelebt hat.
 
-Heute sind die Modelle stark in der Ausführung und schwach in Taste. Wer ChatGPT oder Claude nach Design, Strategie oder der eigenen Marke fragt, bekommt den Durchschnitt aller Antworten, die je gegeben wurden: kompetent, plausibel, austauschbar. Sieben Sprachmodelle standen vor sieben strategischen Grundsatzentscheidungen und wählten bei sechs davon anbieterübergreifend dieselbe Seite. Bei zwei dieser Fragen half auch ausgefeilteres Prompten kaum. Die Zahlen und ihre Grenzen stehen in der [Belege-Sammlung](https://robert-haase.de/belege.html#strategie-trendslop). Aber dieser Zustand ist eine Momentaufnahme, kein Schutzwall. Der trainierbare Teil des Geschmacks wird gelernt werden.
+Heute sind die Modelle stark in der Ausführung und schwach in Taste. Wer ChatGPT oder Claude nach Design, Strategie oder der eigenen Marke fragt, bekommt den Durchschnitt aller Antworten, die je gegeben wurden: kompetent, plausibel, austauschbar. In einem nicht begutachteten Versuch, den Angelo Romasanta, Llewellyn Thomas und Natalia Levina in der Harvard Business Review beschrieben haben, standen sieben Sprachmodelle vor sieben strategischen Grundsatzentscheidungen und wählten bei sechs davon anbieterübergreifend dieselbe Seite. Bei zwei dieser Fragen half an ChatGPT-5 auch ausgefeilteres Prompten kaum. Die Zahlen und ihre Grenzen stehen in der [Belege-Sammlung](https://robert-haase.de/belege.html#strategie-trendslop). Aber dieser Zustand ist eine Momentaufnahme, kein Schutzwall. Der trainierbare Teil des Geschmacks wird gelernt werden.
 
 Und hier liegt der unbequeme Kern: Geschmack, der sich aus Daten lernen lässt, ist Konsens-Geschmack. Er ist die Mitte dessen, was viele für gut halten. Kommt diese Mitte aus der Maschine, nennen wir sie Slop. Kommt sie aus der Agentur, nennen wir sie Erfahrung. Der Mechanismus ist derselbe, nur der Absender unterscheidet sich.
 

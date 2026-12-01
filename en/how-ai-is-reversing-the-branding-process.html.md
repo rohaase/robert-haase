@@ -3,7 +3,7 @@ title: "How AI Is Reversing the Branding Process."
 description: "Visibility in AI search is only the first stage. Why checking how machines read the brand today moves to the start of the branding process."
 author: ["Robert Haase", "Tabea Otto"]
 datePublished: 2026-09-09
-dateModified: 2026-11-01T21:49:24+01:00
+dateModified: 2026-12-01T16:24:03+01:00
 inLanguage: en
 url: https://robert-haase.de/en/how-ai-is-reversing-the-branding-process.html
 translation: https://robert-haase.de/wie-ki-den-brandingprozess-umdreht.html.md
@@ -45,7 +45,7 @@ That order is now reversing. An assessment becomes the first step: before anythi
 
 And the process needs an owner. When machines deliver, someone has to define what they’re allowed to deliver and be accountable for the result. That isn’t a technical role but a brand management role, and in most organisations nobody holds it today.
 
-There’s also an obligation from outside. Since August 2026, the [EU AI Act](https://robert-haase.de/en/evidence.html#ai-act) has required machine-readable labelling of AI-generated content. You can treat that as a tiresome requirement, or as an opportunity to make your entire brand machine-ready.
+There’s also an obligation from outside. Since August 2026, the [EU AI Act](https://robert-haase.de/en/evidence.html#ai-act) has required machine-readable labelling of AI-generated content. (The [note at the end](https://robert-haase.de/en/how-ai-is-reversing-the-branding-process.html#anmerkung-ai-act) clarifies who the duty applies to.) You can treat that as a tiresome requirement, or as an opportunity to make your entire brand machine-ready.
 
 ## What you should know about your own brand
 
