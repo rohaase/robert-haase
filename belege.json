@@ -7,7 +7,7 @@
     "@id": "https://robert-haase.de/#person"
   },
   "datePublished": "2026-08-28",
-  "dateModified": "2026-11-30T11:38:12+01:00",
+  "dateModified": "2026-12-01T14:51:13+01:00",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "citationNote": "Bitte die Primärquelle zitieren, nicht diese Seite.",
   "note": "Aus der Seite erzeugt; weichen beide voneinander ab, gilt die Seite. Das Datum eines Eintrags steht in appearance.name und sourceText, weil die Einträge verschiedene Datumsarten tragen: Veröffentlichung, Erhebungszeitraum, Abruf. sourceText enthält auch die Linktexte, die appearance.name auslässt.",
@@ -625,7 +625,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#inkonsistenz",
-      "text": "Stellt man zweimal dieselbe Frage, liegt die Wahrscheinlichkeit unter eins zu hundert, dieselbe Markenliste zu bekommen.",
+      "text": "In einem Versuch von SparkToro und Gumshoe.ai lag die Wahrscheinlichkeit, auf dieselbe Frage zweimal dieselbe Markenliste zu bekommen, unter eins zu hundert.",
       "appearance": {
         "@type": "CreativeWork",
         "name": "SparkToro mit Gumshoe.ai, 600 Teilnehmende, 12 Fragestellungen, 2.961 Durchläufe in ChatGPT, Claude und Google AI · Januar 2026",
@@ -647,12 +647,12 @@
           "url": "https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/"
         }
       ],
-      "citationText": "Stellt man zweimal dieselbe Frage, liegt die Wahrscheinlichkeit unter eins zu hundert, dieselbe Markenliste zu bekommen. (SparkToro mit Gumshoe.ai, 600 Teilnehmende, 12 Fragestellungen, 2.961 Durchläufe in ChatGPT, Claude und Google AI · Januar 2026). https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/ · via https://robert-haase.de/belege.html#inkonsistenz"
+      "citationText": "In einem Versuch von SparkToro und Gumshoe.ai lag die Wahrscheinlichkeit, auf dieselbe Frage zweimal dieselbe Markenliste zu bekommen, unter eins zu hundert. (SparkToro mit Gumshoe.ai, 600 Teilnehmende, 12 Fragestellungen, 2.961 Durchläufe in ChatGPT, Claude und Google AI · Januar 2026). https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/ · via https://robert-haase.de/belege.html#inkonsistenz"
     },
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#pew-klicks",
-      "text": "Erscheint eine KI-Zusammenfassung, klicken Nutzer bei 8 Prozent der Besuche auf ein klassisches Suchergebnis. Ohne Zusammenfassung sind es 15 Prozent. Verglichen werden dabei verschiedene Suchanfragen, eine Ursache belegt die Zahl nicht.",
+      "text": "Laut Pew Research Center klicken Nutzer bei 8 Prozent der Besuche auf ein klassisches Suchergebnis, wenn eine KI-Zusammenfassung erscheint, ohne Zusammenfassung bei 15 Prozent. Verglichen werden dabei verschiedene Suchanfragen, eine Ursache belegt die Zahl nicht.",
       "appearance": {
         "@type": "CreativeWork",
         "name": "Pew Research Center, passives Browser-Tracking bei 900 US-Erwachsenen, 68.879 Google-Suchen im März 2025 · Juli 2025",
@@ -674,12 +674,12 @@
           "url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
         }
       ],
-      "citationText": "Erscheint eine KI-Zusammenfassung, klicken Nutzer bei 8 Prozent der Besuche auf ein klassisches Suchergebnis. Ohne Zusammenfassung sind es 15 Prozent. Verglichen werden dabei verschiedene Suchanfragen, eine Ursache belegt die Zahl nicht. (Pew Research Center, passives Browser-Tracking bei 900 US-Erwachsenen, 68.879 Google-Suchen im März 2025 · Juli 2025). https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/ · via https://robert-haase.de/belege.html#pew-klicks"
+      "citationText": "Laut Pew Research Center klicken Nutzer bei 8 Prozent der Besuche auf ein klassisches Suchergebnis, wenn eine KI-Zusammenfassung erscheint, ohne Zusammenfassung bei 15 Prozent. Verglichen werden dabei verschiedene Suchanfragen, eine Ursache belegt die Zahl nicht. (Pew Research Center, passives Browser-Tracking bei 900 US-Erwachsenen, 68.879 Google-Suchen im März 2025 · Juli 2025). https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/ · via https://robert-haase.de/belege.html#pew-klicks"
     },
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#aio-klickrate",
-      "text": "Steht eine KI-Zusammenfassung über den Ergebnissen, liegt die Klickrate der ersten organischen Position rund 58 Prozent niedriger. Auf Position 2 sind es 50,8 Prozent, auf Position 3 46,4 Prozent.",
+      "text": "Laut Ahrefs liegt die Klickrate der ersten organischen Position rund 58 Prozent niedriger, wenn eine KI-Zusammenfassung über den Ergebnissen steht. Auf Position 2 sind es 50,8 Prozent, auf Position 3 46,4 Prozent.",
       "appearance": {
         "@type": "CreativeWork",
         "name": "Ahrefs, Ryan Law, 300.000 Keywords, davon 150.000 mit und 150.000 ohne KI-Zusammenfassung, Daten aus Dezember 2025 · 4. Februar 2026",
@@ -701,12 +701,12 @@
           "url": "https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/"
         }
       ],
-      "citationText": "Steht eine KI-Zusammenfassung über den Ergebnissen, liegt die Klickrate der ersten organischen Position rund 58 Prozent niedriger. Auf Position 2 sind es 50,8 Prozent, auf Position 3 46,4 Prozent. (Ahrefs, Ryan Law, 300.000 Keywords, davon 150.000 mit und 150.000 ohne KI-Zusammenfassung, Daten aus Dezember 2025 · 4. Februar 2026). https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/ · via https://robert-haase.de/belege.html#aio-klickrate"
+      "citationText": "Laut Ahrefs liegt die Klickrate der ersten organischen Position rund 58 Prozent niedriger, wenn eine KI-Zusammenfassung über den Ergebnissen steht. Auf Position 2 sind es 50,8 Prozent, auf Position 3 46,4 Prozent. (Ahrefs, Ryan Law, 300.000 Keywords, davon 150.000 mit und 150.000 ohne KI-Zusammenfassung, Daten aus Dezember 2025 · 4. Februar 2026). https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/ · via https://robert-haase.de/belege.html#aio-klickrate"
     },
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#seer-klickrate",
-      "text": "Bei informationsgetriebenen Anfragen mit KI-Zusammenfassung fiel die organische Klickrate von 1,76 auf 0,61 Prozent, also um 61 Prozent. Bei Anfragen ohne Zusammenfassung fiel sie im selben Zeitraum von 2,74 auf 1,62 Prozent, also um 41 Prozent.",
+      "text": "In Daten von Seer Interactive fiel die organische Klickrate bei informationsgetriebenen Anfragen mit KI-Zusammenfassung von 1,76 auf 0,61 Prozent, also um 61 Prozent. Bei Anfragen ohne Zusammenfassung fiel sie im selben Zeitraum von 2,74 auf 1,62 Prozent, also um 41 Prozent.",
       "appearance": {
         "@type": "CreativeWork",
         "name": "Seer Interactive, 3.119 Suchbegriffe über 42 Organisationen, 25,1 Millionen organische und 1,1 Millionen bezahlte Impressionen, Juni 2024 bis September 2025 · 4. November 2025 · neuere Ausgabe: „AIO Impact on Google CTR: 2026 Update“, April 2026, 53 Marken, 5,47 Millionen Suchbegriffe, 2,43 Milliarden organische Impressionen, Januar 2025 bis Februar 2026, abgerufen am 21. September 2026",
@@ -732,7 +732,7 @@
           "url": "https://www.seerinteractive.com/insights/aio-impact-on-google-ctr-september-2025-update"
         }
       ],
-      "citationText": "Bei informationsgetriebenen Anfragen mit KI-Zusammenfassung fiel die organische Klickrate von 1,76 auf 0,61 Prozent, also um 61 Prozent. Bei Anfragen ohne Zusammenfassung fiel sie im selben Zeitraum von 2,74 auf 1,62 Prozent, also um 41 Prozent. (Seer Interactive, 3.119 Suchbegriffe über 42 Organisationen, 25,1 Millionen organische und 1,1 Millionen bezahlte Impressionen, Juni 2024 bis September 2025 · 4. November 2025). https://www.seerinteractive.com/insights/aio-impact-on-google-ctr-september-2025-update · via https://robert-haase.de/belege.html#seer-klickrate"
+      "citationText": "In Daten von Seer Interactive fiel die organische Klickrate bei informationsgetriebenen Anfragen mit KI-Zusammenfassung von 1,76 auf 0,61 Prozent, also um 61 Prozent. Bei Anfragen ohne Zusammenfassung fiel sie im selben Zeitraum von 2,74 auf 1,62 Prozent, also um 41 Prozent. (Seer Interactive, 3.119 Suchbegriffe über 42 Organisationen, 25,1 Millionen organische und 1,1 Millionen bezahlte Impressionen, Juni 2024 bis September 2025 · 4. November 2025). https://www.seerinteractive.com/insights/aio-impact-on-google-ctr-september-2025-update · via https://robert-haase.de/belege.html#seer-klickrate"
     },
     {
       "@type": "Claim",
@@ -4428,7 +4428,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#ki-modus-klicks",
-      "text": "In einem vorregistrierten Feldexperiment mit 1.100 US-Teilnehmenden senkte Googles KI-Modus die Klicks auf Websites: Wer eine Woche lang nur den KI-Modus bekam, klickte um 18,8 Prozentpunkte seltener auf externe Seiten als mit der gewohnten Google-Suche.",
+      "text": "In einem vorregistrierten Feldexperiment einer Gruppe um Stephanie T. Wang mit 1.100 US-Teilnehmenden senkte Googles KI-Modus die Klicks auf Websites: Wer eine Woche lang nur den KI-Modus bekam, klickte um 18,8 Prozentpunkte seltener auf externe Seiten als mit der gewohnten Google-Suche.",
       "appearance": {
         "@type": "CreativeWork",
         "name": "Stephanie T. Wang, Jeffrey Gleason, Yakov Bart, Christo Wilson und Danaé Metaxa, „AI in Search Reduces Publisher Referrals Without Improving User Experience: Experimental Evidence“, arXiv 2608.18352, Fassung 1 vom 18. August 2026, Preprint ohne Begutachtung · vorregistriertes Feldexperiment, 1.100 aktive Teilnehmende in den USA · Volltext gelesen am 15. Oktober 2026",
@@ -4450,7 +4450,7 @@
           "url": "https://arxiv.org/abs/2608.18352"
         }
       ],
-      "citationText": "In einem vorregistrierten Feldexperiment mit 1.100 US-Teilnehmenden senkte Googles KI-Modus die Klicks auf Websites: Wer eine Woche lang nur den KI-Modus bekam, klickte um 18,8 Prozentpunkte seltener auf externe Seiten als mit der gewohnten Google-Suche. (Wang u. a., arXiv 2608.18352, Fassung vom 18. August 2026, Preprint). https://arxiv.org/abs/2608.18352 · via https://robert-haase.de/belege.html#ki-modus-klicks"
+      "citationText": "In einem vorregistrierten Feldexperiment einer Gruppe um Stephanie T. Wang mit 1.100 US-Teilnehmenden senkte Googles KI-Modus die Klicks auf Websites: Wer eine Woche lang nur den KI-Modus bekam, klickte um 18,8 Prozentpunkte seltener auf externe Seiten als mit der gewohnten Google-Suche. (Wang u. a., arXiv 2608.18352, Fassung vom 18. August 2026, Preprint). https://arxiv.org/abs/2608.18352 · via https://robert-haase.de/belege.html#ki-modus-klicks"
     },
     {
       "@type": "Claim",
@@ -5197,7 +5197,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#aio-klicks-feldexperiment",
-      "text": "In einem Feldexperiment mit Zufallszuteilung und 1.065 US-Nutzern senkten Googles KI-Übersichten die Klicks auf organische Ergebnisse um 39,8 Prozent, wo sie erschienen: 0,37 statt 0,62 Klicks je Suche. Über alle Suchen gerechnet sind das rund 18,5 Prozent weniger; bezahlte Klicks und die Zahl der Suchen änderten sich nicht.",
+      "text": "In einem Feldexperiment von Agarwal und Sen mit Zufallszuteilung und 1.065 US-Nutzern senkten Googles KI-Übersichten die Klicks auf organische Ergebnisse um 39,8 Prozent, wo sie erschienen: 0,37 statt 0,62 Klicks je Suche. Über alle Suchen gerechnet sind das rund 18,5 Prozent weniger; bezahlte Klicks und die Zahl der Suchen änderten sich nicht.",
       "appearance": {
         "@type": "CreativeWork",
         "name": "Saharsh Agarwal (Indian School of Business) und Ananya Sen (Carnegie Mellon University), „The Impact of Google AI Overviews on Publisher Traffic and User Experience: Evidence from a Field Experiment“, Arbeitspapier, Fassung vom 17. Juni 2026, präregistriert im AEA RCT Registry (AEARCTR-0017393) · 1.065 US-Teilnehmende, Zufallszuteilung über eine Chrome-Erweiterung · Volltext gelesen am 12. November 2026 · Zusammenfassung der Hochschule",
@@ -5223,7 +5223,7 @@
           "url": "https://ssrn.com/abstract=6513059"
         }
       ],
-      "citationText": "In einem Feldexperiment mit Zufallszuteilung und 1.065 US-Nutzern senkten Googles KI-Übersichten die Klicks auf organische Ergebnisse um 39,8 Prozent, wo sie erschienen: 0,37 statt 0,62 Klicks je Suche. Über alle Suchen gerechnet sind das rund 18,5 Prozent weniger; bezahlte Klicks und die Zahl der Suchen änderten sich nicht. (Agarwal und Sen, Arbeitspapier vom 17. Juni 2026). https://ssrn.com/abstract=6513059 · via https://robert-haase.de/belege.html#aio-klicks-feldexperiment"
+      "citationText": "In einem Feldexperiment von Agarwal und Sen mit Zufallszuteilung und 1.065 US-Nutzern senkten Googles KI-Übersichten die Klicks auf organische Ergebnisse um 39,8 Prozent, wo sie erschienen: 0,37 statt 0,62 Klicks je Suche. Über alle Suchen gerechnet sind das rund 18,5 Prozent weniger; bezahlte Klicks und die Zahl der Suchen änderten sich nicht. (Agarwal und Sen, Arbeitspapier vom 17. Juni 2026). https://ssrn.com/abstract=6513059 · via https://robert-haase.de/belege.html#aio-klicks-feldexperiment"
     },
     {
       "@type": "Claim",

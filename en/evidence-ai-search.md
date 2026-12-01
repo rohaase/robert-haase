@@ -1,6 +1,6 @@
 # Evidence: AI search
 
-30 of 165 entries in the collection “Evidence” by Robert Haase, as of 30 November 2026.
+30 of 165 entries in the collection “Evidence” by Robert Haase, as of 1 December 2026.
 
 Page: https://robert-haase.de/en/evidence.html · Overview of all claims: https://robert-haase.de/en/evidence.md · JSON: https://robert-haase.de/en/evidence.json · Deutsch: https://robert-haase.de/belege-ki-suche.md
 
@@ -100,7 +100,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## inkonsistenz
 
-**Claim:** Ask the identical question twice and the chance of getting the same list of brands is under one in a hundred.
+**Claim:** In a test by SparkToro and Gumshoe.ai, the chance of getting the same list of brands when asking the identical question twice was under one in a hundred.
 
 **What follows and what does not:** Anyone measuring AI visibility with a single run is mostly measuring noise. The study explicitly does not conclude that measuring is pointless: across dozens to hundreds of prompts, run repeatedly, it considers a visibility share a reasonable metric. Citing it as "tracking is useless" goes further than the evidence.
 
@@ -114,7 +114,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## pew-klicks
 
-**Claim:** When an AI summary appears, users click a traditional search result on 8 percent of visits. Without a summary it is 15 percent. The comparison runs between different queries, so the figure shows no cause.
+**Claim:** According to Pew Research Center, users click a traditional search result on 8 percent of visits when an AI summary appears, and on 15 percent without one. The comparison runs between different queries, so the figure shows no cause.
 
 **What the number does not say:** It establishes no cause. Queries that trigger an AI summary are systematically different from those that do not, so the comparison runs between query types, not within the same query. It also shows no revenue loss and says nothing about commercial queries. Only a field experiment with random assignment establishes a cause, and it does so for Google’s AI Mode; its reverse test, removing AI Overviews and AI Mode, came out weaker, as the entry on the field experiment shows. **The harder number sits beside it:** a link *inside* the summary was clicked on one percent of visits. And the mix of sources in the summaries resembled ordinary search, which contradicts the popular story about concentration on Reddit and Wikipedia.
 
@@ -128,7 +128,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## aio-klickrate
 
-**Claim:** Where an AI summary sits above the results, the click-through rate of the first organic position is about 58 percent lower. At position 2 it is 50.8 percent, at position 3 46.4 percent.
+**Claim:** According to Ahrefs, the click-through rate of the first organic position is about 58 percent lower where an AI summary sits above the results. At position 2 it is 50.8 percent, at position 3 46.4 percent.
 
 **What the number does not say:** Two different keyword sets are compared, not two states of the same query. That establishes no cause; only a field experiment with random assignment does, and it does so for Google’s AI Mode, as the entry on the field experiment shows. The comparison also spans two years, December 2023 against December 2025, so every other change to search is folded in. Ahrefs sells search engine optimization tools. **The self-limitation is worth noting:** the authors point to competing studies with diverging results, among them Seer Interactive, Kevin Indig and Authoritas. Their own earlier study from April 2025 still put position 1 at 34.5 percent.
 
@@ -142,7 +142,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## seer-klickrate
 
-**Claim:** For informational queries carrying an AI summary, the organic click-through rate fell from 1.76 to 0.61 percent, a drop of 61 percent. For queries without a summary it fell from 2.74 to 1.62 percent over the same period, a drop of 41 percent.
+**Claim:** In Seer Interactive’s data, the organic click-through rate for informational queries carrying an AI summary fell from 1.76 to 0.61 percent, a drop of 61 percent. For queries without a summary it fell from 2.74 to 1.62 percent over the same period, a drop of 41 percent.
 
 **What the number does not say:** The second half is the more important one and is almost always dropped when the figure is quoted. Even without an AI summary the click-through rate collapsed by 41 percent. The decline therefore cannot be attributed to the summaries alone; search behaviour is shifting as a whole. Seer itself writes that no proof of cause is possible, and reports standard deviations of 0.8 to 1.2 percentage points between individual queries. Only informational queries were studied, no commercial ones; the paid sample, at 1.1 million impressions, is much smaller than the organic one. **Newer edition:** Seer’s third analysis of April 2026 (53 brands, 5.47 million queries, new method, not comparable with the values above) puts organic click-through on queries with an AI summary at 2.4 percent in February 2026, up from a low of 1.3 percent in December 2025, and at 3.8 percent without one. Seer reads this as stabilisation at a lower level, not a return to the level before the summaries.
 
@@ -282,7 +282,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## ki-modus-klicks
 
-**Claim:** In a preregistered field experiment with 1,100 US participants, Google’s AI Mode reduced clicks to websites: those who got only AI Mode for a week clicked through to external sites 18.8 percentage points less often than with regular Google Search.
+**Claim:** In a preregistered field experiment by Stephanie T. Wang and colleagues with 1,100 US participants, Google’s AI Mode reduced clicks to websites: those who got only AI Mode for a week clicked through to external sites 18.8 percentage points less often than with regular Google Search.
 
 **What the number does not say:** it is a preprint without peer review, one study, US only, seven days per condition. The reverse test is weaker: without AI Overviews and AI Mode, click-through across all assigned participants rose by only 2.7 points, not significant; by 8.8 points among those for whom the removal actually took effect. **What it adds to the other entries:** the entries on Pew and Ahrefs measure associations; this experiment assigns conditions at random and so shows a cause for AI Mode, not merely an association. **In detail:** Recruitment ran from 17 to 19 March 2026; three days of regular search as a baseline were followed by seven days in the assigned condition; counted are the 1,100 of 1,444 enrolled who searched at least once. The confidence interval of the 18.8 points runs from 15.3 to 22.2.
 
@@ -394,7 +394,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## aio-klicks-feldexperiment
 
-**Claim:** In a randomised field experiment with 1,065 US users, Google’s AI Overviews cut clicks on organic results by 39.8 percent where they appeared: 0.37 instead of 0.62 clicks per search. Across all searches that is roughly 18.5 percent fewer; paid clicks and the number of searches did not change.
+**Claim:** In a randomised field experiment by Agarwal and Sen with 1,065 US users, Google’s AI Overviews cut clicks on organic results by 39.8 percent where they appeared: 0.37 instead of 0.62 clicks per search. Across all searches that is roughly 18.5 percent fewer; paid clicks and the number of searches did not change.
 
 **What the number does not say:** It is a working paper without peer review, desktop Chrome in the US only, recruited through Prolific in January 2026. Overviews appeared on about 41 percent of searches; the effect sits with overviews at the top of the page and with informational queries, while for navigational and transactional searches it cannot be distinguished from zero. What is measured is clicks, not brand effect. **What it adds to the other entries:** the entries on Pew and Ahrefs measure associations, here the conditions are randomly assigned. The reverse test in the entry on AI Mode came out weaker; it removed overviews and AI Mode together and counts across all participants. **In detail:** searches without any click became 34.5 percent more likely, roughly 20.4 percent across all searches; both groups rated satisfaction and search quality the same. The AI Mode arm is exploratory only, because many dropped out there.
 

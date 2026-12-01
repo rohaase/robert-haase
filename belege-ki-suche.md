@@ -1,6 +1,6 @@
 # Belege: KI-Suche
 
-30 von 165 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 30. November 2026.
+30 von 165 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 1. Dezember 2026.
 
 Seite: https://robert-haase.de/belege.html · Übersicht aller Aussagen: https://robert-haase.de/belege.md · JSON: https://robert-haase.de/belege.json · English: https://robert-haase.de/en/evidence-ai-search.md
 
@@ -100,7 +100,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## inkonsistenz
 
-**Aussage:** Stellt man zweimal dieselbe Frage, liegt die Wahrscheinlichkeit unter eins zu hundert, dieselbe Markenliste zu bekommen.
+**Aussage:** In einem Versuch von SparkToro und Gumshoe.ai lag die Wahrscheinlichkeit, auf dieselbe Frage zweimal dieselbe Markenliste zu bekommen, unter eins zu hundert.
 
 **Was daraus folgt und was nicht:** Wer KI-Sichtbarkeit mit einem einzigen Durchlauf misst, misst vor allem Zufall. Die Studie zieht daraus aber ausdrücklich nicht den Schluss, Messen sei sinnlos: Über Dutzende bis Hunderte Abfragen, mehrfach ausgeführt, hält sie einen Sichtbarkeitsanteil für eine vernünftige Kennzahl. Wer sie als „Tracking bringt nichts“ zitiert, geht weiter als der Beleg.
 
@@ -114,7 +114,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## pew-klicks
 
-**Aussage:** Erscheint eine KI-Zusammenfassung, klicken Nutzer bei 8 Prozent der Besuche auf ein klassisches Suchergebnis. Ohne Zusammenfassung sind es 15 Prozent. Verglichen werden dabei verschiedene Suchanfragen, eine Ursache belegt die Zahl nicht.
+**Aussage:** Laut Pew Research Center klicken Nutzer bei 8 Prozent der Besuche auf ein klassisches Suchergebnis, wenn eine KI-Zusammenfassung erscheint, ohne Zusammenfassung bei 15 Prozent. Verglichen werden dabei verschiedene Suchanfragen, eine Ursache belegt die Zahl nicht.
 
 **Was die Zahl nicht sagt:** Sie belegt keine Ursache. Anfragen, die eine KI-Zusammenfassung auslösen, sind systematisch andere als solche ohne, der Vergleich läuft also zwischen Anfragetypen, nicht innerhalb derselben Anfrage. Sie belegt auch keinen Umsatzverlust und nichts über kommerzielle Anfragen. Eine Ursache belegt erst ein Feldexperiment mit zufälliger Zuteilung, und zwar für Googles KI-Modus; der Gegenversuch, KI-Übersichten und KI-Modus auszublenden, fiel dort schwächer aus, wie der Eintrag zum Feldexperiment zeigt. **Die härtere Zahl steht daneben:** Auf einen Link *innerhalb* der Zusammenfassung wurde in einem Prozent der Besuche geklickt. Und die Quellenmischung der Zusammenfassungen ähnelte der normalen Suche, was der verbreiteten Erzählung von der Konzentration auf Reddit und Wikipedia widerspricht.
 
@@ -128,7 +128,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## aio-klickrate
 
-**Aussage:** Steht eine KI-Zusammenfassung über den Ergebnissen, liegt die Klickrate der ersten organischen Position rund 58 Prozent niedriger. Auf Position 2 sind es 50,8 Prozent, auf Position 3 46,4 Prozent.
+**Aussage:** Laut Ahrefs liegt die Klickrate der ersten organischen Position rund 58 Prozent niedriger, wenn eine KI-Zusammenfassung über den Ergebnissen steht. Auf Position 2 sind es 50,8 Prozent, auf Position 3 46,4 Prozent.
 
 **Was die Zahl nicht sagt:** Verglichen werden zwei verschiedene Keyword-Mengen, nicht zwei Zustände derselben Anfrage. Eine Ursache belegt das nicht; das leistet erst ein Feldexperiment mit zufälliger Zuteilung, und zwar für Googles KI-Modus, wie der Eintrag zum Feldexperiment zeigt. Der Vergleich läuft außerdem über zwei Jahre, Dezember 2023 gegen Dezember 2025, sodass jede andere Veränderung der Suche mit eingeht. Ahrefs verkauft Werkzeuge für Suchmaschinenoptimierung. **Bemerkenswert ist die Selbsteinschränkung:** Die Autoren verweisen auf konkurrierende Untersuchungen mit abweichenden Ergebnissen, darunter Seer Interactive, Kevin Indig und Authoritas. Die eigene Vorgängerstudie vom April 2025 kam für Position 1 noch auf 34,5 Prozent.
 
@@ -142,7 +142,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## seer-klickrate
 
-**Aussage:** Bei informationsgetriebenen Anfragen mit KI-Zusammenfassung fiel die organische Klickrate von 1,76 auf 0,61 Prozent, also um 61 Prozent. Bei Anfragen ohne Zusammenfassung fiel sie im selben Zeitraum von 2,74 auf 1,62 Prozent, also um 41 Prozent.
+**Aussage:** In Daten von Seer Interactive fiel die organische Klickrate bei informationsgetriebenen Anfragen mit KI-Zusammenfassung von 1,76 auf 0,61 Prozent, also um 61 Prozent. Bei Anfragen ohne Zusammenfassung fiel sie im selben Zeitraum von 2,74 auf 1,62 Prozent, also um 41 Prozent.
 
 **Was die Zahl nicht sagt:** Der zweite Teil ist der wichtigere und wird beim Zitieren fast immer weggelassen. Auch ohne KI-Zusammenfassung brach die Klickrate um 41 Prozent ein. Der Rückgang lässt sich also nicht allein den Zusammenfassungen zuschreiben, das Suchverhalten verändert sich insgesamt. Seer schreibt selbst, ein Ursachenbeweis sei nicht möglich, und nennt Streuungen von 0,8 bis 1,2 Prozentpunkten zwischen den einzelnen Anfragen. Untersucht wurden ausschließlich informationsgetriebene Anfragen, keine kommerziellen; die bezahlte Stichprobe ist mit 1,1 Millionen Impressionen deutlich kleiner als die organische. **Neuere Ausgabe:** Seers dritte Auswertung vom April 2026 (53 Marken, 5,47 Millionen Suchbegriffe, neue Methode, mit den Werten oben nicht vergleichbar) sieht die organische Klickrate bei Anfragen mit KI-Zusammenfassung nach einem Tiefstand von 1,3 Prozent im Dezember 2025 im Februar 2026 wieder bei 2,4 Prozent, ohne Zusammenfassung bei 3,8 Prozent. Seer sieht darin eine Stabilisierung auf niedrigerem Niveau, keine Rückkehr zum Stand vor den Zusammenfassungen.
 
@@ -282,7 +282,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## ki-modus-klicks
 
-**Aussage:** In einem vorregistrierten Feldexperiment mit 1.100 US-Teilnehmenden senkte Googles KI-Modus die Klicks auf Websites: Wer eine Woche lang nur den KI-Modus bekam, klickte um 18,8 Prozentpunkte seltener auf externe Seiten als mit der gewohnten Google-Suche.
+**Aussage:** In einem vorregistrierten Feldexperiment einer Gruppe um Stephanie T. Wang mit 1.100 US-Teilnehmenden senkte Googles KI-Modus die Klicks auf Websites: Wer eine Woche lang nur den KI-Modus bekam, klickte um 18,8 Prozentpunkte seltener auf externe Seiten als mit der gewohnten Google-Suche.
 
 **Was die Zahl nicht sagt:** Es ist ein Preprint ohne Begutachtung, eine Studie, nur USA, sieben Tage je Bedingung. Der Gegenversuch ist schwächer: Ohne KI-Übersichten und KI-Modus stieg die Klickrate über alle zugeteilten Teilnehmenden nur um 2,7 Punkte, nicht signifikant; um 8,8 Punkte bei denen, bei denen die Ausblendung tatsächlich wirkte. **Was es zu den übrigen Einträgen beiträgt:** Die Einträge zu Pew und Ahrefs messen Zusammenhänge; dieser Versuch teilt die Bedingungen zufällig zu und belegt damit für den KI-Modus eine Ursache, nicht nur einen Zusammenhang. **Im Einzelnen:** Rekrutiert wurde vom 17. bis 19. März 2026, auf drei Tage gewohnte Suche als Ausgangswert folgten sieben Tage in der zugeteilten Bedingung; gezählt sind die 1.100 von 1.444 Angemeldeten, die mindestens einmal suchten. Das Konfidenzintervall der 18,8 Punkte reicht von 15,3 bis 22,2.
 
@@ -394,7 +394,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## aio-klicks-feldexperiment
 
-**Aussage:** In einem Feldexperiment mit Zufallszuteilung und 1.065 US-Nutzern senkten Googles KI-Übersichten die Klicks auf organische Ergebnisse um 39,8 Prozent, wo sie erschienen: 0,37 statt 0,62 Klicks je Suche. Über alle Suchen gerechnet sind das rund 18,5 Prozent weniger; bezahlte Klicks und die Zahl der Suchen änderten sich nicht.
+**Aussage:** In einem Feldexperiment von Agarwal und Sen mit Zufallszuteilung und 1.065 US-Nutzern senkten Googles KI-Übersichten die Klicks auf organische Ergebnisse um 39,8 Prozent, wo sie erschienen: 0,37 statt 0,62 Klicks je Suche. Über alle Suchen gerechnet sind das rund 18,5 Prozent weniger; bezahlte Klicks und die Zahl der Suchen änderten sich nicht.
 
 **Was die Zahl nicht sagt:** Es ist ein Arbeitspapier ohne Begutachtung, nur Desktop-Chrome in den USA, rekrutiert über Prolific im Januar 2026. Übersichten erschienen bei rund 41 Prozent der Suchen; der Effekt sitzt bei Übersichten ganz oben auf der Seite und bei Informationsfragen, bei navigierenden und Kaufsuchen ist er statistisch nicht von null zu unterscheiden. Gemessen sind Klicks, nicht Markenwirkung. **Was es zu den übrigen Einträgen beiträgt:** Die Einträge zu Pew und Ahrefs messen Zusammenhänge, hier sind die Bedingungen zufällig zugeteilt. Der Gegenversuch im Eintrag zum KI-Modus fiel schwächer aus; er nahm Übersichten und KI-Modus zugleich weg und zählt über alle Teilnehmenden. **Im Einzelnen:** Suchen ohne jeden Klick wurden um 34,5 Prozent wahrscheinlicher, über alle Suchen um rund 20,4 Prozent; Zufriedenheit und Qualität der Suche bewerteten beide Gruppen gleich. Der Arm mit dem KI-Modus ist nur explorativ, weil dort viele absprangen.
 
