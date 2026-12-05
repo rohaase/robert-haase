@@ -1,6 +1,6 @@
 # Belege: Urteil
 
-23 von 165 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 1. Dezember 2026.
+23 von 165 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 5. Dezember 2026.
 
 Seite: https://robert-haase.de/belege.html · Übersicht aller Aussagen: https://robert-haase.de/belege.md · JSON: https://robert-haase.de/belege.json · English: https://robert-haase.de/en/evidence-judgement.md
 
