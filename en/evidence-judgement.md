@@ -1,6 +1,6 @@
 # Evidence: Judgement
 
-23 of 165 entries in the collection “Evidence” by Robert Haase, as of 5 December 2026.
+24 of 170 entries in the collection “Evidence” by Robert Haase, as of 5 December 2026.
 
 Page: https://robert-haase.de/en/evidence.html · Overview of all claims: https://robert-haase.de/en/evidence.md · JSON: https://robert-haase.de/en/evidence.json · Deutsch: https://robert-haase.de/belege-urteil.md
 
@@ -24,7 +24,7 @@ The collection does not map the state of the research, only the figures I needed
 
 + Peer-reviewed study, independent institute, official statistics, court or vendor documentation (9) → metr-selbsteinschaetzung, jagged-frontier, homogenisierung, sykophanz, prognose-assistenz, boussioux-neuheit-wert, unverwechselbare-markenelemente, synthetische-befragte, bildschleifen-motive
 + Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (3) → strategie-trendslop, drei-arbeitsweisen, agent-lenkt-urteil
-+ Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (11) → markenspezifikation-wirkung, cowan-standards, foresight-performance, prognose-mensch-maschine, abbott-zustaendigkeit, esposito-kommunikation, kompetenz-nivellierung, aufwand-statt-koennen, mintzberg-muster, wahrgenommene-differenzierung, de-skilling
++ Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (12) → markenspezifikation-wirkung, cowan-standards, foresight-performance, prognose-mensch-maschine, abbott-zustaendigkeit, esposito-kommunikation, kompetenz-nivellierung, aufwand-statt-koennen, mintzberg-muster, wahrgenommene-differenzierung, de-skilling, bildmodelle-farbwerte
 
 ---
 
@@ -350,4 +350,18 @@ The collection does not map the state of the research, only the figures I needed
 
 ---
 
-End of file: 23 of 23 entries on Judgement. Last entry: bildschleifen-motive.
+## bildmodelle-farbwerte
+
+**Claim:** According to the colour benchmark GenColorBench by Butt and colleagues, six of nine text-to-image models hit a target colour given as a hex or RGB value in fewer than ten percent of cases on average; the best reached 28 percent. Each of some 11,500 prompts tested one colour on a single object, with models released between 2023 and 2025.
+
+**What the number does not say:** each prompt tests one specified colour on a single object, not a gradient, a colour combination or a whole brand image. The nine models tested are publicly available ones released between 2023 and 2025, among them Flux.1 and Stable Diffusion 3 and 3.5; no commercial ones such as GPT-Image or Midjourney. **What counts as a hit:** a segmentation model cuts out the object, and its dominant colour is compared in CIELAB colour space with the target colour and its nearest neighbours in the same colour system. A hit is whatever falls below a perceptual threshold on all three colour metrics, “typically 5” according to the paper; how many neighbours count, it does not say. So closeness is required, not the exact value. Scoring is automatic; the authors report no check against human observers. **The ten percent is an average** across three colour systems of different granularity: for the 147 web colours of CSS3/X11, seven of the nine models scored below ten percent, in the coarsest system only two. **On the version:** the figures are from Table 4 of the arXiv preprint, the only version there. The paper was peer-reviewed and accepted at CVPR 2026; that version was not inspected in the original. The authors’ project page, headed “CVPR 2026”, lists the same values per colour system plus two more models, Bagel and CogView4; averaged, seven of eleven would be below ten percent (own calculation). **In detail:** BLIP3o did best (28.31), followed by OmniGen2 (17.49) and Sana (15.80); below ten were SD 3.5 (9.41), Flux (9.14), SD 3 (7.45), PixArt-Σ (6.47), PixArt-α (6.36) and Janus Pro (3.66). The authors call numerical colours the hardest of the five tasks; in the captions of LAION-2B, a widely used training set, numerical values are far rarer than colour names. The preprint labels the coarsest system ISCC-NBS level 2, the project page and the follow-up paper level 1 with 13 basic colours, with identical values. In a smaller version of the benchmark with fewer than 10,000 prompts, whose values appear only on the project page and are not comparable with those above, newer models hit far more often: GPT-Image-1.5 in about half of cases, FLUX.2 in 39 to 49 percent.
+
+**Source:** Muhammad Atif Butt, Alexandra Gomez-Villa, Tao Wu, Javier Vazquez-Corral, Joost van de Weijer and Kai Wang, “GenColorBench: A Color Evaluation Benchmark for Text-to-Image Generation Models”, arXiv:2510.20586v1, 23 October 2025 · peer-reviewed as “GenColorBench: A Color Evaluation Benchmark for Text-to-Image Generation” at CVPR 2026 ([CVPR version](https://openaccess.thecvf.com/content/CVPR2026/html/Butt_GenColorBench_A_Color_Evaluation_Benchmark_for_Text-to-Image_Generation_CVPR_2026_paper.html)), not inspected there in the original, as the server blocks automated requests · more than 44,000 prompts on more than 400 colours in five tasks, some 11,500 of them with a hex or RGB value, four images per prompt, automatic scoring · values per colour system on the authors’ project page ([project page](https://moatifbutt.github.io/gencolorbench/)) and in Table 1 of the follow-up paper NumColor of March 2026 ([follow-up paper](https://arxiv.org/abs/2603.13547)) · read on 5 December 2026 · [Source](https://arxiv.org/abs/2510.20586)
+
+**Grade:** Experiment · preprint figures · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
+
+**Permalink:** https://robert-haase.de/en/evidence.html#bildmodelle-farbwerte
+
+---
+
+End of file: 24 of 24 entries on Judgement. Last entry: bildmodelle-farbwerte.

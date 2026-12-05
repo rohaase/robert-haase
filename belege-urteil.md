@@ -1,6 +1,6 @@
 # Belege: Urteil
 
-23 von 165 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 5. Dezember 2026.
+24 von 170 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 5. Dezember 2026.
 
 Seite: https://robert-haase.de/belege.html · Übersicht aller Aussagen: https://robert-haase.de/belege.md · JSON: https://robert-haase.de/belege.json · English: https://robert-haase.de/en/evidence-judgement.md
 
@@ -24,7 +24,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 + Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation (9) → metr-selbsteinschaetzung, jagged-frontier, homogenisierung, sykophanz, prognose-assistenz, boussioux-neuheit-wert, unverwechselbare-markenelemente, synthetische-befragte, bildschleifen-motive
 + Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (3) → strategie-trendslop, drei-arbeitsweisen, agent-lenkt-urteil
-+ Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (11) → markenspezifikation-wirkung, cowan-standards, foresight-performance, prognose-mensch-maschine, abbott-zustaendigkeit, esposito-kommunikation, kompetenz-nivellierung, aufwand-statt-koennen, mintzberg-muster, wahrgenommene-differenzierung, de-skilling
++ Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (12) → markenspezifikation-wirkung, cowan-standards, foresight-performance, prognose-mensch-maschine, abbott-zustaendigkeit, esposito-kommunikation, kompetenz-nivellierung, aufwand-statt-koennen, mintzberg-muster, wahrgenommene-differenzierung, de-skilling, bildmodelle-farbwerte
 
 ---
 
@@ -350,4 +350,18 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ---
 
-Ende der Datei: 23 von 23 Einträgen zum Thema Urteil. Letzter Eintrag: bildschleifen-motive.
+## bildmodelle-farbwerte
+
+**Aussage:** Laut dem Farb-Benchmark GenColorBench von Butt und Kollegen trafen sechs von neun Text-zu-Bild-Modellen eine als Hex- oder RGB-Wert vorgegebene Farbe im Mittel in weniger als zehn Prozent der Fälle, das beste kam auf 28 Prozent. Geprüft wurde in rund 11.500 Prompts je eine Farbe an einem einzelnen Objekt, an Modellen von 2023 bis 2025.
+
+**Was die Zahl nicht sagt:** Geprüft ist je eine vorgegebene Farbe an einem einzelnen Objekt, kein Farbverlauf, keine Farbkombination und kein ganzes Markenbild. Getestet sind neun öffentlich verfügbare Modelle aus den Jahren 2023 bis 2025, darunter Flux.1 und Stable Diffusion 3 und 3.5, keine kommerziellen wie GPT-Image oder Midjourney. **Was als Treffer zählt:** Ein Segmentierungsmodell schneidet das Objekt aus, sein vorherrschender Farbton wird im Farbraum CIELAB mit der Zielfarbe und ihren nächsten Nachbarfarben im selben Farbsystem verglichen. Treffer ist, was auf allen drei Farbmaßen der Prüfung unter einer Wahrnehmungsschwelle liegt, laut Papier typischerweise 5; wie viele Nachbarfarben mitzählen, nennt es nicht. Verlangt ist also Nähe, nicht der exakte Wert. Die Bewertung ist automatisch, einen Abgleich mit menschlichen Betrachtern berichten die Autoren nicht. **Die zehn Prozent sind ein Mittelwert** über drei Farbsysteme unterschiedlicher Feinheit: Bei den 147 Webfarben nach CSS3/X11 lagen sieben der neun Modelle unter zehn Prozent, im gröbsten System nur zwei. **Zur Fassung:** Die Werte stehen in Tabelle 4 der Vorfassung bei arXiv, der einzigen dort. Begutachtet und angenommen wurde die Arbeit für die CVPR 2026; diese Fassung ist nicht im Original gelesen. Die Projektseite der Autoren, überschrieben mit „CVPR 2026“, führt dieselben Werte je Farbsystem und zwei Modelle mehr, Bagel und CogView4; im Mittel gerechnet lägen damit sieben von elf unter zehn Prozent (eigene Rechnung). **Im Einzelnen:** Am besten schnitt BLIP3o ab (28,31), dann OmniGen2 (17,49) und Sana (15,80); unter zehn lagen SD 3.5 (9,41), Flux (9,14), SD 3 (7,45), PixArt-Σ (6,47), PixArt-α (6,36) und Janus Pro (3,66). Die Autoren nennen die Zahlenfarben die schwerste der fünf Aufgaben; in den Bildbeschreibungen von LAION-2B, einem verbreiteten Trainingsdatensatz, kommen Zahlenwerte viel seltener vor als Farbnamen. Das gröbste System heißt in der Vorfassung ISCC-NBS Stufe 2, auf der Projektseite und im Folgepapier Stufe 1 mit 13 Grundfarben, bei gleichen Werten. In einer kleineren Fassung des Benchmarks mit unter 10.000 Prompts, deren Werte nur auf der Projektseite stehen und mit den obigen nicht vergleichbar sind, treffen neuere Modelle deutlich öfter: GPT-Image-1.5 in rund der Hälfte der Fälle, FLUX.2 in 39 bis 49 Prozent.
+
+**Quelle:** Muhammad Atif Butt, Alexandra Gomez-Villa, Tao Wu, Javier Vazquez-Corral, Joost van de Weijer und Kai Wang, „GenColorBench: A Color Evaluation Benchmark for Text-to-Image Generation Models“, arXiv:2510.20586v1, 23. Oktober 2025 · begutachtet erschienen als „GenColorBench: A Color Evaluation Benchmark for Text-to-Image Generation“ auf der CVPR 2026 ([Fassung der CVPR](https://openaccess.thecvf.com/content/CVPR2026/html/Butt_GenColorBench_A_Color_Evaluation_Benchmark_for_Text-to-Image_Generation_CVPR_2026_paper.html)), dort nicht im Original gelesen, der Server wehrt automatisierte Abrufe ab · über 44.000 Prompts zu über 400 Farben in fünf Aufgaben, davon rund 11.500 mit Hex- oder RGB-Wert, vier Bilder je Prompt, automatische Bewertung · Werte je Farbsystem auf der Projektseite der Autoren ([Projektseite](https://moatifbutt.github.io/gencolorbench/)) und in Tabelle 1 des Folgepapiers NumColor vom März 2026 ([Folgepapier](https://arxiv.org/abs/2603.13547)) · gelesen am 5. Dezember 2026 · [Zur Quelle](https://arxiv.org/abs/2510.20586)
+
+**Einstufung:** Experiment · Zahlen der Vorfassung · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
+
+**Direktlink:** https://robert-haase.de/belege.html#bildmodelle-farbwerte
+
+---
+
+Ende der Datei: 24 von 24 Einträgen zum Thema Urteil. Letzter Eintrag: bildmodelle-farbwerte.

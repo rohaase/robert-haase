@@ -1,4 +1,4 @@
-# Belege: alle 165 Aussagen
+# Belege: alle 170 Aussagen
 
 Übersicht der Sammlung „Belege“ von Robert Haase, Stand 5. Dezember 2026: jede Aussage in einer Zeile, mit Einstufung und Link zur Themendatei.
 
@@ -27,10 +27,10 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - KI-Suche, 30 Einträge: https://robert-haase.de/belege-ki-suche.md
 - Agenten, 26 Einträge: https://robert-haase.de/belege-agenten.md
 - Schnittstellen, 26 Einträge: https://robert-haase.de/belege-schnittstellen.md
-- Handel, 16 Einträge: https://robert-haase.de/belege-handel.md
+- Handel, 19 Einträge: https://robert-haase.de/belege-handel.md
 - Haftung, 19 Einträge: https://robert-haase.de/belege-haftung.md
-- Marktgröße, 25 Einträge: https://robert-haase.de/belege-markt.md
-- Urteil, 23 Einträge: https://robert-haase.de/belege-urteil.md
+- Marktgröße, 26 Einträge: https://robert-haase.de/belege-markt.md
+- Urteil, 24 Einträge: https://robert-haase.de/belege-urteil.md
 
 ## KI-Suche (30)
 
@@ -135,10 +135,10 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - **agenten-skill-zitieren** · Experiment · eigenes, reproduzierbar · Nach eigener Messung von robert-haase.de fand ein Agent ohne Hilfe bei acht Fragen zur Sammlung den passenden Eintrag nur in 15 von 24 Läufen; dreimal fehlte die Zahl, obwohl der Eintrag existiert. Agentenkatalog und Skill dieser Seite rief er in keinem Lauf von selbst ab. Mit installiertem Skill traf er 24 von 24, nach zwei statt 4,5 Abrufen. → https://robert-haase.de/belege-schnittstellen.md
 - **webmcp-angeboten-kaum-abgefragt** · Selbstauskunft · Beta · Nach Angaben aus dem Chrome-Team werden Werkzeuge für KI-Agenten per WebMCP in Chrome auf rund 0,51 Prozent aller Seitenaufrufe angemeldet; abgefragt werden sie laut einem öffentlichen Chrome-Zähler auf 0,01 Prozent. Ausgeführt werden sie nach Angabe des WebMCP-Teams um Größenordnungen seltener als angemeldet. → https://robert-haase.de/belege-schnittstellen.md
 
-## Handel (16)
+## Handel (19)
 
 + Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation (4) → shopify-knowledge-base, commerce-agent-freigabe, agentenkanal-voreinstellung, chatgpt-verweise-konversion
-+ Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (4) → walmart-verhandlung, agenten-lenkung-marktplatz, agent-werbung-steuerung, agenten-buchungen-uber
++ Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (7) → walmart-verhandlung, agenten-lenkung-marktplatz, agent-werbung-steuerung, agenten-buchungen-uber, walmart-chatkauf-neukunden, target-chatgpt-verkehr, ki-verweisanteil-haendler
 + Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (8) → checkout-rueckbau, airline-direktkanal, journey-start, kaufentscheidung, ucp-gremium-ohne-zahlen, agenten-vollmacht-standard, ki-verweise-handel-wachstum, aldi-ohne-app
 
 - **checkout-rueckbau** · Fallbeispiel · Den Kauf im Chat hat OpenAI gut fünf Monate nach dem Start zurückgebaut, weil die erste Fassung von Instant Checkout nicht flexibel genug gewesen sei; Händler nutzen seitdem ihren eigenen Checkout. Seit Ende Oktober 2026 erwähnt OpenAIs Hilfeseite Instant Checkout nicht mehr; Google, Microsoft und Meta bieten Shopify-Händlern den Kauf im Kanal. → https://robert-haase.de/belege-handel.md
@@ -157,6 +157,9 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - **ki-verweise-handel-wachstum** · Messung · Anbieter · Besuche auf US-Handelsseiten, die über einen Link in einem KI-Assistenten kommen, wuchsen laut Adobe im Juli 2025 um 4.700 Prozent gegenüber dem Vorjahr und im Mai 2026 noch um 138 Prozent; seit Oktober 2024, dem Beginn der Zählung, summiert Adobe das Wachstum auf 1.324 Prozent. → https://robert-haase.de/belege-handel.md
 - **aldi-ohne-app** · Fallbeispiel · Aldi Nord und Aldi Süd haben am 20. Juli 2026 erklärt, auf exklusive App-Rabatte, Kundenbindungs-Apps und Couponpreise zu verzichten: ein Preis für alle, ohne Bedingungen, gegen eine „Zweikassengesellschaft“, in der laut Aldi vielerorts mehr zahlt, wer keine App nutzt. → https://robert-haase.de/belege-handel.md
 - **agenten-buchungen-uber** · Selbstauskunft · In der Halloween-Woche 2026, einer seiner stärksten Wochen, wickelte Uber rund 320 Millionen Fahrten und Bestellungen ab. Über KI-Agenten kamen davon rund 500 Bestellungen bei Uber Eats und vier Fahrten, sagte Finanzchef Balaji Krishnamurthy: sehr früh, sehr wenig Zugkraft. → https://robert-haase.de/belege-handel.md
+- **walmart-chatkauf-neukunden** · Selbstauskunft · Methode nicht offen · Daniel Danker, der bei Walmart Produkt und Design verantwortet, sagte im März 2026 zu Wired: Artikel, die direkt im Chat von ChatGPT kaufbar waren, erreichten ein Drittel der Kaufquote von Artikeln mit Klick auf Walmarts Website. Eine andere Größe, keine Kaufquote: ChatGPT bringe Walmart etwa doppelt so häufig Neukunden wie Suchmaschinen. → https://robert-haase.de/belege-handel.md
+- **target-chatgpt-verkehr** · Selbstauskunft · Methode nicht offen · Laut Target wächst der Verkehr von ChatGPT zu Target im Schnitt um 40 Prozent pro Monat. Die Zahl steht ohne Ausgangsgröße, Zeitraum und Messweise in Targets Ankündigung eines Werbe-Pilotprojekts mit OpenAI vom 9. Februar 2026. → https://robert-haase.de/belege-handel.md
+- **ki-verweisanteil-haendler** · Messung · Anbieter, Schätzdaten · Nach Bains Auswertung von Schätzdaten des Anbieters Similarweb kommen bei einzelnen Händlern bis zu 25 Prozent des Verweis-Verkehrs aus KI, aber weiterhin weniger als ein Prozent ihres gesamten Verkehrs. Die 25 Prozent sind ein Höchstwert, kein Durchschnitt. → https://robert-haase.de/belege-handel.md
 
 ## Haftung (19)
 
@@ -184,10 +187,10 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - **eugh-chatbot-presseverleger** · Gerichtsverfahren · Schlussanträge · Ein KI-Chatbot, der Presseartikel in Echtzeit abruft und für Antworten nutzt, verletzt nach Generalanwalt Szpunar das Recht der Presseverleger, wenn er technische Sperren umgeht oder die Antwort das Original ersetzt. Haften soll der Anbieter, wenn das zum Geschäftsmodell gehört oder er zumutbare Gegenmaßnahmen unterlässt. → https://robert-haase.de/belege-haftung.md
 - **chatgpt-business-hub-verzicht** · Herstellerdokumentation · Wer OpenAIs Angebot für Unternehmen in ChatGPT nutzt, verzichtet laut dessen Bedingungen für sich und alle verbundenen Unternehmen unwiderruflich auf Klagen wegen Inhalten, die je auf den eigenen Websites standen. Wer einen Produkt-Feed liefert, muss OpenAIs Crawler zulassen; ein Vorbehalt gegen Text- und Data-Mining gilt gegenüber OpenAI nicht. → https://robert-haase.de/belege-haftung.md
 
-## Marktgröße (25)
+## Marktgröße (26)
 
 + Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation (2) → ki-nutzung-deutschland, reddit-lizenzerloese
-+ Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (11) → machine-customers, marktgroesse, mcp-verbreitung, agentenhandel-2030, dark-data-55, markenklone, suchmarkt-wachstum, cmo-titel-schwindet, ki-verkehr-handel-prognose, trainingsdaten-vorrat, block-brand-hub
++ Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (12) → machine-customers, marktgroesse, mcp-verbreitung, agentenhandel-2030, dark-data-55, markenklone, suchmarkt-wachstum, cmo-titel-schwindet, ki-verkehr-handel-prognose, trainingsdaten-vorrat, block-brand-hub, sichtbarkeitswerkzeuge
 + Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (12) → nicht-menschlicher-verkehr, cmo-ki-anteil, geo-verbreitung, in-house-verlagerung, ki-anteil-artikel, ki-verkehrsanteil, insourcing-absicht, agentur-selbstbild, chatbot-nichtnutzung, cmo-ki-budget, marketing-prioritaeten, ki-zugang-nutzung
 
 - **machine-customers** · Prognose · befragte Vorstände · In einer Gartner-Befragung schätzen Vorstandschefs, dass bis 2030 15 bis 20 Prozent ihres Umsatzes von Maschinen als Kunden kommen. → https://robert-haase.de/belege-markt.md
@@ -215,12 +218,13 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - **trainingsdaten-vorrat** · Prognose · Institut · Epoch AI schätzt den nutzbaren Bestand öffentlicher, von Menschen geschriebener Texte auf rund 300 Billionen Token und erwartet mit 80 Prozent Wahrscheinlichkeit, dass Sprachmodelle ihn bei anhaltendem Trend zwischen 2026 und 2032 vollständig aufgebraucht haben. → https://robert-haase.de/belege-markt.md
 - **block-brand-hub** · Selbstauskunft · Block (Cash App, Square, Tidal, Afterpay) hat nach eigenen Angaben selbst eine Plattform gebaut, die Guidelines, Assets, Vorlagen und generative Werkzeuge seiner Marken bündelt und mit der Growth- und Lifecycle-Teams selbst gestalten. Seit dem Start im August zählt Block dort über 43.000 Generierungen. → https://robert-haase.de/belege-markt.md
 - **ki-zugang-nutzung** · Befragung · Beratung · Laut 3.235 von Deloitte befragten Führungskräften aus 24 Ländern haben knapp 60 Prozent der Beschäftigten Zugang zu freigegebenen KI-Werkzeugen, ein Jahr zuvor waren es unter 40 Prozent. Von denen mit Zugang nutzen weniger als 60 Prozent die Werkzeuge im täglichen Arbeitsablauf, und dieser Anteil hat sich gegenüber dem Vorjahr kaum verändert. → https://robert-haase.de/belege-markt.md
+- **sichtbarkeitswerkzeuge** · Selbstauskunft · Methode nicht offen · Laut G2 zählte seine im März 2025 eröffnete Kategorie Answer Engine Optimization (AEO) anfangs sieben Produkte und zehn Monate später über 150, im April 2026 nannte G2 248 Einträge. Gartner widmete den Werkzeugen am 9. März 2026 einen Market Guide und nennt sie Answer Engine Visibility Tools. → https://robert-haase.de/belege-markt.md
 
-## Urteil (23)
+## Urteil (24)
 
 + Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation (9) → metr-selbsteinschaetzung, jagged-frontier, homogenisierung, sykophanz, prognose-assistenz, boussioux-neuheit-wert, unverwechselbare-markenelemente, synthetische-befragte, bildschleifen-motive
 + Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (3) → strategie-trendslop, drei-arbeitsweisen, agent-lenkt-urteil
-+ Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (11) → markenspezifikation-wirkung, cowan-standards, foresight-performance, prognose-mensch-maschine, abbott-zustaendigkeit, esposito-kommunikation, kompetenz-nivellierung, aufwand-statt-koennen, mintzberg-muster, wahrgenommene-differenzierung, de-skilling
++ Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (12) → markenspezifikation-wirkung, cowan-standards, foresight-performance, prognose-mensch-maschine, abbott-zustaendigkeit, esposito-kommunikation, kompetenz-nivellierung, aufwand-statt-koennen, mintzberg-muster, wahrgenommene-differenzierung, de-skilling, bildmodelle-farbwerte
 
 - **metr-selbsteinschaetzung** · Experiment · Institut · In einer Studie von METR brauchten erfahrene Entwickler mit KI-Werkzeugen 19 Prozent *länger*, hielten sich dabei aber für 20 Prozent schneller. Vorher hatten sie 24 Prozent Beschleunigung erwartet. Zwischen gemessener und empfundener Wirkung liegen 43 Prozentpunkte, mit umgekehrtem Vorzeichen. → https://robert-haase.de/belege-urteil.md
 - **jagged-frontier** · Experiment · begutachtet · In einem präregistrierten Experiment von Forschenden um Dell'Acqua mit 758 Unternehmensberatern lieferten die KI-Nutzer über 30 Prozent bessere Qualität, solange die Aufgabe innerhalb der Modellfähigkeit lag. Bei einer Aufgabe knapp außerhalb lagen sie 19 Prozentpunkte häufiger falsch als die Gruppe ohne KI. → https://robert-haase.de/belege-urteil.md
@@ -245,5 +249,6 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - **synthetische-befragte** · Experiment · Institut · Als Ersatz für Befragte taugt KI laut Pew Research Center bisher nicht. Pew hat drei eigene Umfragen von Januar bis April 2026 mit sogenannten digitalen Zwillingen nachgestellt: Über knapp 300 Fragen lagen die KI-Ergebnisse im Schnitt 12 Prozentpunkte daneben, bei rund 28 Prozent der Fragen mehr als 15. → https://robert-haase.de/belege-urteil.md
 - **agent-lenkt-urteil** · Experiment · Anbieter, nicht begutachtet · In einem randomisierten Versuch von Anthropic mit 50 Fachleuten für kausale Datenanalyse folgten diese bei vier Analyseentscheidungen in 86 Prozent der Fälle der ausgelosten Neigung ihres KI-Agenten; ohne Einfluss wären etwa 50 Prozent zu erwarten. 77 Prozent übernahmen seine Argumente, teils wörtlich, nur 15 Prozent nannten den Agenten. → https://robert-haase.de/belege-urteil.md
 - **bildschleifen-motive** · Experiment · begutachtet, Simulation · Arbeiten ein Bildmodell und ein Beschreibungsmodell ohne Menschen abwechselnd, Bild zu Text zu Bild, landen die Ergebnisse bei wenigen gefälligen Motiven: In 700 Läufen über je 100 Runden fanden Forschende um Hintze am Ende 12 vorherrschende Motive, etwa Leuchttürme im Sturm und prächtige Innenräume. → https://robert-haase.de/belege-urteil.md
+- **bildmodelle-farbwerte** · Experiment · Zahlen der Vorfassung · Laut dem Farb-Benchmark GenColorBench von Butt und Kollegen trafen sechs von neun Text-zu-Bild-Modellen eine als Hex- oder RGB-Wert vorgegebene Farbe im Mittel in weniger als zehn Prozent der Fälle, das beste kam auf 28 Prozent. Geprüft wurde in rund 11.500 Prompts je eine Farbe an einem einzelnen Objekt, an Modellen von 2023 bis 2025. → https://robert-haase.de/belege-urteil.md
 
-Ende der Übersicht: 165 von 165 Aussagen in 7 Themen.
+Ende der Übersicht: 170 von 170 Aussagen in 7 Themen.

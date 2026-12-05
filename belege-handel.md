@@ -1,6 +1,6 @@
 # Belege: Handel
 
-16 von 165 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 5. Dezember 2026.
+19 von 170 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 5. Dezember 2026.
 
 Seite: https://robert-haase.de/belege.html · Übersicht aller Aussagen: https://robert-haase.de/belege.md · JSON: https://robert-haase.de/belege.json · English: https://robert-haase.de/en/evidence-commerce.md
 
@@ -23,7 +23,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 ## Einstufung in diesem Thema
 
 + Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation (4) → shopify-knowledge-base, commerce-agent-freigabe, agentenkanal-voreinstellung, chatgpt-verweise-konversion
-+ Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (4) → walmart-verhandlung, agenten-lenkung-marktplatz, agent-werbung-steuerung, agenten-buchungen-uber
++ Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (7) → walmart-verhandlung, agenten-lenkung-marktplatz, agent-werbung-steuerung, agenten-buchungen-uber, walmart-chatkauf-neukunden, target-chatgpt-verkehr, ki-verweisanteil-haendler
 + Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (8) → checkout-rueckbau, airline-direktkanal, journey-start, kaufentscheidung, ucp-gremium-ohne-zahlen, agenten-vollmacht-standard, ki-verweise-handel-wachstum, aldi-ohne-app
 
 ---
@@ -252,4 +252,46 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ---
 
-Ende der Datei: 16 von 16 Einträgen zum Thema Handel. Letzter Eintrag: agenten-buchungen-uber.
+## walmart-chatkauf-neukunden
+
+**Aussage:** Daniel Danker, der bei Walmart Produkt und Design verantwortet, sagte im März 2026 zu Wired: Artikel, die direkt im Chat von ChatGPT kaufbar waren, erreichten ein Drittel der Kaufquote von Artikeln mit Klick auf Walmarts Website. Eine andere Größe, keine Kaufquote: ChatGPT bringe Walmart etwa doppelt so häufig Neukunden wie Suchmaschinen.
+
+**Was die Zahlen nicht sagen:** Beide sind mündliche Angaben eines leitenden Walmart-Managers gegenüber Wired, ohne Zeitraum, Fallzahl und Messweise; unabhängig geprüft ist keine. Die erste Zahl vergleicht zwei Wege innerhalb von ChatGPT, nicht ChatGPT mit der Suche, und nicht dieselben Artikel: Rund 200.000 Produkte waren direkt im Chat kaufbar, für andere wie Fernseher mussten Kunden auf Walmarts Website wechseln. Gemessen ist laut Wired der Anteil der Nutzer, die einen von ChatGPT gezeigten Artikel kaufen. Die zweite Zahl misst den Zugang neuer Kunden, nicht wie oft gekauft wird; wie die Rate berechnet ist, sagt der Bericht nicht. Danker vermutet als Grund, dass die eifrigsten ChatGPT-Nutzer keine typischen Walmart-Kunden sind. **Was daraus nicht folgt:** dass ChatGPT-Verkehr besser kauft. Die begutachtete Studie im Eintrag zur Konversion von ChatGPT-Verweisen fand über 973 Onlineshops das Gegenteil: Verkehr aus organischen ChatGPT-Links konvertierte seltener als die organische Suche. **Im Einzelnen:** Den größten Mangel des Kaufs im Chat sieht Danker darin, dass er zum Kauf einzelner Artikel zwingt. Schon am 4. März 2026 hatte er auf einer Konferenz von Morgan Stanley angekündigt, diese Form des Kaufs werde binnen eines Monats verschwinden und Walmarts Assistent Sparky übernehme in ChatGPT und Gemini. Wie OpenAI den Kauf im Chat zurückbaute, zeigt der Eintrag zum Rückbau von Instant Checkout.
+
+**Quelle:** Wired, „Why Walmart and OpenAI Are Shaking Up Their Agentic Shopping Deal“, März 2026, Angaben von Daniel Danker gegenüber Wired · Wortlaut geprüft an zwei wörtlichen Auszügen, nicht am Original: Compounder Fund, „What We’re Reading (Week Ending 22 March 2026)“ ([zu Compounder Fund](https://compounderfund.com/what-were-reading-week-ending-22-march-2026/)), und Scot Wingo, Retailgentic, 22. März 2026 ([zu Retailgentic](https://www.retailgentic.com/p/5-agentic-commerce-news-items-big)) · Funktion und Ankündigung vom 4. März 2026: Walmart, Transkript „Morgan Stanley Technology, Media & Telecom Conference 2026“ ([zum Transkript](https://corporate.walmart.com/content/dam/corporate/documents/newsroom/events/2026-morgan-stanley-technology-media-telecom-conference/Walmart_MorganStanley_TMT_Conference_2026_Transcript.pdf)) · gelesen am 5. Dezember 2026 · [Zur Quelle](https://www.wired.com/story/ai-lab-walmart-openai-shaking-up-agentic-shopping-deal/)
+
+**Einstufung:** Selbstauskunft · Methode nicht offen · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
+
+**Direktlink:** https://robert-haase.de/belege.html#walmart-chatkauf-neukunden
+
+---
+
+## target-chatgpt-verkehr
+
+**Aussage:** Laut Target wächst der Verkehr von ChatGPT zu Target im Schnitt um 40 Prozent pro Monat. Die Zahl steht ohne Ausgangsgröße, Zeitraum und Messweise in Targets Ankündigung eines Werbe-Pilotprojekts mit OpenAI vom 9. Februar 2026.
+
+**Was die Zahl nicht sagt:** wie groß der Verkehr aus ChatGPT ist und seit wann er so wächst. Ausgangsgröße, Zeitraum und Messweise fehlen; rechnerisch ergäbe ein Jahr mit 40 Prozent je Monat mehr als das 50-Fache des Ausgangswerts. Offen bleibt auch, was als Verkehr zu Target zählt, etwa ob Targets eigene App in ChatGPT eingeht, die das Papier im selben Absatz nennt. **Im Einzelnen:** Die Zahl steht in der Ankündigung des Tests von Werbung in ChatGPT, den Target und sein Werbegeschäft Roundel ab Februar 2026 mit OpenAI erproben wollten, und dient dort als Begründung für den Test; unabhängig geprüft ist sie nicht. Welcher Anteil der Website-Besuche aus KI-Assistenten kommt, beziffert der Eintrag zum KI-Verkehrsanteil auf Bruchteile eines Prozents bis gut ein Prozent.
+
+**Quelle:** Target, Fact Sheet „Target and Roundel Test Advertising in ChatGPT“, aktualisiert am 9. Februar 2026 · Angabe des Unternehmens in eigener Sache, ohne Methode · gelesen am 5. Dezember 2026 · [Zur Quelle](https://corporate.target.com/press/fact-sheet/2026/02/conversational-ai-advertising)
+
+**Einstufung:** Selbstauskunft · Methode nicht offen · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
+
+**Direktlink:** https://robert-haase.de/belege.html#target-chatgpt-verkehr
+
+---
+
+## ki-verweisanteil-haendler
+
+**Aussage:** Nach Bains Auswertung von Schätzdaten des Anbieters Similarweb kommen bei einzelnen Händlern bis zu 25 Prozent des Verweis-Verkehrs aus KI, aber weiterhin weniger als ein Prozent ihres gesamten Verkehrs. Die 25 Prozent sind ein Höchstwert, kein Durchschnitt.
+
+**Was die Zahl nicht sagt:** wie viel KI-Verkehr ein Händler im Durchschnitt bekommt. „Bis zu“ ist der Höchstwert einzelner Händler; welche Händler, wie viele, in welchem Land und in welchem Zeitraum, nennt Bain nicht, eine Methode ist nicht veröffentlicht. Bezugsgröße der 25 Prozent ist nur der Verweis-Verkehr, also Besuche über Links auf anderen Websites; am gesamten Verkehr derselben Händler bleibt KI unter einem Prozent. Das liegt in der Größenordnung der Messungen über viele Websites, wie der Eintrag zum KI-Verkehrsanteil zeigt: Bruchteile eines Prozents bis gut ein Prozent. Gezählt sind Besuche über einen Link, nicht Nennungen in Antworten; Bain schreibt im November 2026 selbst, Klickdaten unterschätzten den Einfluss der Agenten. **Woher die Daten kommen:** Schätzungen von Similarweb, keine Messung auf den Servern der Händler. Der Bericht schreibt „estimates from Similarweb“, die Pressemitteilung „Bain’s research in partnership with Similarweb“. Similarweb bietet selbst Werkzeuge zur KI-Sichtbarkeit an, Gartner führt das Unternehmen unter den Beispielanbietern für Answer Engine Visibility Tools. **Im Einzelnen:** Bain hat den Bericht am 14. Mai 2026 überarbeitet. Der Satz davor nennt seitdem eine mehr als verdoppelte Zahl von Einkaufsverweisen aus ChatGPT in den USA, Frankreich, Großbritannien und Deutschland binnen eines Jahres, vorher eine mehr als versiebenfachte in den USA; der Satz mit den 25 Prozent blieb wörtlich gleich, ob er neu erhoben wurde, sagt Bain nicht. Im November 2026 schreibt Bain erneut, Verweise aus KI-Assistenten machten weniger als ein Prozent des Web-Verkehrs der Händler insgesamt aus, diesmal ohne Quelle für diese Zahl und ohne die 25 Prozent.
+
+**Quelle:** Bain & Company, Aaron Cheris, Marc-André Kamel, Mikey Vu u. a., Brief „Agentic AI in Retail: How Autonomous Shopping Is Redefining the Customer Journey“, 13. November 2025, überarbeitet am 14. Mai 2026 · Schätzdaten von Similarweb, Händler, Land, Zeitraum und Methode nicht genannt · Pressemitteilung vom 13. November 2025 mit der Zuschreibung an Similarweb ([Pressemitteilung 2025](https://www.bain.com/about/media-center/press-releases/20252/agentic-ai-poised-to-disrupt-retail-even-with-50-of-consumers-cautious-of-fully-autonomous-purchasesbain--company/)) · Pressemitteilung vom 20. November 2026 ([Pressemitteilung 2026](https://www.bain.com/about/media-center/press-releases/2026/market-share-no-longer-guarantees-a-place-in-ai-shopping-answers-the-new-retail-battle-ground-bain-company/)) · Gartner, „Market Guide for Answer Engine Visibility Tools“, 9. März 2026, Tabelle 2 ([Market Guide](https://discover.siteimprove.com/hubfs/PDF%20Assets/Integration%20pages/Gartner_Market_Guide_2026_AEO.pdf)) · bain.com weist automatisierte Abrufe teilweise ab, gelesen auf bain.com und in der Archivfassung vom 13. November 2025 ([Archivfassung](https://web.archive.org/web/20251113152908/https://www.bain.com/insights/agentic-ai-in-retail-how-autonomous-shopping-redefining-customer-journey/)) · gelesen am 5. Dezember 2026 · [Zur Quelle](https://www.bain.com/insights/agentic-ai-in-retail-how-autonomous-shopping-redefining-customer-journey/)
+
+**Einstufung:** Messung · Anbieter, Schätzdaten · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
+
+**Direktlink:** https://robert-haase.de/belege.html#ki-verweisanteil-haendler
+
+---
+
+Ende der Datei: 19 von 19 Einträgen zum Thema Handel. Letzter Eintrag: ki-verweisanteil-haendler.

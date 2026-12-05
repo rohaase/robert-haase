@@ -1,6 +1,6 @@
 # Evidence: Commerce
 
-16 of 165 entries in the collection “Evidence” by Robert Haase, as of 5 December 2026.
+19 of 170 entries in the collection “Evidence” by Robert Haase, as of 5 December 2026.
 
 Page: https://robert-haase.de/en/evidence.html · Overview of all claims: https://robert-haase.de/en/evidence.md · JSON: https://robert-haase.de/en/evidence.json · Deutsch: https://robert-haase.de/belege-handel.md
 
@@ -23,7 +23,7 @@ The collection does not map the state of the research, only the figures I needed
 ## Grades in this topic
 
 + Peer-reviewed study, independent institute, official statistics, court or vendor documentation (4) → shopify-knowledge-base, commerce-agent-freigabe, agentenkanal-voreinstellung, chatgpt-verweise-konversion
-+ Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (4) → walmart-verhandlung, agenten-lenkung-marktplatz, agent-werbung-steuerung, agenten-buchungen-uber
++ Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (7) → walmart-verhandlung, agenten-lenkung-marktplatz, agent-werbung-steuerung, agenten-buchungen-uber, walmart-chatkauf-neukunden, target-chatgpt-verkehr, ki-verweisanteil-haendler
 + Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (8) → checkout-rueckbau, airline-direktkanal, journey-start, kaufentscheidung, ucp-gremium-ohne-zahlen, agenten-vollmacht-standard, ki-verweise-handel-wachstum, aldi-ohne-app
 
 ---
@@ -252,4 +252,46 @@ The collection does not map the state of the research, only the figures I needed
 
 ---
 
-End of file: 16 of 16 entries on Commerce. Last entry: agenten-buchungen-uber.
+## walmart-chatkauf-neukunden
+
+**Claim:** Daniel Danker, who oversees product and design at Walmart, told Wired in March 2026 that items sold directly inside ChatGPT reached one third of the purchase rate of items requiring a click through to Walmart’s website. A different measure, not a purchase rate: ChatGPT brings Walmart new customers at about twice the rate of search engines.
+
+**What the numbers do not say:** Both are oral statements by a senior Walmart executive to Wired, without period, case numbers or method; neither is independently verified. The first compares two routes within ChatGPT, not ChatGPT with search, and not the same items: around 200,000 products could be bought directly in the chat, while for others, such as TVs, shoppers had to go to Walmart’s website. According to Wired, what is measured is the share of users who buy an item ChatGPT showed them. The second number measures the arrival of new customers, not how often people buy; how the rate is calculated, the report does not say. Danker suspects the reason is that ChatGPT’s power users are not typical Walmart customers. **What does not follow:** that ChatGPT traffic buys better. The peer-reviewed study in the entry on the conversion of ChatGPT referrals found the opposite across 973 online shops: traffic from organic ChatGPT links converted less often than organic search. **In detail:** Danker sees the biggest flaw of buying in the chat in that it forces people to buy items one at a time. As early as 4 March 2026, at a Morgan Stanley conference, he had announced that this form of purchase would be gone within a month and that Walmart’s assistant Sparky would take over inside ChatGPT and Gemini. How OpenAI rolled back buying in the chat, the entry on the rollback of Instant Checkout shows.
+
+**Source:** Wired, “Why Walmart and OpenAI Are Shaking Up Their Agentic Shopping Deal”, March 2026, statements by Daniel Danker to Wired · wording checked against two verbatim excerpts, not the original: Compounder Fund, “What We’re Reading (Week Ending 22 March 2026)” ([to Compounder Fund](https://compounderfund.com/what-were-reading-week-ending-22-march-2026/)), and Scot Wingo, Retailgentic, 22 March 2026 ([to Retailgentic](https://www.retailgentic.com/p/5-agentic-commerce-news-items-big)) · role and announcement of 4 March 2026: Walmart, transcript “Morgan Stanley Technology, Media & Telecom Conference 2026” ([to the transcript](https://corporate.walmart.com/content/dam/corporate/documents/newsroom/events/2026-morgan-stanley-technology-media-telecom-conference/Walmart_MorganStanley_TMT_Conference_2026_Transcript.pdf)) · read 5 December 2026 · [Source](https://www.wired.com/story/ai-lab-walmart-openai-shaking-up-agentic-shopping-deal/)
+
+**Grade:** Self-reported · method not disclosed · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
+
+**Permalink:** https://robert-haase.de/en/evidence.html#walmart-chatkauf-neukunden
+
+---
+
+## target-chatgpt-verkehr
+
+**Claim:** According to Target, traffic from ChatGPT to Target is growing 40 percent per month on average. The figure appears without baseline, period or method in Target’s announcement of an advertising pilot with OpenAI dated 9 February 2026.
+
+**What the number does not say:** how large the traffic from ChatGPT is and since when it has been growing at this rate. Baseline, period and method are missing; arithmetically, a year at 40 percent per month would come to more than 50 times the starting value. It also stays open what counts as traffic to Target, for instance whether Target’s own app in ChatGPT, which the fact sheet mentions in the same paragraph, is included. **In detail:** The number appears in the announcement of the test of ads in ChatGPT that Target and its advertising business Roundel planned to run with OpenAI from February 2026, where it serves as the reason for the test; it is not independently verified. The entry on the AI traffic share puts the share of website visits arriving from AI assistants at fractions of a percent up to a good one percent.
+
+**Source:** Target, fact sheet “Target and Roundel Test Advertising in ChatGPT”, updated 9 February 2026 · the company’s own statement, without method · read 5 December 2026 · [Source](https://corporate.target.com/press/fact-sheet/2026/02/conversational-ai-advertising)
+
+**Grade:** Self-reported · method not disclosed · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
+
+**Permalink:** https://robert-haase.de/en/evidence.html#target-chatgpt-verkehr
+
+---
+
+## ki-verweisanteil-haendler
+
+**Claim:** According to Bain’s analysis of estimates from the data vendor Similarweb, AI accounts for up to 25 percent of referral traffic at some retailers, yet still for less than one percent of their total traffic. The 25 percent is a maximum, not an average.
+
+**What the number does not say:** how much AI traffic a retailer gets on average. “Up to” is the highest value among individual retailers; which retailers, how many, in which country and over which period, Bain does not say, and no method is published. The 25 percent refers only to referral traffic, visits via links on other websites; of the same retailers’ total traffic, AI stays below one percent. That is in line with measurements across many websites, as the entry on the AI traffic share shows: fractions of a percent up to just over one percent. What is counted is visits via a link, not mentions in answers; in November 2026 Bain itself writes that click-through data undercounts the influence of agents. **Where the data comes from:** Similarweb estimates, not measurement on the retailers’ servers. The brief says “estimates from Similarweb”, the press release “Bain’s research in partnership with Similarweb”. Similarweb itself offers AI visibility tools; Gartner lists the company among its sample vendors of answer engine visibility tools. **In detail:** Bain revised the brief on 14 May 2026. Since then the sentence before it says shopping referrals from ChatGPT more than doubled in the US, France, the UK and Germany over a year, where it previously said they grew more than sevenfold in the US; the sentence with the 25 percent stayed word for word, and Bain does not say whether it was measured again. In November 2026 Bain again writes that referrals from AI assistants account for less than one percent of retailers’ web traffic overall, this time with no source for that figure and without the 25 percent.
+
+**Source:** Bain & Company, Aaron Cheris, Marc-André Kamel, Mikey Vu et al., brief “Agentic AI in Retail: How Autonomous Shopping Is Redefining the Customer Journey”, 13 November 2025, revised 14 May 2026 · Similarweb estimates, retailers, country, period and method not stated · press release of 13 November 2025 attributing the figure to Similarweb ([press release 2025](https://www.bain.com/about/media-center/press-releases/20252/agentic-ai-poised-to-disrupt-retail-even-with-50-of-consumers-cautious-of-fully-autonomous-purchasesbain--company/)) · press release of 20 November 2026 ([press release 2026](https://www.bain.com/about/media-center/press-releases/2026/market-share-no-longer-guarantees-a-place-in-ai-shopping-answers-the-new-retail-battle-ground-bain-company/)) · Gartner, “Market Guide for Answer Engine Visibility Tools”, 9 March 2026, table 2 ([Market Guide](https://discover.siteimprove.com/hubfs/PDF%20Assets/Integration%20pages/Gartner_Market_Guide_2026_AEO.pdf)) · bain.com partly rejects automated requests, read on bain.com and in the archived version of 13 November 2025 ([archived version](https://web.archive.org/web/20251113152908/https://www.bain.com/insights/agentic-ai-in-retail-how-autonomous-shopping-redefining-customer-journey/)) · read on 5 December 2026 · [Source](https://www.bain.com/insights/agentic-ai-in-retail-how-autonomous-shopping-redefining-customer-journey/)
+
+**Grade:** Measurement · vendor, estimated data · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
+
+**Permalink:** https://robert-haase.de/en/evidence.html#ki-verweisanteil-haendler
+
+---
+
+End of file: 19 of 19 entries on Commerce. Last entry: ki-verweisanteil-haendler.

@@ -7,11 +7,11 @@
     "@id": "https://robert-haase.de/#person"
   },
   "datePublished": "2026-08-28",
-  "dateModified": "2026-12-05T13:37:15+01:00",
+  "dateModified": "2026-12-05T15:12:23+01:00",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "citationNote": "Bitte die Primärquelle zitieren, nicht diese Seite.",
   "note": "Aus der Seite erzeugt; weichen beide voneinander ab, gilt die Seite. Das Datum eines Eintrags steht in appearance.name und sourceText, weil die Einträge verschiedene Datumsarten tragen: Veröffentlichung, Erhebungszeitraum, Abruf. sourceText enthält auch die Linktexte, die appearance.name auslässt.",
-  "numberOfItems": 165,
+  "numberOfItems": 170,
   "translation": "https://robert-haase.de/en/evidence.json",
   "textFiles": {
     "overview": "https://robert-haase.de/belege.md",
@@ -239,7 +239,7 @@
     {
       "id": "handel",
       "name": "Handel",
-      "numberOfItems": 16,
+      "numberOfItems": 19,
       "textFile": "https://robert-haase.de/belege-handel.md",
       "ids": [
         "checkout-rueckbau",
@@ -257,7 +257,10 @@
         "chatgpt-verweise-konversion",
         "ki-verweise-handel-wachstum",
         "aldi-ohne-app",
-        "agenten-buchungen-uber"
+        "agenten-buchungen-uber",
+        "walmart-chatkauf-neukunden",
+        "target-chatgpt-verkehr",
+        "ki-verweisanteil-haendler"
       ],
       "groups": {
         "strong": [
@@ -270,7 +273,10 @@
           "walmart-verhandlung",
           "agenten-lenkung-marktplatz",
           "agent-werbung-steuerung",
-          "agenten-buchungen-uber"
+          "agenten-buchungen-uber",
+          "walmart-chatkauf-neukunden",
+          "target-chatgpt-verkehr",
+          "ki-verweisanteil-haendler"
         ],
         "plain": [
           "checkout-rueckbau",
@@ -341,7 +347,7 @@
     {
       "id": "markt",
       "name": "Marktgröße",
-      "numberOfItems": 25,
+      "numberOfItems": 26,
       "textFile": "https://robert-haase.de/belege-markt.md",
       "ids": [
         "machine-customers",
@@ -368,7 +374,8 @@
         "reddit-lizenzerloese",
         "trainingsdaten-vorrat",
         "block-brand-hub",
-        "ki-zugang-nutzung"
+        "ki-zugang-nutzung",
+        "sichtbarkeitswerkzeuge"
       ],
       "groups": {
         "strong": [
@@ -386,7 +393,8 @@
           "cmo-titel-schwindet",
           "ki-verkehr-handel-prognose",
           "trainingsdaten-vorrat",
-          "block-brand-hub"
+          "block-brand-hub",
+          "sichtbarkeitswerkzeuge"
         ],
         "plain": [
           "nicht-menschlicher-verkehr",
@@ -407,7 +415,7 @@
     {
       "id": "urteil",
       "name": "Urteil",
-      "numberOfItems": 23,
+      "numberOfItems": 24,
       "textFile": "https://robert-haase.de/belege-urteil.md",
       "ids": [
         "metr-selbsteinschaetzung",
@@ -432,7 +440,8 @@
         "unverwechselbare-markenelemente",
         "synthetische-befragte",
         "agent-lenkt-urteil",
-        "bildschleifen-motive"
+        "bildschleifen-motive",
+        "bildmodelle-farbwerte"
       ],
       "groups": {
         "strong": [
@@ -462,7 +471,8 @@
           "aufwand-statt-koennen",
           "mintzberg-muster",
           "wahrgenommene-differenzierung",
-          "de-skilling"
+          "de-skilling",
+          "bildmodelle-farbwerte"
         ]
       }
     }
@@ -5448,6 +5458,189 @@
         }
       ],
       "citationText": "In Deutschland berichten 27 Prozent von 170 befragten Führungskräften, ihr Unternehmen nutze KI-Agenten mindestens in mittlerem Umfang; 19 Prozent nennen ihre Governance dafür fortgeschritten. Weltweit sind es 23 und 21 Prozent von 3.235. In zwei Jahren erwarten 77 Prozent in Deutschland und 74 Prozent weltweit mindestens mittlere Nutzung. (Deloitte Deutschland, „State of AI in the Enterprise, German Cut“, Mai 2026). https://www.deloitte.com/de/de/Industries/technology/research/ki-studie.html · via https://robert-haase.de/belege.html#agenten-governance-reife"
+    },
+    {
+      "@type": "Claim",
+      "@id": "https://robert-haase.de/belege.html#walmart-chatkauf-neukunden",
+      "text": "Daniel Danker, der bei Walmart Produkt und Design verantwortet, sagte im März 2026 zu Wired: Artikel, die direkt im Chat von ChatGPT kaufbar waren, erreichten ein Drittel der Kaufquote von Artikeln mit Klick auf Walmarts Website. Eine andere Größe, keine Kaufquote: ChatGPT bringe Walmart etwa doppelt so häufig Neukunden wie Suchmaschinen.",
+      "appearance": {
+        "@type": "CreativeWork",
+        "name": "Wired, „Why Walmart and OpenAI Are Shaking Up Their Agentic Shopping Deal“, März 2026, Angaben von Daniel Danker gegenüber Wired · Wortlaut geprüft an zwei wörtlichen Auszügen, nicht am Original: Compounder Fund, „What We’re Reading (Week Ending 22 March 2026)“, und Scot Wingo, Retailgentic, 22. März 2026 · Funktion und Ankündigung vom 4. März 2026: Walmart, Transkript „Morgan Stanley Technology, Media & Telecom Conference 2026“ · gelesen am 5. Dezember 2026",
+        "url": "https://www.wired.com/story/ai-lab-walmart-openai-shaking-up-agentic-shopping-deal/"
+      },
+      "disambiguatingDescription": "Was die Zahlen nicht sagen: Beide sind mündliche Angaben eines leitenden Walmart-Managers gegenüber Wired, ohne Zeitraum, Fallzahl und Messweise; unabhängig geprüft ist keine. Die erste Zahl vergleicht zwei Wege innerhalb von ChatGPT, nicht ChatGPT mit der Suche, und nicht dieselben Artikel: Rund 200.000 Produkte waren direkt im Chat kaufbar, für andere wie Fernseher mussten Kunden auf Walmarts Website wechseln. Gemessen ist laut Wired der Anteil der Nutzer, die einen von ChatGPT gezeigten Artikel kaufen. Die zweite Zahl misst den Zugang neuer Kunden, nicht wie oft gekauft wird; wie die Rate berechnet ist, sagt der Bericht nicht. Danker vermutet als Grund, dass die eifrigsten ChatGPT-Nutzer keine typischen Walmart-Kunden sind. Was daraus nicht folgt: dass ChatGPT-Verkehr besser kauft. Die begutachtete Studie im Eintrag zur Konversion von ChatGPT-Verweisen fand über 973 Onlineshops das Gegenteil: Verkehr aus organischen ChatGPT-Links konvertierte seltener als die organische Suche. Im Einzelnen: Den größten Mangel des Kaufs im Chat sieht Danker darin, dass er zum Kauf einzelner Artikel zwingt. Schon am 4. März 2026 hatte er auf einer Konferenz von Morgan Stanley angekündigt, diese Form des Kaufs werde binnen eines Monats verschwinden und Walmarts Assistent Sparky übernehme in ChatGPT und Gemini. Wie OpenAI den Kauf im Chat zurückbaute, zeigt der Eintrag zum Rückbau von Instant Checkout.",
+      "position": 166,
+      "id": "walmart-chatkauf-neukunden",
+      "url": "https://robert-haase.de/belege.html#walmart-chatkauf-neukunden",
+      "topic": "handel",
+      "grade": {
+        "name": "Selbstauskunft · Methode nicht offen",
+        "group": "weak"
+      },
+      "sourceText": "Wired, „Why Walmart and OpenAI Are Shaking Up Their Agentic Shopping Deal“, März 2026, Angaben von Daniel Danker gegenüber Wired · Wortlaut geprüft an zwei wörtlichen Auszügen, nicht am Original: Compounder Fund, „What We’re Reading (Week Ending 22 March 2026)“ (zu Compounder Fund), und Scot Wingo, Retailgentic, 22. März 2026 (zu Retailgentic) · Funktion und Ankündigung vom 4. März 2026: Walmart, Transkript „Morgan Stanley Technology, Media & Telecom Conference 2026“ (zum Transkript) · gelesen am 5. Dezember 2026 · Zur Quelle",
+      "sourceLinks": [
+        {
+          "name": "zu Compounder Fund",
+          "url": "https://compounderfund.com/what-were-reading-week-ending-22-march-2026/"
+        },
+        {
+          "name": "zu Retailgentic",
+          "url": "https://www.retailgentic.com/p/5-agentic-commerce-news-items-big"
+        },
+        {
+          "name": "zum Transkript",
+          "url": "https://corporate.walmart.com/content/dam/corporate/documents/newsroom/events/2026-morgan-stanley-technology-media-telecom-conference/Walmart_MorganStanley_TMT_Conference_2026_Transcript.pdf"
+        },
+        {
+          "name": "Zur Quelle",
+          "url": "https://www.wired.com/story/ai-lab-walmart-openai-shaking-up-agentic-shopping-deal/"
+        }
+      ],
+      "citationText": "Daniel Danker, der bei Walmart Produkt und Design verantwortet, sagte im März 2026 zu Wired: Artikel, die direkt im Chat von ChatGPT kaufbar waren, erreichten ein Drittel der Kaufquote von Artikeln mit Klick auf Walmarts Website. Eine andere Größe, keine Kaufquote: ChatGPT bringe Walmart etwa doppelt so häufig Neukunden wie Suchmaschinen. (Daniel Danker gegenüber Wired, März 2026). https://www.wired.com/story/ai-lab-walmart-openai-shaking-up-agentic-shopping-deal/ · via https://robert-haase.de/belege.html#walmart-chatkauf-neukunden"
+    },
+    {
+      "@type": "Claim",
+      "@id": "https://robert-haase.de/belege.html#target-chatgpt-verkehr",
+      "text": "Laut Target wächst der Verkehr von ChatGPT zu Target im Schnitt um 40 Prozent pro Monat. Die Zahl steht ohne Ausgangsgröße, Zeitraum und Messweise in Targets Ankündigung eines Werbe-Pilotprojekts mit OpenAI vom 9. Februar 2026.",
+      "appearance": {
+        "@type": "CreativeWork",
+        "name": "Target, Fact Sheet „Target and Roundel Test Advertising in ChatGPT“, aktualisiert am 9. Februar 2026 · Angabe des Unternehmens in eigener Sache, ohne Methode · gelesen am 5. Dezember 2026",
+        "url": "https://corporate.target.com/press/fact-sheet/2026/02/conversational-ai-advertising"
+      },
+      "disambiguatingDescription": "Was die Zahl nicht sagt: wie groß der Verkehr aus ChatGPT ist und seit wann er so wächst. Ausgangsgröße, Zeitraum und Messweise fehlen; rechnerisch ergäbe ein Jahr mit 40 Prozent je Monat mehr als das 50-Fache des Ausgangswerts. Offen bleibt auch, was als Verkehr zu Target zählt, etwa ob Targets eigene App in ChatGPT eingeht, die das Papier im selben Absatz nennt. Im Einzelnen: Die Zahl steht in der Ankündigung des Tests von Werbung in ChatGPT, den Target und sein Werbegeschäft Roundel ab Februar 2026 mit OpenAI erproben wollten, und dient dort als Begründung für den Test; unabhängig geprüft ist sie nicht. Welcher Anteil der Website-Besuche aus KI-Assistenten kommt, beziffert der Eintrag zum KI-Verkehrsanteil auf Bruchteile eines Prozents bis gut ein Prozent.",
+      "position": 167,
+      "id": "target-chatgpt-verkehr",
+      "url": "https://robert-haase.de/belege.html#target-chatgpt-verkehr",
+      "topic": "handel",
+      "grade": {
+        "name": "Selbstauskunft · Methode nicht offen",
+        "group": "weak"
+      },
+      "sourceText": "Target, Fact Sheet „Target and Roundel Test Advertising in ChatGPT“, aktualisiert am 9. Februar 2026 · Angabe des Unternehmens in eigener Sache, ohne Methode · gelesen am 5. Dezember 2026 · Zur Quelle",
+      "sourceLinks": [
+        {
+          "name": "Zur Quelle",
+          "url": "https://corporate.target.com/press/fact-sheet/2026/02/conversational-ai-advertising"
+        }
+      ],
+      "citationText": "Laut Target wächst der Verkehr von ChatGPT zu Target im Schnitt um 40 Prozent pro Monat. Die Zahl steht ohne Ausgangsgröße, Zeitraum und Messweise in Targets Ankündigung eines Werbe-Pilotprojekts mit OpenAI vom 9. Februar 2026. (Target, Fact Sheet vom 9. Februar 2026). https://corporate.target.com/press/fact-sheet/2026/02/conversational-ai-advertising · via https://robert-haase.de/belege.html#target-chatgpt-verkehr"
+    },
+    {
+      "@type": "Claim",
+      "@id": "https://robert-haase.de/belege.html#ki-verweisanteil-haendler",
+      "text": "Nach Bains Auswertung von Schätzdaten des Anbieters Similarweb kommen bei einzelnen Händlern bis zu 25 Prozent des Verweis-Verkehrs aus KI, aber weiterhin weniger als ein Prozent ihres gesamten Verkehrs. Die 25 Prozent sind ein Höchstwert, kein Durchschnitt.",
+      "appearance": {
+        "@type": "CreativeWork",
+        "name": "Bain & Company, Aaron Cheris, Marc-André Kamel, Mikey Vu u. a., Brief „Agentic AI in Retail: How Autonomous Shopping Is Redefining the Customer Journey“, 13. November 2025, überarbeitet am 14. Mai 2026 · Schätzdaten von Similarweb, Händler, Land, Zeitraum und Methode nicht genannt · Pressemitteilung vom 13. November 2025 mit der Zuschreibung an Similarweb · Pressemitteilung vom 20. November 2026 · Gartner, „Market Guide for Answer Engine Visibility Tools“, 9. März 2026, Tabelle 2 · bain.com weist automatisierte Abrufe teilweise ab, gelesen auf bain.com und in der Archivfassung vom 13. November 2025 · gelesen am 5. Dezember 2026",
+        "url": "https://www.bain.com/insights/agentic-ai-in-retail-how-autonomous-shopping-redefining-customer-journey/"
+      },
+      "disambiguatingDescription": "Was die Zahl nicht sagt: wie viel KI-Verkehr ein Händler im Durchschnitt bekommt. „Bis zu“ ist der Höchstwert einzelner Händler; welche Händler, wie viele, in welchem Land und in welchem Zeitraum, nennt Bain nicht, eine Methode ist nicht veröffentlicht. Bezugsgröße der 25 Prozent ist nur der Verweis-Verkehr, also Besuche über Links auf anderen Websites; am gesamten Verkehr derselben Händler bleibt KI unter einem Prozent. Das liegt in der Größenordnung der Messungen über viele Websites, wie der Eintrag zum KI-Verkehrsanteil zeigt: Bruchteile eines Prozents bis gut ein Prozent. Gezählt sind Besuche über einen Link, nicht Nennungen in Antworten; Bain schreibt im November 2026 selbst, Klickdaten unterschätzten den Einfluss der Agenten. Woher die Daten kommen: Schätzungen von Similarweb, keine Messung auf den Servern der Händler. Der Bericht schreibt „estimates from Similarweb“, die Pressemitteilung „Bain’s research in partnership with Similarweb“. Similarweb bietet selbst Werkzeuge zur KI-Sichtbarkeit an, Gartner führt das Unternehmen unter den Beispielanbietern für Answer Engine Visibility Tools. Im Einzelnen: Bain hat den Bericht am 14. Mai 2026 überarbeitet. Der Satz davor nennt seitdem eine mehr als verdoppelte Zahl von Einkaufsverweisen aus ChatGPT in den USA, Frankreich, Großbritannien und Deutschland binnen eines Jahres, vorher eine mehr als versiebenfachte in den USA; der Satz mit den 25 Prozent blieb wörtlich gleich, ob er neu erhoben wurde, sagt Bain nicht. Im November 2026 schreibt Bain erneut, Verweise aus KI-Assistenten machten weniger als ein Prozent des Web-Verkehrs der Händler insgesamt aus, diesmal ohne Quelle für diese Zahl und ohne die 25 Prozent.",
+      "position": 168,
+      "id": "ki-verweisanteil-haendler",
+      "url": "https://robert-haase.de/belege.html#ki-verweisanteil-haendler",
+      "topic": "handel",
+      "grade": {
+        "name": "Messung · Anbieter, Schätzdaten",
+        "group": "weak"
+      },
+      "sourceText": "Bain & Company, Aaron Cheris, Marc-André Kamel, Mikey Vu u. a., Brief „Agentic AI in Retail: How Autonomous Shopping Is Redefining the Customer Journey“, 13. November 2025, überarbeitet am 14. Mai 2026 · Schätzdaten von Similarweb, Händler, Land, Zeitraum und Methode nicht genannt · Pressemitteilung vom 13. November 2025 mit der Zuschreibung an Similarweb (Pressemitteilung 2025) · Pressemitteilung vom 20. November 2026 (Pressemitteilung 2026) · Gartner, „Market Guide for Answer Engine Visibility Tools“, 9. März 2026, Tabelle 2 (Market Guide) · bain.com weist automatisierte Abrufe teilweise ab, gelesen auf bain.com und in der Archivfassung vom 13. November 2025 (Archivfassung) · gelesen am 5. Dezember 2026 · Zur Quelle",
+      "sourceLinks": [
+        {
+          "name": "Pressemitteilung 2025",
+          "url": "https://www.bain.com/about/media-center/press-releases/20252/agentic-ai-poised-to-disrupt-retail-even-with-50-of-consumers-cautious-of-fully-autonomous-purchasesbain--company/"
+        },
+        {
+          "name": "Pressemitteilung 2026",
+          "url": "https://www.bain.com/about/media-center/press-releases/2026/market-share-no-longer-guarantees-a-place-in-ai-shopping-answers-the-new-retail-battle-ground-bain-company/"
+        },
+        {
+          "name": "Market Guide",
+          "url": "https://discover.siteimprove.com/hubfs/PDF%20Assets/Integration%20pages/Gartner_Market_Guide_2026_AEO.pdf"
+        },
+        {
+          "name": "Archivfassung",
+          "url": "https://web.archive.org/web/20251113152908/https://www.bain.com/insights/agentic-ai-in-retail-how-autonomous-shopping-redefining-customer-journey/"
+        },
+        {
+          "name": "Zur Quelle",
+          "url": "https://www.bain.com/insights/agentic-ai-in-retail-how-autonomous-shopping-redefining-customer-journey/"
+        }
+      ],
+      "citationText": "Nach Bains Auswertung von Schätzdaten des Anbieters Similarweb kommen bei einzelnen Händlern bis zu 25 Prozent des Verweis-Verkehrs aus KI, aber weiterhin weniger als ein Prozent ihres gesamten Verkehrs. Die 25 Prozent sind ein Höchstwert, kein Durchschnitt. (Bain & Company, Brief „Agentic AI in Retail“ vom 13. November 2025, überarbeitet am 14. Mai 2026, mit Schätzdaten von Similarweb). https://www.bain.com/insights/agentic-ai-in-retail-how-autonomous-shopping-redefining-customer-journey/ · via https://robert-haase.de/belege.html#ki-verweisanteil-haendler"
+    },
+    {
+      "@type": "Claim",
+      "@id": "https://robert-haase.de/belege.html#sichtbarkeitswerkzeuge",
+      "text": "Laut G2 zählte seine im März 2025 eröffnete Kategorie Answer Engine Optimization (AEO) anfangs sieben Produkte und zehn Monate später über 150, im April 2026 nannte G2 248 Einträge. Gartner widmete den Werkzeugen am 9. März 2026 einen Market Guide und nennt sie Answer Engine Visibility Tools.",
+      "appearance": {
+        "@type": "CreativeWork",
+        "name": "G2, Emily Malis Greathouse, „Inside the 2,000% Growth of the AEO Software Category on G2“, 30. Januar 2026 · G2, Noor Hamouda, „G2 Data Solutions’ Market Movers in Answer Engine Optimization (AEO) Software“, 1. April 2026 · Gartner, Noam Dorros, Isoke Mitchell und Serena Philip, „Market Guide for Answer Engine Visibility Tools“, 9. März 2026, ID G00841100, Tabellen 1 und 2, gelesen im Nachdruck, den Siteimprove verteilt · Eigenangaben von G2 über die eigene Plattform, ohne Zählvorschrift; die Kategorieseite bei G2 und gartner.com weisen automatisierte Abrufe ab, ein Stand nach April 2026 ist nicht geprüft · gelesen am 5. Dezember 2026",
+        "url": "https://company.g2.com/news/inside-the-2000-percent-growth-of-the-aeo-software-category-on-g2"
+      },
+      "disambiguatingDescription": "Was die Zahl nicht sagt: wie groß der Markt ist oder wie viele dieser Werkzeuge genutzt werden. G2 zählt Einträge auf der eigenen Plattform und sagt nicht, was als Produkt zählt; ein Eintrag ist weder ein Kunde noch Umsatz. Die „über 2.000 Prozent“, mit denen G2 wirbt, sind die Rechnung von sieben auf über 150, Wachstum von fast null aus. Wer zählt, hat ein Interesse: Die Zahlen stehen in Beiträgen von G2 über die eigene Kategorie, und G2 bindet laut Gartner Daten zur KI-Sichtbarkeit von Profound, einem der Anbieter, in eigene Dashboards ein. Wie weit Zählungen auseinanderliegen: Gartner nennt im Market Guide 14 repräsentative und 53 Beispielanbieter, ausdrücklich nicht abschließend, ausgewählt nach Kundeninteresse, früherer Forschung und Marktpräsenz. Was die Werkzeuge messen: Nach Gartners Definition stellen sie fortlaufend viele markenrelevante Prompts auf mehreren Plattformen, lesen jede erzeugte Antwort aus und vergleichen Nennungen der Marke und der Wettbewerber. Wie stark solche Antworten von Lauf zu Lauf schwanken, zeigt der Eintrag zur Inkonsistenz. Zur Bezeichnung: Der Market Guide ist nicht der erste Gartner-Bericht mit diesem Namen, er empfiehlt selbst die frühere „Innovation Insight: Assess AEO and GEO With Answer Engine Visibility Tools“. Die Bezeichnung ist also älter als März 2026.",
+      "position": 169,
+      "id": "sichtbarkeitswerkzeuge",
+      "url": "https://robert-haase.de/belege.html#sichtbarkeitswerkzeuge",
+      "topic": "markt",
+      "grade": {
+        "name": "Selbstauskunft · Methode nicht offen",
+        "group": "weak"
+      },
+      "sourceText": "G2, Emily Malis Greathouse, „Inside the 2,000% Growth of the AEO Software Category on G2“, 30. Januar 2026 · G2, Noor Hamouda, „G2 Data Solutions’ Market Movers in Answer Engine Optimization (AEO) Software“, 1. April 2026 (zu G2, April 2026) · Gartner, Noam Dorros, Isoke Mitchell und Serena Philip, „Market Guide for Answer Engine Visibility Tools“, 9. März 2026, ID G00841100, Tabellen 1 und 2, gelesen im Nachdruck, den Siteimprove verteilt (Market Guide) · Eigenangaben von G2 über die eigene Plattform, ohne Zählvorschrift; die Kategorieseite bei G2 und gartner.com weisen automatisierte Abrufe ab, ein Stand nach April 2026 ist nicht geprüft · gelesen am 5. Dezember 2026 · Zur Quelle",
+      "sourceLinks": [
+        {
+          "name": "zu G2, April 2026",
+          "url": "https://company.g2.com/news/g2-data-solutions-market-movers-in-answer-engine-optimization-aeo-software"
+        },
+        {
+          "name": "Market Guide",
+          "url": "https://discover.siteimprove.com/hubfs/PDF%20Assets/Integration%20pages/Gartner_Market_Guide_2026_AEO.pdf"
+        },
+        {
+          "name": "Zur Quelle",
+          "url": "https://company.g2.com/news/inside-the-2000-percent-growth-of-the-aeo-software-category-on-g2"
+        }
+      ],
+      "citationText": "Laut G2 zählte seine im März 2025 eröffnete Kategorie Answer Engine Optimization (AEO) anfangs sieben Produkte und zehn Monate später über 150, im April 2026 nannte G2 248 Einträge. Gartner widmete den Werkzeugen am 9. März 2026 einen Market Guide und nennt sie Answer Engine Visibility Tools. (G2, Beitrag vom 30. Januar 2026, und Gartner, Market Guide vom 9. März 2026). https://company.g2.com/news/inside-the-2000-percent-growth-of-the-aeo-software-category-on-g2 · via https://robert-haase.de/belege.html#sichtbarkeitswerkzeuge"
+    },
+    {
+      "@type": "Claim",
+      "@id": "https://robert-haase.de/belege.html#bildmodelle-farbwerte",
+      "text": "Laut dem Farb-Benchmark GenColorBench von Butt und Kollegen trafen sechs von neun Text-zu-Bild-Modellen eine als Hex- oder RGB-Wert vorgegebene Farbe im Mittel in weniger als zehn Prozent der Fälle, das beste kam auf 28 Prozent. Geprüft wurde in rund 11.500 Prompts je eine Farbe an einem einzelnen Objekt, an Modellen von 2023 bis 2025.",
+      "appearance": {
+        "@type": "CreativeWork",
+        "name": "Muhammad Atif Butt, Alexandra Gomez-Villa, Tao Wu, Javier Vazquez-Corral, Joost van de Weijer und Kai Wang, „GenColorBench: A Color Evaluation Benchmark for Text-to-Image Generation Models“, arXiv:2510.20586v1, 23. Oktober 2025 · begutachtet erschienen als „GenColorBench: A Color Evaluation Benchmark for Text-to-Image Generation“ auf der CVPR 2026, dort nicht im Original gelesen, der Server wehrt automatisierte Abrufe ab · über 44.000 Prompts zu über 400 Farben in fünf Aufgaben, davon rund 11.500 mit Hex- oder RGB-Wert, vier Bilder je Prompt, automatische Bewertung · Werte je Farbsystem auf der Projektseite der Autoren und in Tabelle 1 des Folgepapiers NumColor vom März 2026 · gelesen am 5. Dezember 2026",
+        "url": "https://arxiv.org/abs/2510.20586"
+      },
+      "disambiguatingDescription": "Was die Zahl nicht sagt: Geprüft ist je eine vorgegebene Farbe an einem einzelnen Objekt, kein Farbverlauf, keine Farbkombination und kein ganzes Markenbild. Getestet sind neun öffentlich verfügbare Modelle aus den Jahren 2023 bis 2025, darunter Flux.1 und Stable Diffusion 3 und 3.5, keine kommerziellen wie GPT-Image oder Midjourney. Was als Treffer zählt: Ein Segmentierungsmodell schneidet das Objekt aus, sein vorherrschender Farbton wird im Farbraum CIELAB mit der Zielfarbe und ihren nächsten Nachbarfarben im selben Farbsystem verglichen. Treffer ist, was auf allen drei Farbmaßen der Prüfung unter einer Wahrnehmungsschwelle liegt, laut Papier typischerweise 5; wie viele Nachbarfarben mitzählen, nennt es nicht. Verlangt ist also Nähe, nicht der exakte Wert. Die Bewertung ist automatisch, einen Abgleich mit menschlichen Betrachtern berichten die Autoren nicht. Die zehn Prozent sind ein Mittelwert über drei Farbsysteme unterschiedlicher Feinheit: Bei den 147 Webfarben nach CSS3/X11 lagen sieben der neun Modelle unter zehn Prozent, im gröbsten System nur zwei. Zur Fassung: Die Werte stehen in Tabelle 4 der Vorfassung bei arXiv, der einzigen dort. Begutachtet und angenommen wurde die Arbeit für die CVPR 2026; diese Fassung ist nicht im Original gelesen. Die Projektseite der Autoren, überschrieben mit „CVPR 2026“, führt dieselben Werte je Farbsystem und zwei Modelle mehr, Bagel und CogView4; im Mittel gerechnet lägen damit sieben von elf unter zehn Prozent (eigene Rechnung). Im Einzelnen: Am besten schnitt BLIP3o ab (28,31), dann OmniGen2 (17,49) und Sana (15,80); unter zehn lagen SD 3.5 (9,41), Flux (9,14), SD 3 (7,45), PixArt-Σ (6,47), PixArt-α (6,36) und Janus Pro (3,66). Die Autoren nennen die Zahlenfarben die schwerste der fünf Aufgaben; in den Bildbeschreibungen von LAION-2B, einem verbreiteten Trainingsdatensatz, kommen Zahlenwerte viel seltener vor als Farbnamen. Das gröbste System heißt in der Vorfassung ISCC-NBS Stufe 2, auf der Projektseite und im Folgepapier Stufe 1 mit 13 Grundfarben, bei gleichen Werten. In einer kleineren Fassung des Benchmarks mit unter 10.000 Prompts, deren Werte nur auf der Projektseite stehen und mit den obigen nicht vergleichbar sind, treffen neuere Modelle deutlich öfter: GPT-Image-1.5 in rund der Hälfte der Fälle, FLUX.2 in 39 bis 49 Prozent.",
+      "position": 170,
+      "id": "bildmodelle-farbwerte",
+      "url": "https://robert-haase.de/belege.html#bildmodelle-farbwerte",
+      "topic": "urteil",
+      "grade": {
+        "name": "Experiment · Zahlen der Vorfassung",
+        "group": "plain"
+      },
+      "sourceText": "Muhammad Atif Butt, Alexandra Gomez-Villa, Tao Wu, Javier Vazquez-Corral, Joost van de Weijer und Kai Wang, „GenColorBench: A Color Evaluation Benchmark for Text-to-Image Generation Models“, arXiv:2510.20586v1, 23. Oktober 2025 · begutachtet erschienen als „GenColorBench: A Color Evaluation Benchmark for Text-to-Image Generation“ auf der CVPR 2026 (Fassung der CVPR), dort nicht im Original gelesen, der Server wehrt automatisierte Abrufe ab · über 44.000 Prompts zu über 400 Farben in fünf Aufgaben, davon rund 11.500 mit Hex- oder RGB-Wert, vier Bilder je Prompt, automatische Bewertung · Werte je Farbsystem auf der Projektseite der Autoren (Projektseite) und in Tabelle 1 des Folgepapiers NumColor vom März 2026 (Folgepapier) · gelesen am 5. Dezember 2026 · Zur Quelle",
+      "sourceLinks": [
+        {
+          "name": "Fassung der CVPR",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Butt_GenColorBench_A_Color_Evaluation_Benchmark_for_Text-to-Image_Generation_CVPR_2026_paper.html"
+        },
+        {
+          "name": "Projektseite",
+          "url": "https://moatifbutt.github.io/gencolorbench/"
+        },
+        {
+          "name": "Folgepapier",
+          "url": "https://arxiv.org/abs/2603.13547"
+        },
+        {
+          "name": "Zur Quelle",
+          "url": "https://arxiv.org/abs/2510.20586"
+        }
+      ],
+      "citationText": "Laut dem Farb-Benchmark GenColorBench von Butt und Kollegen trafen sechs von neun Text-zu-Bild-Modellen eine als Hex- oder RGB-Wert vorgegebene Farbe im Mittel in weniger als zehn Prozent der Fälle, das beste kam auf 28 Prozent. Geprüft wurde in rund 11.500 Prompts je eine Farbe an einem einzelnen Objekt, an Modellen von 2023 bis 2025. (Butt u. a., „GenColorBench“, arXiv:2510.20586v1 vom 23. Oktober 2025, Zahlen der Vorfassung, begutachtet auf der CVPR 2026). https://arxiv.org/abs/2510.20586 · via https://robert-haase.de/belege.html#bildmodelle-farbwerte"
     }
   ]
 }

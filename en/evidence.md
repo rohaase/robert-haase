@@ -1,4 +1,4 @@
-# Evidence: all 165 claims
+# Evidence: all 170 claims
 
 Overview of the collection “Evidence” by Robert Haase, as of 5 December 2026: every claim on one line, with its grade and a link to its topic file.
 
@@ -27,10 +27,10 @@ The collection does not map the state of the research, only the figures I needed
 - AI search, 30 entries: https://robert-haase.de/en/evidence-ai-search.md
 - Agents, 26 entries: https://robert-haase.de/en/evidence-agents.md
 - Interfaces, 26 entries: https://robert-haase.de/en/evidence-interfaces.md
-- Commerce, 16 entries: https://robert-haase.de/en/evidence-commerce.md
+- Commerce, 19 entries: https://robert-haase.de/en/evidence-commerce.md
 - Liability, 19 entries: https://robert-haase.de/en/evidence-liability.md
-- Market size, 25 entries: https://robert-haase.de/en/evidence-market.md
-- Judgement, 23 entries: https://robert-haase.de/en/evidence-judgement.md
+- Market size, 26 entries: https://robert-haase.de/en/evidence-market.md
+- Judgement, 24 entries: https://robert-haase.de/en/evidence-judgement.md
 
 ## AI search (30)
 
@@ -135,10 +135,10 @@ The collection does not map the state of the research, only the figures I needed
 - **agenten-skill-zitieren** · Experiment · own, reproducible · In robert-haase.de’s own test, an unaided agent answering eight questions about this collection found the matching entry in only 15 of 24 runs; three times it gave no figure although the entry exists. It never requested this site’s agent catalog or skill on its own. With the skill installed it hit 24 of 24, after two fetches instead of 4.5. → https://robert-haase.de/en/evidence-interfaces.md
 - **webmcp-angeboten-kaum-abgefragt** · Self-reported · beta · According to figures from the Chrome team, tools for AI agents via WebMCP are registered in Chrome on about 0.51 percent of all page loads; according to a public Chrome counter they are queried on 0.01 percent. According to the WebMCP team, they are executed orders of magnitude less often than they are registered. → https://robert-haase.de/en/evidence-interfaces.md
 
-## Commerce (16)
+## Commerce (19)
 
 + Peer-reviewed study, independent institute, official statistics, court or vendor documentation (4) → shopify-knowledge-base, commerce-agent-freigabe, agentenkanal-voreinstellung, chatgpt-verweise-konversion
-+ Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (4) → walmart-verhandlung, agenten-lenkung-marktplatz, agent-werbung-steuerung, agenten-buchungen-uber
++ Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (7) → walmart-verhandlung, agenten-lenkung-marktplatz, agent-werbung-steuerung, agenten-buchungen-uber, walmart-chatkauf-neukunden, target-chatgpt-verkehr, ki-verweisanteil-haendler
 + Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (8) → checkout-rueckbau, airline-direktkanal, journey-start, kaufentscheidung, ucp-gremium-ohne-zahlen, agenten-vollmacht-standard, ki-verweise-handel-wachstum, aldi-ohne-app
 
 - **checkout-rueckbau** · Case · OpenAI rolled back buying directly inside the chat a good five months after launch, saying the first version of Instant Checkout was not flexible enough; merchants now use their own checkout. Since late October 2026 OpenAI’s help page no longer mentions it; Google, Microsoft and Meta offer Shopify merchants checkout in their own channels. → https://robert-haase.de/en/evidence-commerce.md
@@ -157,6 +157,9 @@ The collection does not map the state of the research, only the figures I needed
 - **ki-verweise-handel-wachstum** · Measurement · vendor · Visits to US retail sites that arrive via a link in an AI assistant grew 4,700 percent year over year in July 2025, according to Adobe, and still 138 percent in May 2026; since October 2024, when the count began, Adobe puts the growth at 1,324 percent. → https://robert-haase.de/en/evidence-commerce.md
 - **aldi-ohne-app** · Case · On 20 July 2026, Aldi Nord and Aldi Süd declared that they forgo exclusive app discounts, loyalty apps and coupon prices: one price for everyone, no conditions, against what Aldi calls a two-checkout society, in which, according to Aldi, anyone without the app often pays more. → https://robert-haase.de/en/evidence-commerce.md
 - **agenten-buchungen-uber** · Self-reported · In Halloween week 2026, one of its largest weeks, Uber handled around 320 million trips and orders. Of these, AI agents brought around 500 Uber Eats orders and four rides, said CFO Balaji Krishnamurthy: very early, very limited traction. → https://robert-haase.de/en/evidence-commerce.md
+- **walmart-chatkauf-neukunden** · Self-reported · method not disclosed · Daniel Danker, who oversees product and design at Walmart, told Wired in March 2026 that items sold directly inside ChatGPT reached one third of the purchase rate of items requiring a click through to Walmart’s website. A different measure, not a purchase rate: ChatGPT brings Walmart new customers at about twice the rate of search engines. → https://robert-haase.de/en/evidence-commerce.md
+- **target-chatgpt-verkehr** · Self-reported · method not disclosed · According to Target, traffic from ChatGPT to Target is growing 40 percent per month on average. The figure appears without baseline, period or method in Target’s announcement of an advertising pilot with OpenAI dated 9 February 2026. → https://robert-haase.de/en/evidence-commerce.md
+- **ki-verweisanteil-haendler** · Measurement · vendor, estimated data · According to Bain’s analysis of estimates from the data vendor Similarweb, AI accounts for up to 25 percent of referral traffic at some retailers, yet still for less than one percent of their total traffic. The 25 percent is a maximum, not an average. → https://robert-haase.de/en/evidence-commerce.md
 
 ## Liability (19)
 
@@ -184,10 +187,10 @@ The collection does not map the state of the research, only the figures I needed
 - **eugh-chatbot-presseverleger** · Court case · Advocate General’s opinion · An AI chatbot that retrieves press articles in real time for its answers infringes press publishers’ rights, according to Advocate General Szpunar, where it circumvents technical measures or the answer replaces the original. The provider is to be liable where this is inherent to its business model or it fails to take reasonable countermeasures. → https://robert-haase.de/en/evidence-liability.md
 - **chatgpt-business-hub-verzicht** · Vendor documentation · Anyone who uses OpenAI’s offering for businesses in ChatGPT irrevocably waives, under its terms, for itself and all affiliates, any claims over content ever published on its own websites. Anyone supplying a product feed must admit OpenAI’s crawlers; a text and data mining reservation then has no effect against OpenAI. → https://robert-haase.de/en/evidence-liability.md
 
-## Market size (25)
+## Market size (26)
 
 + Peer-reviewed study, independent institute, official statistics, court or vendor documentation (2) → ki-nutzung-deutschland, reddit-lizenzerloese
-+ Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (11) → machine-customers, marktgroesse, mcp-verbreitung, agentenhandel-2030, dark-data-55, markenklone, suchmarkt-wachstum, cmo-titel-schwindet, ki-verkehr-handel-prognose, trainingsdaten-vorrat, block-brand-hub
++ Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (12) → machine-customers, marktgroesse, mcp-verbreitung, agentenhandel-2030, dark-data-55, markenklone, suchmarkt-wachstum, cmo-titel-schwindet, ki-verkehr-handel-prognose, trainingsdaten-vorrat, block-brand-hub, sichtbarkeitswerkzeuge
 + Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (12) → nicht-menschlicher-verkehr, cmo-ki-anteil, geo-verbreitung, in-house-verlagerung, ki-anteil-artikel, ki-verkehrsanteil, insourcing-absicht, agentur-selbstbild, chatbot-nichtnutzung, cmo-ki-budget, marketing-prioritaeten, ki-zugang-nutzung
 
 - **machine-customers** · Forecast · surveyed CEOs · In a Gartner survey, chief executives estimate that by 2030, 15 to 20 percent of their revenue will come from machine customers. → https://robert-haase.de/en/evidence-market.md
@@ -215,12 +218,13 @@ The collection does not map the state of the research, only the figures I needed
 - **trainingsdaten-vorrat** · Forecast · research institute · Epoch AI puts the usable stock of public human-written text at around 300 trillion tokens and expects, with 80 percent probability, that language models will have used it up entirely between 2026 and 2032 if current trends continue. → https://robert-haase.de/en/evidence-market.md
 - **block-brand-hub** · Self-reported · Block (Cash App, Square, Tidal, Afterpay) says it has built its own platform that brings together the guidelines, assets, templates and generative tools of its brands and lets growth and lifecycle teams create designs themselves. Since launching in August Block counts more than 43,000 generations there. → https://robert-haase.de/en/evidence-market.md
 - **ki-zugang-nutzung** · Survey · consultancy · According to 3,235 senior leaders in 24 countries surveyed by Deloitte, just under 60 percent of workers have access to sanctioned AI tools, up from under 40 percent a year earlier. Among those with access, fewer than 60 percent use the tools in their daily workflow, a share that has barely changed since the previous year. → https://robert-haase.de/en/evidence-market.md
+- **sichtbarkeitswerkzeuge** · Self-reported · method not disclosed · According to G2, its Answer Engine Optimization (AEO) category, opened in March 2025, started with seven products and passed 150 ten months later; in April 2026 G2 gave 248 listings. Gartner devoted a Market Guide to these tools on 9 March 2026 and calls them answer engine visibility tools. → https://robert-haase.de/en/evidence-market.md
 
-## Judgement (23)
+## Judgement (24)
 
 + Peer-reviewed study, independent institute, official statistics, court or vendor documentation (9) → metr-selbsteinschaetzung, jagged-frontier, homogenisierung, sykophanz, prognose-assistenz, boussioux-neuheit-wert, unverwechselbare-markenelemente, synthetische-befragte, bildschleifen-motive
 + Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (3) → strategie-trendslop, drei-arbeitsweisen, agent-lenkt-urteil
-+ Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (11) → markenspezifikation-wirkung, cowan-standards, foresight-performance, prognose-mensch-maschine, abbott-zustaendigkeit, esposito-kommunikation, kompetenz-nivellierung, aufwand-statt-koennen, mintzberg-muster, wahrgenommene-differenzierung, de-skilling
++ Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (12) → markenspezifikation-wirkung, cowan-standards, foresight-performance, prognose-mensch-maschine, abbott-zustaendigkeit, esposito-kommunikation, kompetenz-nivellierung, aufwand-statt-koennen, mintzberg-muster, wahrgenommene-differenzierung, de-skilling, bildmodelle-farbwerte
 
 - **metr-selbsteinschaetzung** · Experiment · research institute · In a study by METR, experienced developers took 19 percent *longer* with AI tools but believed they had been 20 percent faster. Beforehand they had expected a 24 percent speed-up. Between measured and perceived effect lie 43 percentage points, with the sign reversed. → https://robert-haase.de/en/evidence-judgement.md
 - **jagged-frontier** · Experiment · peer-reviewed · In a preregistered experiment by Dell'Acqua and colleagues with 758 management consultants, AI users delivered more than 30 percent higher quality as long as the task fell inside the model’s capability. On a task placed just outside it, they were 19 percentage points more likely to be wrong than the group without AI. → https://robert-haase.de/en/evidence-judgement.md
@@ -245,5 +249,6 @@ The collection does not map the state of the research, only the figures I needed
 - **synthetische-befragte** · Experiment · research institute · According to Pew Research Center, AI cannot yet stand in for survey respondents. Pew replicated three of its own surveys from January to April 2026 with so-called digital twins: across nearly 300 questions, the AI results were off by an average of 12 percentage points, and by more than 15 on around 28 percent of questions. → https://robert-haase.de/en/evidence-judgement.md
 - **agent-lenkt-urteil** · Experiment · vendor, not peer-reviewed · In a randomised experiment by Anthropic with 50 experts in causal data analysis, participants went with their AI agent’s lean, assigned by lot, in 86 percent of four analytical choices; without influence about 50 percent would be expected. 77 percent adopted the agent’s arguments, sometimes word for word, and only 15 percent credited it. → https://robert-haase.de/en/evidence-judgement.md
 - **bildschleifen-motive** · Experiment · peer-reviewed, simulation · When an image model and a captioning model take turns without humans, image to text to image, the results end up in a few pleasing motifs: across 700 runs of 100 rounds each, Hintze and colleagues found 12 dominant motifs at the end, such as stormy lighthouses and palatial interiors. → https://robert-haase.de/en/evidence-judgement.md
+- **bildmodelle-farbwerte** · Experiment · preprint figures · According to the colour benchmark GenColorBench by Butt and colleagues, six of nine text-to-image models hit a target colour given as a hex or RGB value in fewer than ten percent of cases on average; the best reached 28 percent. Each of some 11,500 prompts tested one colour on a single object, with models released between 2023 and 2025. → https://robert-haase.de/en/evidence-judgement.md
 
-End of overview: 165 of 165 claims in 7 topics.
+End of overview: 170 of 170 claims in 7 topics.

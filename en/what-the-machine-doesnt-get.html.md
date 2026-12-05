@@ -3,7 +3,7 @@ title: "What the Machine Doesn't Get"
 description: "AI makes the everyday surface of every brand cheap, and value shifts to what is deliberately withheld. Why the price premium sits on the decision, not on the machine’s inability, and what a brand’s two lists look like."
 author: "Robert Haase"
 datePublished: 2026-08-25
-dateModified: 2026-12-01T16:24:03+01:00
+dateModified: 2026-12-05T15:11:42+01:00
 inLanguage: en
 url: https://robert-haase.de/en/what-the-machine-doesnt-get.html
 translation: https://robert-haase.de/was-die-maschine-nicht-bekommt.html.md
@@ -33,7 +33,7 @@ But build the price list straight from that question and you walk into a trap.
 
 ## The trap of "can't"
 
-"What the machine can't do" is a list with an expiry date. Generative image models still don't reliably produce a defined brand gradient the same way twice, because every run starts from fresh random noise. And even a single colour value often lands wide of the mark. A [colour benchmark from October 2025](https://arxiv.org/abs/2510.20586), GenColorBench by Butt and colleagues, gave nine image models the target colour as a hex or RGB value across 11,500 prompts, and six of them hit it in fewer than ten percent of cases. What it tested was one specified colour on one object, and the paper has not been peer-reviewed. Conclude from that that the gradient is now the human part of your brand, and the next model update leaves you without an argument. The machine's capabilities grow every quarter. Value built on its inability shrinks at the same rate.
+"What the machine can't do" is a list with an expiry date. Generative image models still don't reliably produce a defined brand gradient the same way twice, because every run starts from fresh random noise. And even a single colour value often lands wide of the mark. A [colour benchmark from October 2025](https://arxiv.org/abs/2510.20586), GenColorBench by Butt and colleagues, gave nine image models the target colour as a hex or RGB value across some 11,500 prompts, and six of them hit it in fewer than ten percent of cases on average. What it tested was one specified colour on one object, with models released between 2023 and 2025; the figures come from the preprint, and the paper appeared peer-reviewed at CVPR 2026. Conclude from that that the gradient is now the human part of your brand, and the next model update leaves you without an argument. The machine's capabilities grow every quarter. Value built on its inability shrinks at the same rate.
 
 And the old examples show something more precise. The quartz watch keeps better time. The camera portrays faster and cheaper. So the value of the mechanical watch and the painted portrait never sat in the machine's inability.
 

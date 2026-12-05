@@ -3,7 +3,7 @@ title: "Was die Maschine nicht bekommt"
 description: "KI macht die Fläche jeder Marke billig, und der Wert verschiebt sich auf das bewusst Zurückgehaltene. Warum das Preispremium auf der Entscheidung liegt, nicht auf dem Unvermögen der Maschine, und wie die zwei Listen einer Marke aussehen."
 author: "Robert Haase"
 datePublished: 2026-08-25
-dateModified: 2026-12-01T16:24:03+01:00
+dateModified: 2026-12-05T15:11:42+01:00
 inLanguage: de
 url: https://robert-haase.de/was-die-maschine-nicht-bekommt.html
 translation: https://robert-haase.de/en/what-the-machine-doesnt-get.html.md
@@ -33,7 +33,7 @@ Nur: Wer die Preisliste direkt aus der Frage baut, tappt in eine Falle.
 
 ## Die Falle mit dem „kann sie nicht“
 
-„Was die Maschine nicht kann“ ist eine Liste mit Ablaufdatum. Generative Bildmodelle geben einen definierten Marken-Verlauf bis heute nicht zuverlässig zweimal gleich aus, weil jeder Lauf mit neuem Zufallsrauschen beginnt. Und schon der einzelne Farbwert sitzt oft daneben. Ein [Farb-Benchmark vom Oktober 2025](https://arxiv.org/abs/2510.20586), GenColorBench von Butt und Kollegen, gab neun Bildmodellen die Zielfarbe in 11.500 Prompts als Hex- oder RGB-Wert vor, und sechs von ihnen trafen sie in weniger als zehn Prozent der Fälle. Geprüft wurde dabei eine einzelne vorgegebene Farbe an einem Objekt, und die Arbeit ist bisher nicht begutachtet. Wer daraus schließt, der Farbverlauf im Design sei jetzt das Menschliche an der Marke, steht beim nächsten Modell-Update ohne Argument da. Die Fähigkeiten der Maschine wachsen jedes Quartal. Ein Wert, der auf ihrem Unvermögen steht, schrumpft im selben Takt.
+„Was die Maschine nicht kann“ ist eine Liste mit Ablaufdatum. Generative Bildmodelle geben einen definierten Marken-Verlauf bis heute nicht zuverlässig zweimal gleich aus, weil jeder Lauf mit neuem Zufallsrauschen beginnt. Und schon der einzelne Farbwert sitzt oft daneben. Ein [Farb-Benchmark vom Oktober 2025](https://arxiv.org/abs/2510.20586), GenColorBench von Butt und Kollegen, gab neun Bildmodellen die Zielfarbe in rund 11.500 Prompts als Hex- oder RGB-Wert vor, und sechs von ihnen trafen sie im Mittel in weniger als zehn Prozent der Fälle. Geprüft wurde dabei eine einzelne vorgegebene Farbe an einem Objekt, an Modellen aus den Jahren 2023 bis 2025; die Zahlen stammen aus der Vorfassung, begutachtet erschien die Arbeit 2026 auf der CVPR. Wer daraus schließt, der Farbverlauf im Design sei jetzt das Menschliche an der Marke, steht beim nächsten Modell-Update ohne Argument da. Die Fähigkeiten der Maschine wachsen jedes Quartal. Ein Wert, der auf ihrem Unvermögen steht, schrumpft im selben Takt.
 
 Und die alten Beispiele zeigen noch etwas Genaueres. Die Quarzuhr misst besser. Die Kamera porträtiert schneller und billiger. Der Wert der mechanischen Uhr und des gemalten Porträts lag also nie im Unvermögen der Maschine.
 

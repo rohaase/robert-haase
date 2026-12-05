@@ -1,6 +1,6 @@
 # Evidence: Market size
 
-25 of 165 entries in the collection “Evidence” by Robert Haase, as of 5 December 2026.
+26 of 170 entries in the collection “Evidence” by Robert Haase, as of 5 December 2026.
 
 Page: https://robert-haase.de/en/evidence.html · Overview of all claims: https://robert-haase.de/en/evidence.md · JSON: https://robert-haase.de/en/evidence.json · Deutsch: https://robert-haase.de/belege-markt.md
 
@@ -23,7 +23,7 @@ The collection does not map the state of the research, only the figures I needed
 ## Grades in this topic
 
 + Peer-reviewed study, independent institute, official statistics, court or vendor documentation (2) → ki-nutzung-deutschland, reddit-lizenzerloese
-+ Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (11) → machine-customers, marktgroesse, mcp-verbreitung, agentenhandel-2030, dark-data-55, markenklone, suchmarkt-wachstum, cmo-titel-schwindet, ki-verkehr-handel-prognose, trainingsdaten-vorrat, block-brand-hub
++ Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (12) → machine-customers, marktgroesse, mcp-verbreitung, agentenhandel-2030, dark-data-55, markenklone, suchmarkt-wachstum, cmo-titel-schwindet, ki-verkehr-handel-prognose, trainingsdaten-vorrat, block-brand-hub, sichtbarkeitswerkzeuge
 + Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (12) → nicht-menschlicher-verkehr, cmo-ki-anteil, geo-verbreitung, in-house-verlagerung, ki-anteil-artikel, ki-verkehrsanteil, insourcing-absicht, agentur-selbstbild, chatbot-nichtnutzung, cmo-ki-budget, marketing-prioritaeten, ki-zugang-nutzung
 
 ---
@@ -378,4 +378,18 @@ The collection does not map the state of the research, only the figures I needed
 
 ---
 
-End of file: 25 of 25 entries on Market size. Last entry: ki-zugang-nutzung.
+## sichtbarkeitswerkzeuge
+
+**Claim:** According to G2, its Answer Engine Optimization (AEO) category, opened in March 2025, started with seven products and passed 150 ten months later; in April 2026 G2 gave 248 listings. Gartner devoted a Market Guide to these tools on 9 March 2026 and calls them answer engine visibility tools.
+
+**What the number does not say:** how large the market is or how many of these tools are in use. G2 counts listings on its own platform and does not say what counts as a product; a listing is neither a customer nor revenue. The “over 2,000%” G2 advertises is the step from seven to more than 150, growth from almost nothing. The counter has an interest: the figures appear in G2’s own posts about its category, and according to Gartner G2 feeds AI visibility data from Profound, one of the vendors, into its own dashboards. **How far counts diverge:** Gartner’s Market Guide names 14 representative and 53 sample vendors, explicitly not an exhaustive list, selected by client interest, previous research and market presence. **What the tools measure:** by Gartner’s definition they continuously run many brand-relevant prompts across several platforms, read every generated answer and compare mentions of the brand and its competitors. How much such answers vary from run to run is shown in the entry on inconsistency. **On the name:** the Market Guide is not the first Gartner report to use it; it itself recommends the earlier “Innovation Insight: Assess AEO and GEO With Answer Engine Visibility Tools”. The name is therefore older than March 2026.
+
+**Source:** G2, Emily Malis Greathouse, “Inside the 2,000% Growth of the AEO Software Category on G2”, 30 January 2026 · G2, Noor Hamouda, “G2 Data Solutions’ Market Movers in Answer Engine Optimization (AEO) Software”, 1 April 2026 ([G2, April 2026](https://company.g2.com/news/g2-data-solutions-market-movers-in-answer-engine-optimization-aeo-software)) · Gartner, Noam Dorros, Isoke Mitchell and Serena Philip, “Market Guide for Answer Engine Visibility Tools”, 9 March 2026, ID G00841100, tables 1 and 2, read in the reprint distributed by Siteimprove ([Market Guide](https://discover.siteimprove.com/hubfs/PDF%20Assets/Integration%20pages/Gartner_Market_Guide_2026_AEO.pdf)) · G2’s own figures about its own platform, with no counting rule; the G2 category page and gartner.com reject automated requests, no count after April 2026 has been checked · read on 5 December 2026 · [Source](https://company.g2.com/news/inside-the-2000-percent-growth-of-the-aeo-software-category-on-g2)
+
+**Grade:** Self-reported · method not disclosed · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
+
+**Permalink:** https://robert-haase.de/en/evidence.html#sichtbarkeitswerkzeuge
+
+---
+
+End of file: 26 of 26 entries on Market size. Last entry: sichtbarkeitswerkzeuge.
