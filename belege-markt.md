@@ -58,7 +58,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## ki-nutzung-deutschland
 
-**Aussage:** 26 Prozent der deutschen Unternehmen ab zehn Beschäftigten nutzten 2025 KI-Technologien. Bei den großen Unternehmen ab 250 Beschäftigten sind es 57 Prozent, bei den kleinen 23 Prozent.
+**Aussage:** Laut Statistischem Bundesamt nutzten 26 Prozent der deutschen Unternehmen ab zehn Beschäftigten 2025 KI-Technologien. Bei den großen Unternehmen ab 250 Beschäftigten sind es 57 Prozent, bei den kleinen 23 Prozent.
 
 **Was die Zahl nicht sagt:** Sie ist binär erhoben und sagt nichts über Intensität, Reifegrad oder Wirkung, und sie ist nicht nach Funktionsbereichen aufgeschlüsselt. Ein Beleg für Marketing oder Markenführung ist sie also nicht. **Warum sie trotzdem hier steht:** Sie ist die methodisch strengste verfügbare deutsche Zahl und ein nüchterner Anker gegen Verbandsumfragen, die für dasselbe Jahr deutlich höhere Werte melden. Wenn zwei Zahlen zur selben Frage weit auseinanderliegen, liegt es an Grundgesamtheit und Verfahren, nicht an der Wirklichkeit.
 
@@ -114,7 +114,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## cmo-ki-anteil
 
-**Aussage:** Marketingverantwortliche in US-Unternehmen setzen KI oder maschinelles Lernen in 24,2 Prozent der Zeit ein, in der sie Marketing optimieren und automatisieren; das typische Unternehmen nennt 20 Prozent. In den zwei Erhebungen zuvor waren es 13,1 (September 2024) und 17,2 Prozent (Anfang 2025).
+**Aussage:** Laut dem CMO Survey der Duke University setzen Marketingverantwortliche in US-Unternehmen KI oder maschinelles Lernen in 24,2 Prozent der Zeit ein, in der sie Marketing optimieren und automatisieren; das typische Unternehmen nennt 20 Prozent. In den zwei Erhebungen zuvor waren es 13,1 (September 2024) und 17,2 Prozent (Anfang 2025).
 
 **Was die Zahl nicht sagt:** Gemessen ist ein selbst geschätzter Zeitanteil, gemittelt über die Antwortenden, ohne Abgleich mit Systemdaten. Es ist weder ein Anteil der Unternehmen noch ein Budgetanteil. 24,2 ist der Mittelwert einer rechtsschiefen Verteilung, der Median liegt bei 20. Geantwortet haben 191 der 2.111 Eingeladenen, rund 9 Prozent, auf die Erwartungsfrage 188. Dieselbe Frage ergab in den zwei Wellen zuvor 34,5 und 44,2 Prozent; die Erwartung wandert mit jeder Welle nach oben, geprüft wurde keine. **Die Branchenwerte gehören zu zwei Fragen:** Die 36,1 Prozent stammen aus der Gesamtfrage und der größten Branchenzelle (40 Unternehmen), die 8,7 Prozent aus der zu generativer KI und einer der kleinsten (3). Zur Gesamtfrage nennt der Bericht keinen Tiefstwert. **Im Einzelnen:** Für generative KI allein stieg der Wert von 7,0 (Frühjahr 2024) über 11,1 und 15,1 auf 22,4 Prozent. In drei Jahren erwarten dieselben Befragten 55,9 Prozent.
 
@@ -128,7 +128,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## dark-data-55
 
-**Aussage:** Die meistzitierte Zahl zu ungenutzten Unternehmensdaten, 55 Prozent, bündelt Selbstschätzungen der 1.357 Befragten über das eigene Haus. Erhoben hat sie 2018/19 die Research-Einheit der PR-Agentur FleishmanHillard im Auftrag von Splunk, einem Anbieter von Software zur Auswertung genau dieser Daten.
+**Aussage:** Die meistzitierte Zahl zu ungenutzten Unternehmensdaten, 55 Prozent aus einer Studie für Splunk, bündelt Selbstschätzungen der 1.357 Befragten über das eigene Haus. Erhoben hat sie 2018/19 die Research-Einheit der PR-Agentur FleishmanHillard im Auftrag von Splunk, einem Anbieter von Software zur Auswertung genau dieser Daten.
 
 **Wofür die Zahl wirklich gilt:** Prozent wovon bleibt offen, der Bericht nennt weder Einheit noch Zeitraum noch Rechengröße. Als Definition lag den Befragten vor: „Information that can be captured, quantified and analyzed“. Auf Seite 3 und 12 steht sie als Tatsache, als Schätzung zu erkennen geben sie erst die Regional- und Länderteile ab Seite 10: USA 56 Prozent, Deutschland 53, China 50 „compared with a global 55 percent“. Ein Schätzwert über Organisationen ist kein Anteil an einem Gesamtbestand, und 1.357 ist die Summe der Markt-Stichproben, der Bericht nennt 1.300 Befragte. **Was regelmäßig damit vermengt wird:** 60 Prozent der Befragten sagen, die Hälfte oder mehr ihrer Daten sei dunkel, 33 Prozent sagen 75 Prozent oder mehr. Das sind Anteile von Befragten, keine Anteile von Daten. Splunk führt die Zahl bis heute ohne Jahresangabe, am 26. März 2025 als „recent“, dort auch ohne Stichprobe.
 
@@ -142,7 +142,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## geo-verbreitung
 
-**Aussage:** 78 von 188 US-Unternehmen, die diese Frage beantwortet haben, setzen KI für Generative Engine Optimization ein, also dafür, dass eigene Inhalte in KI-erzeugten Suchantworten auftauchen. Das sind 41,5 Prozent, bei einem 95-Prozent-Intervall von plus/minus 7,1 Prozentpunkten.
+**Aussage:** Laut dem CMO Survey der Duke University setzen 78 von 188 US-Unternehmen, die diese Frage beantwortet haben, KI für Generative Engine Optimization ein, also dafür, dass eigene Inhalte in KI-erzeugten Suchantworten auftauchen. Das sind 41,5 Prozent, bei einem 95-Prozent-Intervall von plus/minus 7,1 Prozentpunkten.
 
 **Was die Zahl nicht sagt:** Sie ist eine Selbstauskunft aus einer Mehrfachauswahl und misst das Tun, nicht das Ergebnis. Die Bezugsgröße ist die Falle: Nenner sind nicht die 308 Antwortenden, sondern die 188, die diese Frage beantwortet haben; alle 188 kreuzten mindestens ein Feld an (Response Percent 100,0). Im Nenner steht damit kein Unternehmen ohne KI-Einsatz, die 41,5 Prozent sind ein Anteil unter KI-Nutzern. Wer auf 308 rechnet, kommt auf 128 statt auf 78. Mit dem Intervall reicht der Bereich von 34 bis 49 Prozent: gut vier von zehn, nicht jede zweite. **Wer gefragt wurde:** nur US-Unternehmen, 97 Prozent auf VP-Ebene oder darüber, 308 von 2.111 Angeschriebenen, 14,6 Prozent Rücklauf. Auf Deutschland ist die Zahl nicht übertragbar. Neu ist die Antwortoption, nicht die Frage: GEO stand 2026 erstmals zur Wahl und hat keine Vergleichszahl, die Frage selbst führt der Bericht als Zeitreihe gegen Fall 2023.
 
@@ -170,7 +170,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## ki-anteil-artikel
 
-**Aussage:** Von den englischsprachigen Artikeln, die im ersten Quartal 2026 neu erschienen, waren 49,9 Prozent überwiegend KI-generiert. Seit Anfang 2025 schwankt der Anteil zwischen 44,6 und 50,9 Prozent, ohne Trend nach oben.
+**Aussage:** Laut der Wachstumsagentur Graphite waren von den englischsprachigen Artikeln, die im ersten Quartal 2026 neu erschienen, 49,9 Prozent überwiegend KI-generiert. Seit Anfang 2025 schwankt der Anteil zwischen 44,6 und 50,9 Prozent, ohne Trend nach oben.
 
 **Was die Zahl nicht sagt:** Gemessen sind neu veröffentlichte englischsprachige Artikel und Listicles mit Artikel-Markup und mindestens 100 Wörtern aus Common Crawl, nicht das Netz insgesamt, andere Sprachen, Social Media oder Video. Nichts über Reichweite: Graphite erhob im Juni 2025 und veröffentlichte im Oktober 2025, dass 86 Prozent der zu 31.493 Suchbegriffen in Google rankenden und 82 Prozent der von ChatGPT und Perplexity zitierten Artikel von Menschen stammen, gemessen aber mit einem vierten Detektor (Surfer, Falsch-Positiv-Rate 4,2 Prozent), also auf anderer Skala. **Wie tragfähig die 50 Prozent sind:** Der Wert mittelt drei Detektoren, die im selben Quartal um 6,4 Punkte auseinanderliegen (Pangram 47,7, Copyleaks 48,1, GPTZero 54,1). Die Spanne ist größer als der Abstand zur 50-Prozent-Marke, zwei der drei sehen Menschen vorn. Bei GPTZero zählt das Urteil „gemischt“ ganz auf der KI-Seite (6,4 Prozent der Artikel), bei Pangram und Copyleaks entscheidet die Mehrheit.
 
@@ -212,7 +212,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## suchmarkt-wachstum
 
-**Aussage:** Zwischen dem ersten Quartal 2023 und dem vierten Quartal 2025 ist die Summe aus Suchmaschinen-Besuchen und suchähnlichen KI-Sitzungen weltweit um 26 Prozent gestiegen, von 82,0 auf 103,2 Milliarden im Monat. Googles Anteil fällt von 89 auf 71 Prozent, ChatGPT kommt auf 20 Prozent.
+**Aussage:** Laut einer Auswertung von Graphite ist zwischen dem ersten Quartal 2023 und dem vierten Quartal 2025 die Summe aus Suchmaschinen-Besuchen und suchähnlichen KI-Sitzungen weltweit um 26 Prozent gestiegen, von 82,0 auf 103,2 Milliarden im Monat. Googles Anteil fällt von 89 auf 71 Prozent, ChatGPT kommt auf 20 Prozent.
 
 **Was die Zahl nicht sagt:** Sie zählt keine Suchvorgänge, sondern Besuche und Sitzungen: ein Google-Besuch im Mittel 6,7 Seitenabrufe, eine App-Sitzung unbekannt viele Prompts. Und ungleich: Suchmaschinen nur Web, KI Web und App. Such-Apps schließt sie ohne Zahl als „relatively low“ aus, obwohl 83 Prozent der KI-Nutzung in Apps liegen. Von der KI zählen nur 52 Prozent „Asking“, laut Autoren eine Obergrenze. Die 71 Prozent sind Google Search und Gemini zusammen; je Tag sind es statt 26 nur 23,1. Dieselben 26 Prozent nennt sie anderswo für 2025 gegen 2024, wo ihre offenen Rohdaten 17,3 ergeben. **Woher die Daten kommen:** Similarweb-Schätzungen ohne Servermessung, gegengeprüft nur die Suchmaschinen-Zahlen an acht Websites, nur als Trendkorrelation; die KI-Zahlen gar nicht gegen Erstdaten. Der Autor verkauft Sichtbarkeit in Suchmaschinen und KI-Antworten und legt offen: beides groß zu nennen nützt ihm.
 
@@ -226,7 +226,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## insourcing-absicht
 
-**Aussage:** Auf die Frage „Planen Sie, durch KI künftig mehr Marketing-Leistungen intern abzudecken?“ antworten 80,0 Prozent von 170 Führungskräften aus deutschen Unternehmen mit Budget- und Entscheidungsverantwortung mit Ja, 11,2 Prozent mit Nein, 8,8 Prozent wissen es nicht.
+**Aussage:** In einer Befragung für das KI-Whitepaper des GWA antworten auf die Frage „Planen Sie, durch KI künftig mehr Marketing-Leistungen intern abzudecken?“ 80,0 Prozent von 170 Führungskräften aus deutschen Unternehmen mit Budget- und Entscheidungsverantwortung mit Ja, 11,2 Prozent mit Nein, 8,8 Prozent wissen es nicht.
 
 **Was die Zahl nicht sagt:** Gemessen ist ein Plan, keine Verlagerung, und die Frage benennt die Ursache gleich mit; wer Ja sagt, hat noch niemanden eingestellt. Was „Marketing-Leistungen“ umfasst, legt jeder Befragte selbst fest. 170 Selbstauskünfte aus einer Online-Befragung, ohne Angabe zur Grundgesamtheit und zur Ausschöpfung; die Branchenauswertungen derselben Studie beruhen ausdrücklich auf kleinen Fallzahlen. Herausgegeben wird das Papier vom Agenturverband GWA, erhoben hat es das Handelsblatt Research Institute. Die Studie erhebt nach eigener Angabe keinen Anspruch auf Repräsentativität und erlaubt keine sicheren Kausalaussagen. Die ANA-Reihe auf dieser Seite misst etwas anderes, nämlich vollzogene Verlagerungen; dort ist der Anteil zuletzt von 70 auf 65 Prozent gefallen. **Im Einzelnen:** Über die Unternehmensgrößen hinweg ist die Absicht stabil: 79 Prozent bei Unternehmen mit 100 bis 999 Mitarbeitenden, 81 Prozent bei 1.000 und mehr.
 
@@ -254,7 +254,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## cmo-titel-schwindet
 
-**Aussage:** Nur noch 36 Prozent der Fortune-500-Unternehmen führen den Titel Chief Marketing Officer, ein Jahr zuvor waren es 49 Prozent. Eine Marketingspitze, die zur Geschäftsleitung gehört oder an den CEO berichtet, haben noch 52 Prozent, 2025 waren es 58 Prozent.
+**Aussage:** Laut Forrester führen nur noch 36 Prozent der Fortune-500-Unternehmen den Titel Chief Marketing Officer, ein Jahr zuvor waren es 49 Prozent. Eine Marketingspitze, die zur Geschäftsleitung gehört oder an den CEO berichtet, haben noch 52 Prozent, 2025 waren es 58 Prozent.
 
 **Was die Zahl nicht sagt:** Ein Titel ist keine Funktion. Forrester nennt selbst andere Titel, die an seine Stelle treten, etwa Chief Growth Officer, Chief Commercial Officer oder Chief Customer Officer; ob Markenentscheidungen dadurch anders oder schlechter getroffen werden, sagt die Zahl nicht. **Die Methode ist nicht offen:** Datenquelle und Stichtag stehen nur im Bericht für Forrester-Kunden, öffentlich ist allein der Blogbeitrag zur dritten jährlichen Auswertung. Erfasst sind die 500 umsatzstärksten US-Unternehmen, nicht der deutsche Markt.
 
@@ -282,7 +282,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## chatbot-nichtnutzung
 
-**Aussage:** 51 Prozent der US-Erwachsenen nutzen nie einen KI-Chatbot. Von ihnen nennen 83 Prozent fehlendes Interesse als Grund, 79 Prozent die Sorge um ihre persönlichen Daten und 76 Prozent Misstrauen in die Richtigkeit der Antworten; 67 Prozent halten es für unwahrscheinlich, in den nächsten zwölf Monaten damit anzufangen.
+**Aussage:** Laut Pew Research Center nutzen 51 Prozent der US-Erwachsenen nie einen KI-Chatbot. Von ihnen nennen 83 Prozent fehlendes Interesse als Grund, 79 Prozent die Sorge um ihre persönlichen Daten und 76 Prozent Misstrauen in die Richtigkeit der Antworten; 67 Prozent halten es für unwahrscheinlich, in den nächsten zwölf Monaten damit anzufangen.
 
 **Was die Zahl nicht sagt:** Es ist Selbstauskunft, erhoben vom 17. bis 23. Februar 2026 und nur in den USA. Bei den Gründen sind große und kleine zusammengezählt, mehrere waren möglich. **Was daraus für Marken folgt und was nicht:** Chatbots sind nicht die ganze KI-Suche. Wer nie einen Chatbot nutzt, kann trotzdem KI-Übersichten in der Google-Suche sehen, wie der Eintrag zu den Markensuchen zeigt. Neben den Nutzerzahlen der Anbieter im Eintrag zur Marktgröße zählt diese Befragung Menschen, nicht Konten. **Im Einzelnen:** Als großen Grund nennen 60 Prozent fehlendes Interesse, 54 Prozent den Datenschutz und 45 Prozent die Richtigkeit.
 
@@ -296,7 +296,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## cmo-ki-budget
 
-**Aussage:** Marketingchefs geben im Schnitt 15,3 Prozent ihres Budgets für KI-Vorhaben aus, doch nur 30 Prozent nennen die KI-Fähigkeiten ihrer Organisation ausgereift. Die Marketingbudgets selbst stagnieren bei 7,8 Prozent des Umsatzes, 2025 waren es 7,7 Prozent; 56 Prozent sagen, ihnen fehle das Budget für ihre Strategie 2026.
+**Aussage:** Laut Gartner geben Marketingchefs im Schnitt 15,3 Prozent ihres Budgets für KI-Vorhaben aus, doch nur 30 Prozent nennen die KI-Fähigkeiten ihrer Organisation ausgereift. Die Marketingbudgets selbst stagnieren bei 7,8 Prozent des Umsatzes, 2025 waren es 7,7 Prozent; 56 Prozent sagen, ihnen fehle das Budget für ihre Strategie 2026.
 
 **Was die Zahl nicht sagt:** Was als KI-Vorhaben zählt, definiert die Pressemitteilung nicht; Werkzeuge, Personal und Agenturleistungen können darin stecken. Es sind Selbstauskünfte von 401 Marketingverantwortlichen in Nordamerika, Großbritannien und Europa, die meisten aus Unternehmen mit mehr als 1 Milliarde Dollar Jahresumsatz; für kleinere Unternehmen sagt die Zahl wenig. Der vollständige Bericht ist Gartner-Kunden vorbehalten, öffentlich ist nur die Pressemitteilung, und Gartner verkauft selbst Beratung zu KI. **Was daraus folgt:** Das Geld für KI kommt aus einem Budget, das nicht wächst, laut Gartner also aus Umschichtung. Der Eintrag zum KI-Anteil der Marketingzeit misst etwas anderes, den geschätzten Zeitanteil in US-Unternehmen. **Im Einzelnen:** Organisationen mit ausgereiften KI-Fähigkeiten geben 21,3 Prozent ihres Marketingbudgets für KI aus und haben Budgets von 8,9 Prozent des Umsatzes. 70 Prozent nennen es ein kritisches Ziel für 2026, bei KI führend zu werden; ebenso viele sagen, ihre Prozesse seien dafür nicht reif genug. Erhoben wurde von Januar bis März 2026.
 
@@ -310,7 +310,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## marketing-prioritaeten
 
-**Aussage:** Unter 20 Themen setzen europäische Marketingentscheider für 2026 Branding auf Platz 1 und Marketing mit generativer KI auf Platz 17. Zugleich zählt die Hälfte der Marketingchefs es zu den drei am schnellsten wachsenden Investitionsfeldern; nur 6 Prozent beschreiben den Einsatz generativer KI im eigenen Unternehmen als ausgereift.
+**Aussage:** Laut McKinsey setzen europäische Marketingentscheider unter 20 Themen für 2026 Branding auf Platz 1 und Marketing mit generativer KI auf Platz 17. Zugleich zählt die Hälfte der Marketingchefs es zu den drei am schnellsten wachsenden Investitionsfeldern; nur 6 Prozent beschreiben den Einsatz generativer KI im eigenen Unternehmen als ausgereift.
 
 **Was die Zahl nicht sagt:** Ein Rang ist keine Größe: Wie die Rangfolge berechnet ist und wie weit die Plätze auseinanderliegen, steht im Artikel nicht, und die 20 Themen hat McKinsey vorher aus Gesprächen mit Marketingleitern abgeleitet. Befragt wurden 500 Entscheider aus Frankreich, Deutschland, Italien, Spanien und Großbritannien, laut McKinsey auch aus Agenturen und Wissenschaft; eine Feldzeit nennt der Artikel nicht. McKinsey verkauft Beratung zu Marketing und KI. **Was es zur Debatte beiträgt:** Die Prioritäten widersprechen der Erzählung, im Marketing drehe sich alles um KI; die Investitionsabsicht zeigt zugleich, dass das Geld trotzdem dorthin fließt. **Im Einzelnen:** Datenschutz steht auf Platz 3, Authentizität auf Platz 4, Arbeitgebermarke auf Platz 5. 72 Prozent wollen ihr Marketingbudget im Verhältnis zum Umsatz 2026 erhöhen; McKinsey fragt nach der Absicht, Gartner nach dem Stand, wie der Eintrag zu den KI-Budgets zeigt. Wer den Einsatz generativer KI als ausgereift beschreibt, nennt 22 Prozent Effizienzgewinn und erwartet 28 Prozent binnen zwei Jahren.
 
@@ -352,7 +352,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## block-brand-hub
 
-**Aussage:** Block (Cash App, Square, Tidal, Afterpay) hat nach eigenen Angaben selbst eine Plattform gebaut, die Guidelines, Assets, Vorlagen und generative Werkzeuge seiner Marken bündelt und mit der Growth- und Lifecycle-Teams selbst gestalten. Seit dem Start im August zählt der Konzern dort über 43.000 Generierungen.
+**Aussage:** Block (Cash App, Square, Tidal, Afterpay) hat nach eigenen Angaben selbst eine Plattform gebaut, die Guidelines, Assets, Vorlagen und generative Werkzeuge seiner Marken bündelt und mit der Growth- und Lifecycle-Teams selbst gestalten. Seit dem Start im August zählt Block dort über 43.000 Generierungen.
 
 **Was die Zahl nicht sagt:** Es ist die Eigenangabe des Head of Brand Design in einem LinkedIn-Beitrag, von niemandem geprüft. Gezählt ist Nutzung, nicht ob die Ergebnisse verwendet wurden oder zur Marke passen. **Offen bleibt,** in welcher Form die Markenregeln abgelegt sind, wer Ergebnisse freigibt und welches Jahr gemeint ist, dem Zusammenhang nach 2026. Es ist ein einzelnes Unternehmen mit eigenem Team aus Gestaltung und Entwicklung.
 
@@ -366,7 +366,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## ki-zugang-nutzung
 
-**Aussage:** Nach Angaben von 3.235 Führungskräften aus 24 Ländern haben knapp 60 Prozent der Beschäftigten Zugang zu freigegebenen KI-Werkzeugen, ein Jahr zuvor waren es unter 40 Prozent. Von denen mit Zugang nutzen weniger als 60 Prozent die Werkzeuge im täglichen Arbeitsablauf, und dieser Anteil hat sich gegenüber dem Vorjahr kaum verändert.
+**Aussage:** Laut 3.235 von Deloitte befragten Führungskräften aus 24 Ländern haben knapp 60 Prozent der Beschäftigten Zugang zu freigegebenen KI-Werkzeugen, ein Jahr zuvor waren es unter 40 Prozent. Von denen mit Zugang nutzen weniger als 60 Prozent die Werkzeuge im täglichen Arbeitsablauf, und dieser Anteil hat sich gegenüber dem Vorjahr kaum verändert.
 
 **Was die Zahl nicht sagt:** Es sind Angaben von Führungskräften, keine gemessene Nutzung; Nutzungsdaten der Werkzeuge hat niemand ausgewertet. Befragt wurden nur Unternehmen, die KI bereits täglich einsetzen, der Durchschnitt aller Unternehmen dürfte darunter liegen. Was „täglicher Arbeitsablauf“ heißt, bestimmt der Bericht nicht näher. Den Zugang nennt er an einer Stelle „rund 60“, an anderer „unter 60 Prozent“. Wer beide Anteile multipliziert, kommt auf höchstens gut ein Drittel der Belegschaft; diese Rechnung steht nicht im Bericht. Erhoben hat ein Beratungshaus, das die Einführung von KI verkauft. Die Befragung lief im August und September 2025. Auf der US-Seite von Deloitte steht inzwischen eine neuere Welle mit rund 3.500 Befragten; sie ist hier nicht ausgewertet.
 

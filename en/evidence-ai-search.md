@@ -30,7 +30,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## llmstxt-abrufe
 
-**Claim:** Of roughly 38,000 domains that have an llms.txt, 97 percent saw no request for the file at all in May 2026.
+**Claim:** According to Ahrefs, of roughly 38,000 domains that have an llms.txt, 97 percent saw no request for the file at all in May 2026.
 
 **What the number does not say:** It measures requests, not effect. The file remains useful for coding and browser agents. What is refuted is only the claim that AI search reads llms.txt for its recommendations. **Mind the denominator:** the 97 percent refer to the roughly 38,000 domains that have a file, not to all 137,210 studied. And the sample is not a cross-section of the web but the domains of one analytics vendor that had traffic in May.
 
@@ -44,7 +44,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## llmstxt-wirkung
 
-**Claim:** Across nearly 300,000 domains studied, no relationship was found between having an llms.txt and how often a domain appeared as a source in AI answers.
+**Claim:** Across nearly 300,000 domains studied by SE Ranking, no relationship was found between having an llms.txt and how often a domain appeared as a source in AI answers.
 
 **What the number does not say:** No relationship is not a measurement of effect. The study compares, it does not experiment, and it limits itself to the model and dataset tested. The comparison group is also smaller than the headline number suggests: only 10.13 percent of the domains had a file at all. Its weight comes from being the second independent study with the same result as the finding above.
 
@@ -72,7 +72,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## json-ld-test
 
-**Claim:** 1,885 pages that added JSON-LD barely moved against 4,000 control pages: no effect distinguishable from zero in ChatGPT and Google AI Mode, and a statistically significant 4.6 percent decline in AI Overviews.
+**Claim:** In an Ahrefs test, 1,885 pages that added JSON-LD barely moved against 4,000 control pages: no effect distinguishable from zero in ChatGPT and Google AI Mode, and a statistically significant 4.6 percent decline in AI Overviews.
 
 **What the test does not say:** Only pages that were **already heavily cited** by AI were studied: each had over a hundred AI Overview citations in February 2025. The study says nothing about pages that do not appear at all, and the authors explicitly allow that markup may help there. It is an observational study with matched controls, not an experiment. For rich results in classic search the markup remains uncontested.
 
@@ -86,7 +86,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## mentions-vs-backlinks
 
-**Claim:** Third-party mentions correlate with visibility in AI answers far more strongly than the classic metrics of a brand’s own site: 0.66 to 0.74 against 0.27 to 0.33 for domain authority and 0.19 for the number of pages.
+**Claim:** According to Ahrefs, third-party mentions correlate with visibility in AI answers far more strongly than the classic metrics of a brand’s own site: 0.66 to 0.74 against 0.27 to 0.33 for domain authority and 0.19 for the number of pages.
 
 **What the number does not say:** Correlation is not causation. Large brands are mentioned more often and cited more often without one causing the other. What holds is the ranking: what third parties write weighs more than your own technique. **On the range:** it combines two factors, mentions on YouTube (0.737) and mentions elsewhere on the web (0.656 to 0.709 depending on the system). The sample is also established brands with a domain rating above 40, not a cross-section.
 
@@ -156,7 +156,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## reddit-zitate
 
-**Claim:** Reddit’s share of the sources ChatGPT cites fell from 3.83 to 0.52 percent within a few days, according to one vendor panel; a second vendor panel counts a drop in daily Reddit citations from 497 to 132 over the same window, with total citation volume up by 3.5 percent.
+**Claim:** According to Promptwatch’s vendor panel, Reddit’s share of the sources ChatGPT cites fell from 3.83 to 0.52 percent within a few days; a second vendor panel, Otterly.ai, counts a drop in daily Reddit citations from 497 to 132 over the same window, with total citation volume up by 3.5 percent.
 
 **What the numbers do not say:** Both vendors sell visibility tools. Promptwatch does not rule out a collection error in its own data and calls the size of the drop provisional. Otterly calls its 73.4 percent a conservative floor: the before-window contains the break of 8 August, the after-window covers only four days. **The two figures do not form a range:** Promptwatch measures a share of all citations, Otterly absolute citations per day against a total volume that grew. Derived from Otterly’s own numbers, the starting level is 1.38 against 3.83 percent, a factor of 2.8 apart. Direction and timing are reliable, the decimal place and the level are not. Promptwatch discloses its denominator, the composition of the panel it does not. **What the case does show:** on Google’s AI surfaces Reddit fell by only 11 and 30 percent over the same period. The explanation that Reddit removed content is refuted: other engines keep citing the same posts. No vendor has evidenced the cause. A comparable collapse a year earlier was attributed to Google switching off the num=100 parameter, not to OpenAI. **A third, longer series:** according to Ahrefs, about one in five ChatGPT answers in the US cited Reddit in March 2026 and about one in 43 by late September, a drop of 88 percent in six months. What is measured is the share of answers, not of citations, and Ahrefs too sells visibility tools; where ChatGPT’s search queries are shifting is shown in the entry on ChatGPT’s search queries. **Since then:** Promptwatch measures 0.40 percent again for ChatGPT from 11 October to 9 November 2026, after 0.09 percent in late September; as the level before the collapse it now gives 5.19 instead of 3.83 percent, and the windows differ in length, 30 against 7 days. **In detail:** On 8 August 2026 ChatGPT’s use of the site: operator jumped from 0.37 to 16.8 percent of its derived search queries.
 
@@ -170,7 +170,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## geo-40-prozent
 
-**Claim:** The most quoted figure in the AI visibility business, "up to 40 percent more visibility", comes from a lab setup running a since-retired model and measures a purpose-built metric.
+**Claim:** The most quoted figure in the AI visibility business, “up to 40 percent more visibility”, comes from a lab setup by Aggarwal and colleagues running a since-retired model and measures a purpose-built metric.
 
 **What the number actually covers:** It measures a position-weighted share of words a source occupies in a generated answer. The "generative engine" was a two-stage build of the authors’ own: fetch the top five Google results, then generate an answer with GPT-3.5. No commercial product, no current model. "Up to 40 percent" is also a maximum across the best-performing methods, not an average. It does not evidence more clicks, more revenue, or more mentions in ChatGPT or Google. The paper itself is careful and states its limits; the overreach happens in the citing.
 
@@ -184,7 +184,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## ebu-nachrichten
 
-**Claim:** 45 percent of answers from four AI assistants to news questions had at least one significant issue. In 31 percent it concerned the handling of sources.
+**Claim:** In a study by the European Broadcasting Union and the BBC, 45 percent of answers from four AI assistants to news questions had at least one significant issue. In 31 percent it concerned the handling of sources.
 
 **What the number does not say:** What was tested was **news content, not brands**. Citing it as evidence for how often AI misrepresents companies transfers it illegitimately. The assessments came from journalists at the participating organisations, so not an independent body, and the models date from mid-2025. **The sourcing finding is the brand-relevant part:** almost a third of answers attributed statements to a source that does not support them. That is precisely the mechanism by which a brand gets miscited too.
 
@@ -212,7 +212,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## llmstxt-nutzen
 
-**Claim:** Across 20 documentation sites, two coding agents worked markedly leaner once their pages pointed to their llms.txt at the very top. Claude Code took on average 25.4 seconds instead of 30.8 and 175,000 tokens instead of 215,000 per task; Codex took 45.1 seconds instead of 57.1 and 115,000 instead of 156,000. That is 18 to 26 percent less.
+**Claim:** In a Mintlify test across 20 documentation sites, two coding agents worked markedly leaner once their pages pointed to the llms.txt at the very top. Claude Code averaged 25.4 seconds instead of 30.8 and 175,000 tokens instead of 215,000 per task; Codex 45.1 seconds instead of 57.1 and 115,000 instead of 156,000. That is 18 to 26 percent less.
 
 **What the numbers do not say:** They prove nothing for brand websites. What was measured is developer documentation the vendor serves and sells itself. And the gain is efficiency, not correctness: accuracy barely moves across all four variants, 94 to 99 percent. These are means over right-skewed distributions; at the median the gain is 9 to 15 percent. **And the comparison is manufactured:** the good variant is the unchanged delivery, the poor one only comes into being once the test rig cuts out the pointer and blocks llms.txt with an artificial 404. What is measured is a removal. Only dead ends and fetch counts were tested for significance, not time and tokens. The proxy logs the source calls committed are missing from the repository.
 
@@ -226,7 +226,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## markenstatur-sichtbarkeit
 
-**Claim:** Ask an AI search engine a category question without naming the brand, and globally known brands appear on average in 72.9 percent of answers on the first tracking run, established mid-market and regional brands in 43.6 percent, small and niche brands in 11.4 percent.
+**Claim:** Ask an AI search engine a category question without naming the brand, and according to Ranqo co-founder Pratyush Kumar, globally known brands appear on average in 72.9 percent of answers on the first tracking run, established mid-market and regional brands in 43.6 percent, small and niche brands in 11.4 percent.
 
 **What the numbers do not say:** They establish no cause. The three tiers were hand-coded from Wikipedia article, press coverage and funding round, that is from proxies for web prominence; what is then measured is a visibility fed by the web. The author names this circularity himself. The three figures average over the 11, 36 and 55 brands in a tier, not over all answers; the 95 percent interval of the lowest runs from 4.2 to 20.3 percent. **Who did the measuring:** The author is a co-founder of Ranqo and holds equity in it, the brands studied are the platform’s customers, and the text is a preprint without peer review. Reading the often-quoted 78 percent corporate pages as proof that a brand’s own site carries its visibility inverts the finding. **In detail:** Of all 149,912 citations counted, 2.9 percent point at the brand’s own website and 75.2 percent at those of other companies in the same category.
 
@@ -240,7 +240,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## zitier-position
 
-**Claim:** Of 18,012 citations ChatGPT drew from web pages, 44.2 percent come from the first 30 percent of the text. The middle section, the widest at 40 percent of the text, carries 31.1 percent, the closing section 24.7 percent.
+**Claim:** According to Kevin Indig’s analysis of Gauge data, of 18,012 citations ChatGPT drew from web pages, 44.2 percent come from the first 30 percent of the text. The middle section, the widest at 40 percent of the text, carries 31.1 percent, the closing section 24.7 percent.
 
 **What the numbers do not say:** They record where ChatGPT cited from. Whether a rewritten text gets cited more often is untested. At paragraph level the rule does not hold: in a separate analysis of 1,000 heavily cited pieces, 53 percent of citations come from the middle of the paragraph, only 24.5 percent from the first sentence. No collection period and no model version are given, and the source says nothing about the language of the material; only the reference corpora are English. **Where the data comes from:** the sole source is the vendor Gauge, which sells AI-visibility software; the same methodology section, two paragraphs on, advertises a 75 percent discount on Gauge and a demo with a brand assessment. Which sentence was cited is estimated from text vectors. **In detail:** In a second analysis of 11,022 citations, cited introductions reached a proper-noun density of 20.6 percent, against the 5 to 8 percent the author derives from standard corpora (Brown Corpus, Penn Treebank), with no arithmetic shown.
 
@@ -338,7 +338,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## ki-suche-vielfalt
 
-**Claim:** In a field experiment with 37,561 Washington Post readers, those who got AI answers above the search results read on average 69 percent more content that others also read, while spreading their attention more widely: the share of the ten most-read topics fell from 41.1 to 36.7 percent.
+**Claim:** In a field experiment by Heeseung Andrew Lee and colleagues with 37,561 Washington Post readers, those who got AI answers above the search results read on average 69 percent more content that others also read, while spreading their attention more widely: the share of the ten most-read topics fell from 41.1 to 36.7 percent.
 
 **What the number does not say:** it is a preprint without peer review, with data from October and November 2024 from a single publisher’s archive, not a general search engine. The groups differ in size, 26,639 readers without and 10,922 with AI answers, and before the first search there were small differences that are jointly significant. **What it adds to the debate:** the widespread fear that AI answers narrow the view finds no support here; for this archive the experiment contradicts it. At the same time article consumption per search fell by 18.2 percent, because the answer itself delivers content without anyone clicking; since readers searched more often, it rose slightly per reader. The entry on homogenisation measures something else, the diversity of content produced, not of content read. **In detail:** Readers were assigned by browser cookie at their first on-site search between 1 October and 7 November 2024. Most of the shared content comes from the AI answers themselves.
 
@@ -352,7 +352,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## agenten-ueberschriften
 
-**Claim:** In a simulated search, four AI agents at first cited a prompting guide in 2 of 240 sessions. After only its title and subtitle were rewritten to answer the question, they cited it in 240 of 240. Adding “(Updated 2026)” to the title lowered the rate from 2 to 0 percent.
+**Claim:** In a simulated search by Every’s Mike Taylor, four AI agents at first cited a prompting guide in 2 of 240 sessions. After only its title and subtitle were rewritten to answer the question, they cited it in 240 of 240. Adding “(Updated 2026)” to the title lowered the rate from 2 to 0 percent.
 
 **What the number does not say:** it is a simulation without live traffic, as the author says himself. The agents saw only the titles and subtitles of five to eight search results and opened no article; real assistants also weigh search rank and page content. One article and one question were optimised, and Every publishes the texts tested. **What it adds to the debate:** what the agents chose was unrelated to how popular the posts were, with a correlation of 0.00. Whether ChatGPT cites a page it has retrieved is covered by the entry on retrieval before content; this test starts one step earlier, at the choice from the list of results. **In detail:** 2,484 fresh sessions with Claude Opus, Sonnet and Haiku 5.5 and GPT-6.1-Sol; the instruction was to answer and cite the two most useful results. Every’s share of all citations for this question rose from 35 to about 60 percent.
 
@@ -408,7 +408,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## ki-informationssuche-reuters
 
-**Claim:** In six countries with earlier figures, half of respondents use generative AI weekly, 51 percent after 34 percent in 2025, and 38 percent use it weekly to get information, after 11 percent in 2024. Across nine countries, 57 percent say they saw or engaged with AI answers in search engines.
+**Claim:** According to the Reuters Institute, in six countries with earlier figures, half of respondents use generative AI weekly, 51 percent after 34 percent in 2025, and 38 percent use it weekly to get information, after 11 percent in 2024. Across nine countries, 57 percent say they saw or engaged with AI answers in search engines.
 
 **What the numbers do not say:** It is an online panel without random sampling, so no margin of error can be given; people who are not online are under-represented, and everything is self-reported. Germany is not included: the trend figures come from Argentina, Denmark, France, Japan, the UK and the US, with Australia, Finland and Norway added in 2026. Seeing or engaging is not clicking.
 
@@ -422,7 +422,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## wikipedia-aio-rueckgang
 
-**Claim:** How much Google’s AI Overviews reduce search visits to Wikipedia, the same authors estimate very differently from version to version: by about 15 percent in the first, of February 2026, and in the seventh, of October, by 5.45 percent against the German and 4.82 percent against the French articles.
+**Claim:** How much Google’s AI Overviews reduce search visits to Wikipedia, the same authors, Khosravi and Yoganarasimhan, estimate very differently from version to version: by about 15 percent in the first, of February 2026, and in the seventh, of October, by 5.45 percent against the German and 4.82 percent against the French articles.
 
 **What the numbers do not say:** It is a preprint without peer review in seven versions, the second withdrawn. The versions measure different things: the first daily traffic to English articles across 161,382 article-language pairs, the seventh monthly referrals from external search. The method uses the staggered rollout of the overviews and assumes that the German and French articles were unaffected. Wikipedia only. **What the entry shows:** an early estimate can shrink to a third in later versions by the same authors; anyone quoting the 15 percent is quoting a superseded version.
 

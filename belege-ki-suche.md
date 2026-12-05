@@ -30,7 +30,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## llmstxt-abrufe
 
-**Aussage:** Von rund 38.000 Domains mit einer llms.txt erhielten 97 Prozent im Mai 2026 keinerlei Abruf der Datei.
+**Aussage:** Laut Ahrefs erhielten von rund 38.000 Domains mit einer llms.txt 97 Prozent im Mai 2026 keinerlei Abruf der Datei.
 
 **Was die Zahl nicht sagt:** Sie misst Abrufe, nicht Wirkung. Für Coding- und Browser-Agenten bleibt die Datei sinnvoll. Widerlegt ist allein die Behauptung, dass KI-Suchsysteme llms.txt für ihre Empfehlungen lesen. **Und auf die Bezugsgröße achten:** Die 97 Prozent beziehen sich auf die rund 38.000 Domains, die eine Datei haben, nicht auf alle 137.210 untersuchten. Untersucht wurde außerdem kein Querschnitt des Webs, sondern die Domains eines Analyse-Anbieters, die im Mai Zugriffe hatten.
 
@@ -44,7 +44,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## llmstxt-wirkung
 
-**Aussage:** Bei knapp 300.000 untersuchten Domains fand sich kein Zusammenhang zwischen einer llms.txt und der Häufigkeit, mit der eine Domain in KI-Antworten als Quelle auftauchte.
+**Aussage:** Bei knapp 300.000 von SE Ranking untersuchten Domains fand sich kein Zusammenhang zwischen einer llms.txt und der Häufigkeit, mit der eine Domain in KI-Antworten als Quelle auftauchte.
 
 **Was die Zahl nicht sagt:** Kein Zusammenhang ist keine Wirkungsmessung. Die Studie vergleicht, sie experimentiert nicht, und sie schränkt selbst auf das getestete Modell und den getesteten Datensatz ein. Die Vergleichsgruppe ist zudem kleiner als die Gesamtzahl vermuten lässt: Nur 10,13 Prozent der Domains hatten überhaupt eine Datei. Belastbar ist sie als zweite unabhängige Erhebung mit demselben Ergebnis wie der Befund oben.
 
@@ -72,7 +72,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## json-ld-test
 
-**Aussage:** 1.885 Seiten, die JSON-LD ergänzten, bewegten sich gegenüber 4.000 Kontrollseiten kaum: bei ChatGPT und Google AI Mode kein von null unterscheidbarer Effekt, bei den AI Overviews ein statistisch signifikanter Rückgang um 4,6 Prozent.
+**Aussage:** In einem Test von Ahrefs bewegten sich 1.885 Seiten, die JSON-LD ergänzten, gegenüber 4.000 Kontrollseiten kaum: bei ChatGPT und Google AI Mode kein von null unterscheidbarer Effekt, bei den AI Overviews ein statistisch signifikanter Rückgang um 4,6 Prozent.
 
 **Was der Test nicht sagt:** Untersucht wurden ausschließlich Seiten, die von KI **bereits stark zitiert wurden**; jede hatte im Februar 2025 über hundert Zitierungen in AI Overviews. Für Seiten, die bisher gar nicht vorkommen, trifft die Studie keine Aussage, und die Autoren halten dort einen Nutzen ausdrücklich für möglich. Es ist eine Beobachtungsstudie mit gematchten Kontrollen, kein Experiment. Für Rich Results in der klassischen Suche bleibt das Markup unstrittig nützlich.
 
@@ -86,7 +86,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## mentions-vs-backlinks
 
-**Aussage:** Erwähnungen durch Dritte korrelieren mit der Sichtbarkeit in KI-Antworten deutlich stärker als die klassischen Größen der eigenen Website: 0,66 bis 0,74 gegen 0,27 bis 0,33 für die Domain-Autorität und 0,19 für die Zahl der eigenen Seiten.
+**Aussage:** Laut Ahrefs korrelieren Erwähnungen durch Dritte mit der Sichtbarkeit in KI-Antworten deutlich stärker als die klassischen Größen der eigenen Website: 0,66 bis 0,74 gegen 0,27 bis 0,33 für die Domain-Autorität und 0,19 für die Zahl der eigenen Seiten.
 
 **Was die Zahl nicht sagt:** Korrelation ist keine Kausalität. Große Marken werden häufiger erwähnt und häufiger zitiert, ohne dass das eine das andere verursacht. Belastbar ist die Rangfolge: Was Dritte schreiben, wiegt schwerer als die eigene Technik. **Zur Spanne:** Sie fasst zwei Faktoren zusammen, Erwähnungen auf YouTube (0,737) und Erwähnungen im übrigen Web (0,656 bis 0,709 je nach System). Untersucht wurden außerdem etablierte Marken mit einer Domain-Autorität über 40, nicht ein Querschnitt.
 
@@ -156,7 +156,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## reddit-zitate
 
-**Aussage:** Reddits Anteil an ChatGPTs Quellenangaben fiel laut einem Anbieterpanel binnen weniger Tage von 3,83 auf 0,52 Prozent; ein zweites Anbieterpanel zählt im selben Fenster einen Rückgang der täglichen Reddit-Zitate von 497 auf 132, bei um 3,5 Prozent gestiegenem Gesamtzitatvolumen.
+**Aussage:** Laut dem Anbieterpanel von Promptwatch fiel Reddits Anteil an ChatGPTs Quellenangaben binnen weniger Tage von 3,83 auf 0,52 Prozent; ein zweites Anbieterpanel, Otterly.ai, zählt im selben Fenster einen Rückgang der täglichen Reddit-Zitate von 497 auf 132, bei um 3,5 Prozent gestiegenem Gesamtzitatvolumen.
 
 **Was die Zahlen nicht sagen:** Beide Anbieter verkaufen Sichtbarkeits-Werkzeuge. Promptwatch schließt einen eigenen Erfassungsfehler nicht aus und nennt die Größe des Rückgangs vorläufig. Otterly nennt seine 73,4 Prozent eine konservative Untergrenze: Das Vorfenster enthält den Bruch vom 8. August, das Nachfenster misst nur vier Tage. **Die beiden Zahlen ergeben keine Spanne:** Promptwatch misst einen Anteil an allen Quellenangaben, Otterly absolute Zitate je Tag gegen ein gestiegenes Gesamtvolumen. Aus Otterlys Zahlen abgeleitet liegt das Ausgangsniveau bei 1,38 statt 3,83 Prozent, Faktor 2,8. Verlässlich sind Richtung und Zeitpunkt, nicht Nachkommastelle und Niveau. Offengelegt ist bei Promptwatch der Nenner, nicht die Zusammensetzung des Panels. **Was der Fall dennoch zeigt:** Auf Googles KI-Oberflächen fiel Reddit im selben Zeitraum nur um 11 und 30 Prozent. Die Erklärung, Reddit habe Inhalte entfernt, ist entkräftet: Andere Maschinen zitieren dieselben Beiträge weiter. Belegt hat die Ursache kein Anbieter. Ein vergleichbarer Einbruch ein Jahr zuvor wurde Googles Abschaltung des Parameters num=100 zugeschrieben, nicht OpenAI. **Eine dritte, längere Reihe:** Laut Ahrefs zitierte in den USA im März 2026 etwa eine von fünf Antworten von ChatGPT Reddit, Ende September etwa eine von 43, ein Rückgang um 88 Prozent in sechs Monaten. Gemessen ist der Anteil der Antworten, nicht der Quellenangaben, und auch Ahrefs verkauft Sichtbarkeits-Werkzeuge; wohin sich die Suchanfragen von ChatGPT verschieben, zeigt der Eintrag zu ChatGPTs Suchanfragen. **Danach:** Promptwatch misst für ChatGPT vom 11. Oktober bis 9. November 2026 wieder 0,40 Prozent, nach 0,09 Prozent Ende September; als Stand vor dem Einbruch nennt es nun 5,19 statt 3,83 Prozent, und die Fenster sind ungleich lang, 30 gegen 7 Tage. **Im Einzelnen:** Am 8. August 2026 sprang ChatGPTs Gebrauch des site:-Operators von 0,37 auf 16,8 Prozent seiner abgeleiteten Suchabfragen.
 
@@ -170,7 +170,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## geo-40-prozent
 
-**Aussage:** Die meistzitierte Zahl der KI-Sichtbarkeits-Branche, „bis zu 40 Prozent mehr Sichtbarkeit“, stammt aus einem Laboraufbau mit einem inzwischen abgelösten Modell und misst eine eigens definierte Kennzahl.
+**Aussage:** Die meistzitierte Zahl der KI-Sichtbarkeits-Branche, „bis zu 40 Prozent mehr Sichtbarkeit“, stammt aus einem Laboraufbau von Forschenden um Aggarwal mit einem inzwischen abgelösten Modell und misst eine eigens definierte Kennzahl.
 
 **Wofür die Zahl wirklich gilt:** Gemessen wurde ein positionsgewichteter Wortanteil, den eine Quelle in einer erzeugten Antwort einnimmt. Die „generative Suchmaschine“ war ein zweistufiger Eigenbau: die fünf besten Google-Treffer holen, dann mit GPT-3.5 eine Antwort erzeugen. Kein kommerzielles Produkt, kein heutiges Modell. „Bis zu 40 Prozent“ ist außerdem ein Maximalwert über die besten Methoden, kein Durchschnitt. Nicht belegt sind mehr Klicks, mehr Umsatz oder häufigere Nennung in ChatGPT oder Google. Die Arbeit selbst ist sauber und nennt ihre Grenzen; überdehnt wird sie beim Zitieren.
 
@@ -184,7 +184,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## ebu-nachrichten
 
-**Aussage:** 45 Prozent der Antworten von vier KI-Assistenten zu Nachrichtenfragen hatten mindestens einen erheblichen Mangel. Bei 31 Prozent lag er in der Quellenbehandlung.
+**Aussage:** In einer Untersuchung der European Broadcasting Union und der BBC hatten 45 Prozent der Antworten von vier KI-Assistenten zu Nachrichtenfragen mindestens einen erheblichen Mangel. Bei 31 Prozent lag er in der Quellenbehandlung.
 
 **Was die Zahl nicht sagt:** Geprüft wurden **Nachrichteninhalte, keine Marken**. Wer sie als Beleg dafür zitiert, wie oft KI Unternehmen falsch darstellt, überträgt sie unzulässig. Bewertet haben Journalisten der beteiligten Häuser, also keine unabhängige Instanz, und die Modellstände sind von Mitte 2025. **Markenrelevant ist trotzdem der Quellen-Befund:** Fast ein Drittel der Antworten schrieb Aussagen einer Quelle zu, die sie nicht deckt. Das ist genau die Mechanik, über die auch eine Marke falsch zitiert wird.
 
@@ -212,7 +212,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## llmstxt-nutzen
 
-**Aussage:** Auf 20 Doku-Websites arbeiteten zwei Coding-Agenten deutlich sparsamer, sobald deren Unterseiten ganz oben auf die llms.txt verwiesen. Claude Code brauchte im Mittel 25,4 statt 30,8 Sekunden und 175.000 statt 215.000 Tokens je Aufgabe, Codex 45,1 statt 57,1 Sekunden und 115.000 statt 156.000 Tokens. Das sind 18 bis 26 Prozent weniger.
+**Aussage:** Laut Mintlify arbeiteten auf 20 Doku-Websites zwei Coding-Agenten deutlich sparsamer, sobald deren Unterseiten ganz oben auf die llms.txt verwiesen. Claude Code brauchte im Mittel 25,4 statt 30,8 Sekunden und 175.000 statt 215.000 Tokens je Aufgabe, Codex 45,1 statt 57,1 Sekunden und 115.000 statt 156.000. Das sind 18 bis 26 Prozent weniger.
 
 **Was die Zahlen nicht sagen:** Für Marken-Websites ist damit nichts belegt. Gemessen wurde auf Entwicklerdokumentation, die der Anbieter selbst ausliefert und verkauft. Gewonnen wird Effizienz, nicht Richtigkeit: Die Trefferquote bewegt sich über alle vier Varianten kaum, 94 bis 99 Prozent. Es sind Mittelwerte über rechtsschiefe Verteilungen, im Median sind es 9 bis 15 Prozent. **Und der Vergleich ist hergestellt:** Die gute Variante ist die unveränderte Auslieferung, die schlechte entsteht erst, indem der Testaufbau den Verweis herausschneidet und die llms.txt mit einem künstlichen 404 sperrt. Gemessen ist eine Wegnahme. Auf Signifikanz geprüft sind allein Fehlabrufe und Abrufzahl, nicht Zeit und Tokens. Die Protokolle, die die Quelle als mitgeliefert bezeichnet, fehlen im Repository.
 
@@ -226,7 +226,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## markenstatur-sichtbarkeit
 
-**Aussage:** Fragt man KI-Suchsysteme nach einer Kategorie, ohne den Markennamen zu nennen, erscheinen global bekannte Marken im ersten Messlauf im Schnitt in 72,9 Prozent der Antworten, etablierte Mittelstands- und Regionalmarken in 43,6 Prozent, kleine und Nischenmarken in 11,4 Prozent.
+**Aussage:** Fragt man KI-Suchsysteme nach einer Kategorie, ohne den Markennamen zu nennen, erscheinen laut einer Messung von Ranqo-Mitgründer Pratyush Kumar global bekannte Marken im ersten Messlauf im Schnitt in 72,9 Prozent der Antworten, etablierte Mittelstands- und Regionalmarken in 43,6 Prozent, kleine und Nischenmarken in 11,4 Prozent.
 
 **Was die Zahlen nicht sagen:** Sie belegen keine Ursache. Die drei Stufen sind von Hand nach Wikipedia-Artikel, Presseecho und Finanzierung vergeben, also nach Hilfsgrößen für Web-Prominenz; gemessen wird danach eine aus dem Web gespeiste Sichtbarkeit. Den Zirkel benennt der Autor selbst. Die drei Werte mitteln über die 11, 36 und 55 Marken einer Stufe, nicht über alle Antworten; das 95-Prozent-Intervall der untersten reicht von 4,2 bis 20,3 Prozent. **Wer gemessen hat:** Der Autor ist Mitgründer von Ranqo und hält Anteile daran, die untersuchten Marken sind Kunden der Plattform, der Text ein Preprint ohne Begutachtung. Wer die oft zitierten 78 Prozent Unternehmensseiten liest, als trage die eigene Website die Sichtbarkeit, dreht den Befund um. **Im Einzelnen:** Von allen 149.912 gezählten Quellenangaben führen 2,9 Prozent auf die Website der Marke selbst, 75,2 Prozent auf die anderer Unternehmen derselben Kategorie.
 
@@ -240,7 +240,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## zitier-position
 
-**Aussage:** Von 18.012 Zitierungen ChatGPTs aus Webseiten stammen 44,2 Prozent aus den ersten 30 Prozent des Textes. Der mittlere Abschnitt, mit 40 Prozent Textlänge der breiteste, trägt 31,1 Prozent, der Schluss 24,7 Prozent.
+**Aussage:** Laut einer Auswertung von Kevin Indig mit Daten von Gauge stammen von 18.012 Zitierungen ChatGPTs aus Webseiten 44,2 Prozent aus den ersten 30 Prozent des Textes. Der mittlere Abschnitt, mit 40 Prozent Textlänge der breiteste, trägt 31,1 Prozent, der Schluss 24,7 Prozent.
 
 **Was die Zahlen nicht sagen:** Gemessen ist, woher ChatGPT zitiert hat. Ob ein umgeschriebener Text häufiger zitiert wird, ist ungeprüft. Auf Absatzebene gilt die Regel nicht: In einer gesonderten Auswertung von 1.000 stark zitierten Inhalten stammen 53 Prozent der Zitierungen aus der Absatzmitte, nur 24,5 Prozent aus dem ersten Satz. Erhebungszeitraum und Modellstand fehlen; zur Sprache des Materials sagt die Quelle nichts, englisch sind nur die Vergleichskorpora. **Woher die Daten kommen:** Einzige Quelle ist der Anbieter Gauge, der KI-Sichtbarkeitssoftware verkauft; derselbe Methodik-Abschnitt wirbt zwei Absätze weiter mit 75 Prozent Rabatt auf Gauge und einer Vorführung samt Markenanalyse. Welcher Satz zitiert wurde, ist über Textvektoren geschätzt. **Im Einzelnen:** In einer zweiten Auswertung über 11.022 Zitierungen lag die Eigennamen-Dichte zitierter Einleitungen bei 20,6 Prozent, gegenüber 5 bis 8 Prozent, die der Autor aus Standardkorpora ableitet (Brown Corpus, Penn Treebank), ohne Rechenweg.
 
@@ -338,7 +338,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## ki-suche-vielfalt
 
-**Aussage:** In einem Feldexperiment mit 37.561 Lesern der Washington Post lasen Leser mit KI-Antworten über den Suchergebnissen im Schnitt 69 Prozent mehr Inhalte, die auch andere lasen, und verteilten ihre Aufmerksamkeit zugleich breiter: Der Anteil der zehn meistgelesenen Themen sank von 41,1 auf 36,7 Prozent.
+**Aussage:** In einem Feldexperiment von Forschenden um Heeseung Andrew Lee mit 37.561 Lesern der Washington Post lasen Leser mit KI-Antworten über den Suchergebnissen im Schnitt 69 Prozent mehr Inhalte, die auch andere lasen, und verteilten ihre Aufmerksamkeit zugleich breiter: Der Anteil der zehn meistgelesenen Themen sank von 41,1 auf 36,7 Prozent.
 
 **Was die Zahl nicht sagt:** Es ist ein Preprint ohne Begutachtung, mit Daten von Oktober und November 2024 aus einem einzigen Verlagsarchiv, keiner allgemeinen Suchmaschine. Die Gruppen sind ungleich groß, 26.639 Leser ohne und 10.922 mit KI-Antworten, und vor der ersten Suche gab es kleine Unterschiede, die gemeinsam signifikant sind. **Was es zur Debatte beiträgt:** Die verbreitete Sorge, KI-Antworten verengten den Blick, stützt der Versuch nicht, er widerspricht ihr für dieses Archiv. Zugleich sank der Artikelkonsum je Suche um 18,2 Prozent, weil die Antwort selbst Inhalte liefert, ohne dass jemand klickt; weil häufiger gesucht wurde, stieg er je Leser leicht. Der Eintrag zur Homogenisierung misst etwas anderes, die Vielfalt erzeugter Inhalte, nicht die gelesener. **Im Einzelnen:** Zugeteilt wurde per Browser-Cookie bei der ersten Suche auf der Website zwischen dem 1. Oktober und dem 7. November 2024. Den größten Teil der geteilten Inhalte liefern die KI-Antworten selbst.
 
@@ -352,7 +352,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## agenten-ueberschriften
 
-**Aussage:** In einer simulierten Suche zitierten vier KI-Agenten einen Leitfaden zum Prompting zunächst in 2 von 240 Sitzungen. Nachdem nur Titel und Untertitel so umgeschrieben waren, dass sie die Frage beantworten, zitierten sie ihn in 240 von 240. Der Zusatz „(Updated 2026)“ im Titel senkte den Wert von 2 auf 0 Prozent.
+**Aussage:** In einer simulierten Suche von Every-Autor Mike Taylor zitierten vier KI-Agenten einen Leitfaden zum Prompting zunächst in 2 von 240 Sitzungen. Nachdem nur Titel und Untertitel so umgeschrieben waren, dass sie die Frage beantworten, zitierten sie ihn in 240 von 240. Der Zusatz „(Updated 2026)“ im Titel senkte den Wert von 2 auf 0 Prozent.
 
 **Was die Zahl nicht sagt:** Es ist eine Simulation ohne echten Besucherverkehr, das schreibt der Autor selbst. Die Agenten sahen nur Titel und Untertitel von fünf bis acht Suchtreffern und öffneten keinen Artikel; echte Assistenten gewichten auch Suchrang und Seiteninhalt. Optimiert wurden ein Artikel und eine Frage, und Every ist Herausgeber der getesteten Texte. **Was es zur Debatte beiträgt:** Was die Agenten auswählten, hing nicht mit der Beliebtheit der Beiträge zusammen, die Korrelation lag bei 0,00. Ob ChatGPT eine abgerufene Seite zitiert, behandelt der Eintrag zum Abruf vor dem Inhalt; dieser Test setzt einen Schritt davor an, bei der Auswahl aus der Trefferliste. **Im Einzelnen:** 2.484 frische Sitzungen mit Claude Opus, Sonnet und Haiku 5.5 und GPT-6.1-Sol, Auftrag: antworten und die zwei nützlichsten Treffer zitieren. Der Anteil von Every an allen Zitaten zu dieser Frage stieg von 35 auf etwa 60 Prozent.
 
@@ -408,7 +408,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## ki-informationssuche-reuters
 
-**Aussage:** In sechs Ländern mit Vorjahreswerten nutzt die Hälfte der Befragten generative KI wöchentlich, 51 Prozent nach 34 Prozent 2025, und 38 Prozent nutzen sie wöchentlich, um sich zu informieren, nach 11 Prozent 2024. In neun Ländern sagen 57 Prozent, sie hätten KI-Antworten in Suchmaschinen gesehen oder genutzt.
+**Aussage:** Laut Reuters Institute nutzt in sechs Ländern mit Vorjahreswerten die Hälfte der Befragten generative KI wöchentlich, 51 Prozent nach 34 Prozent 2025, und 38 Prozent nutzen sie wöchentlich, um sich zu informieren, nach 11 Prozent 2024. In neun Ländern sagen 57 Prozent, sie hätten KI-Antworten in Suchmaschinen gesehen oder genutzt.
 
 **Was die Zahlen nicht sagen:** Es ist ein Online-Panel ohne Zufallsstichprobe, eine Fehlermarge lässt sich deshalb nicht angeben; wer nicht online ist, ist unterrepräsentiert, und alles ist Selbstauskunft. Deutschland ist nicht dabei: Die Trendwerte stammen aus Argentinien, Dänemark, Frankreich, Japan, Großbritannien und den USA, 2026 kamen Australien, Finnland und Norwegen dazu. Gesehen oder genutzt heißt nicht geklickt.
 
@@ -422,7 +422,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## wikipedia-aio-rueckgang
 
-**Aussage:** Wie stark Googles KI-Übersichten die Suchbesuche auf Wikipedia senken, schätzen dieselben Autoren je nach Fassung sehr verschieden: in der ersten vom Februar 2026 um etwa 15 Prozent, in der siebten vom Oktober um 5,45 Prozent gegen die deutschen und 4,82 Prozent gegen die französischen Artikel.
+**Aussage:** Wie stark Googles KI-Übersichten die Suchbesuche auf Wikipedia senken, schätzen dieselben Autoren, Khosravi und Yoganarasimhan, je nach Fassung sehr verschieden: in der ersten vom Februar 2026 um etwa 15 Prozent, in der siebten vom Oktober um 5,45 Prozent gegen die deutschen und 4,82 Prozent gegen die französischen Artikel.
 
 **Was die Zahlen nicht sagen:** Es ist ein Preprint ohne Begutachtung in sieben Fassungen, die zweite zurückgezogen. Die Fassungen messen verschieden: die erste tägliche Besuche englischer Artikel in 161.382 Paaren aus Artikel und Sprache, die siebte monatliche Verweise aus externen Suchen. Die Methode nutzt die gestaffelte Einführung der Übersichten und setzt voraus, dass die deutschen und französischen Artikel unberührt blieben. Nur Wikipedia. **Was der Eintrag zeigt:** Eine früh veröffentlichte Schätzung kann in späteren Fassungen derselben Autoren auf ein Drittel schrumpfen; wer die 15 Prozent zitiert, zitiert eine überholte Fassung.
 

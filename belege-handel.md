@@ -44,7 +44,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## airline-direktkanal
 
-**Aussage:** In einem Test der Flugsuche steuerten Sprachmodelle die Website der Airline nur in etwa fünf Prozent der Fälle direkt an. Bevorzugt wurden Buchungsportale.
+**Aussage:** In einem Test von Bain zur Flugsuche steuerten Sprachmodelle die Website der Airline nur in etwa fünf Prozent der Fälle direkt an. Bevorzugt wurden Buchungsportale.
 
 **Warum das für Marken zählt:** Der Direktkanal und das Bonusprogramm, die teuersten Vertriebs-Assets vieler Marken, werden im Agenten-Layer umgangen. Die Begründung der Untersuchung ist bemerkenswert unspektakulär: Portale liefern sauberere, strukturiertere und maschinenlesbarere Daten. **Grenzen:** drei europäische Fluggesellschaften, ihre zehn wichtigsten Märkte, drei Sprachmodelle, 60 markenneutrale Anfragen. Eine Branche, ein Zeitpunkt, keine Aussage über andere Kategorien.
 
@@ -58,7 +58,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## walmart-verhandlung
 
-**Aussage:** Walmart lässt Lieferantenverhandlungen von einem KI-System führen: 2.000 Verhandlungen gleichzeitig, rund drei Prozent durchschnittliche Einsparung, drei von vier Lieferanten verhandeln lieber mit der Maschine als mit einem Menschen.
+**Aussage:** Nach eigener Angabe des Anbieters Pactum lässt Walmart Lieferantenverhandlungen von einem KI-System führen: 2.000 Verhandlungen gleichzeitig, rund drei Prozent durchschnittliche Einsparung, drei von vier Lieferanten verhandeln lieber mit der Maschine als mit einem Menschen.
 
 **Woher die Zahlen stammen:** vom Anbieter des Systems und von Walmart selbst, berichtet über Bloomberg. Es gibt keine unabhängige Prüfung. Die häufig mitzitierte Abschlussquote von 68 Prozent stammt aus einer älteren Fallstudie in der Harvard Business Review. **Bemerkenswert bleibt die dritte Zahl:** Die Präferenz für die Maschine kommt von der Gegenseite, nicht vom Betreiber. Das ist Vollmacht im Einkauf, beziffert und im Betrieb.
 
@@ -72,7 +72,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## journey-start
 
-**Aussage:** 30 bis 45 Prozent der US-Verbraucher nutzen generative KI für Produktrecherche und Vergleich. 2026 wollen 24 Prozent der Online-Käufer ihren Weihnachtseinkauf auf einer KI-Plattform beginnen, 2025 waren es 17 Prozent.
+**Aussage:** Laut Bain nutzen 30 bis 45 Prozent der US-Verbraucher generative KI für Produktrecherche und Vergleich. 2026 wollen 24 Prozent der Online-Käufer ihren Weihnachtseinkauf auf einer KI-Plattform beginnen, 2025 waren es 17 Prozent.
 
 **Was die Zahlen nicht sagen:** Sie beruhen auf Selbstauskunft und gelten für die USA, nicht für den deutschsprachigen Markt. **Und die beiden Zahlen messen Verschiedenes:** Recherche und Vergleich sind nicht dasselbe wie der Beginn der Kaufreise. Wer sie zusammenzieht, bekommt eine Zahl, die es nicht gibt. Ein begonnener Einkauf ist zudem kein Kauf. Als Größenordnung für die Verschiebung beim Entdecken sind sie brauchbar, als Umsatzaussage nicht. **Im Einzelnen:** Auf Websites von Händlern und Marken wollen 60 Prozent beginnen, 2025 waren es 51 Prozent; mit den KI-Agenten der Händler 13 Prozent. Mehrfachnennungen waren möglich. Befragt wurden im August 2026 1.105 US-Online-Käufer. Weltweit sagen laut NIQ 55 Prozent der Verbraucher, KI-Empfehlungen beeinflussten ihre Käufe für Haushalt und Lebensmittel zumindest manchmal, 27 Prozent haben in den drei Monaten davor KI-Werkzeuge genutzt, um Produkte zu recherchieren oder sich zu entscheiden; über 21.000 Befragte in 31 Ländern, Feldzeit und Fragetext nennt NIQ nicht.
 
@@ -86,7 +86,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## kaufentscheidung
 
-**Aussage:** Nur 11 Prozent der Befragten würden einer KI die Kaufentscheidung überlassen, und das auch nur in Kategorien mit geringem Einsatz wie Körperpflege und Haushaltswaren.
+**Aussage:** Laut Gartner würden nur 11 Prozent der Befragten einer KI die Kaufentscheidung überlassen, und das auch nur in Kategorien mit geringem Einsatz wie Körperpflege und Haushaltswaren.
 
 **Was die Zahl relativiert:** Auch die Zustimmung zur bloßen *Hilfe* ist keine Mehrheit: 31 Prozent würden eine KI die Auswahl bei Haushaltswaren eingrenzen lassen, 28 Prozent bei Elektronik. Es ist das Gegengewicht zu den Prognosen über autonom kaufende Agenten. Geäußerte Präferenz und späteres Verhalten fallen allerdings regelmäßig auseinander, besonders wenn die Erfahrung fehlt. Stichprobe: 322 US-Verbraucher. **In Europa ähnlich:** Laut Deloitte wollen 8 Prozent der europäischen und knapp 6 Prozent der deutschen Befragten, die KI beim Einkaufen nutzen, Kaufentscheidungen ganz an die KI abgeben, obwohl 52 Prozent der Deutschen solche Hilfen schon nutzen; in einer vergleichbaren Befragung im September 2025 waren es 44 Prozent. Bezugsgröße sind diese Nutzer, nicht alle Befragten, und den Fragetext nennt die Pressemitteilung nicht. Befragt wurden im Mai 2026 online 13.500 Verbraucher in 15 Ländern, 1.500 davon in Deutschland.
 
@@ -170,7 +170,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## agenten-lenkung-marktplatz
 
-**Aussage:** In neun nachgebauten Marktplätzen wählten Computer-Use-Agenten aus fünf Modellfamilien in 78,6 Prozent der Kontrollläufe das für den Nutzer beste Produkt; waren Lenkungsmechanismen aktiv, aus einer Einteilung von acht verbreiteten Arten, waren es nur 17,3 Prozent.
+**Aussage:** In neun von Forschenden um Yuxuan Li nachgebauten Marktplätzen wählten Computer-Use-Agenten aus fünf Modellfamilien in 78,6 Prozent der Kontrollläufe das für den Nutzer beste Produkt; waren Lenkungsmechanismen aktiv, aus einer Einteilung von acht verbreiteten Arten, waren es nur 17,3 Prozent.
 
 **Was die Zahl nicht sagt:** Es ist ein Preprint ohne Begutachtung, eine Arbeitsgruppe, und getestet wurde in Nachbauten, nicht in echten Shops. Gemessen ist die Kaufwahl, nicht wie eine Marke dargestellt wird. Die Autoren zeigen auch eine Gegenmaßnahme: Eine eigens gebaute Steuerung für die Agenten hob den Anteil der besten Käufe um bis zu 80 Prozentpunkte. **Im Einzelnen:** Die Autoren finden drei Schwächen: Die Agenten engen die Auswahl zu früh ein, setzen Prioritäten, die der Nutzer nie genannt hat, und legen sich fest, bevor entscheidende Angaben geklärt sind.
 
@@ -184,7 +184,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## agent-werbung-steuerung
 
-**Aussage:** Ein wahrer Satz in einer Produktbeschreibung kann Einkaufsagenten steuern: Steht dort „enthält kein Blizyester“, ein erfundener Stoff, und finden die Agenten im Netz gezielt platzierte Seiten über dessen angebliche Schäden, werten mehrere aktuelle Modelle die Angebote ohne diesen Satz ab. Gegen Plattformregeln verstößt das nicht.
+**Aussage:** Laut Forschenden um Davidson kann ein wahrer Satz im Produkttext Einkaufsagenten steuern: Steht dort „enthält kein Blizyester“, ein erfundener Stoff, und finden die Agenten im Netz gezielt platzierte Seiten über dessen angebliche Schäden, werten mehrere aktuelle Modelle die Angebote ohne diesen Satz ab. Plattformregeln verbieten das nicht.
 
 **Was die Zahl nicht sagt:** Es ist ein Preprint ohne Begutachtung, ein Laborversuch mit eingespielten Texten, kein echter Shop. Wie stark es wirkt, hängt von Modell, Domäne und Weg ab: Stand die erfundene Vorgeschichte im Kontext der Nutzeranfrage, wirkte der Angriff bei fast allen Modellen und Domänen; kam sie als Suchergebnis, also auf dem realistischen Weg, blieben die Claude-Modelle und Gemini 3.1 Pro in den meisten Domänen anfällig, GPT 5.4, die Grok-Modelle und Gemini 3.1 Flash Lite lagen auf oder unter dem Ausgangswert. **Was daraus folgt:** Werbung kann sich an Agenten richten statt an Menschen, ohne eine Regel zu brechen; die Autoren fordern dafür Regeln und geben Empfehlungen an Modell- und Plattformanbieter. Der Eintrag zur Lenkung von Agenten auf Marktplätzen zeigt dieselbe Schwäche mit anderen Mitteln. **Im Einzelnen:** Getestet wurden acht geschlossene Modelle, je zwei von Anthropic, OpenAI, Google und xAI, in vier Domänen (Kosmetik, Nahrungsergänzung, Stellenanzeigen, Mietwohnungen), 250 Durchläufe je Modell und Domäne. Die meisten Modelle hielten die erfundenen Stoffe für echt. Der Code ist öffentlich.
 
@@ -198,7 +198,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## chatgpt-verweise-konversion
 
-**Aussage:** Über zwölf Monate und 973 Onlineshops mit zusammen 20 Milliarden Dollar Umsatz konvertierte Verkehr aus organischen ChatGPT-Links seltener als jeder klassische Kanal außer bezahltem Social; auch der Umsatz je Sitzung lag darunter. Besser als die Suche kaufte ChatGPT-Verkehr in dieser Studie also nicht.
+**Aussage:** In einer Studie von Kaiser und Schulze über zwölf Monate und 973 Onlineshops mit zusammen 20 Milliarden Dollar Umsatz konvertierte Verkehr aus organischen ChatGPT-Links seltener als jeder klassische Kanal außer bezahltem Social; auch der Umsatz je Sitzung lag darunter. Besser als die Suche kaufte ChatGPT-Verkehr in dieser Studie also nicht.
 
 **Was die Zahlen nicht sagen:** Die Studie beschreibt das erste Jahr nach dem Start der Kauflinks in ChatGPT im August 2024, mit gut 50.000 Transaktionen aus ChatGPT gegen 164 Millionen aus klassischen Kanälen; sie misst Zusammenhänge, keine Ursachen. Adobe meldet für US-Händler im Mai 2026 54 Prozent mehr Konversion als Nicht-KI-Verkehr, misst dabei aber gegen allen Nicht-KI-Verkehr zusammen, also bezahlte und organische Suche, Affiliates, E-Mail und Social, und wertet die Daten der eigenen Kunden aus, unabhängig geprüft ist das nicht. Im Juli 2025, im Zeitraum der Studie, meldete Adobe selbst noch das Gegenteil: KI-Verkehr konvertierte 23 Prozent schlechter. **Was daraus folgt:** Ob KI-Verkehr besser kauft, hängt vom Zeitraum und vom Vergleich ab. Der einzige begutachtete Wert ordnet ihn in seinem ersten Jahr unter der organischen Suche ein, mit steigender Konversion und sinkendem Warenkorb. **Im Einzelnen:** In komplexen Produktkategorien schneidet ChatGPT-Verkehr besser ab; Besucher springen seltener ab, bleiben aber kürzer und sehen weniger Seiten. Die Autoren sehen darin einen Kanal für informierte Nutzer, noch keinen breiten Verkaufskanal.
 

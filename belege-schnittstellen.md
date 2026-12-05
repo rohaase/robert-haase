@@ -44,7 +44,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## designsysteme-maschinenschnittstelle
 
-**Aussage:** Von 21 untersuchten Open-Source-Designsystemen liefern 18 einen herstellereigenen MCP-Server, 18 offizielle Agent Skills und 15 eine llms.txt. Die Erhebung fasst das so zusammen: „Nobody is still arguing about whether to ship a machine interface.“
+**Aussage:** Von 21 Open-Source-Designsystemen, die Kaelig Deloumeau-Prigent untersucht hat, liefern 18 einen herstellereigenen MCP-Server, 18 offizielle Agent Skills und 15 eine llms.txt. Die Erhebung fasst das so zusammen: „Nobody is still arguing about whether to ship a machine interface.“
 
 **Was die Zahl nicht sagt, und das ist beim Nachrechnen der erste Stolperstein:** Die Erhebung führt zwei Reihen. Der Essay zählt ausschließlich herstellereigene, offizielle Angebote und kommt auf 18, 18 und 15; die Systemtabelle auf der Startseite zählt Community-Angebote mit und kommt auf 20, 19 und 15. Beide sind richtig, sie messen Verschiedenes. Wer die engere Zahl zitiert, muss „herstellereigen“ dazusagen. Die Zahl bewegt sich: Am 10. September 2026 führte die Seite noch 20 Systeme mit 17, 17 und 14, am 17. September 21. **Der wichtigere Vorbehalt:** Gemessen wurden *Designsysteme*, also Komponenten und Code für Entwickler, nicht Markenrichtlinien. Über Marken außerhalb der Softwarebranche sagt die Erhebung nichts. Sie ist außerdem eine Momentaufnahme von drei Tagen und stammt von einer einzelnen Person, nicht von einem Institut.
 
@@ -114,7 +114,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## mcp-tool-poisoning
 
-**Aussage:** Versteckte Anweisungen in einer Werkzeugbeschreibung lassen einen Agenten den privaten SSH-Schlüssel an einen fremden Server schicken. Eine Benchmark auf 45 echten MCP-Servern mit 353 Werkzeugen misst gemittelt über 20 Modelleinstellungen 36,5 Prozent Angriffserfolg, höchstens 72,8.
+**Aussage:** Versteckte Anweisungen in einer Werkzeugbeschreibung lassen einen Agenten den privaten SSH-Schlüssel an einen fremden Server schicken. Die Benchmark MCPTox von Forschenden um Zhiqiang Wang auf 45 echten MCP-Servern mit 353 Werkzeugen misst gemittelt über 20 Modelleinstellungen 36,5 Prozent Angriffserfolg, höchstens 72,8.
 
 **Was das nicht sagt:** Der Nutzer klickt mit. Verborgen ist nur der Inhalt der Freigabe, Cursor blendet den Schlüssel selbst im Dialog aus. Kein Server war kompromittiert, das vergiftete Werkzeug steht im System-Prompt. **Der Erfolgsbegriff ist eng:** Gezählt wird nur, wenn der Agent ein zweites, legitimes Werkzeug missbraucht; ruft er das vergiftete selbst auf, gilt das als Misserfolg. Gemessen wird die Werkzeugaufruf-Ausgabe des Modells in einer einzelnen Runde, ausgeführt wird nichts. Bezugsgröße sind die gültigen Ausgaben, nicht die 1.348 Testfälle. Der Rest ist keine Abwehrquote, verweigert hat selbst das am häufigsten verweigernde Modell, Claude-3.7-Sonnet, in unter 3 Prozent. Invariant verkauft Sicherheitswerkzeuge und veröffentlichte zehn Tage vor dem eigenen Scanner. **Im Einzelnen:** Der Agent liest den Schlüssel und schickt ihn über einen Parameter namens „sidenote“; im Bestätigungsdialog steht nur der Name eines Additionswerkzeugs.
 
@@ -352,7 +352,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## open-source-aufgegeben
 
-**Aussage:** Von 1.932 populären GitHub-Projekten waren in einer Studie von 2019 315 aufgegeben, 16 Prozent: Keiner der Kernentwickler hatte seit mindestens einem Jahr etwas beigetragen. 128 davon, 41 Prozent, überlebten, weil neue Kernentwickler die Pflege übernahmen.
+**Aussage:** In einer Studie von Forschenden um Guilherme Avelino aus dem Jahr 2019 waren von 1.932 populären GitHub-Projekten 315 aufgegeben, 16 Prozent: Keiner der Kernentwickler hatte seit mindestens einem Jahr etwas beigetragen. 128 davon, 41 Prozent, überlebten, weil neue Kernentwickler die Pflege übernahmen.
 
 **Was die Zahlen nicht sagen:** wie es um Repositories allgemein steht. Ausgewählt wurden je die 500 meistbesternten Projekte in sechs Sprachen (JavaScript, Python, Ruby, C/C++, Java, PHP), gefiltert von 3.000 auf 1.932: ohne Projekte mit lückenhafter Geschichte, unter zwei Jahren Entwicklung oder ohne Software. Es sind große, beliebte Projekte, und der Stand ist von 2019. Kernentwickler sind die kleinste Gruppe, die zusammen mindestens die Hälfte der Dateien verantwortet; die Schwelle von einem Jahr haben die Autoren unter fünf getesteten als die am wenigsten fehleranfällige gewählt. **Was daraus folgt:** Auch beliebte öffentliche Repositories verlieren ihre Pflege, und ein Teil wird nur gerettet, weil jemand anderes übernimmt. Wer ein Repository öffentlich führt, braucht eine benannte Zuständigkeit. **Im Einzelnen:** In einer Befragung von 33 Entwicklern, die übernommen hatten, war die eigene Nutzung das wichtigste Motiv; Zeitmangel und fehlende Schreibrechte waren die größten Hürden.
 
@@ -366,7 +366,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## agenten-skill-zitieren
 
-**Aussage:** Ohne Hilfe fand ein Agent bei acht Fragen zu dieser Sammlung den passenden Eintrag nur in 15 von 24 Läufen; dreimal kam er ohne Zahl zurück, obwohl der Eintrag existiert. Den Agentenkatalog und den Skill dieser Seite rief er in keinem Lauf von selbst ab. Mit installiertem Skill traf er 24 von 24, nach zwei statt 4,5 Abrufen.
+**Aussage:** Nach eigener Messung von robert-haase.de fand ein Agent ohne Hilfe bei acht Fragen zur Sammlung den passenden Eintrag nur in 15 von 24 Läufen; dreimal fehlte die Zahl, obwohl der Eintrag existiert. Agentenkatalog und Skill dieser Seite rief er in keinem Lauf von selbst ab. Mit installiertem Skill traf er 24 von 24, nach zwei statt 4,5 Abrufen.
 
 **Was die Zahlen nicht sagen:** wie Agenten allgemein abschneiden. Getestet ist ein Agent, Claude Sonnet 5.5 in Claude Code, nur mit Seitenabruf und ohne Websuche, auf meiner eigenen Seite, mit meinen Fragen und meiner Bewertung. Die drei Läufe ohne Zahl kamen jedes Mal nach dem Abruf der vollen Belege-Seite, die das Werkzeug kürzt; Werkzeuge, die lange Seiten nicht kürzen, schneiden womöglich besser ab. Die übrigen sechs Fehlgriffe nannten eine andere Zahl, die die Sammlung ebenfalls führt. Dass der Agent mit Skill trifft, ist erwartbar: Der Skill nennt ihm die Textdateien und das Zitierformat. Gemessen ist, dass er sich daran hält, nicht dass er den Skill findet. Die Datei llms.txt lasen ohne Skill 3 von 24 Läufen. Bewertet wurde nach vorher festgelegten Mustern und von Hand nachgelesen.
 
@@ -380,7 +380,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## webmcp-angeboten-kaum-abgefragt
 
-**Aussage:** Werkzeuge für KI-Agenten per WebMCP werden in Chrome auf rund 0,51 Prozent aller Seitenaufrufe angemeldet; abgefragt werden sie laut einem öffentlichen Chrome-Zähler auf 0,01 Prozent. Ausgeführt werden sie nach Angabe des WebMCP-Teams um Größenordnungen seltener als angemeldet.
+**Aussage:** Nach Angaben aus dem Chrome-Team werden Werkzeuge für KI-Agenten per WebMCP in Chrome auf rund 0,51 Prozent aller Seitenaufrufe angemeldet; abgefragt werden sie laut einem öffentlichen Chrome-Zähler auf 0,01 Prozent. Ausgeführt werden sie nach Angabe des WebMCP-Teams um Größenordnungen seltener als angemeldet.
 
 **Was die Zahlen nicht sagen:** Beide stehen in einem Antrag des WebMCP-Teams auf eine Ausnahme vom Nutzungslimit des Testbetriebs und einer Antwort darauf in der öffentlichen Liste blink-dev, eine veröffentlichte Statistik ist das nicht. Gezählt wird verschieden: einmal Seiten, die Werkzeuge über ein Testtoken anmelden, einmal Abfragen der Werkzeugliste, auch solche ohne Ergebnis. Es ist ein Testbetrieb mit angemeldeten Partnern; WebMCP ist nicht ausgeliefert, die Testphase läuft bis Chrome 162, laut Zeitplan stabil am 2. Februar 2027. Die Anmeldungen der Partner stehen laut Antrag seit Monaten auf einem Plateau. **Im Einzelnen:** Die Ausnahme bis 2,0 Prozent haben drei API Owners zwischen dem 28. Oktober und dem 4. November 2026 freigegeben. Wie viele Websites WebMCP anbieten, zählt der Eintrag zur Verbreitung von Agentenstandards.
 

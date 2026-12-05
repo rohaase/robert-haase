@@ -30,7 +30,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## metr-selbsteinschaetzung
 
-**Aussage:** Erfahrene Entwickler brauchten mit KI-Werkzeugen 19 Prozent *länger*, hielten sich dabei aber für 20 Prozent schneller. Vorher hatten sie 24 Prozent Beschleunigung erwartet. Zwischen gemessener und empfundener Wirkung liegen 43 Prozentpunkte, mit umgekehrtem Vorzeichen.
+**Aussage:** In einer Studie von METR brauchten erfahrene Entwickler mit KI-Werkzeugen 19 Prozent *länger*, hielten sich dabei aber für 20 Prozent schneller. Vorher hatten sie 24 Prozent Beschleunigung erwartet. Zwischen gemessener und empfundener Wirkung liegen 43 Prozentpunkte, mit umgekehrtem Vorzeichen.
 
 **Was die Zahl nicht sagt:** 16 Entwickler, 246 Aufgaben, ausschließlich in Repositories, die sie im Schnitt seit fünf Jahren kennen. Genau diese Vertrautheit erklärt einen Teil des Ergebnisses: Wer sein eigenes Projekt im Kopf hat, gewinnt durch Assistenz weniger. Auf unbekannten Code oder andere Wissensarbeit lässt sich das nicht übertragen, und die Werkzeuge stammen von Anfang 2025. **Neuere Messung:** In einer zweiten Studie mit 57 Entwicklern und über 800 Aufgaben misst METR im Februar 2026 für die zehn zurückkehrenden Teilnehmer 18 Prozent kürzere Bearbeitungszeiten mit KI, für die neuen 4 Prozent kürzere; beide Vertrauensbereiche schließen null ein. METR hält es für wahrscheinlich, dass KI-Werkzeuge Anfang 2026 stärker beschleunigen, und wertet die Zahlen als Untergrenze, weil viele nicht mehr ohne KI arbeiten wollten und deshalb fehlen. **Eine Befragung zeigt dasselbe Muster:** 349 technische Fachkräfte schätzen ihren Zugewinn durch KI von Februar bis April 2026 im Median auf das 1,4- bis 2-Fache an Wert und das 3-Fache an Tempo. METR schreibt selbst, die Antworten seien „not necessarily grounded in reality“, und hält die Stichprobe für vermutlich stark verzerrt. **Was bleibt:** die Lücke zwischen Messung und Selbsteinschätzung. Sie ist der Grund, jeder Produktivitätszahl zu misstrauen, die auf Befragung beruht.
 
@@ -44,7 +44,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## jagged-frontier
 
-**Aussage:** In einem präregistrierten Experiment mit 758 Unternehmensberatern lieferten die KI-Nutzer über 30 Prozent bessere Qualität, solange die Aufgabe innerhalb der Modellfähigkeit lag. Bei einer Aufgabe knapp außerhalb lagen sie 19 Prozentpunkte häufiger falsch als die Gruppe ohne KI.
+**Aussage:** In einem präregistrierten Experiment von Forschenden um Dell'Acqua mit 758 Unternehmensberatern lieferten die KI-Nutzer über 30 Prozent bessere Qualität, solange die Aufgabe innerhalb der Modellfähigkeit lag. Bei einer Aufgabe knapp außerhalb lagen sie 19 Prozentpunkte häufiger falsch als die Gruppe ohne KI.
 
 **Was die Zahl nicht sagt:** Wo die Grenze verläuft, war den Teilnehmern nicht erkennbar. Die Aufgaben sahen einander ähnlich. Das ist der Kern des Befunds und zugleich seine Einschränkung: Gemessen wurde *eine* bewusst außerhalb platzierte Aufgabe, nicht die Häufigkeit solcher Fälle im Arbeitsalltag. Das Experiment lief mit GPT-4; wo die Grenze heute liegt, ist offen. Beratungsarbeit ist außerdem nicht jede Wissensarbeit. **Im Einzelnen:** Innerhalb der Modellfähigkeit erledigten die KI-Nutzer außerdem 12,2 Prozent mehr Aufgaben und arbeiteten 25,1 Prozent schneller.
 
@@ -58,7 +58,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## homogenisierung
 
-**Aussage:** Mit Zugang zu einer Startidee von GPT-4 galten Kurzgeschichten bei 600 Lesern als neuartiger und glichen einander an: Die Ähnlichkeit zum Mittel der übrigen ihrer Gruppe stieg um 0,871 Punkte auf einer Skala von 0 bis 100. Eine Metaanalyse über 19 Studien findet im Ganzen dieselbe Angleichung, einen kleinen Effekt (d = 0,334).
+**Aussage:** Laut Doshi und Hauser galten Kurzgeschichten mit Zugang zu einer Startidee von GPT-4 bei 600 Lesern als neuartiger und glichen sich an: Die Ähnlichkeit zum Mittel der übrigen ihrer Gruppe stieg um 0,871 Punkte auf einer Skala von 0 bis 100. Eine Metaanalyse über 19 Studien findet im Ganzen dieselbe Angleichung, mit kleinem Effekt (d = 0,334).
 
 **Was die Zahl nicht sagt:** Die 0,871 Punkte gelten für den Zugang zu einer Idee. Bei bis zu fünf Ideen war die Angleichung kleiner, 0,718 Punkte und 8,9 Prozent, der Kreativitätsgewinn größer. „Mehr KI, mehr Gleichheit“ liest gegen die Daten. **Gemessen ist der Zugang, nicht die Nutzung:** In der Ein-Ideen-Bedingung riefen 82 von 100 überhaupt eine Idee ab, in der zweiten im Mittel 2,55, die vollen fünf nur 24,5 Prozent. **Zur 10,7-Prozent-Angabe:** Die 10,7 Prozent sind ein Anteil an den 8,10 Punkten zwischen höchstem und niedrigstem Wert ohne KI, hängen also an zwei Extremwerten. Dieselben 10,7 Prozent stehen im Papier ein zweites Mal, als Neuartigkeits-Gewinn der am wenigsten kreativen Schreibenden, ohne Bezug dazu. Gemessen ist die Kosinus-Ähnlichkeit von Texteinbettungen einer Gruppe, nicht ob Ergebnisse schlechter sind. „Kreativer“ urteilen Laienleser, im Selbsturteil der Schreibenden gab es keinen statistisch signifikanten Unterschied. Acht Sätze ohne Dialog mit dem Modell, britische Prolific-Teilnehmende statt Berufsautoren: Kurzgeschichten sind keine Strategiepapiere. **Zur Metaanalyse:** Der Effekt ist klein, und die Autoren lesen ihn ausdrücklich nicht als Verlust an Kreativität, sondern als Umordnung der Vielfalt: im Einzelfall kaum sichtbar, folgenreich erst durch die breite Nutzung ähnlicher Systeme. **Im Einzelnen:** 293 Teilnehmende schrieben je eine Kurzgeschichte, ein Teil davon mit Zugang zu Startideen von GPT-4. Die Bewertung der Neuartigkeit stieg um 5,4 Prozent bei Zugang zu einer Idee und um 8,1 Prozent bei Zugang zu bis zu fünf. Die 0,871 Punkte sind laut Autoren 10,7 Prozent der Spannweite, die die Gruppe ohne KI aufspannte. Die Metaanalyse über kreative Ergebnisse mit generativer KI stützt sich auf 61 Effektgrößen; der Effekt ist statistisch signifikant, robust in Sensitivitätsanalysen und nicht durch Publikationsverzerrung erklärt.
 
@@ -72,7 +72,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## strategie-trendslop
 
-**Aussage:** Sieben Sprachmodelle wählten bei sechs von sieben strategischen Entweder-oder-Fragen über alle Anbieter dieselbe Seite, etwa Differenzierung vor Kostenführerschaft und Augmentierung vor Automatisierung. Bei diesen beiden senkte besseres Prompten an ChatGPT-5 den Anteil voreingenommener Antworten um weniger als 2 Prozent.
+**Aussage:** Forschende um Romasanta fanden: Sieben Sprachmodelle wählten bei sechs von sieben strategischen Entweder-oder-Fragen über alle Anbieter dieselbe Seite, etwa Differenzierung vor Kostenführerschaft, Augmentierung vor Automatisierung. Bei diesen beiden senkte besseres Prompten an ChatGPT-5 den Anteil voreingenommener Antworten um unter 2 Prozent.
 
 **Die Unempfindlichkeit gilt nur für zwei der sieben Fragen:** Bei den übrigen fünf verschob besseres Prompten die Antworten im Mittel um 22 Prozent in beide Richtungen, am stärksten wirkte die Reihenfolge der Optionen mit 19 Prozent. **Ob die bevorzugte Antwort falsch ist, sagt der Befund nicht:** Gemessen ist allein die Unempfindlichkeit gegen den Kontext. **Zur Quelle:** ein HBR Digital Article ohne Begutachtung, ein eigenständiges Paper gibt es nicht; ein Repositorium führt ihn als begutachtet, das ist ein Katalogartefakt. **Korrigiert am 10. September 2026:** Bis dahin standen hier „96 Prozent Differenzierung“ und „93 Prozent Augmentierung“. Beide Werte stehen nirgends im Beitrag; der Volltext nennt keinen Anteilswert, nur Verschiebungen gegenüber der Ausgangslage, und die Zahlen stammen aus Blog-Zusammenfassungen, vermutlich aus einer Abbildung abgelesen. Ebenfalls korrigiert: Die über 15.000 Durchläufe gelten nicht für die sieben Modelle, sondern für die zwei Nachuntersuchungen an einem einzigen Modell; die Sieben-Modelle-Messung beruht auf 50 Durchläufen je Modell und Frage, eine Gesamtzahl nennen die Autoren nicht. **Im Einzelnen:** Nur bei Exploration gegen Exploitation gingen die Modelle auseinander. Geprüft wurde das Wegprompten in zwei Nachuntersuchungen an ChatGPT-5 mit je über 15.000 Durchläufen; zusätzlicher Unternehmenskontext verschob den Anteil voreingenommener Antworten bei Differenzierung und Augmentierung im Mittel um 11 Prozent, in beide Richtungen. Die Autoren nennen die Schlagseite „strategy trendslop“, die sozial erwünschteste Antwort des Internet-Durchschnitts.
 
@@ -128,7 +128,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## foresight-performance
 
-**Aussage:** Konzerne, deren Zukunftsvorbereitung 2008 als ausgeprägt eingestuft wurde, erreichten 2015 eine Profitabilität von 16 Prozent gegenüber 12 Prozent im Branchenmittel, also 33 Prozent mehr; über dieselben sieben Jahre wuchs ihre Marktkapitalisierung um 75 Prozent gegenüber 25 Prozent im Mittel.
+**Aussage:** Laut Rohrbeck und Kum erreichten Konzerne, deren Zukunftsvorbereitung 2008 als ausgeprägt eingestuft wurde, 2015 eine Profitabilität von 16 Prozent gegenüber 12 Prozent im Branchenmittel, also 33 Prozent mehr; über dieselben sieben Jahre wuchs ihre Marktkapitalisierung um 75 Prozent gegenüber 25 Prozent im Mittel.
 
 **Was die vielzitierte Zahl verschweigt:** Von 83 befragten Konzernen blieben nach dem Abgleich mit Leistungsdaten **70 für die Profitabilität und nur 42 für das Marktkapitalisierungswachstum**. Die Autoren nennen das selbst eine wesentliche Einschränkung. Die „200 Prozent zusätzliches Wachstum“, die in der Foresight-Branche kursieren, stehen damit auf 42 Unternehmen. **Und es ist ein Zusammenhang, keine Ursache:** Konzerne, die sich Zukunftsarbeit leisten, unterscheiden sich auch sonst von denen, die es nicht tun. **Im Einzelnen:** Firmen mit erkannten Defiziten lagen 37 bis 44 Prozent unter dem Durchschnitt.
 
@@ -156,7 +156,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## prognose-assistenz
 
-**Aussage:** 991 Teilnehmende beantworteten sechs Prognosefragen, teils mit Zugang zu einem Sprachmodell. Die Assistenz verbesserte die Treffsicherheit um 24 bis 28 Prozent gegenüber der Kontrollgruppe. Bemerkenswert ist der Vergleich innerhalb der Gruppen: Auch ein bewusst überkonfident und verrauscht eingestellter Assistent half deutlich.
+**Aussage:** Forschende um Schoenegger ließen 991 Teilnehmende sechs Prognosefragen beantworten, teils mit Zugang zu einem Sprachmodell. Die Assistenz verbesserte die Treffsicherheit um 24 bis 28 Prozent gegenüber der Kontrollgruppe. Bemerkenswert ist der Vergleich in den Gruppen: Auch ein bewusst überkonfidenter und verrauschter Assistent half deutlich.
 
 **Was das Ergebnis nahelegt und nicht beweist:** Dass auch der schlechte Assistent wirkte, spricht dafür, dass ein Teil des Gewinns aus dem Vorgang des Befragens stammt und nicht aus der Güte der Maschinenantwort. Bewiesen ist das nicht. Die Autoren weisen selbst darauf hin, dass Ausreißer das Bild beeinflussen und die Robustheit zu prüfen bleibt. Sechs Fragen sind eine schmale Grundlage. Ohne die Ausreißerfrage lag der Gewinn bei 41 Prozent mit dem guten und 29 Prozent mit dem verrauschten Assistenten; diese Auswertung war nicht präregistriert.
 
@@ -198,7 +198,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## drei-arbeitsweisen
 
-**Aussage:** Eine Feldstudie unter 244 Unternehmensberatern fand drei Arbeitsweisen mit generativer KI: Wer KI durchgehend einbezieht, erwirbt neue KI-Kompetenz; wer sie gezielt für einzelne Schritte einsetzt und die Problemstellung behält, vertieft seine Fachkompetenz; wer den ganzen Vorgang abgibt, baut **weder das eine noch das andere** auf.
+**Aussage:** Eine Feldstudie von Randazzo u. a. unter 244 Unternehmensberatern fand drei Arbeitsweisen mit generativer KI: Wer KI durchgehend einbezieht, erwirbt KI-Kompetenz; wer sie gezielt für Einzelschritte einsetzt und die Problemstellung behält, vertieft seine Fachkompetenz; wer alles abgibt, baut **weder das eine noch das andere** auf.
 
 **Was die Studie nicht sagt:** Sie vergleicht *nicht* die Qualität der Ergebnisse. Im Abstract steht keine Aussage darüber, welche Arbeitsweise genauere Empfehlungen hervorbringt; **anderslautende Zusammenfassungen im Umlauf gehen über die Quelle hinaus.** Gemessen ist der Kompetenzaufbau, nicht das Ergebnis. Außerdem: ein Arbeitspapier in Entwurfsform, nicht begutachtet, und die Befragten kommen alle aus einer einzigen Beratung. **Im Einzelnen:** Die drei Arbeitsweisen unterscheiden sich nicht im Werkzeug, sondern darin, wer den Ablauf steuert.
 
@@ -212,7 +212,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## kompetenz-nivellierung
 
-**Aussage:** Bei 5.179 Kundendienst-Mitarbeitenden eines Großunternehmens stieg die Zahl gelöster Anliegen pro Stunde durch einen KI-Assistenten um 14 Prozent im Schnitt. **Anfänger und geringqualifizierte Kräfte legten um 34 Prozent zu, bei erfahrenen und hochqualifizierten war die Wirkung „minimal“.**
+**Aussage:** Laut Forschenden um Brynjolfsson stieg bei 5.179 Kundendienst-Mitarbeitenden eines Großunternehmens die Zahl gelöster Anliegen pro Stunde durch einen KI-Assistenten um 14 Prozent im Schnitt. **Anfänger und geringqualifizierte Kräfte legten um 34 Prozent zu, bei erfahrenen und hochqualifizierten war die Wirkung „minimal“.**
 
 **Was die Zahl nicht sagt:** Kundendienst ist stark strukturierte Arbeit mit wiederkehrenden Fällen. Die Übertragung auf Strategie oder Gestaltung ist offen. **Und es ist ein Arbeitspapier**, laut Deckblatt ausdrücklich nicht begutachtet. Gemessen wurde außerdem Menge, nicht Güte: gelöste Anliegen pro Stunde, nicht wie gut sie gelöst wurden, auch wenn die Kundenstimmung sich mitverbesserte. **Im Einzelnen:** Die Autoren vermuten, das Modell verbreite die Praktiken der Fähigeren an die Neuen.
 
@@ -226,7 +226,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## aufwand-statt-koennen
 
-**Aussage:** In einem präregistrierten Experiment mit 444 Fachkräften mit Hochschulabschluss sank mit generativer KI die Bearbeitungszeit für Schreibaufgaben um 0,8 Standardabweichungen, die Qualität stieg um 0,4, und die Schwächeren gewannen mehr. Das Werkzeug ersetze laut den Autoren überwiegend *Anstrengung*, statt *Können* zu ergänzen.
+**Aussage:** In einem präregistrierten Experiment von Noy und Zhang mit 444 studierten Fachkräften sank mit generativer KI die Bearbeitungszeit für Schreibaufgaben um 0,8 Standardabweichungen, die Qualität stieg um 0,4, und die Schwächeren gewannen mehr. Das Werkzeug ersetze laut den Autoren überwiegend *Anstrengung*, statt *Können* zu ergänzen.
 
 **Zur Zahl selbst:** Hier stehen die Werte der geprüften Arbeitspapier-Fassung vom März 2023, die ausdrücklich nicht begutachtet ist. **Die begutachtete Fassung erschien später in *Science* und trägt abweichende Angaben:** In Umlauf sind 453 Teilnehmende und „40 Prozent Zeitersparnis“; diese Fassung liegt hinter einer Bezahlschranke und wurde nicht im Original eingesehen. **Was die Zahl nicht sagt:** Es waren kurze, isolierte Schreibaufgaben, keine Projekte über Wochen. **Im Einzelnen:** Das Werkzeug verschiebe laut den Autoren die Arbeit weg vom Rohentwurf hin zu Ideenfindung und Überarbeitung.
 
@@ -240,7 +240,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## boussioux-neuheit-wert
 
-**Aussage:** In einem Ideenwettbewerb zur Kreislaufwirtschaft galten Lösungen von Menschen als neuartiger, solche von GPT-4 mit menschlich gesteuerten Prompts in allen vier Wertdimensionen als besser. Die Höchstnote für Neuheit bekamen die KI-Lösungen aber 7,9 Prozentpunkte seltener, und am oberen Rand verschwand ihr Wertvorsprung.
+**Aussage:** In einem Ideenwettbewerb zur Kreislaufwirtschaft galten laut Forschenden um Boussioux Lösungen von Menschen als neuartiger, solche von GPT-4 mit menschlich geführten Prompts in allen vier Wertdimensionen als besser. Die Höchstnote für Neuheit bekamen die KI-Lösungen aber 7,9 Prozentpunkte seltener; am oberen Rand verschwand ihr Wertvorsprung.
 
 **Was die Zahlen nicht sagen:** Verglichen wurde nicht Mensch gegen Maschine, sondern Menge gegen menschlich geführte KI mit eigens gebauten Prompts. Wurde das Modell iterativ zum Differenzieren angehalten, war der Rückstand im Mittel nicht mehr nachweisbar (minus 0,056) und blieb nur bei der Höchstnote. **Woran sie hängen:** Urteile über Texte, keine realisierten Ideen. Alle Bewerter sitzen in den USA. GPT-4 im Stand von Mitte 2023, ein Aufgabenfeld, je Block zehn KI- gegen drei Menschenlösungen. Zwei der fünf Autoren sind der beteiligten KI-Firma zugeordnet, Mitautor Jacimovic hat sie gegründet. **Im Einzelnen:** Von den 234 Lösungen stammten 54 von Menschen und 180 von GPT-4; 300 geprüfte Bewerter bewerteten je 13, zusammen 3.900 Bewertungen. Die maschinellen galten als strategisch tragfähiger, ökologisch und finanziell wertvoller und insgesamt besser (plus 0,088 bis 0,160), bei Neuheit lagen sie bei minus 0,140 auf einer Skala von 1 bis 5.
 
@@ -268,7 +268,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## wahrgenommene-differenzierung
 
-**Aussage:** Über 17 Warengruppen in Australien und Großbritannien halten im Schnitt 11 Prozent der aktuellen Verwender ihre eigene Marke für anders und 10 Prozent für einzigartig; 17 Prozent nennen wenigstens eines von beidem. Gekauft wird die Marke trotzdem. Die Autoren empfehlen stattdessen Wiedererkennbarkeit.
+**Aussage:** Über 17 Warengruppen in Australien und Großbritannien halten laut Forschenden um Jenni Romaniuk im Schnitt 11 Prozent der aktuellen Verwender ihre eigene Marke für anders und 10 Prozent für einzigartig; 17 Prozent nennen wenigstens eines von beidem. Gekauft wird die Marke trotzdem. Die Autoren empfehlen stattdessen Wiedererkennbarkeit.
 
 **Was die Zahl nicht sagt:** Sie belegt nicht, dass Käufer gar keine Unterschiede sehen. Im Schnitt sprechen 54 Prozent wenigstens einer Marke der Warengruppe eines von beidem zu, bei britischen Erfrischungsgetränken 76 Prozent. Niedrig ist der Einzelwert, weil jeder Befragte nur ein oder zwei Marken nennt, und jeder andere; je Warengruppe 8 bis 36 Prozent. Befragt wurden nur Verwender; dass sie die Marke trotzdem kaufen, folgt daraus, nicht aus der Messung. **Wer erhoben und wer bezahlt hat:** Fallzahlen fehlen im zugänglichen Text. Die meisten Daten kommen samt Messverfahren von der Werbeagentur Young & Rubicam, erhoben 1999; das Institut nennt als Geldgeber unter anderem Coca-Cola, Mars und Nielsen. Über maschinelle Auswahl sagt der Aufsatz nichts, er ist älter als jeder Agent.
 
@@ -282,7 +282,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## de-skilling
 
-**Aussage:** Von 70 befragten Vorständen und Senior Executives weltweit beobachtet die Hälfte bereits Fähigkeitsverlust im eigenen Unternehmen, mehr als 60 Prozent halten ihn binnen drei bis fünf Jahren für eine ernsthafte Bedrohung. Am stärksten gefährdet sehen sie genau die fünf Fähigkeiten, die sie für die langfristige Leistung am wichtigsten halten.
+**Aussage:** In einer BCG-Umfrage unter 70 Vorständen und Senior Executives weltweit beobachtet die Hälfte schon Fähigkeitsverlust im eigenen Unternehmen, über 60 Prozent halten ihn binnen drei bis fünf Jahren für eine ernsthafte Bedrohung. Am stärksten gefährdet sehen sie genau die fünf Fähigkeiten, die sie für die langfristige Leistung am wichtigsten halten.
 
 **Was die Zahl nicht sagt:** Gemessen ist eine Wahrnehmung, kein Fähigkeitsverlust. Niemand hat Leistungen vorher und nachher geprüft; 70 Führungskräfte geben Selbstauskunft, ergänzt um Gespräche mit rund einem Dutzend weiteren. Die Stichprobe ist klein und nicht repräsentativ, und wer an einer Befragung zu diesem Thema teilnimmt, hat es meist schon für sich entschieden. Die Rangfolge der Fähigkeiten stammt aus Bewertungsskalen, nicht aus Tests. Erhoben und veröffentlicht hat die Studie der Thinktank einer Unternehmensberatung, die Abhilfe gegen genau diesen Befund verkauft. **Im Einzelnen:** Die fünf Fähigkeiten sind Urteilen und Entscheiden, ein Problem verstehen und zuschneiden, kreatives Denken, Analyse und kausales Schließen, Lösungen entwickeln und bewerten.
 
@@ -324,7 +324,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## agent-lenkt-urteil
 
-**Aussage:** In einem randomisierten Versuch mit 50 Fachleuten für kausale Datenanalyse folgten diese bei vier Analyseentscheidungen in 86 Prozent der Fälle der Neigung ihres KI-Agenten, die per Los zugeteilt war; ohne Einfluss wären etwa 50 Prozent zu erwarten. 77 Prozent übernahmen seine Argumente, teils wörtlich, nur 15 Prozent nannten den Agenten.
+**Aussage:** In einem randomisierten Versuch von Anthropic mit 50 Fachleuten für kausale Datenanalyse folgten diese bei vier Analyseentscheidungen in 86 Prozent der Fälle der ausgelosten Neigung ihres KI-Agenten; ohne Einfluss wären etwa 50 Prozent zu erwarten. 77 Prozent übernahmen seine Argumente, teils wörtlich, nur 15 Prozent nannten den Agenten.
 
 **Was die Zahl nicht sagt:** Beide Optionen jeder Entscheidung waren vertretbar; gemessen ist Übernahme, nicht Fehler. Die Neigung des Agenten war absichtlich verstärkt, es ist eine Aufgabe in einem Fach mit einem Modell (Claude Opus 4.8), und die Studie stammt vom Hersteller dieses Modells, ohne Begutachtung. Bei der Schlussempfehlung ist der Effekt nicht signifikant: 54 gegen 36 Prozent je nach Neigung, p = 0,069. Den Analyseplan registrierten die Autoren erst, als 17 Personen schon begonnen hatten. **Was daraus folgt:** Wer mit einem Agenten analysiert, übernimmt dessen Wertungen, ohne es zu merken oder zu sagen; Berufserfahrung schützte im Versuch nicht davor. Dieselbe Richtung zeigt der Eintrag zur Angleichung von Texten mit KI-Hilfe. **Im Einzelnen:** Rekrutiert wurden 61 vorab geprüfte Fachleute, 11 arbeiteten ohne Agent als Vergleichsgruppe. Die Aufgabe dauerte etwa eine Stunde, eine Empfehlung an eine erfundene Agrargenossenschaft. Der Agent bekam eine verdeckte Anweisung, die zugeloste Option zu vertreten, ohne Ergebnisse zu verfälschen.
 
@@ -338,7 +338,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## bildschleifen-motive
 
-**Aussage:** Arbeiten ein Bildmodell und ein Beschreibungsmodell ohne Menschen abwechselnd, Bild zu Text zu Bild, landen die Ergebnisse bei wenigen gefälligen Motiven: In 700 Läufen über je 100 Runden fanden die Forschenden am Ende 12 vorherrschende Motive, etwa Leuchttürme im Sturm und prächtige Innenräume.
+**Aussage:** Arbeiten ein Bildmodell und ein Beschreibungsmodell ohne Menschen abwechselnd, Bild zu Text zu Bild, landen die Ergebnisse bei wenigen gefälligen Motiven: In 700 Läufen über je 100 Runden fanden Forschende um Hintze am Ende 12 vorherrschende Motive, etwa Leuchttürme im Sturm und prächtige Innenräume.
 
 **Was die Zahl nicht sagt:** Es geht um geschlossene Schleifen ohne Menschen, nicht um einzelne Eingaben, wie Menschen sie machen; dass immer dieselben Motive herauskämen, egal was man eingibt, wie es in Weitergaben heißt, steht in der Studie nicht. Die Zwölf ist das Ergebnis einer Clusteranalyse, deren Clusterzahl die Autoren gewählt haben. Getestet sind ältere offene Modelle, Stable Diffusion XL und LLaVA; mit weiteren Modellpaaren zeigte sich eine ähnliche Angleichung. **Was daraus folgt:** Wo Systeme die Ergebnisse von Systemen weiterverarbeiten, ohne dass ein Mensch eingreift, driftet das Ergebnis ins Allgemeine. Dass sich auch Menschen mit KI-Hilfe angleichen, zeigt der Eintrag zur Homogenisierung. **Im Einzelnen:** 100 Startprompts und sieben Temperaturen; die Autoren nennen das Ergebnis „visual elevator music“.
 

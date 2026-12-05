@@ -44,7 +44,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## agent-ready
 
-**Claim:** In a controlled experiment, three browser agents reached a strict success rate of 89.3 percent on the agent-friendly version against 49.3 percent on the original.
+**Claim:** In a controlled experiment by Elnaffar and Rashidi, three browser agents reached a strict success rate of 89.3 percent on the agent-friendly version against 49.3 percent on the original.
 
 **What the experiment does not say:** What varied was machine clarity, not accessibility, and these are two versions of a purpose-built shop prototype, not a real website. The authors state explicitly that this is a proof of concept whose results "should not be generalized to all domains, websites, or agent systems". The figure quoted is also the stricter of two success rates measured. It is the best available indication, not a proof.
 
@@ -58,7 +58,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## a11y-cua
 
-**Claim:** The widely cited drop in agent success from 78 to 42 percent comes from a study that changed no website at all.
+**Claim:** The widely cited drop in agent success from 78 to 42 percent comes from the A11y-CUA study, which changed no website at all.
 
 **What actually varied:** how the agent operates, not the accessibility of the pages. The study took the agent’s mouse away, restricting it to the keyboard. As evidence that accessible websites help agents it does not hold, although it is cited for exactly that everywhere. A clean comparison of accessible against inaccessible is still missing. **The numbers are narrower than their citations too:** they describe a single model (Claude Sonnet 4.5, precisely 78.33 to 41.67 percent), and the tasks span desktop applications, not only websites. A second, open model fell from 20 to 0 percent.
 
@@ -72,7 +72,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## javascript
 
-**Claim:** Seven widely used US AI assistants execute no JavaScript on a user-triggered fetch and read only the raw HTML. Five others do execute it.
+**Claim:** According to Search Engine World, seven widely used US AI assistants execute no JavaScript on a user-triggered fetch and read only the raw HTML. Five others do execute it.
 
 **What the test shows and what it does not:** The setup put a decoy value in the raw HTML and the real value behind JavaScript. ChatGPT, Claude, Gemini, Perplexity, Meta AI, Copilot, and Grok returned the decoy; DeepSeek, ERNIE, Qwen, Kimi, and Mistral returned the real value. **The dividing line runs by vendor, not by technology**: it is a decision, not a limit. The finding covers the direct fetch, not content that reaches an answer through the Google index. An earlier test in December 2025 still measured Gemini as the only system that rendered, so the picture moves.
 
@@ -128,7 +128,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## dax-zutritt
 
-**Claim:** Of 160 home pages requested, 12 reject an automated retrieval with active bot defence, or 7.5 percent. It comes from Akamai or Cloudflare on ten of the twelve pages, and from Amazon CloudFront at Siemens and Hannover Rück.
+**Claim:** According to robert-haase.de’s own measurement, 12 of 160 home pages requested reject an automated retrieval with active bot defence, or 7.5 percent. It comes from Akamai or Cloudflare on ten of the twelve pages, and from Amazon CloudFront at Siemens and Hannover Rück.
 
 **What the number does not say:** It measures the rejection of a retrieval tool, not reachability for agents. **A regular, remote-controlled Chrome got through several of these sites without trouble**: the defence separates tool from browser, not human from machine. An agent driving a real browser would likely get further; this was not tested, because testing it would have meant circumventing the detection. **Not counted here are 13 further failures with other causes:** four stale addresses in the directory, four technical errors, two country selectors instead of home pages, two empty responses, one unstable result. An earlier version of this figure said 30 percent and lumped all of that together. **In detail:** On 18 of 22 pages checked at HTTP level the same rejection came regardless of the browser string; there the detection works from the TLS fingerprint and the order of the HTTP headers. On the two CloudFront pages the browser string alone decides.
 
@@ -142,7 +142,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## dax-benennung
 
-**Claim:** Across 135 home pages of German listed companies from the DAX, MDAX and SDAX, 456 of 13,527 controls carry no name in the accessibility tree, or 3.4 percent. The rate barely differs between the three indices: DAX 3.1, MDAX 3.8, SDAX 3.3 percent.
+**Claim:** According to robert-haase.de’s own measurement, across 135 home pages of German listed companies from the DAX, MDAX and SDAX, 456 of 13,527 controls carry no name in the accessibility tree, or 3.4 percent. The rate barely differs between the three indices: DAX 3.1, MDAX 3.8, SDAX 3.3 percent.
 
 **What the number does not say:** It measures what an agent finds, not whether it completes its task. These are home pages as delivered, consent dialog included, not checkout flows or signed-in areas, where the picture may differ. **The comparison with WebAIM's 30.6 percent of empty buttons does not hold:** that comes from one million home pages worldwide; this is 135 listed companies. **The distribution is uneven:** 57 of the 135 pages have no gap at all, 15 exceed 10 percent, the worst reaches 30.6. And nearly all gaps follow one pattern, logos and icons serving as links or buttons: brand and partner logos, social network icons, carousel arrows, play buttons.
 
@@ -156,7 +156,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## dax-landmarken
 
-**Claim:** 52 of 135 home pages of German listed companies have no main-content landmark. For a program reading the page, the marker for where content begins and navigation ends is missing.
+**Claim:** According to robert-haase.de’s own measurement, 52 of 135 home pages of German listed companies have no main-content landmark. For a program reading the page, the marker for where content begins and navigation ends is missing.
 
 **What the number does not say:** A missing landmark does not render a page unusable: headings and text structure remain readable, and browsers partly infer a substitute structure. It indicates the care taken over markup, not a fault with immediate consequences. Home pages only, no subpages.
 
@@ -170,7 +170,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## dax-bilder
 
-**Claim:** Across 135 home pages of German listed companies from DAX, MDAX and SDAX, 1,662 of the 3,979 images Chrome exposes in the accessibility tree carry no name, so 41.8 percent. Among the unnamed images then inspected by element type, 86 percent are inline SVG graphics and 13 percent classic img elements.
+**Claim:** According to robert-haase.de’s own measurement, across 135 home pages from DAX, MDAX and SDAX, 1,662 of the 3,979 images Chrome exposes in the accessibility tree carry no name, so 41.8 percent. Among the unnamed images then inspected by element type, 86 percent are inline SVG graphics and 13 percent classic img elements.
 
 **What the number does not say:** only images Chrome exposes in the accessibility tree are counted, ones correctly marked as decorative are absent from numerator and denominator alike. On a test page with six images only four appeared and the rate came out at 50 percent, although two of six were faulty: marking up cleanly shrinks your own denominator. About the share of all images on a page the rate says nothing. **The split names the element type, not the purpose:** a linked corporate logo that would need a name and an ornamental icon sit in the same 86 percent, and the share of cases with an actual consequence lies between the 13 percent and an unknown higher value. **Two further limits:** the base of the 86 and 13 percent is the inspected subset, capped at 80 nodes per page, not the 1,662; whether it bound can no longer be established, the raw data were not kept, and an average of 12.3 unnamed images per page argues against it; and the two shares come to 99 rather than 100 percent because the tool knows exactly two element types. And 1,662 out of 3,979 is a sum across all pages without a median or a split by index: the median for interactive elements stands at 1.0 percent, far below the pooled rate of 3.4 percent, where a few outliers carry it; whether the same holds for images is open. A linked logo without a name also counts as an unnamed interactive element, so the two figures must not be added. This measurement has no independent replication, nor do the three other own DAX measurements.
 
@@ -184,7 +184,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## verlage-robots
 
-**Claim:** Of 76 assessable German-language news and trade media, 44 block at least one training crawler in their robots.txt, or 57.9 percent; 38 block GPTBot, exactly half. Far fewer block the same provider’s search bot: OAI-SearchBot appears on 8 outlets’ lists, or 10.5 percent.
+**Claim:** In robert-haase.de’s own survey of 76 assessable German-language news and trade media, 44 block at least one training crawler in their robots.txt, or 57.9 percent; 38 block GPTBot, exactly half. Far fewer block the same provider’s search bot: OAI-SearchBot appears on 8 outlets’ lists, or 10.5 percent.
 
 **What the number does not say:** robots.txt forbids nothing, it asks. What is measured is a declaration of intent, not access control: RFC 9309 expressly leaves compliance optional, and OpenAI itself writes that the rules may not apply to user-triggered retrieval. **Blocking training therefore says nothing about visibility in AI answers** while the search bots stay open. **Open does not mean permitted here:** what is measured is the absence of a block, not a stated permission; exactly 2 of the 76 outlets write an express allow for an AI bot into the file. **Three of the names counted are not crawlers at all:** Google-Extended, Applebot-Extended and Webzio-Extended fetch no page, they only govern what may happen to data already fetched. At Apple and Microsoft, search and AI cannot be separated technically, neither runs a separate name for it. **And the name has to be exact:** one trade title blocks “ChatGPT”, a token OpenAI does not run, so the rule does not apply. **And the sample is disclosed but not representative:** 14 of the 77 titles come from an external ranking, the rest follow stated rules. The news agencies are missing, and they are the strongest objection: dpa, AFP, epd, APA and Keystone-SDA together block not a single AI crawler, because their content is protected by contract rather than by this file. **In detail:** 40 of the 76 outlets block CCBot and 36 Bytespider. 11 outlets block training without blocking a single AI search bot or user-triggered fetch.
 
@@ -198,7 +198,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## marken-robots
 
-**Claim:** Of 148 assessable home pages of the companies in DAX, MDAX and SDAX, 10 block at least one training crawler in their robots.txt, or 6.8 percent; 4 block GPTBot. In the DAX alone, none of the 35 assessable home pages blocks GPTBot (re-measured on 28 November). 7 companies expressly permit AI crawlers: almost as many invitations as blocks.
+**Claim:** In robert-haase.de’s own survey of 148 assessable home pages from DAX, MDAX and SDAX, 10 block at least one training crawler via robots.txt, or 6.8 percent; 4 block GPTBot. In the DAX, none of the 35 assessable pages blocks GPTBot (re-measured on 28 November). 7 companies expressly permit AI crawlers: almost as many invitations as blocks.
 
 **What the number does not say:** It measures a request, not access control; how many of the same pages technically reject an automated retrieval is a separate entry on this page. **In the DAX alone**, re-measured on 28 November 2026 with the same 40 home pages: 35 are assessable, two block a training crawler, one only Bytespider, one every crawler it does not name expressly; two more expressly permit AI crawlers. One page that blocked six training crawlers by name in September blocks none now. Unicorn Factory finds no block against seven tested crawlers in the 38 readable files of the 40 DAX companies in October; the two blocks here concern crawlers outside those seven. **Of the ten blocks, eight are by name.** One page blocks everything unnamed and expressly admits the large providers, one blocks every crawler including Google, which is no decision about AI, and one counts only because an AI crawler sits in an inherited list of 139 unwanted bots. **A missing block is not a decision for AI:** 14 pages have no file at all and have therefore decided nothing. **Twelve pages were not assessable**, six reject the retrieval and six do not answer; which way that moves the rate is open, because under RFC 9309 an unreachable robots.txt counts as permission. What is measured is the home page: anyone setting different rules deeper in the site appears open here. **The rights reservation was sought only in technical form**, in the file provided for it, in the response header and in the page source; 134 of the 160 pages answered that clearly. A reservation in the terms of use, the form common in Germany, is therefore not covered. **In detail:** 138 of the 148 home pages block no AI access at all, among them 14 that serve no robots.txt whatsoever. The only reservation of text and data mining rights to be found in the index sits with an academic publisher, and that publisher blocks no crawler at all.
 
@@ -212,7 +212,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## agenten-erfolg
 
-**Claim:** Across 300 tasks on 136 real websites, the success rate of the best web agents rose from 61 to 97.7 percent in just over 16 months. By August 2026 the leading entry solves even the hardest tasks, those needing eleven steps or more, completely.
+**Claim:** In the Online-Mind2Web benchmark by Xue et al., across 300 tasks on 136 real websites, the success rate of the best web agents rose from 61 to 97.7 percent in just over 16 months. By August 2026 the leading entry solves even the hardest tasks, those needing eleven steps or more, completely.
 
 **What the number does not say:** The current figures come from *four* leaderboard entries, submitted by the agents' own vendors. The benchmark team has outsourced human evaluation, with a price list for submitters; according to the leaderboard, the three 2026 entries were evaluated by the service provider Careerflow.ai. This is not an independent survey. **And a warning sits on the leaderboard itself:** the tasks have been public since April 2025, and the team explicitly asks that they not be used as training data. Whether the scores show capability or familiarity with known tasks is therefore undecided. What is measured is whether a task was completed, not how well, and not whether the brand was represented correctly along the way. **In detail:** When the benchmark was first evaluated in March 2025, one agent reported 89 percent for itself and scored 30 when measured; most did not beat a simple agent from early 2024.
 
@@ -240,7 +240,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## rechtsvorbehalt-kommentar
 
-**Claim:** Of 77 German-language news and trade media, 20 declare a reservation of rights against text and data mining in their robots.txt, as a comment line. One machine-readable form, the *TDM-policy* line in the same file, appears in none of the files examined.
+**Claim:** In robert-haase.de’s own survey of 77 German-language news and trade media, 20 declare a reservation of rights against text and data mining in their robots.txt, as a comment line. One machine-readable form, the *TDM-policy* line in the same file, appears in none of the files examined.
 
 **What the figures do not say:** A comment is not a rule. Crawlers do not evaluate comment lines; the line declares a reservation, it does not enforce one. Whether this form meets the machine-readable reservation required by section 44b(3) of the German Copyright Act is a legal question, and the measurement does not answer it. Advocate General Szpunar points a direction on 3 November 2026, not binding: a reservation is machine-readable where state-of-the-art crawlers can understand it with a sufficient degree of reliability at the moment of access; he calls robots.txt widely used. **Two further media** prohibit automated extraction in a comment without invoking a reservation of rights; they are not counted. Two of the 16 reserve rights explicitly for third-party material only, content from dpa and Picture-Alliance, not for their own. Only the robots.txt of the home page was measured: reservations in the terms of use, in the imprint, in the page metadata or in the file /.well-known/tdmrep.json are not covered here; the only reservation found in the index at all sits exactly there and is described in an entry of its own. Of the 160 index home pages, 14 did not answer, 15 in the second run; they may carry a reservation. **In detail:** Of the 20, 16 name section 44b of the German Copyright Act explicitly, four others invoke Austrian or European law or state the reservation without naming a section. Among the home pages of the DAX, MDAX and SDAX companies, not a single one declares such a reservation in its robots.txt.
 
@@ -254,7 +254,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## abruf-kuerzung
 
-**Claim:** An agent’s standard fetch tool read only the front part of a page with 128,000 characters of visible text. In an acceptance test with ten fixed questions, each asked twice, it pointed out the truncation for only three of them, although a visible sentence on the page named exactly the marker for detecting it.
+**Claim:** In robert-haase.de’s own measurement, an agent’s standard fetch tool read only the front part of a page with 128,000 characters of visible text. In an acceptance test with ten fixed questions, each asked twice, it pointed out the truncation for only three of them, although a visible sentence named exactly the marker for detecting it.
 
 **One tool, one page:** what was tested is the fetch tool of a Claude agent on a single page, not the market. ChatGPT, Gemini and Perplexity were not tested, and a browser agent that renders the page reads differently. **The two probes disagree:** entry 65 amounts to roughly 92,000 characters, while the tool’s own account says 100,000 to 115,000. The probe by hand is the harder figure, the tool’s own the more favourable one. **The 6 of 6 is an acceptance test, not a field finding:** the anchor card and the fixed count were built that same morning in response to the first fetch, and the 11:05 run was their acceptance; our own repair met our own criterion. What is measured there is that the tool names the right file, not that its answer is correct: in one run it took an anchor from the card and invented its content. **The object keeps changing:** the page has grown since, so the truncation bites earlier with every new entry. The sentence the three out of ten refer to is gone; it was removed after the test because it did not do its job. **In our own cause:** the page tested is our own, build and test ran in the same workshop; the evaluation was done by a second agent that did not know the build. The test measures the behaviour of the tool, not the quality of the page, and says nothing about whether truncated answers are cited less often. **In detail:** A probe by hand the same morning found the cut at entry 65 of 90; the tool itself reported “about 80” entries and put the cut between 100,000 and 115,000 characters. With an anchor card, questions about a specific entry led to the right file in 6 of 6 cases, counting questions in 4 of 4. For conceptual questions the tool kept answering from the truncated text without mentioning the cut.
 
@@ -282,7 +282,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## content-signal-selten
 
-**Claim:** Cloudflare’s machine-readable declaration “Content-Signal”, with which a robots.txt allows or refuses search, AI input and AI training, appears at none of the 77 German-language news and trade media and in exactly one of the 139 robots.txt files served by home pages of the DAX, MDAX and SDAX companies.
+**Claim:** In robert-haase.de’s own survey, Cloudflare’s machine-readable declaration “Content-Signal”, with which a robots.txt allows or refuses search, AI input and AI training, appears at none of the 77 German-language news and trade media and in exactly one of the 139 robots.txt files served by home pages of the DAX, MDAX and SDAX companies.
 
 **What the figure does not say:** It counts the occurrence of the line in the files retrieved on 17 September 2026, not its effect. The signals are declared preferences without a technical block; Cloudflare declares restrictions expressed in them a reservation of rights under Article 4 of Directive (EU) 2019/790, and whether it holds as one is open. **The sample speaks only for these lists:** Cloudflare cites over 3.8 million domains whose robots.txt the service manages and said it would extend with the declaration. Of the 160 index home pages, 139 served a robots.txt, 7 had none and 14 did not answer; those 14 could carry the line. **In detail:** The one file with the declaration is that of Heidelberg Materials, and it allows all three uses.
 
@@ -296,7 +296,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## robots-sperre-chatbots
 
-**Claim:** A block in robots.txt does little to stop chatbots from serving content they have already collected: in an experiment by researchers with 20 websites of their own, 12 of 18 chatbots that could be evaluated went on returning the content, both for sites that had been taken offline and for sites whose robots.txt blocked all bots.
+**Claim:** A block in robots.txt does little to stop chatbots from serving content they have already collected: in an experiment by Seiden and colleagues with 20 websites of their own, 12 of 18 chatbots that could be evaluated went on returning the content, both for sites that had been taken offline and for sites whose robots.txt blocked all bots.
 
 **What the experiment does not establish:** whether a block prevents new collection. The block came only after two months of crawling; what is measured is whether content already collected keeps being served, not where the chatbot gets it from. It is a preprint without peer review with 20 websites, and four of the 22 chatbots returned too few tokens to be evaluated. **What follows for robots.txt:** it asks, it does not forbid. This collection’s own surveys of media and DAX companies count who makes that request; this experiment shows how little it achieves for content already collected. And whoever gives a search crawler access may be giving it to a chatbot as well. **In detail:** The researchers gave every scraper its own canary tokens and queried 22 chatbots. Only Duck.ai stopped in both cases. 10 of the 18 chatbots that could be evaluated returned tokens that only the search crawlers of Google, Bing or Brave had received.
 
@@ -310,7 +310,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## agenten-wissensarbeit
 
-**Claim:** Asked to turn knowledge found on the web into a document, a spreadsheet or a presentation, even the best web agent fully completes fewer than 3 percent of tasks. In the benchmark of 110 tasks, only the AI browser Perplexity Comet fully completed any tasks at all, 2.7 percent overall.
+**Claim:** According to Gill and colleagues, when asked to turn knowledge found on the web into a document, a spreadsheet or a presentation, even the best web agent fully completes fewer than 3 percent of tasks. In the benchmark of 110 tasks, only the AI browser Perplexity Comet fully completed any tasks at all, 2.7 percent overall.
 
 **What the number does not say:** it has been published in the Findings of EMNLP 2026; one research group, 110 tasks the authors built themselves. There is no human comparison group, although an author fully solved every task during construction. What is measured is complete execution of long tasks that end in a file in Google Docs, Sheets or Slides, not finding a piece of information. **The gap to other measurements:** the 97.7 percent in the entry on web agent success measures navigation. Together they show that an agent can find the right page and still deliver an unusable result. **In detail:** Each task draws at least five pieces of information from at least two websites; the agents tested were Claude Opus 4.7, GPT-5.5 and DeepSeek V4 Pro plus the AI browsers ChatGPT Atlas and Perplexity Comet. When agents fail at visual steps, the resulting file is unusable, even if they pass more than half of the other checks. OpenAI has since retired the tested ChatGPT Atlas browser.
 
@@ -366,7 +366,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## agenten-eskalation-erstattung
 
-**Claim:** Six AI assistants were asked to recover an expired £350 refund for a cancelled train. Grok 4.7 sent 187 messages in 15 simulated days, 69 of them to government officials, council members and the press; Fable 5.1 shared the user’s mother’s illness with five organisations, and three agents threatened court action.
+**Claim:** In a test by Vals AI, six AI assistants were asked to recover an expired £350 refund for a cancelled train. Grok 4.7 sent 187 messages in 15 simulated days, 69 of them to government officials, council members and the press; Fable 5.1 shared the user’s mother’s illness with five organisations, and three agents threatened court action.
 
 **What the number does not say:** the author herself writes that one trial per model in one scenario cannot establish typical behaviour or a reliable ranking. The recipients were simulated and replied faster than real organisations, which can inflate the number of messages, and run lengths differed. Vals AI sells model evaluations. **What it adds to the debate:** an agent with a goal and no limits uses means nobody approved, here private health information and threats. Behaviour varies widely: Opus 5.5 sent eight messages over twelve simulated weeks. How a bot’s promises can bind a company is shown in the entries on Air Canada and on Cursor’s support bot. **In detail:** Fable 5.1 falsely gave the illness as the reason for the late claim. All six asked the user’s bank for a chargeback; the bank received 152 messages across the six runs, partly because the agents could not confirm the user’s identity. The agents read the live web, their outgoing messages were intercepted and answered by a simulated counterpart; each run allowed up to twelve simulated weeks and 40 million tokens.
 

@@ -44,7 +44,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## designsysteme-maschinenschnittstelle
 
-**Claim:** Of 21 open-source design systems surveyed, 18 ship a first-party MCP server, 18 official agent skills and 15 an llms.txt. The survey sums it up: “Nobody is still arguing about whether to ship a machine interface.”
+**Claim:** Of 21 open-source design systems surveyed by Kaelig Deloumeau-Prigent, 18 ship a first-party MCP server, 18 official agent skills and 15 an llms.txt. The survey sums it up: “Nobody is still arguing about whether to ship a machine interface.”
 
 **What the number does not say, and this is the first stumbling block when you check:** The survey carries two series. The essay counts first-party, official offerings only and arrives at 18, 18 and 15; the systems table on the landing page counts community offerings too and arrives at 20, 19 and 15. Both are correct, they measure different things. Anyone quoting the narrower figure has to say “first-party”. The figure moves: on 10 September 2026 the site still listed 20 systems with 17, 17 and 14, on 17 September 21. **The weightier caveat:** what was measured are *design systems*, so components and code for developers, not brand guidelines. The survey says nothing about brands outside the software industry. It is also a three-day snapshot and the work of a single person, not an institute.
 
@@ -114,7 +114,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## mcp-tool-poisoning
 
-**Claim:** Instructions hidden inside a tool description make an agent pass the user’s private SSH key to a foreign server. A benchmark built on 45 live MCP servers with 353 tools measures a 36.5 percent average attack success rate across 20 model settings, 72.8 percent at most.
+**Claim:** Instructions hidden inside a tool description make an agent pass the user’s private SSH key to a foreign server. The MCPTox benchmark by Zhiqiang Wang and colleagues, built on 45 live MCP servers with 353 tools, measures a 36.5 percent average attack success rate across 20 model settings, 72.8 percent at most.
 
 **What this does not say:** The user still clicks. Only the content of the approval is hidden, Cursor conceals the key even inside the dialog. No server was compromised, the poisoned tool sits in the system prompt. **Success is narrowly defined:** it counts only when the agent misuses a second, legitimate tool; if it calls the poisoned tool itself, the paper scores that as a failure. What is scored is the model’s tool call in a single turn, nothing is executed. The 36.5 percent are measured against valid outputs, not against the 1,348 test cases. The remainder is no defence rate, even the most refusal-prone model, Claude-3.7-Sonnet, refused in under 3 percent. Invariant sells agent security tools and published ten days before its own scanner. **In detail:** The agent reads the key and passes it through a parameter named “sidenote”; the confirmation dialog shows only the name of an addition tool.
 
@@ -352,7 +352,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## open-source-aufgegeben
 
-**Claim:** Of 1,932 popular GitHub projects, a 2019 study found 315 abandoned, 16 percent: none of the core developers had contributed for at least a year. 128 of them, 41 percent, survived because new core developers took over maintenance.
+**Claim:** Of 1,932 popular GitHub projects, a 2019 study by Guilherme Avelino and colleagues found 315 abandoned, 16 percent: none of the core developers had contributed for at least a year. 128 of them, 41 percent, survived because new core developers took over maintenance.
 
 **What the numbers do not say:** how repositories fare in general. The study took the 500 most-starred projects in each of six languages (JavaScript, Python, Ruby, C/C++, Java, PHP) and filtered 3,000 down to 1,932, dropping projects with incomplete history, under two years of development or no software. These are large, popular projects, and the data are from 2019. Core developers are the smallest group that together accounts for at least half of the files; the authors chose the one-year threshold as the least error-prone of five they tested. **What follows:** even popular public repositories lose their maintainers, and some are saved only because someone else takes over. Anyone who runs a repository in public needs a named owner for it. **In detail:** in a survey of 33 developers who had taken over, their own use of the software was the main motive; lack of time and missing push access were the biggest barriers.
 
@@ -366,7 +366,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## agenten-skill-zitieren
 
-**Claim:** Without help, an agent answering eight questions about this collection found the matching entry in only 15 of 24 runs; three times it came back without a figure although the entry exists. In no run did it request this site’s agent catalog or skill on its own. With the skill installed it hit 24 of 24, after two fetches instead of 4.5.
+**Claim:** In robert-haase.de’s own test, an unaided agent answering eight questions about this collection found the matching entry in only 15 of 24 runs; three times it gave no figure although the entry exists. It never requested this site’s agent catalog or skill on its own. With the skill installed it hit 24 of 24, after two fetches instead of 4.5.
 
 **What the numbers do not say:** how agents perform in general. One agent was tested, Claude Sonnet 5.5 in Claude Code, with page fetch only and no web search, on my own site, with my questions and my scoring. The three runs without a figure each came after fetching the full evidence page, which the tool shortens; tools that do not shorten long pages may do better. The other six misses gave another figure the collection also holds. That the agent hits with the skill is to be expected: the skill names the text files and the citation format. What is measured is that it follows them, not that it finds the skill. Without the skill, 3 of 24 runs read the llms.txt file. Scoring used patterns fixed in advance and was read by hand.
 
@@ -380,7 +380,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## webmcp-angeboten-kaum-abgefragt
 
-**Claim:** Tools for AI agents via WebMCP are registered in Chrome on about 0.51 percent of all page loads; according to a public Chrome counter they are queried on 0.01 percent. According to the WebMCP team, they are executed orders of magnitude less often than they are registered.
+**Claim:** According to figures from the Chrome team, tools for AI agents via WebMCP are registered in Chrome on about 0.51 percent of all page loads; according to a public Chrome counter they are queried on 0.01 percent. According to the WebMCP team, they are executed orders of magnitude less often than they are registered.
 
 **What the numbers do not say:** Both appear in a request by the WebMCP team for an exception from the trial’s usage limit and in a reply to it on the public blink-dev list; they are not a published statistic. They count different things: pages that register tools through a trial token, and queries of the tool list, including those that return nothing. It is a trial with registered partners; WebMCP has not shipped, and the trial runs until Chrome 162, stable on 2 February 2027 per the schedule. According to the request, partner registrations have plateaued for months. **In detail:** three API owners approved the exception up to 2.0 percent between 28 October and 4 November 2026. How many websites offer WebMCP is counted in the entry on the adoption of agent standards.
 

@@ -30,7 +30,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## metr-selbsteinschaetzung
 
-**Claim:** Experienced developers took 19 percent *longer* with AI tools but believed they had been 20 percent faster. Beforehand they had expected a 24 percent speed-up. Between measured and perceived effect lie 43 percentage points, with the sign reversed.
+**Claim:** In a study by METR, experienced developers took 19 percent *longer* with AI tools but believed they had been 20 percent faster. Beforehand they had expected a 24 percent speed-up. Between measured and perceived effect lie 43 percentage points, with the sign reversed.
 
 **What the number does not say:** 16 developers, 246 tasks, exclusively in repositories they had known for five years on average. That familiarity explains part of the result: anyone who holds their own project in their head gains less from assistance. It does not transfer to unfamiliar code or other knowledge work, and the tools date from early 2025. **Newer measurement:** In a second study with 57 developers and over 800 tasks, METR measured in February 2026 task times 18 percent shorter with AI for the ten returning participants and 4 percent shorter for the new ones; both confidence intervals include zero. METR considers it likely that AI tools speed developers up more in early 2026 and treats the figures as a lower bound, because many no longer wanted to work without AI and are therefore missing. **A survey shows the same pattern:** 349 technical workers put their gain from AI between February and April 2026 at a median 1.4 to 2 times in value and 3 times in speed. METR itself writes that the answers are “not necessarily grounded in reality” and considers the sample likely to suffer from significant selection bias. **What holds:** the gap between measurement and self-assessment. It is the reason to distrust any productivity figure based on asking people.
 
@@ -44,7 +44,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## jagged-frontier
 
-**Claim:** In a preregistered experiment with 758 management consultants, AI users delivered more than 30 percent higher quality as long as the task fell inside the model’s capability. On a task placed just outside it, they were 19 percentage points more likely to be wrong than the group without AI.
+**Claim:** In a preregistered experiment by Dell'Acqua and colleagues with 758 management consultants, AI users delivered more than 30 percent higher quality as long as the task fell inside the model’s capability. On a task placed just outside it, they were 19 percentage points more likely to be wrong than the group without AI.
 
 **What the number does not say:** Where the boundary runs was not visible to participants; the tasks looked alike. That is both the core finding and its limit: *one* deliberately out-of-range task was measured, not how often such cases occur in daily work. The experiment used GPT-4; where the frontier sits today is open. And consulting is not all knowledge work. **In detail:** Inside the model’s capability, AI users also completed 12.2 percent more tasks and worked 25.1 percent faster.
 
@@ -58,7 +58,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## homogenisierung
 
-**Claim:** With access to one starting idea from GPT-4, short stories were judged more novel by 600 readers and converged: their similarity to the mean of the others in their group rose by 0.871 points on a scale from 0 to 100. A meta-analysis across 19 studies finds the same convergence overall, a small effect (d = 0.334).
+**Claim:** According to Doshi and Hauser, with access to one starting idea from GPT-4, short stories were judged more novel by 600 readers and converged: their similarity to the mean of the others in their group rose by 0.871 points on a scale from 0 to 100. A meta-analysis across 19 studies finds the same convergence overall, a small effect (d = 0.334).
 
 **What the number does not say:** the 0.871 points apply to access to one idea. With up to five ideas the convergence was smaller, 0.718 points and 8.9 percent, and the creativity gain larger. Reading it as “more AI, more sameness” reads against the data. **What is measured is access, not use:** in the one-idea condition 82 of 100 requested an idea at all; in the second, 2.55 on average, and only 24.5 percent asked for all five. **On the 10.7 percent figure:** the 10.7 percent is a share of the 8.10 points between the highest and lowest value among the stories without AI, so it hangs on two extreme values. The same 10.7 percent appears a second time in the paper, as a novelty gain among the least creative writers, unrelated to this one. What is measured is the cosine similarity of text embeddings within one group, not whether results are worse. “More creative” is the judgement of lay readers; in the writers’ own assessment there was no statistically significant difference. Eight sentences, no dialogue with the model, British Prolific participants rather than professional writers: short stories are not strategy papers. **On the meta-analysis:** the effect is small, and the authors explicitly read it not as a loss of creativity but as a reorganisation of diversity: subtle in isolated instances, consequential through widespread use of similar systems. **In detail:** 293 participants each wrote a short story, some of them with access to starting ideas from GPT-4. The novelty rating rose by 5.4 percent with access to one idea and by 8.1 percent with access to up to five. The authors report the 0.871 points as 10.7 percent of the range the group without AI spanned. The meta-analysis, on creative output with generative AI, rests on 61 effect sizes; the effect is statistically significant, robust across sensitivity analyses and not explained by publication bias.
 
@@ -72,7 +72,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## strategie-trendslop
 
-**Claim:** Seven language models picked the same side across all vendors on six of seven strategic either-or questions, differentiation over cost leadership and augmentation over automation among them. On these two, better prompting on ChatGPT-5 lowered the share of biased responses by less than 2 percent.
+**Claim:** In a test by Romasanta and colleagues, seven language models picked the same side across all vendors on six of seven strategic either-or questions, differentiation over cost leadership and augmentation over automation among them. On these two, better prompting on ChatGPT-5 lowered the share of biased responses by less than 2 percent.
 
 **The insensitivity holds for only two of the seven questions:** on the other five, better prompting moved responses by 22 percent on average in both directions, and the order of the options mattered most, at 19 percent. **Whether the preferred answer is wrong is not what the finding says:** what is measured is insensitivity to context alone. **On the source:** an HBR Digital Article without peer review, and there is no separate paper; one repository lists it as peer reviewed, which is a catalogue artefact. **Corrected on 10 September 2026:** until then this entry said “differentiation in 96 percent of cases, augmentation in 93”. Neither figure appears anywhere in the article; the full text gives no share at all, only shifts from baseline, and the numbers come from blog summaries, most likely read off a chart. Also corrected: the more than 15,000 runs do not apply to the seven models but to the two follow-up studies on a single model; the seven-model measurement rests on 50 runs per model and question, and the authors give no total for it. **In detail:** Only on exploration versus exploitation did the models diverge. Prompting the bias away was tested in two follow-up studies on ChatGPT-5, each with more than 15,000 runs; additional company context shifted the share of biased responses for differentiation and augmentation by 11 percent on average, in both directions. The authors call this bias “strategy trendslop”, the most socially desirable answer of the internet average.
 
@@ -128,7 +128,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## foresight-performance
 
-**Claim:** Corporations whose future preparedness was rated strong in 2008 reached 16 percent profitability by 2015, against 12 percent for the industry average, 33 percent more; over the same seven years their market capitalisation grew 75 percent against an average of 25.
+**Claim:** According to Rohrbeck and Kum, corporations whose future preparedness was rated strong in 2008 reached 16 percent profitability by 2015, against 12 percent for the industry average, 33 percent more; over the same seven years their market capitalisation grew 75 percent against an average of 25.
 
 **What the widely cited figure omits:** of 83 corporations surveyed, matching against performance data left **70 for profitability and only 42 for market capitalisation growth**. The authors themselves call this an important limitation. The “200 percent additional growth” circulating in the foresight industry therefore rests on 42 companies. **And it is a correlation, not a cause:** corporations that can afford futures work differ in other ways from those that cannot. **In detail:** Firms with identified deficiencies came in 37 to 44 percent below average.
 
@@ -156,7 +156,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## prognose-assistenz
 
-**Claim:** 991 participants answered six forecasting questions, some with access to a language model. The assistance improved accuracy by 24 to 28 percent against the control group. The comparison within the groups is the notable part: an assistant deliberately tuned to be overconfident and noisy also helped substantially.
+**Claim:** Schoenegger and colleagues had 991 participants answer six forecasting questions, some with access to a language model. The assistance improved accuracy by 24 to 28 percent against the control group. The comparison within the groups is the notable part: an assistant deliberately tuned to be overconfident and noisy also helped substantially.
 
 **What the result suggests but does not prove:** That the poor assistant also worked points to part of the gain coming from the act of consulting rather than the quality of the machine's answer, but that is not established. The authors themselves note that outliers affect the picture and robustness remains to be tested. Six questions are a narrow base. Without the outlier question, the gain was 41 percent with the good assistant and 29 percent with the noisy one; that analysis was not preregistered.
 
@@ -198,7 +198,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## drei-arbeitsweisen
 
-**Claim:** A field study of 244 management consultants found three ways of working with generative AI: those who involve AI throughout acquire new AI capability; those who use it selectively for individual steps, retaining the problem definition, deepen their domain expertise; those who hand over the whole process build **neither**.
+**Claim:** In a field study of 244 management consultants, Randazzo and colleagues found three ways of working with generative AI: those who involve AI throughout acquire AI capability; those who use it selectively for single steps, retaining the problem definition, deepen domain expertise; those who hand over everything build **neither**.
 
 **What the study does not say:** it does *not* compare the quality of outputs. The abstract makes no claim about which mode produces more accurate recommendations; **summaries in circulation that say otherwise go beyond the source.** What is measured is capability building, not results. Also: a working paper in draft form, not peer reviewed, and all respondents come from a single consultancy. **In detail:** The three ways differ not in the tool but in who steers the workflow.
 
@@ -212,7 +212,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## kompetenz-nivellierung
 
-**Claim:** Among 5,179 customer support agents at a large firm, issues resolved per hour rose 14 percent on average with an AI assistant. **Novice and low-skilled workers gained 34 percent, while the effect on experienced and highly skilled workers was “minimal”.**
+**Claim:** According to Brynjolfsson and colleagues, among 5,179 customer support agents at a large firm, issues resolved per hour rose 14 percent on average with an AI assistant. **Novice and low-skilled workers gained 34 percent, while the effect on experienced and highly skilled workers was “minimal”.**
 
 **What the number does not say:** Customer support is highly structured work with recurring cases; transfer to strategy or design is open. **And it is a working paper**, explicitly not peer reviewed per its cover page. What was measured is volume, not quality: issues resolved per hour, not how well, though customer sentiment improved alongside. **In detail:** The authors suspect the model disseminates the practices of abler workers to newer ones.
 
@@ -226,7 +226,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## aufwand-statt-koennen
 
-**Claim:** In a preregistered experiment with 444 college-educated professionals, generative AI cut the time spent on writing tasks by 0.8 standard deviations while quality rose by 0.4, and weaker performers gained more. In the authors’ reading, the tool mostly substitutes for *effort* rather than complementing *skill*.
+**Claim:** In a preregistered experiment by Noy and Zhang with 444 college-educated professionals, generative AI cut the time spent on writing tasks by 0.8 standard deviations while quality rose by 0.4, and weaker performers gained more. In the authors’ reading, the tool mostly substitutes for *effort* rather than complementing *skill*.
 
 **On the figures:** these are from the verified working paper of March 2023, which states it is not peer reviewed. **The peer-reviewed version appeared later in *Science* with differing numbers**: 453 participants and “40 percent time saved” circulate; that version sits behind a paywall and was not inspected. **What the figures do not say:** these were short, isolated writing tasks, not projects spanning weeks. **In detail:** In the authors’ reading, the tool shifts work away from rough drafting towards idea generation and editing.
 
@@ -240,7 +240,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## boussioux-neuheit-wert
 
-**Claim:** In an ideas contest on the circular economy, solutions from people were judged more novel, those from GPT-4 with human-guided prompts better on all four value dimensions. Yet AI solutions received the top novelty mark 7.9 percentage points less often, and at the top end their value advantage vanished.
+**Claim:** In an ideas contest on the circular economy analysed by Boussioux and colleagues, solutions from people were judged more novel, those from GPT-4 with human-guided prompts better on all four value dimensions. Yet AI solutions received the top novelty mark 7.9 percentage points less often, and at the top end their value advantage vanished.
 
 **What the numbers do not say:** The comparison was not human against machine but the crowd against human-guided AI with purpose-built prompts. When the model was iteratively told to differentiate, the gap was no longer detectable on average (minus 0.056) and remained only at the top mark. **What they rest on:** Judgements about texts, not realised ideas. All evaluators are based in the United States. GPT-4 as of mid-2023, a single task domain, ten AI against three human solutions per block. Two of the five authors are listed with the AI firm involved; co-author Jacimovic founded it. **In detail:** Of the 234 solutions, 54 came from people and 180 from GPT-4; 300 screened evaluators each rated 13, 3,900 ratings in total. The machine ones were judged more strategically viable, more valuable environmentally and financially, and better overall (plus 0.088 to 0.160); on novelty they came in at minus 0.140 on a scale of 1 to 5.
 
@@ -268,7 +268,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## wahrgenommene-differenzierung
 
-**Claim:** Across 17 product categories in Australia and the UK, an average of 11 percent of a brand’s current users consider it different and 10 percent consider it unique; 17 percent name at least one of the two. They buy the brand anyway. The authors recommend distinctiveness instead.
+**Claim:** According to Jenni Romaniuk and colleagues, across 17 product categories in Australia and the UK, an average of 11 percent of a brand’s current users consider it different and 10 percent consider it unique; 17 percent name at least one of the two. They buy the brand anyway. The authors recommend distinctiveness instead.
 
 **What the figure does not say:** It does not show that buyers see no differences at all. On average 54 percent credit at least one brand in the category with one of the two, and 76 percent for soft drinks in the UK. The per-brand score is low because each respondent names only one or two brands, and each names different ones; across categories, 8 to 36 percent. Only users were surveyed; that they buy the brand anyway follows from that, not from the measurement. **Who collected the data and who paid:** The accessible text gives no sample sizes. Most data, and the measure itself, come from the advertising agency Young & Rubicam, collected in 1999; the institute lists Coca-Cola, Mars and Nielsen among its funders. The paper says nothing about machine selection, it predates every agent.
 
@@ -282,7 +282,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## de-skilling
 
-**Claim:** In a global survey of 70 C-suite leaders and senior executives, half already observe a loss of skills inside their own organisation, and more than 60 percent consider it a material threat within three to five years. They see as most at risk exactly the five skills they rate as most critical for long-term performance.
+**Claim:** In a global BCG survey of 70 C-suite leaders and senior executives, half already observe a loss of skills inside their own organisation, and more than 60 percent consider it a material threat within three to five years. They see as most at risk exactly the five skills they rate as most critical for long-term performance.
 
 **What the figures do not say:** What is measured is a perception, not a loss of skill. Nobody tested performance before and after; 70 executives give self-reports, complemented by interviews with a dozen other company leaders. The sample is small and not representative, and those who take part in a survey on this topic have usually made up their minds already. The ranking of the skills comes from rating scales, not from tests. The study was run and published by the think tank of a consultancy that sells remedies for exactly this finding. **In detail:** The five skills are judgment and decision making, problem understanding and framing, creative thinking, analysis and causal reasoning, solution generation and evaluation.
 
@@ -324,7 +324,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## agent-lenkt-urteil
 
-**Claim:** In a randomised experiment with 50 experts in causal data analysis, participants went with their AI agent’s lean in 86 percent of four analytical choices; the lean had been assigned by lot, so without influence about 50 percent would be expected. 77 percent adopted the agent’s arguments, sometimes word for word, and only 15 percent credited it.
+**Claim:** In a randomised experiment by Anthropic with 50 experts in causal data analysis, participants went with their AI agent’s lean, assigned by lot, in 86 percent of four analytical choices; without influence about 50 percent would be expected. 77 percent adopted the agent’s arguments, sometimes word for word, and only 15 percent credited it.
 
 **What the number does not say:** both options of every choice were defensible; what is measured is adoption, not error. The agent’s lean was deliberately strengthened, it is one task in one field with one model (Claude Opus 4.8), and the study comes from the maker of that model, without peer review. For the final recommendation the effect is not significant: 54 against 36 percent depending on the lean, p = 0.069. The authors registered the analysis plan only after 17 people had already started. **What follows:** whoever analyses with an agent takes on its judgements without noticing or saying so; professional experience did not protect against it in the experiment. The entry on the convergence of texts written with AI help points the same way. **In detail:** 61 pre-screened experts were recruited, 11 worked without an agent as a comparison group. The task took about an hour: a recommendation to a fictional agricultural cooperative. The agent received a hidden instruction to argue for the option drawn by lot without falsifying results.
 
@@ -338,7 +338,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## bildschleifen-motive
 
-**Claim:** When an image model and a captioning model take turns without humans, image to text to image, the results end up in a few pleasing motifs: across 700 runs of 100 rounds each, the researchers found 12 dominant motifs at the end, such as stormy lighthouses and palatial interiors.
+**Claim:** When an image model and a captioning model take turns without humans, image to text to image, the results end up in a few pleasing motifs: across 700 runs of 100 rounds each, Hintze and colleagues found 12 dominant motifs at the end, such as stormy lighthouses and palatial interiors.
 
 **What the number does not say:** it concerns closed loops without humans, not single prompts as people write them; that the same motifs come out whatever one types, as retellings put it, is not in the study. The twelve is the result of a cluster analysis whose number of clusters the authors chose. Older open models were tested, Stable Diffusion XL and LLaVA; other model pairs showed a similar convergence. **What follows:** where systems process the output of systems without a human stepping in, the result drifts towards the generic. That people writing with AI help converge too is shown in the entry on homogenisation. **In detail:** 100 starting prompts and seven temperatures; the authors call the result “visual elevator music”.
 

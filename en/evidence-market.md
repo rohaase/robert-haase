@@ -58,7 +58,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## ki-nutzung-deutschland
 
-**Claim:** 26 percent of German companies with ten or more employees used AI technologies in 2025. Among large companies with 250 or more employees it is 57 percent, among small ones 23 percent.
+**Claim:** According to the German Federal Statistical Office, 26 percent of German companies with ten or more employees used AI technologies in 2025. Among large companies with 250 or more employees it is 57 percent, among small ones 23 percent.
 
 **What the number does not say:** It is collected as a yes-or-no and says nothing about intensity, maturity, or effect, and it is not broken down by function, so it is no evidence about marketing or brand management. **Why it belongs here anyway:** it is the most methodologically rigorous German figure available and a sober anchor against industry-association surveys reporting markedly higher numbers for the same year. When two figures on the same question diverge widely, the cause lies in population and method, not in reality.
 
@@ -114,7 +114,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## cmo-ki-anteil
 
-**Claim:** Marketing leaders at U.S. companies use AI or machine learning 24.2 percent of the time they spend optimizing and automating marketing; the typical company says 20 percent. In the two previous surveys the figures were 13.1 (September 2024) and 17.2 percent (early 2025).
+**Claim:** According to The CMO Survey at Duke University, marketing leaders at U.S. companies use AI or machine learning 24.2 percent of the time they spend optimizing and automating marketing; the typical company says 20 percent. In the two previous surveys the figures were 13.1 (September 2024) and 17.2 percent (early 2025).
 
 **What the number does not say:** It measures a self-estimated share of time, averaged across respondents and never checked against system data. It is neither a share of companies nor a share of budget. 24.2 is the mean of a right-skewed distribution; the median is 20. The question was answered by 191 of the 2,111 people invited, about 9 percent, the expectation question by 188. The same question produced 34.5 and then 44.2 percent in the two preceding waves; the expectation climbs with every wave and none has ever been checked. **The sector figures belong to two questions:** The 36.1 percent comes from the overall question and the largest sector cell (40 companies), the 8.7 percent from the generative AI one and one of the smallest (3). For the overall question the report gives no low at all. **In detail:** For generative AI alone the figure rose from 7.0 (spring 2024) through 11.1 and 15.1 to 22.4 percent. Within three years the same respondents expect 55.9 percent.
 
@@ -128,7 +128,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## dark-data-55
 
-**Claim:** The most quoted figure on unused corporate data, 55 percent, bundles self-estimates the 1,357 respondents made about their own organisation. It was fielded in 2018/19 by the research arm of the PR agency FleishmanHillard on behalf of Splunk, a vendor selling software to analyse exactly this data.
+**Claim:** The most quoted figure on unused corporate data, 55 percent from a study for Splunk, bundles self-estimates the 1,357 respondents made about their own organisation. It was fielded in 2018/19 by the research arm of the PR agency FleishmanHillard on behalf of Splunk, a vendor selling software to analyse exactly this data.
 
 **What the number actually covers:** Percent of what stays open, and the report names neither unit nor period nor the statistic used. The only definition put to respondents was “Information that can be captured, quantified and analyzed”. On pages 3 and 12 it reads as a fact, only the regional and country sections from page 10 onwards reveal it as an estimate: US 56 percent, Germany 53, China 50 “compared with a global 55 percent”. An estimate across organisations is not a share of any total, and 1,357 is the sum of the market samples, while the report says 1,300 respondents. **What gets routinely mixed in with it:** 60 percent of respondents say half or more of their data is dark, 33 percent say 75 percent or more. Those are shares of respondents, not shares of data. Splunk still circulates the figure without a year, on 26 March 2025 as “recent” and there without a sample either.
 
@@ -142,7 +142,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## geo-verbreitung
 
-**Claim:** 78 of 188 US companies that answered this question use AI for generative engine optimization, that is, to get their own content to appear in AI-generated search answers. That is 41.5 percent, with a 95 percent confidence interval of plus or minus 7.1 percentage points.
+**Claim:** According to The CMO Survey at Duke University, 78 of 188 US companies that answered this question use AI for generative engine optimization, that is, to get their own content to appear in AI-generated search answers. That is 41.5 percent, with a 95 percent confidence interval of plus or minus 7.1 percentage points.
 
 **What the number does not say:** It is self-reported, comes from a check-all-that-apply question and records the doing, not the result. The denominator is the trap: it is not the 308 respondents but the 188 who answered this question; all 188 ticked at least one box (response percent 100.0). No company using no AI at all sits in the denominator, so the 41.5 percent is a share among AI users. Computing against 308 yields 128 instead of 78. With the interval the range runs from 34 to 49 percent: a good four in ten, not one in two. **Who was asked:** US companies only, 97 percent at VP level or above, 308 of 2,111 people contacted, a 14.6 percent response rate. The figure does not transfer to the German market. What is new is the answer option, not the question: GEO was on the list for the first time in 2026 and has no comparison value, while the question itself is reported as a time series against Fall 2023.
 
@@ -170,7 +170,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## ki-anteil-artikel
 
-**Claim:** Of the English-language articles newly published in the first quarter of 2026, 49.9 percent were primarily AI-generated. Since early 2025 the share has moved between 44.6 and 50.9 percent, with no upward trend.
+**Claim:** According to the growth agency Graphite, of the English-language articles newly published in the first quarter of 2026, 49.9 percent were primarily AI-generated. Since early 2025 the share has moved between 44.6 and 50.9 percent, with no upward trend.
 
 **What the number does not say:** It measures newly published English-language articles and listicles carrying article markup and at least 100 words, drawn from Common Crawl, not the web as a whole, other languages, social media or video. And nothing about reach: Graphite collected the data in June 2025 and published it in October 2025, finding that 86 percent of articles ranking in Google across 31,493 keywords and 82 percent of those cited by ChatGPT and Perplexity were written by humans, but measured with a fourth detector (Surfer, false positive rate 4.2 percent), so not on the same scale. **How firm the 50 percent is:** the figure averages three detectors that diverge by 6.4 points in the same quarter (Pangram 47.7, Copyleaks 48.1, GPTZero 54.1). The spread is wider than the distance to the 50 percent mark, and two of the three put humans ahead. GPTZero counts a “mixed” verdict entirely on the AI side (6.4 percent of articles); Pangram and Copyleaks go by which share is larger.
 
@@ -212,7 +212,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## suchmarkt-wachstum
 
-**Claim:** Between the first quarter of 2023 and the fourth quarter of 2025, search engine visits and search-like AI sessions combined grew by 26 percent worldwide, from 82.0 to 103.2 billion per month. Google’s share falls from 89 to 71 percent, ChatGPT reaches 20 percent.
+**Claim:** According to an analysis by Graphite, between the first quarter of 2023 and the fourth quarter of 2025, search engine visits and search-like AI sessions combined grew by 26 percent worldwide, from 82.0 to 103.2 billion per month. Google’s share falls from 89 to 71 percent, ChatGPT reaches 20 percent.
 
 **What the number does not say:** It counts not searches but visits and sessions: a Google visit 6.7 page views on average, an app session an unknown number of prompts. And unevenly: search engines web only, AI web and app. Search apps it excludes as “relatively low”, without a figure, though 83 percent of AI use is in apps. Of AI, only the 52 percent of “asking” count, which the authors call an upper bound. The 71 percent are Google Search and Gemini combined; per day the growth is 23.1, not 26. It cites those same 26 percent elsewhere for 2025 against 2024, where its open raw data yields 17.3. **Where the data comes from:** Similarweb estimates without server measurement, validated only for the search engine figures, across eight websites, only as a trend correlation; the AI figures not against first-party data at all. The author sells visibility in search engines and AI answers and discloses that calling both large serves him.
 
@@ -226,7 +226,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## insourcing-absicht
 
-**Claim:** Asked “Do you plan to cover more marketing services in-house through AI?”, 80.0 percent of 170 executives at German companies with budget and decision authority answer yes, 11.2 percent no, and 8.8 percent do not know.
+**Claim:** Asked in a survey for the GWA KI-Whitepaper “Do you plan to cover more marketing services in-house through AI?”, 80.0 percent of 170 executives at German companies with budget and decision authority answer yes, 11.2 percent no, and 8.8 percent do not know.
 
 **What the figure does not say:** What is measured is a plan, not a move, and the question names the cause itself; a yes has hired no one. What counts as a marketing service is left to each respondent. 170 self-reports from an online survey, with no information on the population or the response rate; the industry breakdowns in the same study explicitly rest on small numbers. The paper is published by the German agency association GWA, and the survey was run by the Handelsblatt Research Institute. By its own account the study claims no representativeness and permits no firm causal statements. The ANA series on this page measures something else, namely moves already made; there the share has recently fallen from 70 to 65 percent. **In detail:** Across company sizes the intention is stable: 79 percent at companies with 100 to 999 employees, 81 percent at 1,000 and above.
 
@@ -254,7 +254,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## cmo-titel-schwindet
 
-**Claim:** Only 36 percent of Fortune 500 companies still use the title chief marketing officer, down from 49 percent a year earlier. A top marketing leader who sits on the executive team or reports to the CEO is found at 52 percent, down from 58 percent in 2025.
+**Claim:** According to Forrester, only 36 percent of Fortune 500 companies still use the title chief marketing officer, down from 49 percent a year earlier. A top marketing leader who sits on the executive team or reports to the CEO is found at 52 percent, down from 58 percent in 2025.
 
 **What the number does not say:** A title is not a function. Forrester itself names other titles taking its place, such as chief growth officer, chief commercial officer or chief customer officer; whether brand decisions are made differently or worse as a result, the figure does not say. **The method is not public:** data source and cut-off date are only in the report for Forrester clients; only the blog post on the third annual analysis is public. It covers the 500 largest US companies by revenue, not the German market.
 
@@ -282,7 +282,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## chatbot-nichtnutzung
 
-**Claim:** 51 percent of US adults never use an AI chatbot. Among them, 83 percent cite lack of interest, 79 percent concern about how their personal information is used and 76 percent distrust in the accuracy of the answers; 67 percent say they are unlikely to start within the next twelve months.
+**Claim:** According to Pew Research Center, 51 percent of US adults never use an AI chatbot. Among them, 83 percent cite lack of interest, 79 percent concern about how their personal information is used and 76 percent distrust in the accuracy of the answers; 67 percent say they are unlikely to start within the next twelve months.
 
 **What the number does not say:** it is self-reporting, collected from 17 to 23 February 2026, and covers the US only. The reasons combine major and minor ones, and several could be given. **What follows for brands and what does not:** chatbots are not the whole of AI search. People who never use a chatbot can still see AI Overviews in Google Search, as the entry on branded searches shows. Next to the vendors’ user figures in the entry on market size, this survey counts people, not accounts. **In detail:** As a major reason, 60 percent cite lack of interest, 54 percent privacy and 45 percent accuracy.
 
@@ -296,7 +296,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## cmo-ki-budget
 
-**Claim:** CMOs spend on average 15.3 percent of their budget on AI initiatives, yet only 30 percent describe their organisation’s AI capabilities as mature. Marketing budgets themselves are flat at 7.8 percent of revenue, against 7.7 percent for 2025; 56 percent say they lack the budget for their 2026 strategy.
+**Claim:** According to Gartner, CMOs spend on average 15.3 percent of their budget on AI initiatives, yet only 30 percent describe their organisation’s AI capabilities as mature. Marketing budgets themselves are flat at 7.8 percent of revenue, against 7.7 percent for 2025; 56 percent say they lack the budget for their 2026 strategy.
 
 **What the number does not say:** the press release does not define what counts as an AI initiative; tools, staff and agency services may all be in it. These are self-reports from 401 marketing leaders in North America, the United Kingdom and Europe, most of them at companies with more than 1 billion dollars in annual revenue; for smaller companies the figure says little. The full report is reserved for Gartner clients, only the press release is public, and Gartner itself sells advice on AI. **What follows:** the money for AI comes from a budget that is not growing, so according to Gartner from reallocation. The entry on the AI share of marketing time measures something else, the estimated share of time at US companies. **In detail:** Organisations with mature AI capabilities spend 21.3 percent of their marketing budget on AI and have budgets of 8.9 percent of revenue. 70 percent call becoming an AI leader a critical goal for 2026; just as many say their processes are not mature enough for it. The survey ran from January to March 2026.
 
@@ -310,7 +310,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## marketing-prioritaeten
 
-**Claim:** Out of 20 topics, European marketing decision-makers put branding at rank 1 for 2026 and marketing with generative AI at rank 17. At the same time half of the CMOs count it among their three fastest-growing investment areas; only 6 percent describe their company’s use of generative AI as mature.
+**Claim:** According to McKinsey, out of 20 topics European marketing decision-makers put branding at rank 1 for 2026 and marketing with generative AI at rank 17. At the same time half of the CMOs count it among their three fastest-growing investment areas; only 6 percent describe their company’s use of generative AI as mature.
 
 **What the number does not say:** a rank is not a size: the article does not say how the ranking was calculated or how far apart the ranks lie, and McKinsey derived the 20 topics beforehand from interviews with marketing leaders. The survey covered 500 decision-makers from France, Germany, Italy, Spain and the United Kingdom, according to McKinsey also from agencies and academia; the article gives no fieldwork period. McKinsey sells advice on marketing and AI. **What it adds to the debate:** the priorities contradict the story that marketing is all about AI; the investment intention shows at the same time that the money flows there anyway. **In detail:** Data privacy is at rank 3, authenticity at rank 4, employer branding at rank 5. 72 percent plan to raise their marketing budget relative to sales for 2026; McKinsey asks about intention, Gartner about the current state, as the entry on AI budgets shows. Those who describe their use of generative AI as mature report 22 percent efficiency gains and expect 28 percent within two years.
 
@@ -352,7 +352,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## block-brand-hub
 
-**Claim:** Block (Cash App, Square, Tidal, Afterpay) says it has built its own platform that brings together the guidelines, assets, templates and generative tools of its brands and lets growth and lifecycle teams create designs themselves. Since launching in August the group counts more than 43,000 generations there.
+**Claim:** Block (Cash App, Square, Tidal, Afterpay) says it has built its own platform that brings together the guidelines, assets, templates and generative tools of its brands and lets growth and lifecycle teams create designs themselves. Since launching in August Block counts more than 43,000 generations there.
 
 **What the figure does not say:** this is the Head of Brand Design's own account in a LinkedIn post, checked by nobody. What is counted is use, not whether the results were used or fit the brand. **What stays open** is the form in which the brand rules are stored, who approves results, and which year is meant; from context it is 2026. It is a single company with its own team of designers and engineers.
 
@@ -366,7 +366,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## ki-zugang-nutzung
 
-**Claim:** According to 3,235 senior leaders in 24 countries, just under 60 percent of workers have access to sanctioned AI tools, up from under 40 percent a year earlier. Among those with access, fewer than 60 percent use the tools in their daily workflow, a share that has barely changed since the previous year.
+**Claim:** According to 3,235 senior leaders in 24 countries surveyed by Deloitte, just under 60 percent of workers have access to sanctioned AI tools, up from under 40 percent a year earlier. Among those with access, fewer than 60 percent use the tools in their daily workflow, a share that has barely changed since the previous year.
 
 **What the figures do not say:** These are leaders' statements, not measured use; nobody analysed usage data from the tools. Only organisations that already use AI daily were surveyed, so the average across all companies is likely lower. The report does not define "daily workflow". It gives access as "around 60" in one place and "under 60 percent" in another. Multiplying the two shares gives at most a little over a third of the workforce; that calculation is not in the report. The survey was run by a consultancy that sells AI adoption. Fieldwork was in August and September 2025. Deloitte's US site now presents a newer wave with about 3,500 respondents, which is not evaluated here.
 

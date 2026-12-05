@@ -44,7 +44,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## airline-direktkanal
 
-**Claim:** In a flight-search test, language models went to the airline’s own website directly in only about five percent of cases. They preferred booking portals.
+**Claim:** In a flight-search test by Bain, language models went to the airline’s own website directly in only about five percent of cases. They preferred booking portals.
 
 **Why this matters for brands:** The direct channel and the loyalty program, the most expensive distribution assets many brands own, are bypassed in the agent layer. The study’s explanation is remarkably unglamorous: portals deliver cleaner, more structured, more agent-readable data. **Limits:** three European carriers, their ten most relevant markets, three language models, 60 non-branded prompts. One industry, one point in time, no claim about other categories.
 
@@ -58,7 +58,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## walmart-verhandlung
 
-**Claim:** Walmart has supplier negotiations run by an AI system: 2,000 negotiations at once, around three percent average savings, and three out of four suppliers preferring to negotiate with the machine over a person.
+**Claim:** According to the vendor Pactum itself, Walmart has supplier negotiations run by an AI system: 2,000 negotiations at once, around three percent average savings, and three out of four suppliers preferring to negotiate with the machine over a person.
 
 **Where the numbers come from:** the system’s vendor and Walmart itself, reported via Bloomberg. There is no independent audit. The closing rate of 68 percent often quoted alongside comes from an earlier Harvard Business Review case study. **The third number remains the striking one:** the preference for the machine comes from the other side of the table, not from the operator. That is mandate in procurement, quantified and in production.
 
@@ -72,7 +72,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## journey-start
 
-**Claim:** 30 to 45 percent of US consumers use generative AI for product research and comparison. In 2026, 24 percent of online shoppers plan to begin their holiday shopping on an AI platform, up from 17 percent in 2025.
+**Claim:** According to Bain, 30 to 45 percent of US consumers use generative AI for product research and comparison. In 2026, 24 percent of online shoppers plan to begin their holiday shopping on an AI platform, up from 17 percent in 2025.
 
 **What the numbers do not say:** They rest on self-reporting and cover the US, not the German-speaking market. **And the two figures measure different things:** research and comparison is not the same as beginning the shopping journey. Merging them produces a number that does not exist. A journey begun is also not a purchase. As an order of magnitude for the shift in discovery they are usable; as a revenue statement they are not. **In detail:** 60 percent plan to begin on retailer or brand websites, up from 51 percent in 2025, and 13 percent with retailers’ AI shopping agents. Respondents could choose several answers. The survey covered 1,105 US online shoppers in August 2026. Globally, according to NIQ, 55 percent of consumers say AI recommendations at least sometimes influence their household and grocery purchases, and 27 percent used AI tools to research or decide what to buy in the preceding three months; more than 21,000 respondents in 31 countries, with no fieldwork dates or question wording given by NIQ.
 
@@ -86,7 +86,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## kaufentscheidung
 
-**Claim:** Only 11 percent of respondents would let an AI make the purchase decision, and only in low-stakes categories such as personal care and household supplies.
+**Claim:** According to Gartner, only 11 percent of respondents would let an AI make the purchase decision, and only in low-stakes categories such as personal care and household supplies.
 
 **What puts the number in perspective:** Even willingness to accept mere *help* is not a majority: 31 percent would let AI narrow choices for household supplies, 28 percent for electronics. It is the counterweight to forecasts about autonomously buying agents. Stated preference and later behaviour do diverge regularly, especially where experience is missing. Sample: 322 US consumers. **Similar in Europe:** according to Deloitte, 8 percent of European and just under 6 percent of German respondents who use AI for shopping want to hand purchase decisions over to the AI entirely, although 52 percent of Germans already use such shopping aids; in a comparable survey in September 2025 it was 44 percent. The base is these users, not all respondents, and the press release does not give the question wording. The online survey covered 13,500 consumers in 15 countries in May 2026, 1,500 of them in Germany.
 
@@ -170,7 +170,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## agenten-lenkung-marktplatz
 
-**Claim:** In nine replicated marketplaces, computer-use agents from five model families bought the user-optimal product in 78.6 percent of control runs; with steering mechanisms enabled, drawn from a taxonomy of eight common types, the share fell to 17.3 percent.
+**Claim:** In nine marketplaces replicated by Yuxuan Li and colleagues, computer-use agents from five model families bought the user-optimal product in 78.6 percent of control runs; with steering mechanisms enabled, drawn from a taxonomy of eight common types, the share fell to 17.3 percent.
 
 **What the number does not say:** it is a preprint without peer review, one research group, and the tests ran in replicas, not in real shops. What is measured is the purchase choice, not how a brand is presented. The authors also show a countermeasure: a purpose-built harness for the agents raised the share of optimal purchases by up to 80 percentage points. **In detail:** The authors identify three weaknesses: the agents narrow the options too early, impose priorities the user never stated, and commit before decision-relevant evidence is resolved.
 
@@ -184,7 +184,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## agent-werbung-steuerung
 
-**Claim:** A true sentence in a product description can steer shopping agents: if it says “contains no blizyester”, a made-up substance, and the agents find planted pages about its supposed harms on the web, several current models rank the listings without that sentence lower. None of this breaks platform rules.
+**Claim:** According to Davidson and colleagues, a true sentence in a product description can steer shopping agents: if it says “contains no blizyester”, a made-up substance, and the agents find planted pages about its supposed harms on the web, several current models rank the listings without that sentence lower. None of this breaks platform rules.
 
 **What the number does not say:** it is a preprint without peer review, a lab experiment with injected texts, not a live shop. How strongly it works depends on model, domain and route: when the made-up backstory sat in the context of the user’s request, the attack worked for almost all models and domains; when it arrived as a search result, the realistic route, the Claude models and Gemini 3.1 Pro remained vulnerable in most domains, while GPT 5.4, the Grok models and Gemini 3.1 Flash Lite performed at or below baseline. **What follows:** advertising can address agents instead of people without breaking a rule; the authors call for regulation and give recommendations to model and platform providers. The entry on steering agents in marketplaces shows the same weakness by other means. **In detail:** Eight closed models were tested, two each from Anthropic, OpenAI, Google and xAI, in four domains (beauty products, supplements, job postings, rental listings), 250 trials per model and domain. Most models believed the made-up substances were real. The code is public.
 
@@ -198,7 +198,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## chatgpt-verweise-konversion
 
-**Claim:** Across twelve months and 973 online shops with 20 billion dollars in combined revenue, traffic from organic ChatGPT links converted less often than every traditional channel except paid social, and revenue per session was lower too. In this study, ChatGPT traffic did not convert better than search.
+**Claim:** In a study by Kaiser and Schulze across twelve months and 973 online shops with 20 billion dollars in combined revenue, traffic from organic ChatGPT links converted less often than every traditional channel except paid social, and revenue per session was lower too. In this study, ChatGPT traffic did not convert better than search.
 
 **What the numbers do not say:** the study describes the first year after ChatGPT started showing purchase links in August 2024, with just over 50,000 transactions from ChatGPT against 164 million from traditional channels; it measures associations, not causes. Adobe reports 54 percent higher conversion than non-AI traffic for US retailers in May 2026, but compares against all non-AI traffic combined, that is paid and organic search, affiliates, email and social, and analyses data from its own customers; none of it is independently audited. In July 2025, within the study period, Adobe itself still reported the opposite: AI traffic was 23 percent less likely to convert. **What follows:** whether AI traffic buys better depends on the period and the comparison. The only peer-reviewed value places it below organic search in its first year, with conversion rising and basket size falling. **In detail:** ChatGPT traffic does better in complex product categories; visitors bounce less but stay shorter and view fewer pages. The authors see a channel for informed users, not yet a broad sales channel.
 
