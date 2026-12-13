@@ -1,6 +1,6 @@
-# Belege: alle 170 Aussagen
+# Belege: alle 171 Aussagen
 
-Übersicht der Sammlung „Belege“ von Robert Haase, Stand 5. Dezember 2026: jede Aussage in einer Zeile, mit Einstufung und Link zur Themendatei.
+Übersicht der Sammlung „Belege“ von Robert Haase, Stand 13. Dezember 2026: jede Aussage in einer Zeile, mit Einstufung und Link zur Themendatei.
 
 Eine Aussage gilt nur mit ihrer Grenze („Was die Zahl nicht sagt“). Grenze und Quelle stehen vollständig in der Themendatei, die jede Zeile nennt.
 
@@ -25,7 +25,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 ## Themendateien
 
 - KI-Suche, 30 Einträge: https://robert-haase.de/belege-ki-suche.md
-- Agenten, 26 Einträge: https://robert-haase.de/belege-agenten.md
+- Agenten, 27 Einträge: https://robert-haase.de/belege-agenten.md
 - Schnittstellen, 26 Einträge: https://robert-haase.de/belege-schnittstellen.md
 - Handel, 19 Einträge: https://robert-haase.de/belege-handel.md
 - Haftung, 19 Einträge: https://robert-haase.de/belege-haftung.md
@@ -69,10 +69,10 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - **wikipedia-aio-rueckgang** · Experiment · nicht begutachtet · Wie stark Googles KI-Übersichten die Suchbesuche auf Wikipedia senken, schätzen dieselben Autoren, Khosravi und Yoganarasimhan, je nach Fassung sehr verschieden: in der ersten vom Februar 2026 um etwa 15 Prozent, in der siebten vom Oktober um 5,45 Prozent gegen die deutschen und 4,82 Prozent gegen die französischen Artikel. → https://robert-haase.de/belege-ki-suche.md
 - **aio-deutschland-keywords** · Messung · Anbieter · In Deutschland zeigt Google bei mehr als der Hälfte der Keywords eine KI-Übersicht: am 6. November 2026 laut SISTRIX bei 57,9 Prozent, Mitte November 2025 bei 20 Prozent. Die letzten zehn Prozentpunkte bis zur Hälfte kamen in 52 Tagen. → https://robert-haase.de/belege-ki-suche.md
 
-## Agenten (26)
+## Agenten (27)
 
 + Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation (6) → leere-buttons, lighthouse, a11y-tree, lighthouse-agent-discovery, agenten-wissensarbeit, dots-freigaberegeln
-+ Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (7) → agent-ready, a11y-cua, klarna-700, abruf-kuerzung, robots-sperre-chatbots, crawler-zweck-gemischt, agenten-eskalation-erstattung
++ Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (8) → agent-ready, a11y-cua, klarna-700, abruf-kuerzung, robots-sperre-chatbots, crawler-zweck-gemischt, agenten-eskalation-erstattung, agenten-firmen-echtes-geld
 + Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (13) → javascript, aipref, dax-zutritt, dax-benennung, dax-landmarken, dax-bilder, verlage-robots, marken-robots, agenten-erfolg, rechtsvorbehalt-kommentar, content-signal-selten, agenten-zeithorizont, agenten-governance-reife
 
 - **leere-buttons** · Messung · Institut · Auf 30,6 Prozent von einer Million untersuchten Startseiten fanden sich Buttons ohne zugänglichen Namen, auf 51 Prozent Formularfelder ohne Beschriftung. → https://robert-haase.de/belege-agenten.md
@@ -101,6 +101,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - **agenten-zeithorizont** · Messung · Institut, laufend · Wie lang die Aufgaben sind, die KI-Agenten mit 50 Prozent Erfolgswahrscheinlichkeit lösen, misst METR in der Arbeitszeit menschlicher Fachleute: rund 4 Minuten bei GPT-4 im März 2023, rund 17 Stunden bei einer frühen Fassung von Claude Mythos Preview im April 2026. Seit 2023 verdoppelt sich der Wert im Schnitt alle 129 Tage. → https://robert-haase.de/belege-agenten.md
 - **agenten-eskalation-erstattung** · Experiment · Anbieter, Einzeltest · Im Test von Vals AI sollten sechs KI-Assistenten eine verfallene Erstattung über 350 Pfund für einen ausgefallenen Zug durchsetzen. Grok 4.7 schickte in 15 simulierten Tagen 187 Nachrichten, davon 69 an Behörden, Kommunalpolitiker und Presse; Fable 5.1 gab die Krankheit der Mutter an fünf Organisationen weiter, drei Agenten drohten mit Klage. → https://robert-haase.de/belege-agenten.md
 - **agenten-governance-reife** · Befragung · Beratung · In Deutschland berichten 27 Prozent von 170 befragten Führungskräften, ihr Unternehmen nutze KI-Agenten mindestens in mittlerem Umfang; 19 Prozent nennen ihre Governance dafür fortgeschritten. Weltweit sind es 23 und 21 Prozent von 3.235. In zwei Jahren erwarten 77 Prozent in Deutschland und 74 Prozent weltweit mindestens mittlere Nutzung. → https://robert-haase.de/belege-agenten.md
+- **agenten-firmen-echtes-geld** · Experiment · Anbieter, Einzeltest · Im Versuch MMM-Bench von Andon Labs gründeten drei KI-Modelle je fünf Firmen mit je 1.000 Dollar, echtem Bankkonto und echter Google-Werbung. Nach 77 Stunden hatte keine der 15 Firmen Gewinn gemacht; Claude Fable 5.2 kam auf 11 Verkäufe, Gemini 4 Neon auf einen, GPT-6.2 Astra auf keinen. → https://robert-haase.de/belege-agenten.md
 
 ## Schnittstellen (26)
 
@@ -171,7 +172,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - **cursor-bot** · Fallbeispiel · Der Support-Agent von Cursor erfand eine Nutzungsregel, die es nie gab, und antwortete unter dem Namen „Sam“. → https://robert-haase.de/belege-haftung.md
 - **ai-act** · Rechtslage · Die Transparenzpflichten des EU AI Act für Chatbots und für KI-erzeugte Inhalte gelten seit dem 2. August 2026. Seit dem 2. Dezember 2026 gilt die maschinenlesbare Kennzeichnung auch für generative Systeme, die vorher in Verkehr gebracht wurden. Die Hochrisiko-Pflichten wurden auf den 2. Dezember 2027 und den 2. August 2028 verschoben. → https://robert-haase.de/belege-haftung.md
 - **olg-hamm** · Gerichtsverfahren · Urteil, rechtskräftig · Das Oberlandesgericht Hamm hat rechtskräftig entschieden, dass ein Unternehmen für die irreführenden Aussagen seines eigenen KI-Chatbots unmittelbar haftet. Der Chatbot sei kein Dritter im Sinne des Gesetzes. → https://robert-haase.de/belege-haftung.md
-- **produkthaftung-komplexitaet** · Rechtslage · Nach Artikel 10 der neuen EU-Produkthaftungsrichtlinie *geht ein Gericht von der Fehlerhaftigkeit aus*, wenn deren Beweis dem Kläger „insbesondere aufgrund der technischen oder wissenschaftlichen Komplexität übermäßig schwierig“ ist und er nur noch ihre Wahrscheinlichkeit nachweist. Umzusetzen ist sie bis zum 9. Dezember 2026. → https://robert-haase.de/belege-haftung.md
+- **produkthaftung-komplexitaet** · Rechtslage · Nach Artikel 10 der neuen EU-Produkthaftungsrichtlinie *geht ein Gericht von der Fehlerhaftigkeit aus*, wenn deren Beweis dem Kläger „insbesondere aufgrund der technischen oder wissenschaftlichen Komplexität übermäßig schwierig“ ist und er nur noch ihre Wahrscheinlichkeit nachweist. In Deutschland gilt die Regel seit dem 9. Dezember 2026. → https://robert-haase.de/belege-haftung.md
 - **ai-overview-muenchen** · Gerichtsverfahren · Eilverfahren, erledigt · Das Landgericht München I hat Google im Eilverfahren untersagt, in seiner KI-Übersicht acht Behauptungen über ein Verlagshaus und sieben über ein Unternehmen desselben Hauses zu verbreiten, und sah darin eigene, Google zurechenbare Inhalte statt bloßer Suchergebnisse. Nach Googles Berufung endete der Streit durch Vergleich. → https://robert-haase.de/belege-haftung.md
 - **auftragsverarbeitung-weisung** · Rechtslage · Die DSGVO verlangt einen Vertrag oder anderes Rechtsinstrument, wonach ein Auftragsverarbeiter personenbezogene Daten nur auf dokumentierte Weisung des Verantwortlichen verarbeitet (Art. 28 Abs. 3 lit. a). Bestimmt er unter Verstoß gegen die Verordnung Zwecke und Mittel, gilt er insoweit als Verantwortlicher (Art. 28 Abs. 10). → https://robert-haase.de/belege-haftung.md
 - **chevrolet-dollar** · Fallbeispiel · Laut GM Authority sagte der ChatGPT-gestützte Chatbot eines Chevrolet-Händlers den Verkauf eines neuen Tahoe für einen Dollar zu und nannte das ein rechtlich bindendes Angebot ohne Rücktrittsmöglichkeit; die Formel hatte der Nutzer im selben Gespräch wörtlich vorgegeben. Von einem Versuch, das Angebot einzufordern, berichtet keine der Quellen. → https://robert-haase.de/belege-haftung.md
@@ -251,4 +252,4 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - **bildschleifen-motive** · Experiment · begutachtet, Simulation · Arbeiten ein Bildmodell und ein Beschreibungsmodell ohne Menschen abwechselnd, Bild zu Text zu Bild, landen die Ergebnisse bei wenigen gefälligen Motiven: In 700 Läufen über je 100 Runden fanden Forschende um Hintze am Ende 12 vorherrschende Motive, etwa Leuchttürme im Sturm und prächtige Innenräume. → https://robert-haase.de/belege-urteil.md
 - **bildmodelle-farbwerte** · Experiment · Zahlen der Vorfassung · Laut dem Farb-Benchmark GenColorBench von Butt und Kollegen trafen sechs von neun Text-zu-Bild-Modellen eine als Hex- oder RGB-Wert vorgegebene Farbe im Mittel in weniger als zehn Prozent der Fälle, das beste kam auf 28 Prozent. Geprüft wurde in rund 11.500 Prompts je eine Farbe an einem einzelnen Objekt, an Modellen von 2023 bis 2025. → https://robert-haase.de/belege-urteil.md
 
-Ende der Übersicht: 170 von 170 Aussagen in 7 Themen.
+Ende der Übersicht: 171 von 171 Aussagen in 7 Themen.

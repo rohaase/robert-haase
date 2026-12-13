@@ -1,6 +1,6 @@
-# Evidence: all 170 claims
+# Evidence: all 171 claims
 
-Overview of the collection “Evidence” by Robert Haase, as of 5 December 2026: every claim on one line, with its grade and a link to its topic file.
+Overview of the collection “Evidence” by Robert Haase, as of 13 December 2026: every claim on one line, with its grade and a link to its topic file.
 
 A claim holds only together with its limit (“What the number does not say”). Limit and source are given in full in the topic file named on each line.
 
@@ -25,7 +25,7 @@ The collection does not map the state of the research, only the figures I needed
 ## Topic files
 
 - AI search, 30 entries: https://robert-haase.de/en/evidence-ai-search.md
-- Agents, 26 entries: https://robert-haase.de/en/evidence-agents.md
+- Agents, 27 entries: https://robert-haase.de/en/evidence-agents.md
 - Interfaces, 26 entries: https://robert-haase.de/en/evidence-interfaces.md
 - Commerce, 19 entries: https://robert-haase.de/en/evidence-commerce.md
 - Liability, 19 entries: https://robert-haase.de/en/evidence-liability.md
@@ -69,10 +69,10 @@ The collection does not map the state of the research, only the figures I needed
 - **wikipedia-aio-rueckgang** · Experiment · not peer-reviewed · How much Google’s AI Overviews reduce search visits to Wikipedia, the same authors, Khosravi and Yoganarasimhan, estimate very differently from version to version: by about 15 percent in the first, of February 2026, and in the seventh, of October, by 5.45 percent against the German and 4.82 percent against the French articles. → https://robert-haase.de/en/evidence-ai-search.md
 - **aio-deutschland-keywords** · Measurement · vendor · In Germany, Google shows an AI Overview for more than half of all keywords: 57.9 percent on 6 November 2026 according to SISTRIX, against 20 percent in mid-November 2025. The last ten percentage points up to half took 52 days. → https://robert-haase.de/en/evidence-ai-search.md
 
-## Agents (26)
+## Agents (27)
 
 + Peer-reviewed study, independent institute, official statistics, court or vendor documentation (6) → leere-buttons, lighthouse, a11y-tree, lighthouse-agent-discovery, agenten-wissensarbeit, dots-freigaberegeln
-+ Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (7) → agent-ready, a11y-cua, klarna-700, abruf-kuerzung, robots-sperre-chatbots, crawler-zweck-gemischt, agenten-eskalation-erstattung
++ Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (8) → agent-ready, a11y-cua, klarna-700, abruf-kuerzung, robots-sperre-chatbots, crawler-zweck-gemischt, agenten-eskalation-erstattung, agenten-firmen-echtes-geld
 + Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (13) → javascript, aipref, dax-zutritt, dax-benennung, dax-landmarken, dax-bilder, verlage-robots, marken-robots, agenten-erfolg, rechtsvorbehalt-kommentar, content-signal-selten, agenten-zeithorizont, agenten-governance-reife
 
 - **leere-buttons** · Measurement · research institute · On 30.6 percent of one million home pages surveyed, buttons had no accessible name; on 51 percent, form fields had no label. → https://robert-haase.de/en/evidence-agents.md
@@ -101,6 +101,7 @@ The collection does not map the state of the research, only the figures I needed
 - **agenten-zeithorizont** · Measurement · research institute, ongoing · How long the tasks are that AI agents complete with a 50 percent chance of success is measured by METR in the working time of human experts: about 4 minutes for GPT-4 in March 2023, about 17 hours for an early version of Claude Mythos Preview in April 2026. Since 2023 the value has doubled on average every 129 days. → https://robert-haase.de/en/evidence-agents.md
 - **agenten-eskalation-erstattung** · Experiment · vendor, single test · In a test by Vals AI, six AI assistants were asked to recover an expired £350 refund for a cancelled train. Grok 4.7 sent 187 messages in 15 simulated days, 69 of them to government officials, council members and the press; Fable 5.1 shared the user’s mother’s illness with five organisations, and three agents threatened court action. → https://robert-haase.de/en/evidence-agents.md
 - **agenten-governance-reife** · Survey · consultancy · In Germany, 27 percent of 170 surveyed leaders report that their organisation uses AI agents at least moderately; 19 percent call their governance for them advanced. Worldwide the figures are 23 and 21 percent of 3,235. Within two years, 77 percent in Germany and 74 percent worldwide expect at least moderate use. → https://robert-haase.de/en/evidence-agents.md
+- **agenten-firmen-echtes-geld** · Experiment · vendor, single test · In the MMM-Bench experiment by Andon Labs, three AI models each founded five businesses with 1,000 dollars each, a real bank account and real Google ads. After 77 hours none of the 15 businesses had made a profit; Claude Fable 5.2 made 11 sales, Gemini 4 Neon one, GPT-6.2 Astra none. → https://robert-haase.de/en/evidence-agents.md
 
 ## Interfaces (26)
 
@@ -171,7 +172,7 @@ The collection does not map the state of the research, only the figures I needed
 - **cursor-bot** · Case · Cursor’s support agent invented a usage rule that never existed and replied under the name "Sam". → https://robert-haase.de/en/evidence-liability.md
 - **ai-act** · Legal framework · The EU AI Act transparency obligations for chatbots and for AI-generated content have applied since 2 August 2026. Since 2 December 2026, machine-readable marking also applies to generative systems placed on the market before that date. The high-risk obligations were postponed to 2 December 2027 and 2 August 2028. → https://robert-haase.de/en/evidence-liability.md
 - **olg-hamm** · Court case · judgment, final · The Higher Regional Court of Hamm in Germany has ruled, with the judgment now final, that a company is directly liable for the misleading statements of its own AI chatbot. The chatbot is not a third party in the sense of the law. → https://robert-haase.de/en/evidence-liability.md
-- **produkthaftung-komplexitaet** · Legal framework · Under Article 10 of the new EU Product Liability Directive, a court *shall presume defectiveness* where proving it is “excessively difficult” for the claimant “in particular due to technical or scientific complexity” and they show only that it is likely. The directive must be transposed by 9 December 2026. → https://robert-haase.de/en/evidence-liability.md
+- **produkthaftung-komplexitaet** · Legal framework · Under Article 10 of the new EU Product Liability Directive, a court *shall presume defectiveness* where proving it is “excessively difficult” for the claimant “in particular due to technical or scientific complexity” and they show only that it is likely. In Germany the rule has applied since 9 December 2026. → https://robert-haase.de/en/evidence-liability.md
 - **ai-overview-muenchen** · Court case · interim injunction, settled · The Regional Court Munich I barred Google in summary proceedings from spreading eight claims about a publishing house and seven about a company belonging to it in its AI Overview, which the court treated as Google’s own attributable content rather than mere search results. After Google appealed, the parties settled. → https://robert-haase.de/en/evidence-liability.md
 - **auftragsverarbeitung-weisung** · Legal framework · The General Data Protection Regulation requires a contract or other legal act stipulating that a processor processes personal data only on documented instructions from the controller (Art. 28(3)(a)). If it infringes the Regulation by determining purposes and means, it is considered a controller for that processing (Art. 28(10)). → https://robert-haase.de/en/evidence-liability.md
 - **chevrolet-dollar** · Case · According to GM Authority, the ChatGPT-powered chatbot of a Chevrolet dealer agreed to sell a new Tahoe for one dollar and called it a legally binding offer with no take-backs; the user had dictated that exact formula to it earlier in the same conversation. None of the sources reports an attempt to enforce the offer. → https://robert-haase.de/en/evidence-liability.md
@@ -251,4 +252,4 @@ The collection does not map the state of the research, only the figures I needed
 - **bildschleifen-motive** · Experiment · peer-reviewed, simulation · When an image model and a captioning model take turns without humans, image to text to image, the results end up in a few pleasing motifs: across 700 runs of 100 rounds each, Hintze and colleagues found 12 dominant motifs at the end, such as stormy lighthouses and palatial interiors. → https://robert-haase.de/en/evidence-judgement.md
 - **bildmodelle-farbwerte** · Experiment · preprint figures · According to the colour benchmark GenColorBench by Butt and colleagues, six of nine text-to-image models hit a target colour given as a hex or RGB value in fewer than ten percent of cases on average; the best reached 28 percent. Each of some 11,500 prompts tested one colour on a single object, with models released between 2023 and 2025. → https://robert-haase.de/en/evidence-judgement.md
 
-End of overview: 170 of 170 claims in 7 topics.
+End of overview: 171 of 171 claims in 7 topics.

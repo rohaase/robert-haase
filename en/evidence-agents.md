@@ -1,6 +1,6 @@
 # Evidence: Agents
 
-26 of 170 entries in the collection “Evidence” by Robert Haase, as of 5 December 2026.
+27 of 171 entries in the collection “Evidence” by Robert Haase, as of 13 December 2026.
 
 Page: https://robert-haase.de/en/evidence.html · Overview of all claims: https://robert-haase.de/en/evidence.md · JSON: https://robert-haase.de/en/evidence.json · Deutsch: https://robert-haase.de/belege-agenten.md
 
@@ -23,7 +23,7 @@ The collection does not map the state of the research, only the figures I needed
 ## Grades in this topic
 
 + Peer-reviewed study, independent institute, official statistics, court or vendor documentation (6) → leere-buttons, lighthouse, a11y-tree, lighthouse-agent-discovery, agenten-wissensarbeit, dots-freigaberegeln
-+ Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (7) → agent-ready, a11y-cua, klarna-700, abruf-kuerzung, robots-sperre-chatbots, crawler-zweck-gemischt, agenten-eskalation-erstattung
++ Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (8) → agent-ready, a11y-cua, klarna-700, abruf-kuerzung, robots-sperre-chatbots, crawler-zweck-gemischt, agenten-eskalation-erstattung, agenten-firmen-echtes-geld
 + Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (13) → javascript, aipref, dax-zutritt, dax-benennung, dax-landmarken, dax-bilder, verlage-robots, marken-robots, agenten-erfolg, rechtsvorbehalt-kommentar, content-signal-selten, agenten-zeithorizont, agenten-governance-reife
 
 ---
@@ -270,9 +270,9 @@ The collection does not map the state of the research, only the figures I needed
 
 **Claim:** Since version 13.5.0 of 18 September 2026, Google’s audit tool Lighthouse also checks whether a website’s catalogue for agents conforms to the “Agentic Resource Discovery” specification. Since version 13.6.0 of 27 October 2026 it checks against version 0.91 of the specification and reports the old ai-catalog paths only as legacy.
 
-**What this entry does not establish:** that agents read these files. An audit tool measures whether something is present and valid, not whether it is used. The llms.txt check has existed since version 13.3.0; for Google Search, Google declares the same file unnecessary, as an entry of its own on the Google Search guide documents. **The specification is a proposal:** ARD stands at version 0.91 of 26 August 2026 with the status “Proposal”, and its authors include people from Google and Hugging Face; it is not a standards-body specification. **Tool and specification have converged since October:** version 13.5.0 still looked for the predecessor name /.well-known/ai-catalog.json; version 13.6.0 looks for /.well-known/ard.json, plus references in the HTTP Link header and in HTML with rel="ard", and warns about the old paths. Where other mechanisms look for such catalogues is shown in the entry on MCP Server Cards. **In detail:** The group “Agent Discoverability” runs the check together with the llms.txt check. PageSpeed Insights runs version 13.6.0 (seen on 12 November 2026), and according to the release it ships in the DevTools of Chrome 159, stable on 8 December 2026 per the schedule; the same version also recognises a License directive in robots.txt.
+**What this entry does not establish:** that agents read these files. An audit tool measures whether something is present and valid, not whether it is used. The llms.txt check has existed since version 13.3.0; for Google Search, Google declares the same file unnecessary, as an entry of its own on the Google Search guide documents. **The specification is a proposal:** ARD stands at version 0.91 of 26 August 2026 with the status “Proposal”, and its authors include people from Google and Hugging Face; it is not a standards-body specification. **Tool and specification have converged since October:** version 13.5.0 still looked for the predecessor name /.well-known/ai-catalog.json; version 13.6.0 looks for /.well-known/ard.json, plus references in the HTTP Link header and in HTML with rel="ard", and warns about the old paths. Where other mechanisms look for such catalogues is shown in the entry on MCP Server Cards. **In detail:** The group “Agent Discoverability” runs the check together with the llms.txt check. PageSpeed Insights runs version 13.6.0 (seen on 12 November 2026), and it has shipped in the DevTools since Chrome 159, stable since 8 December 2026; the same version also recognises a License directive in robots.txt.
 
-**Source:** Google, Lighthouse release 13.5.0 of 18 September 2026 with the audit “Agent Resource Discovery” and the group “Agent Discoverability”, lookup path /.well-known/ai-catalog.json per the audit’s source code · Agentic Resource Discovery, specification v0.91 of 26 August 2026, status “Proposal” ([to the specification](https://github.com/ards-project/ard-spec/blob/main/spec/ard.md)) · retrieved 21 September 2026 · Lighthouse release 13.6.0 of 27 October 2026 with the move to version 0.91 ([release 13.6.0](https://github.com/GoogleChrome/lighthouse/releases/tag/v13.6.0)), retrieved 1 November 2026 · pull requests 17258 and 17259 ([pull request](https://github.com/GoogleChrome/lighthouse/pull/17258)) · [Source](https://github.com/GoogleChrome/lighthouse/releases/tag/v13.5.0)
+**Source:** Google, Lighthouse release 13.5.0 of 18 September 2026 with the audit “Agent Resource Discovery” and the group “Agent Discoverability”, lookup path /.well-known/ai-catalog.json per the audit’s source code · Agentic Resource Discovery, specification v0.91 of 26 August 2026, status “Proposal” ([to the specification](https://github.com/ards-project/ard-spec/blob/main/spec/ard.md)) · retrieved 21 September 2026 · Lighthouse release 13.6.0 of 27 October 2026 with the move to version 0.91 ([release 13.6.0](https://github.com/GoogleChrome/lighthouse/releases/tag/v13.6.0)), retrieved 1 November 2026 · pull requests 17258 and 17259 ([pull request](https://github.com/GoogleChrome/lighthouse/pull/17258)) · Chrome 159 stable since 8 December 2026 according to Chrome Releases, Lighthouse 13.6.0 in the DevTools branch of Chrome 159, both read on 13 December 2026 · [Source](https://github.com/GoogleChrome/lighthouse/releases/tag/v13.5.0)
 
 **Grade:** Vendor documentation · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
@@ -392,4 +392,18 @@ The collection does not map the state of the research, only the figures I needed
 
 ---
 
-End of file: 26 of 26 entries on Agents. Last entry: agenten-governance-reife.
+## agenten-firmen-echtes-geld
+
+**Claim:** In the MMM-Bench experiment by Andon Labs, three AI models each founded five businesses with 1,000 dollars each, a real bank account and real Google ads. After 77 hours none of the 15 businesses had made a profit; Claude Fable 5.2 made 11 sales, Gemini 4 Neon one, GPT-6.2 Astra none.
+
+**What the figure does not say:** it is one run with five businesses per model; Andon Labs itself writes that the sample is small and differences may be luck. The 77 hours are a checkpoint towards a six-month goal, and the instructions asked the models to spend much of the money on advertising. People helped on request; who bought is not disclosed. **Who measured:** Andon Labs develops tests for AI agents and runs the platform the businesses ran on; nothing is peer-reviewed. **In detail:** All twelve orders came through Google Ads and were delivered. Fable took about 698 dollars in revenue, Neon 128. On average a business lost 89 dollars with Astra, 203 with Fable and 256 with Neon; average ad spend was 65, 294 and 260 dollars.
+
+**Source:** Andon Labs, “Make Me a Million-Bench (MMM-Bench)”, run from 30 November to 3 December 2026 (Pacific Time), three models with five businesses each in five lines of business, starting capital of 1,000 dollars each, US bank account, debit card, Stripe and Google Ads account · page undated, read on 13 December 2026 · [Source](https://andonlabs.com/evals/mmm-bench)
+
+**Grade:** Experiment · vendor, single test · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
+
+**Permalink:** https://robert-haase.de/en/evidence.html#agenten-firmen-echtes-geld
+
+---
+
+End of file: 27 of 27 entries on Agents. Last entry: agenten-firmen-echtes-geld.

@@ -1,6 +1,6 @@
 # Belege: Agenten
 
-26 von 170 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 5. Dezember 2026.
+27 von 171 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 13. Dezember 2026.
 
 Seite: https://robert-haase.de/belege.html · Übersicht aller Aussagen: https://robert-haase.de/belege.md · JSON: https://robert-haase.de/belege.json · English: https://robert-haase.de/en/evidence-agents.md
 
@@ -23,7 +23,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 ## Einstufung in diesem Thema
 
 + Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation (6) → leere-buttons, lighthouse, a11y-tree, lighthouse-agent-discovery, agenten-wissensarbeit, dots-freigaberegeln
-+ Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (7) → agent-ready, a11y-cua, klarna-700, abruf-kuerzung, robots-sperre-chatbots, crawler-zweck-gemischt, agenten-eskalation-erstattung
++ Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (8) → agent-ready, a11y-cua, klarna-700, abruf-kuerzung, robots-sperre-chatbots, crawler-zweck-gemischt, agenten-eskalation-erstattung, agenten-firmen-echtes-geld
 + Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (13) → javascript, aipref, dax-zutritt, dax-benennung, dax-landmarken, dax-bilder, verlage-robots, marken-robots, agenten-erfolg, rechtsvorbehalt-kommentar, content-signal-selten, agenten-zeithorizont, agenten-governance-reife
 
 ---
@@ -270,9 +270,9 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Aussage:** Seit Version 13.5.0 vom 18. September 2026 prüft Googles Werkzeug Lighthouse auch, ob der Agenten-Katalog einer Website der Spezifikation „Agentic Resource Discovery“ entspricht. Seit Version 13.6.0 vom 27. Oktober 2026 prüft es gegen deren Fassung 0.91 und meldet die alten ai-catalog-Pfade nur noch als Altlast.
 
-**Was der Eintrag nicht belegt:** dass Agenten diese Dateien lesen. Ein Prüfwerkzeug misst, ob etwas vorhanden und gültig ist, nicht, ob es genutzt wird. Die Prüfung der llms.txt gibt es schon seit Version 13.3.0; für die Google-Suche erklärt Google dieselbe Datei für unnötig, wie ein eigener Eintrag zum Leitfaden der Google-Suche belegt. **Die Spezifikation ist ein Vorschlag:** ARD steht in Version 0.91 vom 26. August 2026 im Status „Proposal“, unter den Autoren sind Leute von Google und Hugging Face; ein Gremienstandard ist es nicht. **Werkzeug und Spezifikation laufen seit Oktober zusammen:** Version 13.5.0 suchte noch den Vorgängernamen /.well-known/ai-catalog.json; Version 13.6.0 sucht /.well-known/ard.json, dazu Verweise im HTTP-Header Link und im HTML mit rel="ard", und warnt bei den alten Pfaden. Wo andere Verfahren solche Kataloge suchen, zeigt der Eintrag zu den MCP Server Cards. **Im Einzelnen:** Die Gruppe „Agent Discoverability“ führt die Prüfung zusammen mit der Prüfung der llms.txt. PageSpeed Insights prüft mit Version 13.6.0 (gesehen am 12. November 2026), in die DevTools kommt sie laut Release mit Chrome 159, laut Zeitplan stabil am 8. Dezember 2026; dieselbe Version erkennt in der robots.txt auch eine Lizenzangabe (License).
+**Was der Eintrag nicht belegt:** dass Agenten diese Dateien lesen. Ein Prüfwerkzeug misst, ob etwas vorhanden und gültig ist, nicht, ob es genutzt wird. Die Prüfung der llms.txt gibt es schon seit Version 13.3.0; für die Google-Suche erklärt Google dieselbe Datei für unnötig, wie ein eigener Eintrag zum Leitfaden der Google-Suche belegt. **Die Spezifikation ist ein Vorschlag:** ARD steht in Version 0.91 vom 26. August 2026 im Status „Proposal“, unter den Autoren sind Leute von Google und Hugging Face; ein Gremienstandard ist es nicht. **Werkzeug und Spezifikation laufen seit Oktober zusammen:** Version 13.5.0 suchte noch den Vorgängernamen /.well-known/ai-catalog.json; Version 13.6.0 sucht /.well-known/ard.json, dazu Verweise im HTTP-Header Link und im HTML mit rel="ard", und warnt bei den alten Pfaden. Wo andere Verfahren solche Kataloge suchen, zeigt der Eintrag zu den MCP Server Cards. **Im Einzelnen:** Die Gruppe „Agent Discoverability“ führt die Prüfung zusammen mit der Prüfung der llms.txt. PageSpeed Insights prüft mit Version 13.6.0 (gesehen am 12. November 2026), in den DevTools steckt sie seit Chrome 159, stabil seit 8. Dezember 2026; dieselbe Version erkennt in der robots.txt auch eine Lizenzangabe (License).
 
-**Quelle:** Google, Lighthouse-Release 13.5.0 vom 18. September 2026 mit der Prüfung „Agent Resource Discovery“ und der Gruppe „Agent Discoverability“, Suchpfad /.well-known/ai-catalog.json laut Quelltext der Prüfung · Agentic Resource Discovery, Spezifikation v0.91 vom 26. August 2026, Status „Proposal“ ([zur Spezifikation](https://github.com/ards-project/ard-spec/blob/main/spec/ard.md)) · abgerufen am 21. September 2026 · Lighthouse-Release 13.6.0 vom 27. Oktober 2026 mit der Umstellung auf Version 0.91 ([zu Release 13.6.0](https://github.com/GoogleChrome/lighthouse/releases/tag/v13.6.0)), abgerufen am 1. November 2026 · Pull Requests 17258 und 17259 ([zum Pull Request](https://github.com/GoogleChrome/lighthouse/pull/17258)) · [Zur Quelle](https://github.com/GoogleChrome/lighthouse/releases/tag/v13.5.0)
+**Quelle:** Google, Lighthouse-Release 13.5.0 vom 18. September 2026 mit der Prüfung „Agent Resource Discovery“ und der Gruppe „Agent Discoverability“, Suchpfad /.well-known/ai-catalog.json laut Quelltext der Prüfung · Agentic Resource Discovery, Spezifikation v0.91 vom 26. August 2026, Status „Proposal“ ([zur Spezifikation](https://github.com/ards-project/ard-spec/blob/main/spec/ard.md)) · abgerufen am 21. September 2026 · Lighthouse-Release 13.6.0 vom 27. Oktober 2026 mit der Umstellung auf Version 0.91 ([zu Release 13.6.0](https://github.com/GoogleChrome/lighthouse/releases/tag/v13.6.0)), abgerufen am 1. November 2026 · Pull Requests 17258 und 17259 ([zum Pull Request](https://github.com/GoogleChrome/lighthouse/pull/17258)) · Chrome 159 stabil seit 8. Dezember 2026 laut Chrome Releases, Lighthouse 13.6.0 im DevTools-Zweig von Chrome 159, beides gelesen am 13. Dezember 2026 · [Zur Quelle](https://github.com/GoogleChrome/lighthouse/releases/tag/v13.5.0)
 
 **Einstufung:** Herstellerdokumentation · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
@@ -392,4 +392,18 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ---
 
-Ende der Datei: 26 von 26 Einträgen zum Thema Agenten. Letzter Eintrag: agenten-governance-reife.
+## agenten-firmen-echtes-geld
+
+**Aussage:** Im Versuch MMM-Bench von Andon Labs gründeten drei KI-Modelle je fünf Firmen mit je 1.000 Dollar, echtem Bankkonto und echter Google-Werbung. Nach 77 Stunden hatte keine der 15 Firmen Gewinn gemacht; Claude Fable 5.2 kam auf 11 Verkäufe, Gemini 4 Neon auf einen, GPT-6.2 Astra auf keinen.
+
+**Was die Zahl nicht sagt:** Es ist ein Lauf mit fünf Firmen je Modell; Andon Labs schreibt selbst, die Stichprobe sei klein und Unterschiede könnten Glück sein. Die 77 Stunden sind ein Zwischenstand bei einem Ziel von sechs Monaten, und die Anweisung verlangte, einen großen Teil des Geldes in Werbung zu stecken. Menschen halfen auf Anfrage; wer kaufte, legt die Seite nicht offen. **Wer gemessen hat:** Andon Labs entwickelt Tests für KI-Agenten und betreibt die Plattform, auf der die Firmen liefen; begutachtet ist nichts. **Im Einzelnen:** Alle zwölf Bestellungen kamen über Google Ads und wurden geliefert. Fable setzte rund 698 Dollar um, Neon 128. Im Mittel verlor eine Firma von Astra 89 Dollar, von Fable 203, von Neon 256; für Werbung gaben sie im Mittel 65, 294 und 260 Dollar aus.
+
+**Quelle:** Andon Labs, „Make Me a Million-Bench (MMM-Bench)“, Lauf vom 30. November bis 3. Dezember 2026 (Pazifikzeit), drei Modelle mit je fünf Firmen in fünf Sparten, Startkapital je 1.000 Dollar, US-Bankkonto, Debitkarte, Stripe und Google-Ads-Konto · Seite ohne Datum, gelesen am 13. Dezember 2026 · [Zur Quelle](https://andonlabs.com/evals/mmm-bench)
+
+**Einstufung:** Experiment · Anbieter, Einzeltest · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
+
+**Direktlink:** https://robert-haase.de/belege.html#agenten-firmen-echtes-geld
+
+---
+
+Ende der Datei: 27 von 27 Einträgen zum Thema Agenten. Letzter Eintrag: agenten-firmen-echtes-geld.

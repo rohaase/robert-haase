@@ -7,11 +7,11 @@
     "@id": "https://robert-haase.de/#person"
   },
   "datePublished": "2026-08-28",
-  "dateModified": "2026-12-05T15:12:23+01:00",
+  "dateModified": "2026-12-13T20:57:01+01:00",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "citationNote": "Bitte die Primärquelle zitieren, nicht diese Seite.",
   "note": "Aus der Seite erzeugt; weichen beide voneinander ab, gilt die Seite. Das Datum eines Eintrags steht in appearance.name und sourceText, weil die Einträge verschiedene Datumsarten tragen: Veröffentlichung, Erhebungszeitraum, Abruf. sourceText enthält auch die Linktexte, die appearance.name auslässt.",
-  "numberOfItems": 170,
+  "numberOfItems": 171,
   "translation": "https://robert-haase.de/en/evidence.json",
   "textFiles": {
     "overview": "https://robert-haase.de/belege.md",
@@ -103,7 +103,7 @@
     {
       "id": "agenten",
       "name": "Agenten",
-      "numberOfItems": 26,
+      "numberOfItems": 27,
       "textFile": "https://robert-haase.de/belege-agenten.md",
       "ids": [
         "leere-buttons",
@@ -131,7 +131,8 @@
         "dots-freigaberegeln",
         "agenten-zeithorizont",
         "agenten-eskalation-erstattung",
-        "agenten-governance-reife"
+        "agenten-governance-reife",
+        "agenten-firmen-echtes-geld"
       ],
       "groups": {
         "strong": [
@@ -149,7 +150,8 @@
           "abruf-kuerzung",
           "robots-sperre-chatbots",
           "crawler-zweck-gemischt",
-          "agenten-eskalation-erstattung"
+          "agenten-eskalation-erstattung",
+          "agenten-firmen-echtes-geld"
         ],
         "plain": [
           "javascript",
@@ -638,10 +640,10 @@
       "text": "In einem Versuch von SparkToro und Gumshoe.ai lag die Wahrscheinlichkeit, auf dieselbe Frage zweimal dieselbe Markenliste zu bekommen, unter eins zu hundert.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "SparkToro mit Gumshoe.ai, 600 Teilnehmende, 12 Fragestellungen, 2.961 Durchläufe in ChatGPT, Claude und Google AI · Januar 2026",
+        "name": "SparkToro mit Gumshoe.ai, 600 Teilnehmende, 12 Fragestellungen, 2.961 Durchläufe in ChatGPT, Claude und Google AI · Januar 2026 · Dmitrij Żatuchin, „Who Owns the AI Recommendation? A Multi-Industry Empirical Map of Brand Category Ownership Across Large Language Models“, arXiv:2606.23057, Fassung 2 vom 23. September 2026, zwei Wellen am 23. und 24. Februar und am 9. und 10. September 2026, gelesen am 13. Dezember 2026",
         "url": "https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/"
       },
-      "disambiguatingDescription": "Was daraus folgt und was nicht: Wer KI-Sichtbarkeit mit einem einzigen Durchlauf misst, misst vor allem Zufall. Die Studie zieht daraus aber ausdrücklich nicht den Schluss, Messen sei sinnlos: Über Dutzende bis Hunderte Abfragen, mehrfach ausgeführt, hält sie einen Sichtbarkeitsanteil für eine vernünftige Kennzahl. Wer sie als „Tracking bringt nichts“ zitiert, geht weiter als der Beleg.",
+      "disambiguatingDescription": "Was daraus folgt und was nicht: Wer KI-Sichtbarkeit mit einem einzigen Durchlauf misst, misst vor allem Zufall. Die Studie zieht daraus aber ausdrücklich nicht den Schluss, Messen sei sinnlos: Über Dutzende bis Hunderte Abfragen, mehrfach ausgeführt, hält sie einen Sichtbarkeitsanteil für eine vernünftige Kennzahl. Wer sie als „Tracking bringt nichts“ zitiert, geht weiter als der Beleg. Über Monate stabiler als von Lauf zu Lauf: Laut einem Preprint von Dmitrij Żatuchin blieb der Empfehlungsanteil von 50 Marken aus fünf Branchen zwischen Februar und September 2026 fast gleich (Rangkorrelation 0,994), alle Branchenführer unverändert; befragt wurden GPT-5.2, Gemini 3 Flash und Perplexity, jede Frage fünfmal. Die Arbeit ist nicht begutachtet, die Marken sind ausgewählt, nicht gezogen, und ob im Februar dieselben Modellfassungen antworteten, ist nicht protokolliert. Der Autor arbeitet für einen Anbieter von Werkzeugen zur KI-Sichtbarkeit.",
       "position": 6,
       "id": "inkonsistenz",
       "url": "https://robert-haase.de/belege.html#inkonsistenz",
@@ -650,8 +652,12 @@
         "name": "Experiment · Anbieter",
         "group": "plain"
       },
-      "sourceText": "SparkToro mit Gumshoe.ai, 600 Teilnehmende, 12 Fragestellungen, 2.961 Durchläufe in ChatGPT, Claude und Google AI · Januar 2026 · Zur Quelle",
+      "sourceText": "SparkToro mit Gumshoe.ai, 600 Teilnehmende, 12 Fragestellungen, 2.961 Durchläufe in ChatGPT, Claude und Google AI · Januar 2026 · Dmitrij Żatuchin, „Who Owns the AI Recommendation? A Multi-Industry Empirical Map of Brand Category Ownership Across Large Language Models“, arXiv:2606.23057, Fassung 2 vom 23. September 2026, zwei Wellen am 23. und 24. Februar und am 9. und 10. September 2026, gelesen am 13. Dezember 2026 (zum Preprint) · Zur Quelle",
       "sourceLinks": [
+        {
+          "name": "zum Preprint",
+          "url": "https://arxiv.org/abs/2606.23057"
+        },
         {
           "name": "Zur Quelle",
           "url": "https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/"
@@ -1938,13 +1944,13 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#produkthaftung-komplexitaet",
-      "text": "Nach Artikel 10 der neuen EU-Produkthaftungsrichtlinie geht ein Gericht von der Fehlerhaftigkeit aus, wenn deren Beweis dem Kläger „insbesondere aufgrund der technischen oder wissenschaftlichen Komplexität übermäßig schwierig“ ist und er nur noch ihre Wahrscheinlichkeit nachweist. Umzusetzen ist sie bis zum 9. Dezember 2026.",
+      "text": "Nach Artikel 10 der neuen EU-Produkthaftungsrichtlinie geht ein Gericht von der Fehlerhaftigkeit aus, wenn deren Beweis dem Kläger „insbesondere aufgrund der technischen oder wissenschaftlichen Komplexität übermäßig schwierig“ ist und er nur noch ihre Wahrscheinlichkeit nachweist. In Deutschland gilt die Regel seit dem 9. Dezember 2026.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Richtlinie (EU) 2024/2853 über die Haftung für fehlerhafte Produkte, 23. Oktober 2024, Artikel 4 Nr. 1, Artikel 9 Absatz 1, Artikel 10 Absätze 1 bis 5, Artikel 21 und Artikel 22 Absatz 1 · Volltext über den Cellar-Dienst des Amts für Veröffentlichungen der EU, weil eur-lex.europa.eu automatisierte Abrufe abweist · Umsetzungsstand abgerufen am 15. und 16. Oktober 2026: Bundestag, Textarchiv zur Abstimmung am 8. Oktober 2026, Beschlussempfehlung Drucksache 21/8429 mit dem Inkrafttreten in Artikel 17, Regierungsentwurf Drucksache 21/4297 vom 25. Februar 2026, Beratungsvorgang des Bundesrates zu Drucksache 584/26 mit dem Beschluss vom 16. Oktober 2026, TOP 46 · Verkündung: Bundesgesetzblatt, BGBl. 2026 I Nr. 321 vom 27. Oktober 2026, ausgefertigt am 22. Oktober 2026, abgerufen am 1. November 2026",
+        "name": "Richtlinie (EU) 2024/2853 über die Haftung für fehlerhafte Produkte, 23. Oktober 2024, Artikel 4 Nr. 1, Artikel 9 Absatz 1, Artikel 10 Absätze 1 bis 5, Artikel 21 und Artikel 22 Absatz 1 · Volltext über den Cellar-Dienst des Amts für Veröffentlichungen der EU, weil eur-lex.europa.eu automatisierte Abrufe abweist · Umsetzungsstand abgerufen am 15. und 16. Oktober 2026: Bundestag, Textarchiv zur Abstimmung am 8. Oktober 2026, Beschlussempfehlung Drucksache 21/8429 mit dem Inkrafttreten in Artikel 17, Regierungsentwurf Drucksache 21/4297 vom 25. Februar 2026, Beratungsvorgang des Bundesrates zu Drucksache 584/26 mit dem Beschluss vom 16. Oktober 2026, TOP 46 · Verkündung: Bundesgesetzblatt, BGBl. 2026 I Nr. 321 vom 27. Oktober 2026, ausgefertigt am 22. Oktober 2026, abgerufen am 1. November 2026 · Inkrafttreten am 9. Dezember 2026 laut Fußnote zum Gesetz, Textnachweis ab 9. Dezember 2026, §§ 20 und 23 gelesen am 13. Dezember 2026",
         "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/deu"
       },
-      "disambiguatingDescription": "Sie gilt noch nicht: Die Richtlinie wirkt nicht unmittelbar und erfasst nur Produkte, die nach dem 9. Dezember 2026 in Verkehr kommen. Artikel 21 hebt die alte Richtlinie 85/374/EWG zum selben Datum auf; für früher in Verkehr gebrachte Produkte gilt sie weiter. Und sie kehrt die Beweislast nicht um: Artikel 10 Absatz 4 greift erst „trotz der Offenlegung von Beweismitteln gemäß Artikel 9“, und nach Absatz 5 darf der Beklagte jede Vermutung widerlegen. Das ist ein Beweisnachteil, keine Gefährdungshaftung. Rechtsprechung zu „übermäßig schwierig“ kann es noch nicht geben, weil die Regel auf kein Produkt anwendbar ist. Zum Kalender, Stand 1. November 2026: Das Gesetz zur Modernisierung des Produkthaftungsrechts ist am 22. Oktober 2026 ausgefertigt und am 27. Oktober verkündet (BGBl. 2026 I Nr. 321). Die Komplexitätsvermutung steht dort in § 20 Absatz 3 des neuen Produkthaftungsgesetzes und gilt ab 9. Dezember 2026; für Produkte, die bis einschließlich 8. Dezember 2026 in Verkehr gebracht oder in Betrieb genommen wurden, bleibt es beim alten Recht (§ 23). Der Bundestag hatte am 8. Oktober zugestimmt, mit den Stimmen von CDU/CSU, SPD und Grünen bei Enthaltung von AfD und Linken; der Bundesrat ließ das Einspruchsgesetz am 16. Oktober passieren. Im Einzelnen: Die Richtlinie zählt Software in Artikel 4 ausdrücklich zu den Produkten. Dieselbe Vermutung greift, wenn der Beklagte angeordnete Beweismittel nicht offenlegt.",
+      "disambiguatingDescription": "Sie gilt nur für neue Produkte: Die Richtlinie wirkt nicht unmittelbar; in Deutschland gilt die Vermutung für Produkte, die seit dem 9. Dezember 2026 in Verkehr gebracht oder in Betrieb genommen werden, für frühere bleibt es beim alten Recht (§ 23 des neuen Gesetzes). Artikel 21 hebt die alte Richtlinie 85/374/EWG zum selben Datum auf; für früher in Verkehr gebrachte Produkte gilt sie weiter. Und sie kehrt die Beweislast nicht um: Artikel 10 Absatz 4 greift erst „trotz der Offenlegung von Beweismitteln gemäß Artikel 9“, und nach Absatz 5 darf der Beklagte jede Vermutung widerlegen. Das ist ein Beweisnachteil, keine Gefährdungshaftung. Rechtsprechung zu „übermäßig schwierig“ kann es erst zu Produkten geben, die seit dem 9. Dezember 2026 in Verkehr kommen. Zum Kalender: Das Gesetz zur Modernisierung des Produkthaftungsrechts ist am 22. Oktober 2026 ausgefertigt, am 27. Oktober verkündet (BGBl. 2026 I Nr. 321) und am 9. Dezember 2026 in Kraft getreten, im verkündeten Wortlaut. Die Komplexitätsvermutung steht dort in § 20 Absatz 3 des neuen Produkthaftungsgesetzes. Der Bundestag hatte am 8. Oktober zugestimmt, mit den Stimmen von CDU/CSU, SPD und Grünen bei Enthaltung von AfD und Linken; der Bundesrat ließ das Einspruchsgesetz am 16. Oktober passieren. Im Einzelnen: Die Richtlinie zählt Software in Artikel 4 ausdrücklich zu den Produkten. Dieselbe Vermutung greift, wenn der Beklagte angeordnete Beweismittel nicht offenlegt.",
       "position": 48,
       "id": "produkthaftung-komplexitaet",
       "url": "https://robert-haase.de/belege.html#produkthaftung-komplexitaet",
@@ -1953,7 +1959,7 @@
         "name": "Rechtslage",
         "group": "plain"
       },
-      "sourceText": "Richtlinie (EU) 2024/2853 über die Haftung für fehlerhafte Produkte, 23. Oktober 2024, Artikel 4 Nr. 1, Artikel 9 Absatz 1, Artikel 10 Absätze 1 bis 5, Artikel 21 und Artikel 22 Absatz 1 · Volltext über den Cellar-Dienst des Amts für Veröffentlichungen der EU, weil eur-lex.europa.eu automatisierte Abrufe abweist · Umsetzungsstand abgerufen am 15. und 16. Oktober 2026: Bundestag, Textarchiv zur Abstimmung am 8. Oktober 2026 (zum Bundestag), Beschlussempfehlung Drucksache 21/8429 mit dem Inkrafttreten in Artikel 17 (zur Beschlussempfehlung), Regierungsentwurf Drucksache 21/4297 vom 25. Februar 2026 (zum Entwurf), Beratungsvorgang des Bundesrates zu Drucksache 584/26 mit dem Beschluss vom 16. Oktober 2026, TOP 46 (zum Beratungsvorgang) · Verkündung: Bundesgesetzblatt, BGBl. 2026 I Nr. 321 vom 27. Oktober 2026, ausgefertigt am 22. Oktober 2026 (zum Bundesgesetzblatt), abgerufen am 1. November 2026 · Zum Richtlinientext",
+      "sourceText": "Richtlinie (EU) 2024/2853 über die Haftung für fehlerhafte Produkte, 23. Oktober 2024, Artikel 4 Nr. 1, Artikel 9 Absatz 1, Artikel 10 Absätze 1 bis 5, Artikel 21 und Artikel 22 Absatz 1 · Volltext über den Cellar-Dienst des Amts für Veröffentlichungen der EU, weil eur-lex.europa.eu automatisierte Abrufe abweist · Umsetzungsstand abgerufen am 15. und 16. Oktober 2026: Bundestag, Textarchiv zur Abstimmung am 8. Oktober 2026 (zum Bundestag), Beschlussempfehlung Drucksache 21/8429 mit dem Inkrafttreten in Artikel 17 (zur Beschlussempfehlung), Regierungsentwurf Drucksache 21/4297 vom 25. Februar 2026 (zum Entwurf), Beratungsvorgang des Bundesrates zu Drucksache 584/26 mit dem Beschluss vom 16. Oktober 2026, TOP 46 (zum Beratungsvorgang) · Verkündung: Bundesgesetzblatt, BGBl. 2026 I Nr. 321 vom 27. Oktober 2026, ausgefertigt am 22. Oktober 2026 (zum Bundesgesetzblatt), abgerufen am 1. November 2026 · Inkrafttreten am 9. Dezember 2026 laut Fußnote zum Gesetz, Textnachweis ab 9. Dezember 2026, §§ 20 und 23 gelesen am 13. Dezember 2026 (zum Gesetz) · Zum Richtlinientext",
       "sourceLinks": [
         {
           "name": "zum Bundestag",
@@ -1976,11 +1982,15 @@
           "url": "https://www.recht.bund.de/bgbl/1/2026/321/VO.html"
         },
         {
+          "name": "zum Gesetz",
+          "url": "https://www.gesetze-im-internet.de/prodhaftg_2026/"
+        },
+        {
           "name": "Zum Richtlinientext",
           "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/deu"
         }
       ],
-      "citationText": "Nach Artikel 10 der neuen EU-Produkthaftungsrichtlinie geht ein Gericht von der Fehlerhaftigkeit aus, wenn deren Beweis dem Kläger „insbesondere aufgrund der technischen oder wissenschaftlichen Komplexität übermäßig schwierig“ ist und er nur noch ihre Wahrscheinlichkeit nachweist. Umzusetzen ist sie bis zum 9. Dezember 2026. (Richtlinie (EU) 2024/2853, Artikel 10; Umsetzung in Deutschland: Bundestagsbeschluss vom 8. Oktober 2026, Bundesrat am 16. Oktober 2026). https://eur-lex.europa.eu/eli/dir/2024/2853/oj/deu · via https://robert-haase.de/belege.html#produkthaftung-komplexitaet"
+      "citationText": "Nach Artikel 10 der neuen EU-Produkthaftungsrichtlinie geht ein Gericht von der Fehlerhaftigkeit aus, wenn deren Beweis dem Kläger „insbesondere aufgrund der technischen oder wissenschaftlichen Komplexität übermäßig schwierig“ ist und er nur noch ihre Wahrscheinlichkeit nachweist. In Deutschland gilt die Regel seit dem 9. Dezember 2026. (Richtlinie (EU) 2024/2853, Artikel 10; in Deutschland § 20 Absatz 3 ProdHaftG, in Kraft seit 9. Dezember 2026). https://eur-lex.europa.eu/eli/dir/2024/2853/oj/deu · via https://robert-haase.de/belege.html#produkthaftung-komplexitaet"
     },
     {
       "@type": "Claim",
@@ -3252,10 +3262,10 @@
       "text": "Über 17 Warengruppen in Australien und Großbritannien halten laut Forschenden um Jenni Romaniuk im Schnitt 11 Prozent der aktuellen Verwender ihre eigene Marke für anders und 10 Prozent für einzigartig; 17 Prozent nennen wenigstens eines von beidem. Gekauft wird die Marke trotzdem. Die Autoren empfehlen stattdessen Wiedererkennbarkeit.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Jenni Romaniuk, Byron Sharp und Andrew Ehrenberg, Ehrenberg-Bass-Institut, Australasian Marketing Journal 15 (2), Seiten 42 bis 54 · Befragung aktueller Markenverwender in 17 Warengruppen, die australischen per Telefon, die britischen aus dem Brand Asset Valuator von Young & Rubicam, erhoben 1999 · 2007",
+        "name": "Jenni Romaniuk, Byron Sharp und Andrew Ehrenberg, Ehrenberg-Bass-Institut, Australasian Marketing Journal 15 (2), Seiten 42 bis 54 · Befragung aktueller Markenverwender in 17 Warengruppen, die australischen per Telefon, die britischen aus dem Brand Asset Valuator von Young & Rubicam, erhoben 1999 · 2007 · Vojtech Prokes und Jiri Boudal, Behavio, „When David Beats Goliath: How Brands Really Grow“, November 2026, Befragung von Juni bis August 2026 in den USA, Großbritannien, Deutschland, den Niederlanden und Tschechien, gelesen am 13. Dezember 2026",
         "url": "https://web.archive.org/web/20251015044426/https://marketingscience.info/wp-content/uploads/staff/2015/08/different.pdf"
       },
-      "disambiguatingDescription": "Was die Zahl nicht sagt: Sie belegt nicht, dass Käufer gar keine Unterschiede sehen. Im Schnitt sprechen 54 Prozent wenigstens einer Marke der Warengruppe eines von beidem zu, bei britischen Erfrischungsgetränken 76 Prozent. Niedrig ist der Einzelwert, weil jeder Befragte nur ein oder zwei Marken nennt, und jeder andere; je Warengruppe 8 bis 36 Prozent. Befragt wurden nur Verwender; dass sie die Marke trotzdem kaufen, folgt daraus, nicht aus der Messung. Wer erhoben und wer bezahlt hat: Fallzahlen fehlen im zugänglichen Text. Die meisten Daten kommen samt Messverfahren von der Werbeagentur Young & Rubicam, erhoben 1999; das Institut nennt als Geldgeber unter anderem Coca-Cola, Mars und Nielsen. Über maschinelle Auswahl sagt der Aufsatz nichts, er ist älter als jeder Agent.",
+      "disambiguatingDescription": "Was die Zahl nicht sagt: Sie belegt nicht, dass Käufer gar keine Unterschiede sehen. Im Schnitt sprechen 54 Prozent wenigstens einer Marke der Warengruppe eines von beidem zu, bei britischen Erfrischungsgetränken 76 Prozent. Niedrig ist der Einzelwert, weil jeder Befragte nur ein oder zwei Marken nennt, und jeder andere; je Warengruppe 8 bis 36 Prozent. Befragt wurden nur Verwender; dass sie die Marke trotzdem kaufen, folgt daraus, nicht aus der Messung. Wer erhoben und wer bezahlt hat: Fallzahlen fehlen im zugänglichen Text. Die meisten Daten kommen samt Messverfahren von der Werbeagentur Young & Rubicam, erhoben 1999; das Institut nennt als Geldgeber unter anderem Coca-Cola, Mars und Nielsen. Über maschinelle Auswahl sagt der Aufsatz nichts, er ist älter als jeder Agent. Eine neue große Messung zeigt dasselbe Muster: Der Prager Marktforscher Behavio befragte 2026 in fünf Ländern, darunter Deutschland, 60.000 Käufer aus acht Warengruppen zu 246 Marken. Laut Bericht erklärt die Größe einer Marke rund 90 Prozent der Unterschiede darin, was Befragte ihr zuschreiben, 76 Punkte direkt und 14, weil Größe je Bedürfnis unterschiedlich viel bringt; welches Streuungsmaß dahintersteht, nennt die Seite nicht. Nicht begutachtet, Behavio verkauft Markentracking, und eine Querschnittsbefragung belegt keine Ursache.",
       "position": 92,
       "id": "wahrgenommene-differenzierung",
       "url": "https://robert-haase.de/belege.html#wahrgenommene-differenzierung",
@@ -3264,8 +3274,12 @@
         "name": "Befragung · begutachtet",
         "group": "plain"
       },
-      "sourceText": "Jenni Romaniuk, Byron Sharp und Andrew Ehrenberg, Ehrenberg-Bass-Institut, Australasian Marketing Journal 15 (2), Seiten 42 bis 54 · Befragung aktueller Markenverwender in 17 Warengruppen, die australischen per Telefon, die britischen aus dem Brand Asset Valuator von Young & Rubicam, erhoben 1999 · 2007 · Zur Quelle",
+      "sourceText": "Jenni Romaniuk, Byron Sharp und Andrew Ehrenberg, Ehrenberg-Bass-Institut, Australasian Marketing Journal 15 (2), Seiten 42 bis 54 · Befragung aktueller Markenverwender in 17 Warengruppen, die australischen per Telefon, die britischen aus dem Brand Asset Valuator von Young & Rubicam, erhoben 1999 · 2007 · Vojtech Prokes und Jiri Boudal, Behavio, „When David Beats Goliath: How Brands Really Grow“, November 2026, Befragung von Juni bis August 2026 in den USA, Großbritannien, Deutschland, den Niederlanden und Tschechien, gelesen am 13. Dezember 2026 (zum Bericht) · Zur Quelle",
       "sourceLinks": [
+        {
+          "name": "zum Bericht",
+          "url": "https://www.behaviolabs.com/when-david-beats-goliath"
+        },
         {
           "name": "Zur Quelle",
           "url": "https://web.archive.org/web/20251015044426/https://marketingscience.info/wp-content/uploads/staff/2015/08/different.pdf"
@@ -3587,10 +3601,10 @@
       "text": "Seit Version 13.5.0 vom 18. September 2026 prüft Googles Werkzeug Lighthouse auch, ob der Agenten-Katalog einer Website der Spezifikation „Agentic Resource Discovery“ entspricht. Seit Version 13.6.0 vom 27. Oktober 2026 prüft es gegen deren Fassung 0.91 und meldet die alten ai-catalog-Pfade nur noch als Altlast.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Google, Lighthouse-Release 13.5.0 vom 18. September 2026 mit der Prüfung „Agent Resource Discovery“ und der Gruppe „Agent Discoverability“, Suchpfad /.well-known/ai-catalog.json laut Quelltext der Prüfung · Agentic Resource Discovery, Spezifikation v0.91 vom 26. August 2026, Status „Proposal“ · abgerufen am 21. September 2026 · Lighthouse-Release 13.6.0 vom 27. Oktober 2026 mit der Umstellung auf Version 0.91, abgerufen am 1. November 2026 · Pull Requests 17258 und 17259",
+        "name": "Google, Lighthouse-Release 13.5.0 vom 18. September 2026 mit der Prüfung „Agent Resource Discovery“ und der Gruppe „Agent Discoverability“, Suchpfad /.well-known/ai-catalog.json laut Quelltext der Prüfung · Agentic Resource Discovery, Spezifikation v0.91 vom 26. August 2026, Status „Proposal“ · abgerufen am 21. September 2026 · Lighthouse-Release 13.6.0 vom 27. Oktober 2026 mit der Umstellung auf Version 0.91, abgerufen am 1. November 2026 · Pull Requests 17258 und 17259 · Chrome 159 stabil seit 8. Dezember 2026 laut Chrome Releases, Lighthouse 13.6.0 im DevTools-Zweig von Chrome 159, beides gelesen am 13. Dezember 2026",
         "url": "https://github.com/GoogleChrome/lighthouse/releases/tag/v13.5.0"
       },
-      "disambiguatingDescription": "Was der Eintrag nicht belegt: dass Agenten diese Dateien lesen. Ein Prüfwerkzeug misst, ob etwas vorhanden und gültig ist, nicht, ob es genutzt wird. Die Prüfung der llms.txt gibt es schon seit Version 13.3.0; für die Google-Suche erklärt Google dieselbe Datei für unnötig, wie ein eigener Eintrag zum Leitfaden der Google-Suche belegt. Die Spezifikation ist ein Vorschlag: ARD steht in Version 0.91 vom 26. August 2026 im Status „Proposal“, unter den Autoren sind Leute von Google und Hugging Face; ein Gremienstandard ist es nicht. Werkzeug und Spezifikation laufen seit Oktober zusammen: Version 13.5.0 suchte noch den Vorgängernamen /.well-known/ai-catalog.json; Version 13.6.0 sucht /.well-known/ard.json, dazu Verweise im HTTP-Header Link und im HTML mit rel=\"ard\", und warnt bei den alten Pfaden. Wo andere Verfahren solche Kataloge suchen, zeigt der Eintrag zu den MCP Server Cards. Im Einzelnen: Die Gruppe „Agent Discoverability“ führt die Prüfung zusammen mit der Prüfung der llms.txt. PageSpeed Insights prüft mit Version 13.6.0 (gesehen am 12. November 2026), in die DevTools kommt sie laut Release mit Chrome 159, laut Zeitplan stabil am 8. Dezember 2026; dieselbe Version erkennt in der robots.txt auch eine Lizenzangabe (License).",
+      "disambiguatingDescription": "Was der Eintrag nicht belegt: dass Agenten diese Dateien lesen. Ein Prüfwerkzeug misst, ob etwas vorhanden und gültig ist, nicht, ob es genutzt wird. Die Prüfung der llms.txt gibt es schon seit Version 13.3.0; für die Google-Suche erklärt Google dieselbe Datei für unnötig, wie ein eigener Eintrag zum Leitfaden der Google-Suche belegt. Die Spezifikation ist ein Vorschlag: ARD steht in Version 0.91 vom 26. August 2026 im Status „Proposal“, unter den Autoren sind Leute von Google und Hugging Face; ein Gremienstandard ist es nicht. Werkzeug und Spezifikation laufen seit Oktober zusammen: Version 13.5.0 suchte noch den Vorgängernamen /.well-known/ai-catalog.json; Version 13.6.0 sucht /.well-known/ard.json, dazu Verweise im HTTP-Header Link und im HTML mit rel=\"ard\", und warnt bei den alten Pfaden. Wo andere Verfahren solche Kataloge suchen, zeigt der Eintrag zu den MCP Server Cards. Im Einzelnen: Die Gruppe „Agent Discoverability“ führt die Prüfung zusammen mit der Prüfung der llms.txt. PageSpeed Insights prüft mit Version 13.6.0 (gesehen am 12. November 2026), in den DevTools steckt sie seit Chrome 159, stabil seit 8. Dezember 2026; dieselbe Version erkennt in der robots.txt auch eine Lizenzangabe (License).",
       "position": 104,
       "id": "lighthouse-agent-discovery",
       "url": "https://robert-haase.de/belege.html#lighthouse-agent-discovery",
@@ -3599,7 +3613,7 @@
         "name": "Herstellerdokumentation",
         "group": "strong"
       },
-      "sourceText": "Google, Lighthouse-Release 13.5.0 vom 18. September 2026 mit der Prüfung „Agent Resource Discovery“ und der Gruppe „Agent Discoverability“, Suchpfad /.well-known/ai-catalog.json laut Quelltext der Prüfung · Agentic Resource Discovery, Spezifikation v0.91 vom 26. August 2026, Status „Proposal“ (zur Spezifikation) · abgerufen am 21. September 2026 · Lighthouse-Release 13.6.0 vom 27. Oktober 2026 mit der Umstellung auf Version 0.91 (zu Release 13.6.0), abgerufen am 1. November 2026 · Pull Requests 17258 und 17259 (zum Pull Request) · Zur Quelle",
+      "sourceText": "Google, Lighthouse-Release 13.5.0 vom 18. September 2026 mit der Prüfung „Agent Resource Discovery“ und der Gruppe „Agent Discoverability“, Suchpfad /.well-known/ai-catalog.json laut Quelltext der Prüfung · Agentic Resource Discovery, Spezifikation v0.91 vom 26. August 2026, Status „Proposal“ (zur Spezifikation) · abgerufen am 21. September 2026 · Lighthouse-Release 13.6.0 vom 27. Oktober 2026 mit der Umstellung auf Version 0.91 (zu Release 13.6.0), abgerufen am 1. November 2026 · Pull Requests 17258 und 17259 (zum Pull Request) · Chrome 159 stabil seit 8. Dezember 2026 laut Chrome Releases, Lighthouse 13.6.0 im DevTools-Zweig von Chrome 159, beides gelesen am 13. Dezember 2026 · Zur Quelle",
       "sourceLinks": [
         {
           "name": "zur Spezifikation",
@@ -3804,10 +3818,10 @@
       "text": "Die FIDO Alliance entwickelt seit dem 28. April 2026 Standards, mit denen Nutzer Agenten nur für freigegebene Aktionen ermächtigen und Dienste prüfen, ob ein Agent für einen angemeldeten Nutzer und innerhalb festgelegter Grenzen handelt. Grundlage sind Googles Agent Payments Protocol (AP2) und Mastercards Verifiable Intent.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "FIDO Alliance, „FIDO Alliance to Develop Standards for Trusted AI Agent Interactions“, 28. April 2026: Arbeitsgruppe Agentic Authentication unter Vorsitz von Mitgliedern von CVS Health, Google und OpenAI, Stellvertretung Amazon, Google und Okta; Arbeitsgruppe Payments unter Vorsitz von Mastercard und Visa · Agent Payments Protocol, Dokumentation zu Checkout- und Payment-Mandaten als signierten Nachweisen · abgerufen am 23. September 2026 · Übergabe von AP2 in Version 0.2 an die FIDO Alliance laut AP2-Website, abgerufen am 1. November 2026",
+        "name": "FIDO Alliance, „FIDO Alliance to Develop Standards for Trusted AI Agent Interactions“, 28. April 2026: Arbeitsgruppe Agentic Authentication unter Vorsitz von Mitgliedern von CVS Health, Google und OpenAI, Stellvertretung Amazon, Google und Okta; Arbeitsgruppe Payments unter Vorsitz von Mastercard und Visa · Agent Payments Protocol, Dokumentation zu Checkout- und Payment-Mandaten als signierten Nachweisen · abgerufen am 23. September 2026 · Übergabe von AP2 in Version 0.2 an die FIDO Alliance laut AP2-Website, abgerufen am 1. November 2026 · xAI, Changelog von Grok Bot, Versionen 1.4.0 vom 30. November bis 1.11.1 vom 11. Dezember 2026, gelesen am 13. Dezember 2026",
         "url": "https://fidoalliance.org/fido-alliance-to-develop-standards-for-trusted-ai-agent-interactions/"
       },
-      "disambiguatingDescription": "Was der Eintrag nicht belegt: Nutzung. Es ist ein Normungsvorhaben ohne fertigen Standard und ohne Verbreitungszahlen; Cloudflare Radar findet AP2 am 26. Oktober 2026 auf fünf von 114.605 geprüften Domains, wie der Eintrag zur Verbreitung der Agenten-Standards belegt. Und was es nicht regelt: Genormt wird die Vollmacht des Käufers gegenüber Händlern und Zahlungsdiensten. Was ein Agent im Namen einer Marke zusagen darf, etwa einen Rabatt oder eine Kulanz, ist nicht Gegenstand dieser Vorhaben. Wie wenig die Firmen hinter solchen Protokollen über deren Verbreitung sagen, zeigt der Eintrag zum UCP-Gremium. Im Einzelnen: Googles Agent Payments Protocol arbeitet mit kryptografisch signierten Mandaten; in Version 0.2 ist es an die FIDO Alliance gegangen, die Normung läuft in deren Arbeitsgruppen weiter und ist am 1. November 2026 nicht abgeschlossen. Die Arbeitsgruppe für die Authentifizierung von Agenten leiten Mitglieder von CVS Health, Google und OpenAI, die für Zahlungen Mastercard und Visa.",
+      "disambiguatingDescription": "Was der Eintrag nicht belegt: Nutzung. Es ist ein Normungsvorhaben ohne fertigen Standard und ohne Verbreitungszahlen; Cloudflare Radar findet AP2 am 26. Oktober 2026 auf fünf von 114.605 geprüften Domains, wie der Eintrag zur Verbreitung der Agenten-Standards belegt. Und was es nicht regelt: Genormt wird die Vollmacht des Käufers gegenüber Händlern und Zahlungsdiensten. Was ein Agent im Namen einer Marke zusagen darf, etwa einen Rabatt oder eine Kulanz, ist nicht Gegenstand dieser Vorhaben. Wie wenig die Firmen hinter solchen Protokollen über deren Verbreitung sagen, zeigt der Eintrag zum UCP-Gremium. Im Produkt gibt es das schon: xAIs App Grok Bot kauft seit Anfang Dezember 2026 auf Wunsch ohne Rückfrage, innerhalb von Grenzen je Bestellung, die der Nutzer setzt, vorerst nur bei Preisen in US-Dollar; Nutzungszahlen nennt der Changelog des Herstellers nicht. Im Einzelnen: Googles Agent Payments Protocol arbeitet mit kryptografisch signierten Mandaten; in Version 0.2 ist es an die FIDO Alliance gegangen, die Normung läuft in deren Arbeitsgruppen weiter und ist am 1. November 2026 nicht abgeschlossen. Die Arbeitsgruppe für die Authentifizierung von Agenten leiten Mitglieder von CVS Health, Google und OpenAI, die für Zahlungen Mastercard und Visa.",
       "position": 111,
       "id": "agenten-vollmacht-standard",
       "url": "https://robert-haase.de/belege.html#agenten-vollmacht-standard",
@@ -3816,11 +3830,15 @@
         "name": "Normung",
         "group": "plain"
       },
-      "sourceText": "FIDO Alliance, „FIDO Alliance to Develop Standards for Trusted AI Agent Interactions“, 28. April 2026: Arbeitsgruppe Agentic Authentication unter Vorsitz von Mitgliedern von CVS Health, Google und OpenAI, Stellvertretung Amazon, Google und Okta; Arbeitsgruppe Payments unter Vorsitz von Mastercard und Visa · Agent Payments Protocol, Dokumentation zu Checkout- und Payment-Mandaten als signierten Nachweisen (zur AP2-Dokumentation) · abgerufen am 23. September 2026 · Übergabe von AP2 in Version 0.2 an die FIDO Alliance laut AP2-Website, abgerufen am 1. November 2026 · Zur Quelle",
+      "sourceText": "FIDO Alliance, „FIDO Alliance to Develop Standards for Trusted AI Agent Interactions“, 28. April 2026: Arbeitsgruppe Agentic Authentication unter Vorsitz von Mitgliedern von CVS Health, Google und OpenAI, Stellvertretung Amazon, Google und Okta; Arbeitsgruppe Payments unter Vorsitz von Mastercard und Visa · Agent Payments Protocol, Dokumentation zu Checkout- und Payment-Mandaten als signierten Nachweisen (zur AP2-Dokumentation) · abgerufen am 23. September 2026 · Übergabe von AP2 in Version 0.2 an die FIDO Alliance laut AP2-Website, abgerufen am 1. November 2026 · xAI, Changelog von Grok Bot, Versionen 1.4.0 vom 30. November bis 1.11.1 vom 11. Dezember 2026, gelesen am 13. Dezember 2026 (zum Changelog) · Zur Quelle",
       "sourceLinks": [
         {
           "name": "zur AP2-Dokumentation",
           "url": "https://ap2-protocol.org/"
+        },
+        {
+          "name": "zum Changelog",
+          "url": "https://grok.com/product/bot/changelog"
         },
         {
           "name": "Zur Quelle",
@@ -3955,10 +3973,10 @@
       "text": "Auch Google legt Markenregeln als verwaltete Anweisung für seinen Assistenten ab: In Google Workspace sollen sogenannte Skills, am 17. September 2026 als Beta vorgestellt und seit November für Business- und Enterprise-Editionen eingeführt, unter anderem „approved tone, voice, and visual identity across email drafts and files“ sichern.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Google Workspace Blog, Ali Douvre, „Teach Gemini your team’s know-hows with skills in Google Workspace“, 17. September 2026 · Google Cloud, „Create and manage skills | Gemini Enterprise“, zuletzt aktualisiert am 24. September 2026 · beide abgerufen am 28. September 2026 · Google Workspace Updates, „Introducing skills in the Gemini app and Workspace, plus what’s next for Gems“, 30. September 2026, mit Nachtrag vom 13. Oktober 2026 · Google Workspace Help, „About the transition from Gems to skills“ · beide abgerufen am 16. Oktober 2026 · Google Workspace Updates, „An update on the launch of skills in the Gemini app and Workspace“, 13. Oktober 2026, abgerufen am 1. November 2026 · · Google Workspace Updates, „Scale customized AI across your team with skills in Google Workspace and Workspace Studio“, 10. November 2026, gelesen am 12. November 2026",
+        "name": "Google Workspace Blog, Ali Douvre, „Teach Gemini your team’s know-hows with skills in Google Workspace“, 17. September 2026 · Google Cloud, „Create and manage skills | Gemini Enterprise“, zuletzt aktualisiert am 24. September 2026 · beide abgerufen am 28. September 2026 · Google Workspace Updates, „Introducing skills in the Gemini app and Workspace, plus what’s next for Gems“, 30. September 2026, mit Nachtrag vom 13. Oktober 2026 · Google Workspace Help, „About the transition from Gems to skills“ · beide abgerufen am 16. Oktober 2026 · Google Workspace Updates, „An update on the launch of skills in the Gemini app and Workspace“, 13. Oktober 2026, abgerufen am 1. November 2026 · · Google Workspace Updates, „Scale customized AI across your team with skills in Google Workspace and Workspace Studio“, 10. November 2026, gelesen am 12. November 2026 · Google, Hafsah Ismail, „Get more done in Chrome with 3 updates to skills“, 10. Dezember 2026, und Chrome for Developers, „Build and import agent skills in Gemini in Chrome“, 17. November 2026, beide gelesen am 13. Dezember 2026",
         "url": "https://workspace.google.com/blog/product-announcements/teach-gemini-your-teams-know-hows-with-skills-in-google-workspace"
       },
-      "disambiguatingDescription": "Was der Eintrag nicht belegt: Nutzung. Es ist Herstellerdokumentation ohne Zahlen. In Workspace standen Skills zunächst nur Organisationen offen, deren Administrator die Gemini-Beta eingeschaltet hat. Am 30. September 2026 kündigte Google die allgemeine Einführung an, ab 5. Oktober für Organisationen, die Neuerungen früh erhalten, ab 19. Oktober für die übrigen; am 13. Oktober meldete Google sie für die Workspace-Apps und Workspace Studio als verzögert „until further notice“. Am 10. November 2026 nahm Google sie wieder auf: Skills in Workspace kommen seit 9. November für Organisationen, die Neuerungen früh erhalten, ab 30. November für die übrigen, jeweils in bis zu 15 Tagen, für Business- und Enterprise-Editionen und standardmäßig eingeschaltet. Einen Beta-Hinweis tragen dieser Beitrag und die Hilfeseite nicht mehr (erneut gelesen am 5. Dezember 2026); die Einführung für die übrigen Organisationen läuft bis etwa Mitte Dezember. Zur Verfügbarkeit in der EU sagen beide Beiträge nichts. In Gemini Enterprise dürfen die Editionen Standard, Plus und Pay-as-you-go Skills anlegen, Frontline nicht. Einordnung: Nach Microsofts Brand Kits und Adobes Markenprüfung legt damit ein dritter großer Anbieter Markenregeln als Konfiguration seines Assistenten ab, wie die Einträge zu beiden zeigen. Gems gehen in Skills auf: Laut Hilfeseite ersetzen Skills die Gems 2027. Seit 17. November 2026 liegen Gems in den Einstellungen der Gemini-App und bleiben nutzbar; frühestens ab 1. März 2027 lassen sie sich in Business- und Enterprise-Editionen nicht mehr nutzen, verbliebene Gems werden automatisch zu Skill-Entwürfen. Markenregeln, die heute als Gem abgelegt sind, ziehen damit um. Im Einzelnen: Administratoren können geprüfte Skills der Organisation kuratieren und verteilen. In Gemini Enterprise nennt die Dokumentation das Schreiben „in your brand voice“ als Beispiel: Jede Skill ist eine Datei SKILL.md nach einem offenen Standard, und verlangt der Administrator eine Freigabe, erreicht eine geteilte Skill andere erst danach.",
+      "disambiguatingDescription": "Was der Eintrag nicht belegt: Nutzung. Es ist Herstellerdokumentation ohne Zahlen. In Workspace standen Skills zunächst nur Organisationen offen, deren Administrator die Gemini-Beta eingeschaltet hat. Am 30. September 2026 kündigte Google die allgemeine Einführung an, ab 5. Oktober für Organisationen, die Neuerungen früh erhalten, ab 19. Oktober für die übrigen; am 13. Oktober meldete Google sie für die Workspace-Apps und Workspace Studio als verzögert „until further notice“. Am 10. November 2026 nahm Google sie wieder auf: Skills in Workspace kommen seit 9. November für Organisationen, die Neuerungen früh erhalten, ab 30. November für die übrigen, jeweils in bis zu 15 Tagen, für Business- und Enterprise-Editionen und standardmäßig eingeschaltet. Einen Beta-Hinweis tragen dieser Beitrag und die Hilfeseite nicht mehr (erneut gelesen am 5. Dezember 2026); die Einführung für die übrigen Organisationen läuft bis etwa Mitte Dezember. Zur Verfügbarkeit in der EU sagen beide Beiträge nichts. Laut dem Beitrag vom 10. November verstehen Skills in Workspace derzeit nur englische Prompts und Anweisungen („currently support English prompts and instructions only“). In Gemini Enterprise dürfen die Editionen Standard, Plus und Pay-as-you-go Skills anlegen, Frontline nicht. Einordnung: Nach Microsofts Brand Kits und Adobes Markenprüfung legt damit ein dritter großer Anbieter Markenregeln als Konfiguration seines Assistenten ab, wie die Einträge zu beiden zeigen. Auch im Browser: Seit 10. Dezember 2026 nehmen Skills in Gemini in Chrome Referenzdateien auf, laut Google etwa Checklisten, Stilleitfäden und Schreibproben, und lassen sich als SKILL.md im- und exportieren; als Beispiel nennt Google Entwürfe, die nach den eigenen Schreibproben klingen sollen. Das gilt nur für Chrome auf dem Desktop, Zahlen nennt Google nicht. Gems gehen in Skills auf: Laut Hilfeseite ersetzen Skills die Gems 2027. Seit 17. November 2026 liegen Gems in den Einstellungen der Gemini-App und bleiben nutzbar; frühestens ab 1. März 2027 lassen sie sich in Business- und Enterprise-Editionen nicht mehr nutzen, verbliebene Gems werden automatisch zu Skill-Entwürfen. Markenregeln, die heute als Gem abgelegt sind, ziehen damit um. Im Einzelnen: Administratoren können geprüfte Skills der Organisation kuratieren und verteilen. In Gemini Enterprise nennt die Dokumentation das Schreiben „in your brand voice“ als Beispiel: Jede Skill ist eine Datei SKILL.md nach einem offenen Standard, und verlangt der Administrator eine Freigabe, erreicht eine geteilte Skill andere erst danach.",
       "position": 116,
       "id": "markenstimme-als-skill",
       "url": "https://robert-haase.de/belege.html#markenstimme-als-skill",
@@ -3967,7 +3985,7 @@
         "name": "Herstellerdokumentation",
         "group": "strong"
       },
-      "sourceText": "Google Workspace Blog, Ali Douvre, „Teach Gemini your team’s know-hows with skills in Google Workspace“, 17. September 2026 · Google Cloud, „Create and manage skills | Gemini Enterprise“, zuletzt aktualisiert am 24. September 2026 · beide abgerufen am 28. September 2026 · Google Workspace Updates, „Introducing skills in the Gemini app and Workspace, plus what’s next for Gems“, 30. September 2026, mit Nachtrag vom 13. Oktober 2026 (zur Ankündigung) · Google Workspace Help, „About the transition from Gems to skills“ (zur Hilfeseite) · beide abgerufen am 16. Oktober 2026 · Google Workspace Updates, „An update on the launch of skills in the Gemini app and Workspace“, 13. Oktober 2026 (zum Stand der Einführung), abgerufen am 1. November 2026 · Dokumentation zu Gemini Enterprise · Google Workspace Updates, „Scale customized AI across your team with skills in Google Workspace and Workspace Studio“, 10. November 2026, gelesen am 12. November 2026 (zur Einführung) · Zur Quelle",
+      "sourceText": "Google Workspace Blog, Ali Douvre, „Teach Gemini your team’s know-hows with skills in Google Workspace“, 17. September 2026 · Google Cloud, „Create and manage skills | Gemini Enterprise“, zuletzt aktualisiert am 24. September 2026 · beide abgerufen am 28. September 2026 · Google Workspace Updates, „Introducing skills in the Gemini app and Workspace, plus what’s next for Gems“, 30. September 2026, mit Nachtrag vom 13. Oktober 2026 (zur Ankündigung) · Google Workspace Help, „About the transition from Gems to skills“ (zur Hilfeseite) · beide abgerufen am 16. Oktober 2026 · Google Workspace Updates, „An update on the launch of skills in the Gemini app and Workspace“, 13. Oktober 2026 (zum Stand der Einführung), abgerufen am 1. November 2026 · Dokumentation zu Gemini Enterprise · Google Workspace Updates, „Scale customized AI across your team with skills in Google Workspace and Workspace Studio“, 10. November 2026, gelesen am 12. November 2026 (zur Einführung) · Google, Hafsah Ismail, „Get more done in Chrome with 3 updates to skills“, 10. Dezember 2026, und Chrome for Developers, „Build and import agent skills in Gemini in Chrome“, 17. November 2026, beide gelesen am 13. Dezember 2026 (zu den Skills in Chrome) · Zur Quelle",
       "sourceLinks": [
         {
           "name": "zur Ankündigung",
@@ -3988,6 +4006,10 @@
         {
           "name": "zur Einführung",
           "url": "https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html"
+        },
+        {
+          "name": "zu den Skills in Chrome",
+          "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
         },
         {
           "name": "Zur Quelle",
@@ -4142,10 +4164,10 @@
       "text": "Als Ersatz für Befragte taugt KI laut Pew Research Center bisher nicht. Pew hat drei eigene Umfragen von Januar bis April 2026 mit sogenannten digitalen Zwillingen nachgestellt: Über knapp 300 Fragen lagen die KI-Ergebnisse im Schnitt 12 Prozentpunkte daneben, bei rund 28 Prozent der Fragen mehr als 15.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Pew Research Center, Athena Chapekis, Arnold Lau, Samuel Bestvater, Sono Shah, Andrew Mercer und Aaron Smith, „Can AI Stand In for Human Survey-Takers? Not Really“, 30. September 2026 · drei Wellen des American Trends Panel vom 20. bis 26. Januar, 23. bis 29. März und 20. bis 26. April 2026, nachgestellt mit Claude Opus 4.6 · Modellvergleich auf einer eigenen Seite · abgerufen am 30. September und 1. November 2026",
+        "name": "Pew Research Center, Athena Chapekis, Arnold Lau, Samuel Bestvater, Sono Shah, Andrew Mercer und Aaron Smith, „Can AI Stand In for Human Survey-Takers? Not Really“, 30. September 2026 · drei Wellen des American Trends Panel vom 20. bis 26. Januar, 23. bis 29. März und 20. bis 26. April 2026, nachgestellt mit Claude Opus 4.6 · Modellvergleich auf einer eigenen Seite · abgerufen am 30. September und 1. November 2026 · · Benjamin F. Maier und andere (PyMC Labs, Colgate-Palmolive), „LLMs Reproduce Human Purchase Intent via Semantic Similarity Elicitation of Likert Ratings“, arXiv:2510.08338, Fassung 3 vom 27. Oktober 2025, nicht begutachtet, gelesen am 13. Dezember 2026",
         "url": "https://www.pewresearch.org/data-labs/2026/09/30/can-ai-stand-in-for-human-survey-takers-not-really/"
       },
-      "disambiguatingDescription": "Was die Zahl nicht sagt: Referenz ist Pews American Trends Panel, also die USA; gefragt wurde zu Politik, Wissen und Tagesgeschehen, nicht zu Marken oder Käufen. Geprüft ist ein Verfahren: Claude Opus 4.6 auf niedriger Denkstufe, mit erweiterten Profilangaben und „expert reflection“. Das Modell verändert das Bild: Im Vergleich an einer Teilmenge der Fragen zeichnete GPT-5.1 die Öffentlichkeit extremer, Opus 4.6 gemäßigter, als sie ist; der mittlere Fehler lag bei GPT-5.1 bei 13,3, bei Opus 4.6 bei 11,4 Prozentpunkten. Pew befragt selbst Menschen, die Methode ist offengelegt. Übertragen auf Marktforschung, nicht getestet: Wer synthetische Personas befragt, bekommt Antworten, die sicherer und einheitlicher klingen als die der Menschen, die sie darstellen sollen. Im Einzelnen: Bei fast der Hälfte der Fragen wählte kein einziger KI-Befragter mindestens eine der Antwortmöglichkeiten, und „not sure“ wählten Menschen rund viermal so oft wie die KI. Ein Beispiel: Laut KI verfolgen 97 Prozent der Hispanics in den USA die Fußball-WM zumindest einigermaßen wahrscheinlich, tatsächlich sind es 43 Prozent.",
+      "disambiguatingDescription": "Was die Zahl nicht sagt: Referenz ist Pews American Trends Panel, also die USA; gefragt wurde zu Politik, Wissen und Tagesgeschehen, nicht zu Marken oder Käufen. Geprüft ist ein Verfahren: Claude Opus 4.6 auf niedriger Denkstufe, mit erweiterten Profilangaben und „expert reflection“. Das Modell verändert das Bild: Im Vergleich an einer Teilmenge der Fragen zeichnete GPT-5.1 die Öffentlichkeit extremer, Opus 4.6 gemäßigter, als sie ist; der mittlere Fehler lag bei GPT-5.1 bei 13,3, bei Opus 4.6 bei 11,4 Prozentpunkten. Pew befragt selbst Menschen, die Methode ist offengelegt. Übertragen auf Marktforschung, von Pew nicht getestet: Wer synthetische Personas befragt, bekommt Antworten, die sicherer und einheitlicher klingen als die der Menschen, die sie darstellen sollen. Für Produktkonzepte misst eine andere Studie mehr: Forschende von PyMC Labs und Colgate-Palmolive ließen GPT-4o und Gemini 2.0 Flash 57 Umfragen zur Kaufabsicht bei Körperpflegeprodukten nachstellen, mit 9.300 Befragten in den USA. Antwortete das Modell frei und wurde der Text erst danach per Ähnlichkeitsabgleich auf die Skala gelegt, landeten die Produkte im Mittel in fast derselben Reihenfolge wie bei den Menschen: rund 90 Prozent dessen, was zwei zufällige Hälften der echten Stichprobe untereinander erreichen, bei direkter Zahlenabfrage rund 80 Prozent. Gemessen ist die Rangfolge von Produkten, nicht der Anteil je Antwort wie bei Pew; ein Widerspruch ist es deshalb nicht. Es ist ein Preprint, die Ankersätze wurden an denselben Umfragen abgestimmt, zwei Autoren arbeiten bei Colgate-Palmolive. Im Einzelnen: Bei fast der Hälfte der Fragen wählte kein einziger KI-Befragter mindestens eine der Antwortmöglichkeiten, und „not sure“ wählten Menschen rund viermal so oft wie die KI. Ein Beispiel: Laut KI verfolgen 97 Prozent der Hispanics in den USA die Fußball-WM zumindest einigermaßen wahrscheinlich, tatsächlich sind es 43 Prozent.",
       "position": 121,
       "id": "synthetische-befragte",
       "url": "https://robert-haase.de/belege.html#synthetische-befragte",
@@ -4154,7 +4176,7 @@
         "name": "Experiment · Institut",
         "group": "strong"
       },
-      "sourceText": "Pew Research Center, Athena Chapekis, Arnold Lau, Samuel Bestvater, Sono Shah, Andrew Mercer und Aaron Smith, „Can AI Stand In for Human Survey-Takers? Not Really“, 30. September 2026 · drei Wellen des American Trends Panel vom 20. bis 26. Januar, 23. bis 29. März und 20. bis 26. April 2026, nachgestellt mit Claude Opus 4.6 · Modellvergleich auf einer eigenen Seite (zum Modellvergleich) · abgerufen am 30. September und 1. November 2026 · Methode · Zur Quelle",
+      "sourceText": "Pew Research Center, Athena Chapekis, Arnold Lau, Samuel Bestvater, Sono Shah, Andrew Mercer und Aaron Smith, „Can AI Stand In for Human Survey-Takers? Not Really“, 30. September 2026 · drei Wellen des American Trends Panel vom 20. bis 26. Januar, 23. bis 29. März und 20. bis 26. April 2026, nachgestellt mit Claude Opus 4.6 · Modellvergleich auf einer eigenen Seite (zum Modellvergleich) · abgerufen am 30. September und 1. November 2026 · Methode · Benjamin F. Maier und andere (PyMC Labs, Colgate-Palmolive), „LLMs Reproduce Human Purchase Intent via Semantic Similarity Elicitation of Likert Ratings“, arXiv:2510.08338, Fassung 3 vom 27. Oktober 2025, nicht begutachtet, gelesen am 13. Dezember 2026 (zum Preprint) · Zur Quelle",
       "sourceLinks": [
         {
           "name": "zum Modellvergleich",
@@ -4163,6 +4185,10 @@
         {
           "name": "Methode",
           "url": "https://www.pewresearch.org/data-labs/2026/09/30/how-well-synthetic-samples-replicate-public-opinion/"
+        },
+        {
+          "name": "zum Preprint",
+          "url": "https://arxiv.org/abs/2510.08338"
         },
         {
           "name": "Zur Quelle",
@@ -4336,10 +4362,10 @@
       "text": "Laut Landgericht München I (11. November 2025) verletzt OpenAI mit seinen Modellen und ChatGPT die Rechte an neun Liedtexten: Sind Texte im Modell memorisiert, ist das eine Vervielfältigung, die keine Schranke für Text und Data Mining deckt. Für die Ausgaben haften die Betreiber, nicht die Nutzer, die sie mit einfachen Prompts abrufen.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Landgericht München I, Endurteil vom 11. November 2025, Az. 42 O 14139/24, GEMA gegen zwei Gesellschaften der OpenAI-Gruppe · Volltext bei Bayern.Recht, Randnummern 181 (Vervielfältigung im Modell), 191 bis 193 (Schranken), 277 (Haftung für die Ausgaben) und 301 bis 304 (abgewiesener Teil) · Berufung: GEMA in der Pressemitteilung vom 31. Juli 2026, Datum und Aktenzeichen laut Initiative Urheberrecht vom 10. Dezember 2025 · Volltext gelesen am 2. Oktober 2026 · EuGH, Schlussanträge des Generalanwalts Szpunar vom 3. November 2026 in der Rechtssache C-250/25, Nr. 58, 89 bis 92, 99 und 152 mit Fußnote 80, vorläufige Fassung auf Englisch gelesen am 12. November 2026 · BGH, Terminhinweis zu I ZR 281/25, geprüft am 12. November 2026",
+        "name": "Landgericht München I, Endurteil vom 11. November 2025, Az. 42 O 14139/24, GEMA gegen zwei Gesellschaften der OpenAI-Gruppe · Volltext bei Bayern.Recht, Randnummern 181 (Vervielfältigung im Modell), 191 bis 193 (Schranken), 277 (Haftung für die Ausgaben) und 301 bis 304 (abgewiesener Teil) · Berufung: GEMA in der Pressemitteilung vom 31. Juli 2026, Datum und Aktenzeichen laut Initiative Urheberrecht vom 10. Dezember 2025 · Volltext gelesen am 2. Oktober 2026 · EuGH, Schlussanträge des Generalanwalts Szpunar vom 3. November 2026 in der Rechtssache C-250/25, Nr. 58, 89 bis 92, 99 und 152 mit Fußnote 80, vorläufige Fassung auf Englisch gelesen am 12. November 2026 · BGH, Terminhinweis zu I ZR 281/25, geprüft am 12. November 2026 · · · · · · Court of Appeal of England and Wales, Getty Images (US) Inc & Ors v Stability AI Limited, [2026] EWCA Civ 1599, Urteil vom 10. Dezember 2026, Randnummern 2, 110, 167 und 182, Volltext gelesen am 13. Dezember 2026",
         "url": "https://www.gesetze-bayern.de/Content/Document/Y-300-Z-GRURRS-B-2025-N-30204"
       },
-      "disambiguatingDescription": "Was das Urteil nicht sagt: Es ist erstinstanzlich und nicht rechtskräftig. OpenAI hat am 8. Dezember 2025 Berufung zum Oberlandesgericht München eingelegt (Aktenzeichen 6 U 3662/25 e); ein Termin oder eine Entscheidung ist bis zum 12. November 2026 nicht bekannt. Gestritten wurde über neun Liedtexte in den Modellen GPT-4 und GPT-4o. Den Anspruch aus dem Persönlichkeitsrecht, verfälschte Liedtexte nicht mehr den Textdichtern zuzuschreiben, hat das Gericht abgewiesen, eine Vorlage an den EuGH abgelehnt. Bei Ausgaben, die ein Nutzer gezielt provoziert, könnte die Verantwortung anders liegen, schreibt das Gericht selbst. Beim EuGH widerspricht Generalanwalt Szpunar in Like Company gegen Google (C-250/25) am 3. November 2026 genau diesem Kern: Dass ein Modell memorisierte Werke in sich speichert, hält er für „far-fetched“ und nennt dabei dieses Urteil; eine fast wörtliche Ausgabe könne aber selbst eine Vervielfältigung sein. Training sieht er grundsätzlich von der Ausnahme für Text und Data Mining gedeckt. Beides schreibt er nur hilfsweise, weil er die Fragen zum Training für unzulässig hält; Schlussanträge binden den Gerichtshof nicht, ein Urteil steht aus. Im Einzelnen: Gedeckt ist laut Urteil das Zusammenstellen des Trainingsdatensatzes, nicht die Vervielfältigung im Modell; als unwesentliches Beiwerk nach § 57 UrhG gelten die Liedtexte ebenfalls nicht. Dieselbe Kammer hat am 31. Juli 2026 gegen Suno auf derselben Linie entschieden (42 O 763/25). Über das Erstellen eines Datensatzes für KI-Training verkündet der Bundesgerichtshof am 17. Dezember 2026 eine Entscheidung (I ZR 281/25).",
+      "disambiguatingDescription": "Was das Urteil nicht sagt: Es ist erstinstanzlich und nicht rechtskräftig. OpenAI hat am 8. Dezember 2025 Berufung zum Oberlandesgericht München eingelegt (Aktenzeichen 6 U 3662/25 e); ein Termin oder eine Entscheidung ist bis zum 12. November 2026 nicht bekannt. Gestritten wurde über neun Liedtexte in den Modellen GPT-4 und GPT-4o. Den Anspruch aus dem Persönlichkeitsrecht, verfälschte Liedtexte nicht mehr den Textdichtern zuzuschreiben, hat das Gericht abgewiesen, eine Vorlage an den EuGH abgelehnt. Bei Ausgaben, die ein Nutzer gezielt provoziert, könnte die Verantwortung anders liegen, schreibt das Gericht selbst. Beim EuGH widerspricht Generalanwalt Szpunar in Like Company gegen Google (C-250/25) am 3. November 2026 genau diesem Kern: Dass ein Modell memorisierte Werke in sich speichert, hält er für „far-fetched“ und nennt dabei dieses Urteil; eine fast wörtliche Ausgabe könne aber selbst eine Vervielfältigung sein. Training sieht er grundsätzlich von der Ausnahme für Text und Data Mining gedeckt. Beides schreibt er nur hilfsweise, weil er die Fragen zum Training für unzulässig hält; Schlussanträge binden den Gerichtshof nicht, ein Urteil steht aus. England entscheidet über eine andere Frage, nicht dagegen: Im Streit Getty Images gegen Stability AI hat das Berufungsgericht für England und Wales am 10. Dezember 2026 die Berufung von Getty einstimmig zurückgewiesen. Dass das Modell keine Kopie der Bilder enthält, hatte Getty dort selbst zugestanden, Memorierung war nicht behauptet. Entschieden ist vor allem, dass heruntergeladene Modellgewichte kein körperlicher Gegenstand im Sinne des britischen Urheberrechtsgesetzes sind; das Training fand außerhalb des Vereinigten Königreichs statt und war nicht mehr Gegenstand. Im Einzelnen: Gedeckt ist laut Urteil das Zusammenstellen des Trainingsdatensatzes, nicht die Vervielfältigung im Modell; als unwesentliches Beiwerk nach § 57 UrhG gelten die Liedtexte ebenfalls nicht. Dieselbe Kammer hat am 31. Juli 2026 gegen Suno auf derselben Linie entschieden (42 O 763/25). Über das Erstellen eines Datensatzes für KI-Training verkündet der Bundesgerichtshof am 17. Dezember 2026 eine Entscheidung (I ZR 281/25).",
       "position": 127,
       "id": "gema-openai",
       "url": "https://robert-haase.de/belege.html#gema-openai",
@@ -4348,7 +4374,7 @@
         "name": "Gerichtsverfahren · Urteil, nicht rechtskräftig",
         "group": "strong"
       },
-      "sourceText": "Landgericht München I, Endurteil vom 11. November 2025, Az. 42 O 14139/24, GEMA gegen zwei Gesellschaften der OpenAI-Gruppe · Volltext bei Bayern.Recht, Randnummern 181 (Vervielfältigung im Modell), 191 bis 193 (Schranken), 277 (Haftung für die Ausgaben) und 301 bis 304 (abgewiesener Teil) · Berufung: GEMA in der Pressemitteilung vom 31. Juli 2026, Datum und Aktenzeichen laut Initiative Urheberrecht vom 10. Dezember 2025 · Volltext gelesen am 2. Oktober 2026 · EuGH, Schlussanträge des Generalanwalts Szpunar vom 3. November 2026 in der Rechtssache C-250/25, Nr. 58, 89 bis 92, 99 und 152 mit Fußnote 80, vorläufige Fassung auf Englisch gelesen am 12. November 2026 (zu den Schlussanträgen) · BGH, Terminhinweis zu I ZR 281/25, geprüft am 12. November 2026 · Pressemitteilung des Gerichts · GEMA zur Berufung · Initiative Urheberrecht · Verfahrensakte C-250/25 · Terminhinweis des BGH · Zur Quelle",
+      "sourceText": "Landgericht München I, Endurteil vom 11. November 2025, Az. 42 O 14139/24, GEMA gegen zwei Gesellschaften der OpenAI-Gruppe · Volltext bei Bayern.Recht, Randnummern 181 (Vervielfältigung im Modell), 191 bis 193 (Schranken), 277 (Haftung für die Ausgaben) und 301 bis 304 (abgewiesener Teil) · Berufung: GEMA in der Pressemitteilung vom 31. Juli 2026, Datum und Aktenzeichen laut Initiative Urheberrecht vom 10. Dezember 2025 · Volltext gelesen am 2. Oktober 2026 · EuGH, Schlussanträge des Generalanwalts Szpunar vom 3. November 2026 in der Rechtssache C-250/25, Nr. 58, 89 bis 92, 99 und 152 mit Fußnote 80, vorläufige Fassung auf Englisch gelesen am 12. November 2026 (zu den Schlussanträgen) · BGH, Terminhinweis zu I ZR 281/25, geprüft am 12. November 2026 · Pressemitteilung des Gerichts · GEMA zur Berufung · Initiative Urheberrecht · Verfahrensakte C-250/25 · Terminhinweis des BGH · Court of Appeal of England and Wales, Getty Images (US) Inc & Ors v Stability AI Limited, [2026] EWCA Civ 1599, Urteil vom 10. Dezember 2026, Randnummern 2, 110, 167 und 182, Volltext gelesen am 13. Dezember 2026 (zum Urteil) · Zur Quelle",
       "sourceLinks": [
         {
           "name": "zu den Schlussanträgen",
@@ -4373,6 +4399,10 @@
         {
           "name": "Terminhinweis des BGH",
           "url": "https://www.bundesgerichtshof.de/SharedDocs/Termine/DE/Termine/IZR281-25.html"
+        },
+        {
+          "name": "zum Urteil",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599"
         },
         {
           "name": "Zur Quelle",
@@ -5609,10 +5639,10 @@
       "text": "Laut dem Farb-Benchmark GenColorBench von Butt und Kollegen trafen sechs von neun Text-zu-Bild-Modellen eine als Hex- oder RGB-Wert vorgegebene Farbe im Mittel in weniger als zehn Prozent der Fälle, das beste kam auf 28 Prozent. Geprüft wurde in rund 11.500 Prompts je eine Farbe an einem einzelnen Objekt, an Modellen von 2023 bis 2025.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Muhammad Atif Butt, Alexandra Gomez-Villa, Tao Wu, Javier Vazquez-Corral, Joost van de Weijer und Kai Wang, „GenColorBench: A Color Evaluation Benchmark for Text-to-Image Generation Models“, arXiv:2510.20586v1, 23. Oktober 2025 · begutachtet erschienen als „GenColorBench: A Color Evaluation Benchmark for Text-to-Image Generation“ auf der CVPR 2026, dort nicht im Original gelesen, der Server wehrt automatisierte Abrufe ab · über 44.000 Prompts zu über 400 Farben in fünf Aufgaben, davon rund 11.500 mit Hex- oder RGB-Wert, vier Bilder je Prompt, automatische Bewertung · Werte je Farbsystem auf der Projektseite der Autoren und in Tabelle 1 des Folgepapiers NumColor vom März 2026 · gelesen am 5. Dezember 2026",
+        "name": "Muhammad Atif Butt, Alexandra Gomez-Villa, Tao Wu, Javier Vazquez-Corral, Joost van de Weijer und Kai Wang, „GenColorBench: A Color Evaluation Benchmark for Text-to-Image Generation Models“, arXiv:2510.20586v1, 23. Oktober 2025 · begutachtet erschienen als „GenColorBench: A Color Evaluation Benchmark for Text-to-Image Generation“ auf der CVPR 2026, dort nicht im Original gelesen, der Server wehrt automatisierte Abrufe ab · über 44.000 Prompts zu über 400 Farben in fünf Aufgaben, davon rund 11.500 mit Hex- oder RGB-Wert, vier Bilder je Prompt, automatische Bewertung · Werte je Farbsystem auf der Projektseite der Autoren und in Tabelle 1 des Folgepapiers NumColor vom März 2026 · gelesen am 5. Dezember 2026 · Google, „Nano Banana 3 brings precise creative control to your images“, 8. Dezember 2026, mit der Model Card von Google DeepMind, gelesen am 13. Dezember 2026",
         "url": "https://arxiv.org/abs/2510.20586"
       },
-      "disambiguatingDescription": "Was die Zahl nicht sagt: Geprüft ist je eine vorgegebene Farbe an einem einzelnen Objekt, kein Farbverlauf, keine Farbkombination und kein ganzes Markenbild. Getestet sind neun öffentlich verfügbare Modelle aus den Jahren 2023 bis 2025, darunter Flux.1 und Stable Diffusion 3 und 3.5, keine kommerziellen wie GPT-Image oder Midjourney. Was als Treffer zählt: Ein Segmentierungsmodell schneidet das Objekt aus, sein vorherrschender Farbton wird im Farbraum CIELAB mit der Zielfarbe und ihren nächsten Nachbarfarben im selben Farbsystem verglichen. Treffer ist, was auf allen drei Farbmaßen der Prüfung unter einer Wahrnehmungsschwelle liegt, laut Papier typischerweise 5; wie viele Nachbarfarben mitzählen, nennt es nicht. Verlangt ist also Nähe, nicht der exakte Wert. Die Bewertung ist automatisch, einen Abgleich mit menschlichen Betrachtern berichten die Autoren nicht. Die zehn Prozent sind ein Mittelwert über drei Farbsysteme unterschiedlicher Feinheit: Bei den 147 Webfarben nach CSS3/X11 lagen sieben der neun Modelle unter zehn Prozent, im gröbsten System nur zwei. Zur Fassung: Die Werte stehen in Tabelle 4 der Vorfassung bei arXiv, der einzigen dort. Begutachtet und angenommen wurde die Arbeit für die CVPR 2026; diese Fassung ist nicht im Original gelesen. Die Projektseite der Autoren, überschrieben mit „CVPR 2026“, führt dieselben Werte je Farbsystem und zwei Modelle mehr, Bagel und CogView4; im Mittel gerechnet lägen damit sieben von elf unter zehn Prozent (eigene Rechnung). Im Einzelnen: Am besten schnitt BLIP3o ab (28,31), dann OmniGen2 (17,49) und Sana (15,80); unter zehn lagen SD 3.5 (9,41), Flux (9,14), SD 3 (7,45), PixArt-Σ (6,47), PixArt-α (6,36) und Janus Pro (3,66). Die Autoren nennen die Zahlenfarben die schwerste der fünf Aufgaben; in den Bildbeschreibungen von LAION-2B, einem verbreiteten Trainingsdatensatz, kommen Zahlenwerte viel seltener vor als Farbnamen. Das gröbste System heißt in der Vorfassung ISCC-NBS Stufe 2, auf der Projektseite und im Folgepapier Stufe 1 mit 13 Grundfarben, bei gleichen Werten. In einer kleineren Fassung des Benchmarks mit unter 10.000 Prompts, deren Werte nur auf der Projektseite stehen und mit den obigen nicht vergleichbar sind, treffen neuere Modelle deutlich öfter: GPT-Image-1.5 in rund der Hälfte der Fälle, FLUX.2 in 39 bis 49 Prozent.",
+      "disambiguatingDescription": "Was die Zahl nicht sagt: Geprüft ist je eine vorgegebene Farbe an einem einzelnen Objekt, kein Farbverlauf, keine Farbkombination und kein ganzes Markenbild. Getestet sind neun öffentlich verfügbare Modelle aus den Jahren 2023 bis 2025, darunter Flux.1 und Stable Diffusion 3 und 3.5, keine kommerziellen wie GPT-Image oder Midjourney. Was als Treffer zählt: Ein Segmentierungsmodell schneidet das Objekt aus, sein vorherrschender Farbton wird im Farbraum CIELAB mit der Zielfarbe und ihren nächsten Nachbarfarben im selben Farbsystem verglichen. Treffer ist, was auf allen drei Farbmaßen der Prüfung unter einer Wahrnehmungsschwelle liegt, laut Papier typischerweise 5; wie viele Nachbarfarben mitzählen, nennt es nicht. Verlangt ist also Nähe, nicht der exakte Wert. Die Bewertung ist automatisch, einen Abgleich mit menschlichen Betrachtern berichten die Autoren nicht. Die zehn Prozent sind ein Mittelwert über drei Farbsysteme unterschiedlicher Feinheit: Bei den 147 Webfarben nach CSS3/X11 lagen sieben der neun Modelle unter zehn Prozent, im gröbsten System nur zwei. Zur Fassung: Die Werte stehen in Tabelle 4 der Vorfassung bei arXiv, der einzigen dort. Begutachtet und angenommen wurde die Arbeit für die CVPR 2026; diese Fassung ist nicht im Original gelesen. Die Projektseite der Autoren, überschrieben mit „CVPR 2026“, führt dieselben Werte je Farbsystem und zwei Modelle mehr, Bagel und CogView4; im Mittel gerechnet lägen damit sieben von elf unter zehn Prozent (eigene Rechnung). Was Hersteller versprechen: Google kündigte am 8. Dezember 2026 an, sein Bildmodell Nano Banana 3 färbe Objekte „with a specific hex code“ um, und nennt dafür keine Trefferquote. In Googles eigener Modellbeschreibung liegt es bei der Farbsteuerung hinter GPT-Image-2.5 (Elo 1033 gegen 1146, ein interner Vergleich nach Vorliebe, keine Messung des Farbwerts). Im Einzelnen: Am besten schnitt BLIP3o ab (28,31), dann OmniGen2 (17,49) und Sana (15,80); unter zehn lagen SD 3.5 (9,41), Flux (9,14), SD 3 (7,45), PixArt-Σ (6,47), PixArt-α (6,36) und Janus Pro (3,66). Die Autoren nennen die Zahlenfarben die schwerste der fünf Aufgaben; in den Bildbeschreibungen von LAION-2B, einem verbreiteten Trainingsdatensatz, kommen Zahlenwerte viel seltener vor als Farbnamen. Das gröbste System heißt in der Vorfassung ISCC-NBS Stufe 2, auf der Projektseite und im Folgepapier Stufe 1 mit 13 Grundfarben, bei gleichen Werten. In einer kleineren Fassung des Benchmarks mit unter 10.000 Prompts, deren Werte nur auf der Projektseite stehen und mit den obigen nicht vergleichbar sind, treffen neuere Modelle deutlich öfter: GPT-Image-1.5 in rund der Hälfte der Fälle, FLUX.2 in 39 bis 49 Prozent.",
       "position": 170,
       "id": "bildmodelle-farbwerte",
       "url": "https://robert-haase.de/belege.html#bildmodelle-farbwerte",
@@ -5621,7 +5651,7 @@
         "name": "Experiment · Zahlen der Vorfassung",
         "group": "plain"
       },
-      "sourceText": "Muhammad Atif Butt, Alexandra Gomez-Villa, Tao Wu, Javier Vazquez-Corral, Joost van de Weijer und Kai Wang, „GenColorBench: A Color Evaluation Benchmark for Text-to-Image Generation Models“, arXiv:2510.20586v1, 23. Oktober 2025 · begutachtet erschienen als „GenColorBench: A Color Evaluation Benchmark for Text-to-Image Generation“ auf der CVPR 2026 (Fassung der CVPR), dort nicht im Original gelesen, der Server wehrt automatisierte Abrufe ab · über 44.000 Prompts zu über 400 Farben in fünf Aufgaben, davon rund 11.500 mit Hex- oder RGB-Wert, vier Bilder je Prompt, automatische Bewertung · Werte je Farbsystem auf der Projektseite der Autoren (Projektseite) und in Tabelle 1 des Folgepapiers NumColor vom März 2026 (Folgepapier) · gelesen am 5. Dezember 2026 · Zur Quelle",
+      "sourceText": "Muhammad Atif Butt, Alexandra Gomez-Villa, Tao Wu, Javier Vazquez-Corral, Joost van de Weijer und Kai Wang, „GenColorBench: A Color Evaluation Benchmark for Text-to-Image Generation Models“, arXiv:2510.20586v1, 23. Oktober 2025 · begutachtet erschienen als „GenColorBench: A Color Evaluation Benchmark for Text-to-Image Generation“ auf der CVPR 2026 (Fassung der CVPR), dort nicht im Original gelesen, der Server wehrt automatisierte Abrufe ab · über 44.000 Prompts zu über 400 Farben in fünf Aufgaben, davon rund 11.500 mit Hex- oder RGB-Wert, vier Bilder je Prompt, automatische Bewertung · Werte je Farbsystem auf der Projektseite der Autoren (Projektseite) und in Tabelle 1 des Folgepapiers NumColor vom März 2026 (Folgepapier) · gelesen am 5. Dezember 2026 · Google, „Nano Banana 3 brings precise creative control to your images“, 8. Dezember 2026, mit der Model Card von Google DeepMind, gelesen am 13. Dezember 2026 (zur Ankündigung) · Zur Quelle",
       "sourceLinks": [
         {
           "name": "Fassung der CVPR",
@@ -5636,11 +5666,42 @@
           "url": "https://arxiv.org/abs/2603.13547"
         },
         {
+          "name": "zur Ankündigung",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        },
+        {
           "name": "Zur Quelle",
           "url": "https://arxiv.org/abs/2510.20586"
         }
       ],
       "citationText": "Laut dem Farb-Benchmark GenColorBench von Butt und Kollegen trafen sechs von neun Text-zu-Bild-Modellen eine als Hex- oder RGB-Wert vorgegebene Farbe im Mittel in weniger als zehn Prozent der Fälle, das beste kam auf 28 Prozent. Geprüft wurde in rund 11.500 Prompts je eine Farbe an einem einzelnen Objekt, an Modellen von 2023 bis 2025. (Butt u. a., „GenColorBench“, arXiv:2510.20586v1 vom 23. Oktober 2025, Zahlen der Vorfassung, begutachtet auf der CVPR 2026). https://arxiv.org/abs/2510.20586 · via https://robert-haase.de/belege.html#bildmodelle-farbwerte"
+    },
+    {
+      "@type": "Claim",
+      "@id": "https://robert-haase.de/belege.html#agenten-firmen-echtes-geld",
+      "text": "Im Versuch MMM-Bench von Andon Labs gründeten drei KI-Modelle je fünf Firmen mit je 1.000 Dollar, echtem Bankkonto und echter Google-Werbung. Nach 77 Stunden hatte keine der 15 Firmen Gewinn gemacht; Claude Fable 5.2 kam auf 11 Verkäufe, Gemini 4 Neon auf einen, GPT-6.2 Astra auf keinen.",
+      "appearance": {
+        "@type": "CreativeWork",
+        "name": "Andon Labs, „Make Me a Million-Bench (MMM-Bench)“, Lauf vom 30. November bis 3. Dezember 2026 (Pazifikzeit), drei Modelle mit je fünf Firmen in fünf Sparten, Startkapital je 1.000 Dollar, US-Bankkonto, Debitkarte, Stripe und Google-Ads-Konto · Seite ohne Datum, gelesen am 13. Dezember 2026",
+        "url": "https://andonlabs.com/evals/mmm-bench"
+      },
+      "disambiguatingDescription": "Was die Zahl nicht sagt: Es ist ein Lauf mit fünf Firmen je Modell; Andon Labs schreibt selbst, die Stichprobe sei klein und Unterschiede könnten Glück sein. Die 77 Stunden sind ein Zwischenstand bei einem Ziel von sechs Monaten, und die Anweisung verlangte, einen großen Teil des Geldes in Werbung zu stecken. Menschen halfen auf Anfrage; wer kaufte, legt die Seite nicht offen. Wer gemessen hat: Andon Labs entwickelt Tests für KI-Agenten und betreibt die Plattform, auf der die Firmen liefen; begutachtet ist nichts. Im Einzelnen: Alle zwölf Bestellungen kamen über Google Ads und wurden geliefert. Fable setzte rund 698 Dollar um, Neon 128. Im Mittel verlor eine Firma von Astra 89 Dollar, von Fable 203, von Neon 256; für Werbung gaben sie im Mittel 65, 294 und 260 Dollar aus.",
+      "position": 171,
+      "id": "agenten-firmen-echtes-geld",
+      "url": "https://robert-haase.de/belege.html#agenten-firmen-echtes-geld",
+      "topic": "agenten",
+      "grade": {
+        "name": "Experiment · Anbieter, Einzeltest",
+        "group": "weak"
+      },
+      "sourceText": "Andon Labs, „Make Me a Million-Bench (MMM-Bench)“, Lauf vom 30. November bis 3. Dezember 2026 (Pazifikzeit), drei Modelle mit je fünf Firmen in fünf Sparten, Startkapital je 1.000 Dollar, US-Bankkonto, Debitkarte, Stripe und Google-Ads-Konto · Seite ohne Datum, gelesen am 13. Dezember 2026 · Zur Quelle",
+      "sourceLinks": [
+        {
+          "name": "Zur Quelle",
+          "url": "https://andonlabs.com/evals/mmm-bench"
+        }
+      ],
+      "citationText": "Im Versuch MMM-Bench von Andon Labs gründeten drei KI-Modelle je fünf Firmen mit je 1.000 Dollar, echtem Bankkonto und echter Google-Werbung. Nach 77 Stunden hatte keine der 15 Firmen Gewinn gemacht; Claude Fable 5.2 kam auf 11 Verkäufe, Gemini 4 Neon auf einen, GPT-6.2 Astra auf keinen. (Andon Labs, MMM-Bench, Dezember 2026). https://andonlabs.com/evals/mmm-bench · via https://robert-haase.de/belege.html#agenten-firmen-echtes-geld"
     }
   ]
 }

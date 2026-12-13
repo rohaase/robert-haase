@@ -1,6 +1,6 @@
 # Belege: KI-Suche
 
-30 von 170 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 5. Dezember 2026.
+30 von 171 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 13. Dezember 2026.
 
 Seite: https://robert-haase.de/belege.html · Übersicht aller Aussagen: https://robert-haase.de/belege.md · JSON: https://robert-haase.de/belege.json · English: https://robert-haase.de/en/evidence-ai-search.md
 
@@ -102,9 +102,9 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Aussage:** In einem Versuch von SparkToro und Gumshoe.ai lag die Wahrscheinlichkeit, auf dieselbe Frage zweimal dieselbe Markenliste zu bekommen, unter eins zu hundert.
 
-**Was daraus folgt und was nicht:** Wer KI-Sichtbarkeit mit einem einzigen Durchlauf misst, misst vor allem Zufall. Die Studie zieht daraus aber ausdrücklich nicht den Schluss, Messen sei sinnlos: Über Dutzende bis Hunderte Abfragen, mehrfach ausgeführt, hält sie einen Sichtbarkeitsanteil für eine vernünftige Kennzahl. Wer sie als „Tracking bringt nichts“ zitiert, geht weiter als der Beleg.
+**Was daraus folgt und was nicht:** Wer KI-Sichtbarkeit mit einem einzigen Durchlauf misst, misst vor allem Zufall. Die Studie zieht daraus aber ausdrücklich nicht den Schluss, Messen sei sinnlos: Über Dutzende bis Hunderte Abfragen, mehrfach ausgeführt, hält sie einen Sichtbarkeitsanteil für eine vernünftige Kennzahl. Wer sie als „Tracking bringt nichts“ zitiert, geht weiter als der Beleg. **Über Monate stabiler als von Lauf zu Lauf:** Laut einem Preprint von Dmitrij Żatuchin blieb der Empfehlungsanteil von 50 Marken aus fünf Branchen zwischen Februar und September 2026 fast gleich (Rangkorrelation 0,994), alle Branchenführer unverändert; befragt wurden GPT-5.2, Gemini 3 Flash und Perplexity, jede Frage fünfmal. Die Arbeit ist nicht begutachtet, die Marken sind ausgewählt, nicht gezogen, und ob im Februar dieselben Modellfassungen antworteten, ist nicht protokolliert. Der Autor arbeitet für einen Anbieter von Werkzeugen zur KI-Sichtbarkeit.
 
-**Quelle:** SparkToro mit Gumshoe.ai, 600 Teilnehmende, 12 Fragestellungen, 2.961 Durchläufe in ChatGPT, Claude und Google AI · Januar 2026 · [Zur Quelle](https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/)
+**Quelle:** SparkToro mit Gumshoe.ai, 600 Teilnehmende, 12 Fragestellungen, 2.961 Durchläufe in ChatGPT, Claude und Google AI · Januar 2026 · Dmitrij Żatuchin, „Who Owns the AI Recommendation? A Multi-Industry Empirical Map of Brand Category Ownership Across Large Language Models“, arXiv:2606.23057, Fassung 2 vom 23. September 2026, zwei Wellen am 23. und 24. Februar und am 9. und 10. September 2026, gelesen am 13. Dezember 2026 ([zum Preprint](https://arxiv.org/abs/2606.23057)) · [Zur Quelle](https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/)
 
 **Einstufung:** Experiment · Anbieter · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 

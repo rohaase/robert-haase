@@ -1,6 +1,6 @@
 # Evidence: AI search
 
-30 of 170 entries in the collection “Evidence” by Robert Haase, as of 5 December 2026.
+30 of 171 entries in the collection “Evidence” by Robert Haase, as of 13 December 2026.
 
 Page: https://robert-haase.de/en/evidence.html · Overview of all claims: https://robert-haase.de/en/evidence.md · JSON: https://robert-haase.de/en/evidence.json · Deutsch: https://robert-haase.de/belege-ki-suche.md
 
@@ -102,9 +102,9 @@ The collection does not map the state of the research, only the figures I needed
 
 **Claim:** In a test by SparkToro and Gumshoe.ai, the chance of getting the same list of brands when asking the identical question twice was under one in a hundred.
 
-**What follows and what does not:** Anyone measuring AI visibility with a single run is mostly measuring noise. The study explicitly does not conclude that measuring is pointless: across dozens to hundreds of prompts, run repeatedly, it considers a visibility share a reasonable metric. Citing it as "tracking is useless" goes further than the evidence.
+**What follows and what does not:** Anyone measuring AI visibility with a single run is mostly measuring noise. The study explicitly does not conclude that measuring is pointless: across dozens to hundreds of prompts, run repeatedly, it considers a visibility share a reasonable metric. Citing it as "tracking is useless" goes further than the evidence. **More stable over months than from run to run:** according to a preprint by Dmitrij Żatuchin, the recommendation share of 50 brands from five industries barely changed between February and September 2026 (rank correlation 0.994), with every industry leader unchanged; GPT-5.2, Gemini 3 Flash and Perplexity were asked each question five times. The paper is not peer-reviewed, the brands were chosen rather than sampled, and whether the same model versions answered in February was not logged. The author works for a vendor of AI visibility tools.
 
-**Source:** SparkToro with Gumshoe.ai, 600 participants, 12 prompts, 2,961 runs across ChatGPT, Claude, and Google AI · January 2026 · [Source](https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/)
+**Source:** SparkToro with Gumshoe.ai, 600 participants, 12 prompts, 2,961 runs across ChatGPT, Claude, and Google AI · January 2026 · Dmitrij Żatuchin, “Who Owns the AI Recommendation? A Multi-Industry Empirical Map of Brand Category Ownership Across Large Language Models”, arXiv:2606.23057, version 2 of 23 September 2026, two waves on 23 and 24 February and 9 and 10 September 2026, read on 13 December 2026 ([the preprint](https://arxiv.org/abs/2606.23057)) · [Source](https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/)
 
 **Grade:** Experiment · vendor · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
