@@ -212,7 +212,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Content Authenticity Initiative (Adobe), developer documentation · FAQ, seven questions · retrieved 10 September 2026 · [Source](https://opensource.contentauthenticity.org/docs/getting-started/faqs/)
 
-**Checked:** 10 September 2026
+**Checked:** 13 December 2026
 
 **Grade:** Vendor documentation · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
@@ -240,11 +240,11 @@ The collection does not map the state of the research, only the figures I needed
 
 **Claim:** Microsoft gives autonomous agents a line manager: whoever hires a so-called autopilot in Microsoft Foundry becomes its manager. Almost anyone can stop it, but according to the documentation the obligation to stop it always lies with that manager, “regardless of who is at fault”: fault and obligation are kept apart by design.
 
-**What this entry does not establish:** use or legal consequence. It is product documentation for a feature that Microsoft opens in Microsoft 365 only from the end of September 2026, as a private preview. It sets roles inside the tool, not liability towards others: who answers for what an agent tells a customer is decided by law, as the entry on the ruling of the Higher Regional Court of Hamm shows, not by the org chart. **One sentence on fault:** if the agent fails outside the conditions it was built and tested for, fault, according to the documentation, depends on whether those conditions were ever written down. **In detail:** The agent gets its own user account with a mailbox, Teams presence and a place in the org chart.
+**What this entry does not establish:** use or legal consequence. It is product documentation for a feature that, according to Microsoft’s page on its early-access programme Frontier, has been rolling out progressively in Microsoft 365 to eligible Frontier customers since 17 November 2026, with a Copilot licence and usage-based billing; Microsoft gives no date for general availability. It sets roles inside the tool, not liability towards others: who answers for what an agent tells a customer is decided by law, as the entry on the ruling of the Higher Regional Court of Hamm shows, not by the org chart. **One sentence on fault:** if the agent fails outside the conditions it was built and tested for, fault, according to the documentation, depends on whether those conditions were ever written down. **In detail:** The agent gets its own user account with a mailbox, Teams presence and a place in the org chart.
 
-**Source:** Microsoft Learn, “Autopilot lifecycle in Microsoft Foundry”, dated 25 August 2026, updated 26 August 2026, sections “Who does what”, “Accountability compared with governance” and “Hire” · launch in Microsoft 365 according to Microsoft’s blog of 25 September 2026: autopilot “lives in your tenant with its own identity” and is “expanding to private preview at the end of the month” · both retrieved 28 September 2026 · [Microsoft blog of 25 September 2026](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/) · [Source](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/autopilot-lifecycle)
+**Source:** Microsoft Learn, “Autopilot lifecycle in Microsoft Foundry”, dated 25 August 2026, updated 26 August 2026, sections “Who does what”, “Accountability compared with governance” and “Hire” · launch in Microsoft 365 according to Microsoft’s blog of 25 September 2026: autopilot “lives in your tenant with its own identity” and is “expanding to private preview at the end of the month” · both retrieved 28 September 2026 · state of the rollout: Microsoft, page “Microsoft 365 Copilot Frontier features”, section on autopilot, undated, retrieved 13 December 2026 · [Microsoft blog of 25 September 2026](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/) · [to the Frontier page](https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features) · [Source](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/autopilot-lifecycle)
 
-**Checked:** 28 September 2026
+**Checked:** 13 December 2026
 
 **Grade:** Vendor documentation · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 

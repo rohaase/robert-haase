@@ -66,9 +66,9 @@ The collection does not map the state of the research, only the figures I needed
 
 **What the statement does not say:** It applies to Google Search including its generative features, explicitly not to other systems; for services that do use such files, the same text calls them harmless. And on structured data Google does not say "useless" but keeps recommending it, because it qualifies pages for rich results in classic search. From Google’s perspective, optimizing for AI search is still SEO.
 
-**Source:** Google Search Central, official guide · as of 10 July 2026 · [Source](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+**Source:** Google Search Central, official guide · as of 2 December 2026 · [Source](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
 
-**Checked:** 28 August 2026
+**Checked:** 13 December 2026
 
 **Grade:** Vendor documentation · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 

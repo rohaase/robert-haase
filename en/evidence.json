@@ -7,7 +7,7 @@
     "@id": "https://robert-haase.de/#person"
   },
   "datePublished": "2026-08-28",
-  "dateModified": "2026-12-13T21:17:17+01:00",
+  "dateModified": "2026-12-13T21:29:55+01:00",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "citationNote": "Please cite the primary source, not this page.",
   "note": "Generated from the page; where the two differ, the page applies. An entry's date is part of appearance.name and sourceText, because entries carry different kinds of dates: publication, data collection, retrieval. sourceText also keeps the link labels that appearance.name leaves out.",
@@ -558,11 +558,11 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#google-leitfaden",
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-13",
       "text": "Google explicitly states that llms.txt, special markup, and custom chunking are not needed for AI search.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Google Search Central, official guide · as of 10 July 2026",
+        "name": "Google Search Central, official guide · as of 2 December 2026",
         "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
       },
       "disambiguatingDescription": "What the statement does not say: It applies to Google Search including its generative features, explicitly not to other systems; for services that do use such files, the same text calls them harmless. And on structured data Google does not say \"useless\" but keeps recommending it, because it qualifies pages for rich results in classic search. From Google’s perspective, optimizing for AI search is still SEO.",
@@ -574,7 +574,7 @@
         "name": "Vendor documentation",
         "group": "strong"
       },
-      "sourceText": "Google Search Central, official guide · as of 10 July 2026 · Source",
+      "sourceText": "Google Search Central, official guide · as of 2 December 2026 · Source",
       "sourceLinks": [
         {
           "name": "Source",
@@ -1130,7 +1130,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#a11y-tree",
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-13",
       "text": "Google names three ways agents perceive a page: screenshots, raw HTML, and the accessibility tree. Modern agents combine them.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1158,7 +1158,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#astryx-agenten",
-      "dateModified": "2026-09-06",
+      "dateModified": "2026-12-13",
       "text": "Meta open-sourced its design system in June 2026, after eight years of internal growth, and explicitly cites agents as the reason for how it is built: design systems were historically made for human consumption, and as more code is written by agents, their structure has to be rethought.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1214,14 +1214,14 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#gitlab-markenrepo",
-      "dateModified": "2026-09-10",
-      "text": "GitLab keeps brand voice, naming rules, trademark guidelines, values and mission as Markdown files in a public repository; every change carries a date, a real name and a written justification. On 22 May 2025 Senior Brand Manager Betsy Bula filed the rewrite of the three brand personality traits.",
+      "dateModified": "2026-12-13",
+      "text": "GitLab keeps brand voice, naming rules, trademark guidelines, operating principles and mission as Markdown files in a public repository; every change carries a date, a real name and a written justification. On 22 May 2025 Senior Brand Manager Betsy Bula filed the rewrite of the three brand personality traits.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "GitLab Handbook, public repository gitlab-com/content-sites/handbook, checked 10 September 2026 · brand voice with the three traits in content/handbook/marketing/brand-experience/content-style-guide.md, naming rules in naming.md, trademark guidelines in trademark-guidelines.md, values in content/handbook/values/_index.md, mission in content/handbook/company/mission.md · commit e692ba4b of 22 May 2025, 17:11 UTC, merge request 13766 · diverging version of the same traits in the design system repository gitlab-org/gitlab-services/design.gitlab.com, contents/brand-messaging/brand-voice.md",
+        "name": "GitLab Handbook, public repository gitlab-com/content-sites/handbook, checked 10 September and 13 December 2026 · brand voice with the three traits in content/handbook/marketing/brand-experience/content-style-guide.md, naming rules in naming.md, trademark guidelines in trademark-guidelines.md, operating principles in content/handbook/company/operating-principles/_index.md, replacing the values page deleted in late October 2026 (merge request 21784), mission in content/handbook/company/mission.md · commit e692ba4b of 22 May 2025, 17:11 UTC, merge request 13766 · diverging version of the same traits in the design system repository gitlab-org/gitlab-services/design.gitlab.com, contents/brand-messaging/brand-voice.md",
         "url": "https://gitlab.com/gitlab-com/content-sites/handbook/-/commit/e692ba4bade85fa0f35552cecc7d69abba3779a1"
       },
-      "disambiguatingDescription": "The form is established, the effect is not: whether language models describe GitLab more accurately because of it is measured nowhere. It is also a single company, and a software vendor for which a public repository is the house style anyway. Nobody reviewed it: merge request 13766 came from the same person and was merged by her, without a comment, just under 16 minutes later. Two versions stand side by side: the official brand guidelines are not in the handbook but on design.gitlab.com, and there the same three traits still carry the wording from before 22 May 2025, last changed in substance on 20 December 2024. The contradiction has stood for more than fifteen months. A version history produces traceability, not agreement. The opening also runs backwards: the vision moved into the internal handbook on 10 February 2025, the strategy page disappeared on 17 July 2025. Positioning in the marketing sense is still public there, one message house per use case with a row of its own, “Positioning Statement”. Every file has its own beginning: repository 23 January 2023, values 2 May 2023, trademark guidelines 16 November 2023, brand voice 21 December 2023, naming rules only 6 February 2025. Dating the case by the age of the repository is off by up to two years. In detail: The rewrite was a single commit of four inserted and five deleted lines, justified by aligning the definitions with current communication and the FY26 company plan.",
+      "disambiguatingDescription": "The form is established, the effect is not: whether language models describe GitLab more accurately because of it is measured nowhere. It is also a single company, and a software vendor for which a public repository is the house style anyway. Nobody reviewed it: merge request 13766 came from the same person and was merged by her, without a comment, just under 16 minutes later. Two versions stand side by side: the official brand guidelines are not in the handbook but on design.gitlab.com, and there the same three traits still carry the wording from before 22 May 2025, last changed in substance on 20 December 2024. The contradiction has stood for more than eighteen months. A version history produces traceability, not agreement. The opening also runs backwards: the vision moved into the internal handbook on 10 February 2025, the strategy page disappeared on 17 July 2025. In late October 2026 GitLab deleted the values from the handbook (merge request 21784) and replaced them with three operating principles, which remain public. Positioning in the marketing sense is still public there, one message house per use case with a row of its own, “Positioning Statement”. Every file has its own beginning: repository 23 January 2023, trademark guidelines 16 November 2023, brand voice 21 December 2023, naming rules 6 February 2025, operating principles only 10 June 2026. Dating the case by the age of the repository is off by more than three years. In detail: The rewrite was a single commit of four inserted and five deleted lines, justified by aligning the definitions with current communication and the FY26 company plan.",
       "position": 25,
       "id": "gitlab-markenrepo",
       "url": "https://robert-haase.de/en/evidence.html#gitlab-markenrepo",
@@ -1230,7 +1230,7 @@
         "name": "Case",
         "group": "plain"
       },
-      "sourceText": "GitLab Handbook, public repository gitlab-com/content-sites/handbook, checked 10 September 2026 · brand voice with the three traits in content/handbook/marketing/brand-experience/content-style-guide.md, naming rules in naming.md, trademark guidelines in trademark-guidelines.md, values in content/handbook/values/_index.md, mission in content/handbook/company/mission.md · commit e692ba4b of 22 May 2025, 17:11 UTC, merge request 13766 · diverging version of the same traits in the design system repository gitlab-org/gitlab-services/design.gitlab.com, contents/brand-messaging/brand-voice.md (design system repository) · Commit",
+      "sourceText": "GitLab Handbook, public repository gitlab-com/content-sites/handbook, checked 10 September and 13 December 2026 · brand voice with the three traits in content/handbook/marketing/brand-experience/content-style-guide.md, naming rules in naming.md, trademark guidelines in trademark-guidelines.md, operating principles in content/handbook/company/operating-principles/_index.md, replacing the values page deleted in late October 2026 (merge request 21784), mission in content/handbook/company/mission.md · commit e692ba4b of 22 May 2025, 17:11 UTC, merge request 13766 · diverging version of the same traits in the design system repository gitlab-org/gitlab-services/design.gitlab.com, contents/brand-messaging/brand-voice.md (design system repository) · Commit",
       "sourceLinks": [
         {
           "name": "design system repository",
@@ -1241,7 +1241,7 @@
           "url": "https://gitlab.com/gitlab-com/content-sites/handbook/-/commit/e692ba4bade85fa0f35552cecc7d69abba3779a1"
         }
       ],
-      "citationText": "GitLab keeps brand voice, naming rules, trademark guidelines, values and mission as Markdown files in a public repository; every change carries a date, a real name and a written justification. On 22 May 2025 Senior Brand Manager Betsy Bula filed the rewrite of the three brand personality traits. (GitLab Handbook, public repository gitlab-com/content-sites/handbook, checked 10 September 2026 · brand voice with the three traits in content/handbook/marketing/brand-experience/content-style-guide.md, naming rules in naming.md, trademark guidelines in trademark-guidelines.md, values in content/handbook/values/_index.md, mission in content/handbook/company/mission.md · commit e692ba4b of 22 May 2025, 17:11 UTC, merge request 13766 · diverging version of the same traits in the design system repository gitlab-org/gitlab-services/design.gitlab.com, contents/brand-messaging/brand-voice.md (design system repository)). https://gitlab.com/gitlab-com/content-sites/handbook/-/commit/e692ba4bade85fa0f35552cecc7d69abba3779a1 · via https://robert-haase.de/en/evidence.html#gitlab-markenrepo"
+      "citationText": "GitLab keeps brand voice, naming rules, trademark guidelines, operating principles and mission as Markdown files in a public repository; every change carries a date, a real name and a written justification. On 22 May 2025 Senior Brand Manager Betsy Bula filed the rewrite of the three brand personality traits. (GitLab Handbook, public repository gitlab-com/content-sites/handbook, checked 13 December 2026 · commit e692ba4b of 22 May 2025, merge request 13766). https://gitlab.com/gitlab-com/content-sites/handbook/-/commit/e692ba4bade85fa0f35552cecc7d69abba3779a1 · via https://robert-haase.de/en/evidence.html#gitlab-markenrepo"
     },
     {
       "@type": "Claim",
@@ -2231,7 +2231,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#screenshot-metadaten",
-      "dateModified": "2026-09-10",
+      "dateModified": "2026-12-13",
       "text": "According to the Content Authenticity Initiative, a screenshot does not carry the original’s C2PA provenance data: the record lives in the file, and a screenshot creates a new one. Conversely, a C2PA-enabled camera photographing an AI image signs that shot, with no trace of its AI origin.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2259,14 +2259,14 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#frontify-mcp",
-      "dateModified": "2026-09-10",
-      "text": "Frontify opens its brand portal through an MCP server it runs itself. On 12 November 2026 it lists 49 tools one by one in ten packs, graded from read-only to full administrative access; in September it was 54 and 53, in mid-October 47, on 1 November 48.",
+      "dateModified": "2026-12-13",
+      "text": "Frontify opens its brand portal through an MCP server it runs itself. On 13 December 2026 it lists 57 tools one by one in eleven packs, graded from read-only to full administrative access; in September it was 54 and 53, in mid-October 47, in November 48 and 49.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Frontify, MCP server overview and pack pages (/mcp/packs/admin and /mcp/packs/discovery), tools listed individually and 49 and 27 tools respectively per the server overview on 12 November 2026 (counted: 54 and 24 on 10 September, 53 and 24 on 17 September, 47 and 24 on 15 October, 48 and 26 on 1 November) · repository with the table of ten packs, MIT licence · help centre “Frontify MCP” (titled Beta until early September), as of 17 September 2026, unchanged on 1 November 2026, gives 52 tools and 25 for Discovery and states that account admins enable the server at no additional cost · guide “Choosing a DAM for the AI era”, published 22 May 2026, last changed 30 July 2026, also gives 52",
+        "name": "Frontify, MCP server overview and pack pages (/mcp/packs/admin and /mcp/packs/discovery), tools listed individually and 57 and 27 tools respectively per the server overview on 13 December 2026 (counted: 54 and 24 on 10 September, 53 and 24 on 17 September, 47 and 24 on 15 October, 48 and 26 on 1 November, 49 and 27 on 12 November) · repository with the table of ten packs, MIT licence · help centre “Frontify MCP” (titled Beta until early September), as of 17 September 2026, changed on 10 December 2026, still gives 52 tools and 25 for Discovery and states that account admins enable the server at no additional cost · guide “Choosing a DAM for the AI era”, published 22 May 2026, last changed 30 July 2026, also gives 52",
         "url": "https://mcp.frontify-integrations.com/"
       },
-      "disambiguatingDescription": "What the number does not say: 49 is a snapshot, and it moves: 54 on 10 September 2026, 53 a week later, 47 on 15 October, 48 on 1 November, 49 on 12 November. The help centre has dropped the beta label from its title since September 2026. The vendor’s documentation says 52 in two places and 25 for the read-only pack; the figures here count the tools listed on the server pages. The pack figures are overlapping subsets of the 49 and must not be added up. The Frontify guide’s headline speaks of ten tools; it means the ten packs. What this entry does not establish: what is established is a vendor’s own account of its own product, independently verified nowhere: the size of an interface, not its spread, its use, its effect or the quality of the brand rules it serves. No tool decides a claim, the packs read, write and administer. The repository, the server pages and the help centre do not describe an access log. The server is not on by default. Since mid-September 2026 account admins switch it on themselves, at no additional cost and without customer support according to the help centre; on 10 September access still ran through customer support, free with pricing subject to change. Frontify is now also listed as an official connector in Claude’s directory. Frontify states that it does not control how the connected AI provider processes the data. In detail: The read-only Discovery pack holds 27 tools, among them the brand’s colour palettes and font families, the Admin pack all 49, seven of them flagged as destructive, such as moving or updating assets and deleting comments.",
+      "disambiguatingDescription": "What the number does not say: 57 is a snapshot, and it moves: 54 on 10 September 2026, 53 a week later, 47 on 15 October, 48 on 1 November, 49 on 12 November, 57 on 13 December. The help centre has dropped the beta label from its title since September 2026. The vendor’s documentation says 52 in two places and 25 for the read-only pack; the figures here count the tools listed on the server pages. The pack figures are overlapping subsets of the 57 and must not be added up. The Frontify guide’s headline speaks of ten tools; it means the ten packs. What this entry does not establish: what is established is a vendor’s own account of its own product, independently verified nowhere: the size of an interface, not its spread, its use, its effect or the quality of the brand rules it serves. No tool decides a claim, the packs read, write and administer. New since 12 November is a review-agent pack: according to the server overview it starts an agent that checks a file against the brand and reads its result; the repository and the help centre do not mention it. The repository, the server pages and the help centre do not describe an access log. The server is not on by default. Since mid-September 2026 account admins switch it on themselves, at no additional cost and without customer support according to the help centre; on 10 September access still ran through customer support, free with pricing subject to change. Frontify is now also listed as an official connector in Claude’s directory. Frontify states that it does not control how the connected AI provider processes the data. In detail: The read-only Discovery pack holds 27 tools, among them the brand’s colour palettes and font families, the Admin pack all 57, eight of them flagged as destructive, such as moving or updating assets, deleting comments and cancelling work in progress. According to the server overview, ten of the eleven packs also bring an agent skill, usable only by clients that support skills under the MCP specification 2026-07-28.",
       "position": 56,
       "id": "frontify-mcp",
       "url": "https://robert-haase.de/en/evidence.html#frontify-mcp",
@@ -2275,7 +2275,7 @@
         "name": "Vendor documentation",
         "group": "strong"
       },
-      "sourceText": "Frontify, MCP server overview and pack pages (/mcp/packs/admin and /mcp/packs/discovery), tools listed individually and 49 and 27 tools respectively per the server overview on 12 November 2026 (counted: 54 and 24 on 10 September, 53 and 24 on 17 September, 47 and 24 on 15 October, 48 and 26 on 1 November) · repository with the table of ten packs, MIT licence (repository) · help centre “Frontify MCP” (titled Beta until early September), as of 17 September 2026, unchanged on 1 November 2026, gives 52 tools and 25 for Discovery and states that account admins enable the server at no additional cost (help centre) · guide “Choosing a DAM for the AI era”, published 22 May 2026, last changed 30 July 2026, also gives 52 (guide) · Server",
+      "sourceText": "Frontify, MCP server overview and pack pages (/mcp/packs/admin and /mcp/packs/discovery), tools listed individually and 57 and 27 tools respectively per the server overview on 13 December 2026 (counted: 54 and 24 on 10 September, 53 and 24 on 17 September, 47 and 24 on 15 October, 48 and 26 on 1 November, 49 and 27 on 12 November) · repository with the table of ten packs, MIT licence (repository) · help centre “Frontify MCP” (titled Beta until early September), as of 17 September 2026, changed on 10 December 2026, still gives 52 tools and 25 for Discovery and states that account admins enable the server at no additional cost (help centre) · guide “Choosing a DAM for the AI era”, published 22 May 2026, last changed 30 July 2026, also gives 52 (guide) · Server",
       "sourceLinks": [
         {
           "name": "repository",
@@ -2294,19 +2294,19 @@
           "url": "https://mcp.frontify-integrations.com/"
         }
       ],
-      "citationText": "Frontify opens its brand portal through an MCP server it runs itself. On 12 November 2026 it lists 49 tools one by one in ten packs, graded from read-only to full administrative access; in September it was 54 and 53, in mid-October 47, on 1 November 48. (Frontify, MCP server overview and pack pages, as of 12 November 2026). https://mcp.frontify-integrations.com/ · via https://robert-haase.de/en/evidence.html#frontify-mcp"
+      "citationText": "Frontify opens its brand portal through an MCP server it runs itself. On 13 December 2026 it lists 57 tools one by one in eleven packs, graded from read-only to full administrative access; in September it was 54 and 53, in mid-October 47, in November 48 and 49. (Frontify, MCP server overview and pack pages, 57 tools in eleven packs on 13 December 2026). https://mcp.frontify-integrations.com/ · via https://robert-haase.de/en/evidence.html#frontify-mcp"
     },
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#canva-mcp",
-      "dateModified": "2026-10-15",
+      "dateModified": "2026-12-13",
       "text": "Canva runs an official MCP server and documents 46 tools for it: 37 are available on every plan; nine require at least Canva Pro, among them listing brand kits and creating and publishing brand templates; none is reserved for Enterprise any more. Every user authenticates individually, and an agent holds the permissions of the human signed in.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Canva, tool list of the MCP server with plan tiers and legend in the developer documentation, 46 entries counted individually, retrieved 15 October 2026 (33 on 10 September 2026) · Canva, “Canva Model Context Protocol (MCP)”, server address mcp.canva.com/mcp, authentication and plan overview, retrieved 10 September 2026",
+        "name": "Canva, tool list of the MCP server with plan tiers and legend in the developer documentation, 46 entries counted individually, retrieved 15 October and 13 December 2026 (33 on 10 September 2026) · Canva, “Canva Model Context Protocol (MCP)”, server address mcp.canva.com/mcp, authentication and plan overview, retrieved 10 September 2026 · split on 13 December 2026 into “About Canva MCP”, “Access and permissions” and the quickstart",
         "url": "https://www.canva.dev/docs/apps/mcp/tools/"
       },
-      "disambiguatingDescription": "Where the plan boundary lies: the overview page appears to put the brand-related part on Enterprise; the tool list governs, and “Pro and above” there means Pro, Business and Enterprise. What this entry does not establish: a vendor’s own statements, with no independent check. It establishes the existence and scope of the interface, not its spread, its use or its effect. No tool checks a claim against brand rules; brand kits are read and filled in. Export runs on every plan, but free plans only at standard quality, and premium elements can make it fail on any plan with license_required. Shelf life: the 46 holds as of the retrieval date, on 10 September 2026 it was 33; the documentation carries no version stamp and has since moved. The server itself needs only a Canva account on any plan; your own integration needs clearance from Canva. In detail: Among the 37 tools available on every plan are creating, editing and exporting designs. Autofilling a template with data and reading the associated dataset, reserved for Enterprise in September, are now available from Pro. All tools share a cap of 300 requests per minute per user.",
+      "disambiguatingDescription": "Where the plan boundary lies: the page “Access and permissions” puts brand kits and brand templates on “Canva Pro and above”, as the tool list does, meaning Pro, Business and Enterprise; in September the overview page of the time still appeared to put the brand-related part on Enterprise. What this entry does not establish: a vendor’s own statements, with no independent check. It establishes the existence and scope of the interface, not its spread, its use or its effect. No tool checks a claim against brand rules; brand kits are read and filled in. Export runs on every plan, but free plans only at standard quality, and premium elements can make it fail on any plan with license_required. Shelf life: the 46 holds as of the retrieval date, on 10 September 2026 it was 33; the documentation carries no version stamp and has since moved. The server itself needs only a Canva account on any plan; according to the quickstart, your own integration is set up in the Developer Portal and receives its credentials straight away; the page names a review by Canva only for public apps. In detail: Among the 37 tools available on every plan are creating, editing and exporting designs. Autofilling a template with data and reading the associated dataset, reserved for Enterprise in September, are now available from Pro. Tools without a limit of their own fall under a default cap of 300 requests per minute per user, counted across all of that user’s MCP clients.",
       "position": 57,
       "id": "canva-mcp",
       "url": "https://robert-haase.de/en/evidence.html#canva-mcp",
@@ -2315,7 +2315,7 @@
         "name": "Vendor documentation",
         "group": "strong"
       },
-      "sourceText": "Canva, tool list of the MCP server with plan tiers and legend in the developer documentation, 46 entries counted individually, retrieved 15 October 2026 (33 on 10 September 2026) · Canva, “Canva Model Context Protocol (MCP)”, server address mcp.canva.com/mcp, authentication and plan overview (server documentation), retrieved 10 September 2026 · Tool catalogue",
+      "sourceText": "Canva, tool list of the MCP server with plan tiers and legend in the developer documentation, 46 entries counted individually, retrieved 15 October and 13 December 2026 (33 on 10 September 2026) · Canva, “Canva Model Context Protocol (MCP)”, server address mcp.canva.com/mcp, authentication and plan overview (server documentation), retrieved 10 September 2026 · split on 13 December 2026 into “About Canva MCP”, “Access and permissions” and the quickstart · Tool catalogue",
       "sourceLinks": [
         {
           "name": "server documentation",
@@ -2359,14 +2359,14 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#mcp-primitive",
-      "dateModified": "2026-09-10",
+      "dateModified": "2026-12-13",
       "text": "The Model Context Protocol defines three server building blocks, each with an intended controlling party: tools are invoked by the model, resources are steered by the application, prompt templates are selected by the user. That is not binding: the protocol itself does not mandate any specific user interaction model.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Model Context Protocol, stewarded by Model Context Protocol a Series of LF Projects, LLC, specification revision 2026-07-28, chapters Tools, Resources and Prompts, each the section “User Interaction Model”, plus the overview pages /specification/2026-07-28, section Features, and /specification/2026-07-28/server, section Server Features, and the explainer “Understanding MCP servers” · revision list and method change from own path and text sampling · 10 September 2026",
+        "name": "Model Context Protocol, stewarded by Model Context Protocol a Series of LF Projects, LLC, specification revision 2026-07-28, chapters Tools, Resources and Prompts, each the section “User Interaction Model”, plus the overview pages /specification/2026-07-28, section Features, and /specification/2026-07-28/server, section Server Features, and the explainer “Understanding MCP servers” · revision list and method change from own path and text sampling · 10 September 2026, recounted 13 December 2026",
         "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools"
       },
-      "disambiguatingDescription": "The triad is in the overview, not in the rules: The table with Model, Application, User appears in the explainer “Understanding MCP servers” and again in the specification overview “Server Features”. Neither page carries MUST or SHOULD rules; in the three chapters that do, resources are “application-driven”. No server has to offer all three: “Servers offer any of the following features to clients”. And it ages fast: since 5 November 2024 there have been five revisions, two of them since November 2025. Methods get replaced: resources/subscribe appears twice in the resources chapter of 2025-06-18 and 2025-11-25, and not once in 2026-07-28, which uses subscriptions/listen three times. In detail: All three chapters carry the same trailing clause on the interaction model. In the tools chapter a SHOULD rule follows immediately: a human should always be able to deny a tool invocation.",
+      "disambiguatingDescription": "The triad is in the overview, not in the rules: The table with Model, Application, User appears in the explainer “Understanding MCP servers” and again in the specification overview “Server Features”. Neither page carries MUST or SHOULD rules; in the three chapters that do, resources are “application-driven”. No server has to offer all three: “Servers offer any of the following features to clients”. And it ages fast: since 5 November 2024 there have been five revisions, two of them since November 2025. Methods get replaced: resources/subscribe appears twice in the resources chapter of 2025-06-18 and 2025-11-25, and not once in 2026-07-28, which uses subscriptions/listen four times. In detail: All three chapters carry the same trailing clause on the interaction model. In the tools chapter a SHOULD rule follows immediately: a human should always be able to deny a tool invocation.",
       "position": 59,
       "id": "mcp-primitive",
       "url": "https://robert-haase.de/en/evidence.html#mcp-primitive",
@@ -2375,7 +2375,7 @@
         "name": "Standardisation",
         "group": "plain"
       },
-      "sourceText": "Model Context Protocol, stewarded by Model Context Protocol a Series of LF Projects, LLC, specification revision 2026-07-28, chapters Tools, Resources and Prompts, each the section “User Interaction Model”, plus the overview pages /specification/2026-07-28, section Features, and /specification/2026-07-28/server, section Server Features, and the explainer “Understanding MCP servers” · revision list and method change from own path and text sampling · 10 September 2026 · Source",
+      "sourceText": "Model Context Protocol, stewarded by Model Context Protocol a Series of LF Projects, LLC, specification revision 2026-07-28, chapters Tools, Resources and Prompts, each the section “User Interaction Model”, plus the overview pages /specification/2026-07-28, section Features, and /specification/2026-07-28/server, section Server Features, and the explainer “Understanding MCP servers” · revision list and method change from own path and text sampling · 10 September 2026, recounted 13 December 2026 · Source",
       "sourceLinks": [
         {
           "name": "Source",
@@ -2419,14 +2419,14 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#monotype-mcp",
-      "dateModified": "2026-09-10",
+      "dateModified": "2026-12-13",
       "text": "Monotype announced a beta of its Enterprise MCP Connector on 15 July 2026, running initially in Claude and Claude Design. It links AI tools to a customer’s font library, its licensing information and its production approvals, and reviews referenced fonts against the production font list.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Monotype Labs, “Bringing font governance into AI-native content creation”, the beta workflow in seven steps, 15 July 2026 · press release “Monotype Introduces Enterprise Connector Beta, Exploring How Brand Governance Works Inside AI-Native Workflows”, Woburn, Massachusetts, 15 July 2026 · product page “Monotype Enterprise Connector” carrying the status “Now in BETA” and the access prerequisites, retrieved 10 September 2026 · negative check against the press release listing, 15 July to 10 September 2026 with no change of status",
+        "name": "Monotype Labs, “Bringing font governance into AI-native content creation”, the beta workflow in seven steps, 15 July 2026, last changed 26 November 2026 · press release “Monotype Introduces Enterprise Connector Beta, Exploring How Brand Governance Works Inside AI-Native Workflows”, Woburn, Massachusetts, 15 July 2026, without “Beta” in its title since 30 October 2026 · product page “Monotype Enterprise Connector” with the access prerequisites, carrying the status “Now in BETA” on 10 September 2026 and no visible status on 13 December 2026 · negative check against the press release listing, 15 July to 13 December 2026 with no further release on the connector",
         "url": "https://www.monotype.com/resources/monotype-labs/bringing-font-governance-ai-native-content-creation"
       },
-      "disambiguatingDescription": "What the statement does not say: it comes from the vendor, and no report to be found checks anything itself. The check flags, it does not refuse: the product page says unapproved fonts are flagged, and the Labs post expressly denies that the connector replaces brand, legal or production review. The customer is the one who approves: the prerequisite is approved production fonts configured in the customer’s own instance, which the connector merely enforces. The object is a typeface, not a claim. Web and HTML are the first stage, access is limited to selected enterprise Monotype Fonts customers, and there are no figures on use or effect. In detail: The connector runs on the Model Context Protocol, matches AI-generated drafts against the library and returns CSS in chat when the project fonts are part of the library.",
+      "disambiguatingDescription": "What the statement does not say: it comes from the vendor, and no report to be found checks anything itself. The check flags, it does not refuse: the product page says unapproved fonts are flagged, and the Labs post expressly denies that the connector replaces brand, legal or production review. The customer is the one who approves: the prerequisite is approved production fonts configured in the customer’s own instance, which the connector merely enforces. The object is a typeface, not a claim. Web and HTML are the first stage, access is limited to selected enterprise Monotype Fonts customers, and there are no figures on use or effect. Since 30 October 2026 the press release no longer mentions a beta, not even in its title; the Labs post, last changed 26 November 2026, still speaks of a beta and lists ChatGPT only as planned. In detail: The connector runs on the Model Context Protocol, matches AI-generated drafts against the library and returns CSS in chat when the project fonts are part of the library.",
       "position": 61,
       "id": "monotype-mcp",
       "url": "https://robert-haase.de/en/evidence.html#monotype-mcp",
@@ -2435,7 +2435,7 @@
         "name": "Vendor documentation · beta",
         "group": "weak"
       },
-      "sourceText": "Monotype Labs, “Bringing font governance into AI-native content creation”, the beta workflow in seven steps, 15 July 2026 · press release “Monotype Introduces Enterprise Connector Beta, Exploring How Brand Governance Works Inside AI-Native Workflows”, Woburn, Massachusetts, 15 July 2026 · product page “Monotype Enterprise Connector” carrying the status “Now in BETA” and the access prerequisites, retrieved 10 September 2026 · negative check against the press release listing, 15 July to 10 September 2026 with no change of status · Source",
+      "sourceText": "Monotype Labs, “Bringing font governance into AI-native content creation”, the beta workflow in seven steps, 15 July 2026, last changed 26 November 2026 · press release “Monotype Introduces Enterprise Connector Beta, Exploring How Brand Governance Works Inside AI-Native Workflows”, Woburn, Massachusetts, 15 July 2026, without “Beta” in its title since 30 October 2026 · product page “Monotype Enterprise Connector” with the access prerequisites, carrying the status “Now in BETA” on 10 September 2026 and no visible status on 13 December 2026 · negative check against the press release listing, 15 July to 13 December 2026 with no further release on the connector · Source",
       "sourceLinks": [
         {
           "name": "Source",
@@ -2475,14 +2475,14 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#statista-mcp",
-      "dateModified": "2026-09-10",
-      "text": "Statista runs an MCP server at api.statista.ai/v1/mcp with six documented tools. Every call is metered individually in credits, tiered by the kind of answer: a search costs 0 or 1 credit, retrieving the figures themselves 10 to 15. Without a key the server replies 401 Unauthorized.",
+      "dateModified": "2026-12-13",
+      "text": "Statista runs an MCP server at api.statista.ai/v1/mcp; the documentation lists eight tools, one of them as deprecated. Usage is metered in credits, tiered by the kind of answer: a search costs 0 or 1 credit, retrieving the figures themselves 10 to 15, per dataset for two retrieval tools. Without a key the server replies 401 Unauthorized.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Statista, developer documentation MCP Server and Credit Logic, six tools and credit costs counted individually · own request to the endpoint without a key · press release of 20 November 2025 · retrieved 10 September 2026",
+        "name": "Statista, developer documentation MCP Server, Credit Logic and Updates, tools and credit costs counted individually, six on 10 September 2026, eight on 13 December 2026 · own request to the endpoint without a key, most recently on 13 December 2026 · press release of 20 November 2025 · retrieved 10 September 2026",
         "url": "https://docs.platform.statista.ai/pricing/credit-logic"
       },
-      "disambiguatingDescription": "What the tiering does not say: What a credit costs in money appears nowhere in the documentation; the only pricing page gives ratios. It shows what is expensive, not how expensive. Four of the six tools cover Market and Consumer Insights, market forecasts and survey data rather than the statistics catalogue; only two of them return data, the other two return search hits. What this entry does not prove: Vendor statements about a vendor’s own product. The only independent measurement is that the endpoint answers and refuses without a key, nothing about reach or use. The stock figures from the press release of 20 November 2025 are unused: over one million statistics is the share reachable through MCP there, 1.5 million the full database, both vendor figures without a counting rule.",
+      "disambiguatingDescription": "What the tiering does not say: What a credit costs in money appears nowhere in the documentation; the only pricing page gives ratios. It shows what is expensive, not how expensive. The retrieval tools for statistics and Market Insights fetch up to six datasets per call. The credit table still lists the deprecated get-chart-data-by-id instead of its successor fetch-statistics, and the skill page still speaks of six tools; the new tool feedback returns no data, it takes feedback on the results. Four of the eight tools cover Market and Consumer Insights, market forecasts and survey data rather than the statistics catalogue; only two of them return data, the other two return search hits. What this entry does not prove: Vendor statements about a vendor’s own product. The only independent measurement is that the endpoint answers and refuses without a key, nothing about reach or use. The stock figures from the press release of 20 November 2025 are unused: over one million statistics is the share reachable through MCP there, 1.5 million the full database, both vendor figures without a counting rule.",
       "position": 63,
       "id": "statista-mcp",
       "url": "https://robert-haase.de/en/evidence.html#statista-mcp",
@@ -2491,7 +2491,7 @@
         "name": "Vendor documentation",
         "group": "strong"
       },
-      "sourceText": "Statista, developer documentation MCP Server and Credit Logic, six tools and credit costs counted individually · own request to the endpoint without a key · press release of 20 November 2025 · retrieved 10 September 2026 · Press release · Source",
+      "sourceText": "Statista, developer documentation MCP Server, Credit Logic and Updates, tools and credit costs counted individually, six on 10 September 2026, eight on 13 December 2026 · own request to the endpoint without a key, most recently on 13 December 2026 · press release of 20 November 2025 · retrieved 10 September 2026 · Press release · Source",
       "sourceLinks": [
         {
           "name": "Press release",
@@ -2502,12 +2502,12 @@
           "url": "https://docs.platform.statista.ai/pricing/credit-logic"
         }
       ],
-      "citationText": "Statista runs an MCP server at api.statista.ai/v1/mcp with six documented tools. Every call is metered individually in credits, tiered by the kind of answer: a search costs 0 or 1 credit, retrieving the figures themselves 10 to 15. Without a key the server replies 401 Unauthorized. (Statista, developer documentation Credit Logic, six tools and credit costs counted individually, retrieved 10 September 2026). https://docs.platform.statista.ai/pricing/credit-logic · via https://robert-haase.de/en/evidence.html#statista-mcp"
+      "citationText": "Statista runs an MCP server at api.statista.ai/v1/mcp; the documentation lists eight tools, one of them as deprecated. Usage is metered in credits, tiered by the kind of answer: a search costs 0 or 1 credit, retrieving the figures themselves 10 to 15, per dataset for two retrieval tools. Without a key the server replies 401 Unauthorized. (Statista, developer documentation MCP Server, Credit Logic and Updates, retrieved 13 December 2026; own request to the endpoint without a key on the same day). https://docs.platform.statista.ai/pricing/credit-logic · via https://robert-haase.de/en/evidence.html#statista-mcp"
     },
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#veeva-mlr",
-      "dateModified": "2026-09-10",
+      "dateModified": "2026-12-13",
       "text": "In the regulated pharmaceutical approval process, machine pre-checking of brand rules is a shipping product: on 3 December 2025 Veeva announced a Quick Check Agent. For Falcon MLR, the vendor Copli acquired in June 2026, Veeva states the potential to eliminate 70 percent or more of manual MLR labour within five years.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3433,14 +3433,14 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#google-ads-textregeln",
-      "dateModified": "2026-09-17",
-      "text": "In Google Ads, brand rules can be stored in plain language, in Performance Max campaigns and in Search campaigns with AI Max: up to 25 term exclusions and up to 40 restrictions on what to avoid, each per campaign. Both only exclude and apply only to automatically customized text assets, not to images.",
+      "dateModified": "2026-12-13",
+      "text": "In Google Ads, brand rules can be stored in plain language, in Performance Max campaigns and in Search campaigns with AI Max: up to 25 term exclusions and up to 40 restrictions, mostly on what to avoid, each per campaign. Both apply only to automatically customized text assets, not to images.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Google Ads Help, \"Use text guidelines with Performance Max and Search campaigns (beta)\", retrieved 17 September 2026 · beta access extended to all advertisers worldwide per the Google blog of 26 February 2026",
+        "name": "Google Ads Help, \"Use text guidelines with Performance Max and Search campaigns (beta)\", retrieved 17 September and 13 December 2026 · Google Ads Help on AI Brief, retrieved 13 December 2026 · beta access extended to all advertisers worldwide per the Google blog of 26 February 2026",
         "url": "https://support.google.com/google-ads/answer/16489313"
       },
-      "disambiguatingDescription": "What the figures do not say: These are product limits, not a measurement. The feature runs as an \"experimental beta\", Google itself notes possible limitations, and both the caps and the behaviour can change. The rules sit with the campaign, not with the brand: ten campaigns mean ten sets of rules, and outside Google Ads they do not apply. Whether the generated text follows the guidelines is not documented; the page only states that the guidelines are taken into account. In detail: The restrictions name concepts, associations or styles to avoid. On the help page Google warns that unsuitable guidelines may remove a large number of good text assets and hurt performance.",
+      "disambiguatingDescription": "What the figures do not say: These are product limits, not a measurement. The feature runs as an \"experimental beta\", Google itself notes possible limitations, and both the caps and the behaviour can change. Google is moving the feature into AI Brief: according to the help page, accounts with active text guidelines will be migrated automatically, targeted for the first half of 2027; there the rules are called messaging guidelines, with the same caps, and can also set what an ad should contain. The rules sit with the campaign, not with the brand: ten campaigns mean ten sets of rules, and outside Google Ads they do not apply; guidelines can be copied from another campaign, and the copy is independent of its source afterwards. Whether the generated text follows the guidelines is not documented; the page only states that the guidelines are taken into account. In detail: The restrictions name concepts, associations or styles to avoid; according to the help page they can also set the tone of voice the text should adhere to. On the help page Google warns that unsuitable guidelines may remove a large number of good text assets and hurt performance.",
       "position": 95,
       "id": "google-ads-textregeln",
       "url": "https://robert-haase.de/en/evidence.html#google-ads-textregeln",
@@ -3449,14 +3449,14 @@
         "name": "Vendor documentation",
         "group": "strong"
       },
-      "sourceText": "Google Ads Help, \"Use text guidelines with Performance Max and Search campaigns (beta)\", retrieved 17 September 2026 · beta access extended to all advertisers worldwide per the Google blog of 26 February 2026 · Source",
+      "sourceText": "Google Ads Help, \"Use text guidelines with Performance Max and Search campaigns (beta)\", retrieved 17 September and 13 December 2026 · Google Ads Help on AI Brief, retrieved 13 December 2026 · beta access extended to all advertisers worldwide per the Google blog of 26 February 2026 · Source",
       "sourceLinks": [
         {
           "name": "Source",
           "url": "https://support.google.com/google-ads/answer/16489313"
         }
       ],
-      "citationText": "In Google Ads, brand rules can be stored in plain language, in Performance Max campaigns and in Search campaigns with AI Max: up to 25 term exclusions and up to 40 restrictions on what to avoid, each per campaign. Both only exclude and apply only to automatically customized text assets, not to images. (Google Ads Help, “Use text guidelines with Performance Max and Search campaigns (beta)”, retrieved 17 September 2026 · beta access extended to all advertisers worldwide per the Google blog of 26 February 2026). https://support.google.com/google-ads/answer/16489313 · via https://robert-haase.de/en/evidence.html#google-ads-textregeln"
+      "citationText": "In Google Ads, brand rules can be stored in plain language, in Performance Max campaigns and in Search campaigns with AI Max: up to 25 term exclusions and up to 40 restrictions, mostly on what to avoid, each per campaign. Both apply only to automatically customized text assets, not to images. (Google Ads Help, \"Use text guidelines with Performance Max and Search campaigns (beta)\", retrieved 13 December 2026). https://support.google.com/google-ads/answer/16489313 · via https://robert-haase.de/en/evidence.html#google-ads-textregeln"
     },
     {
       "@type": "Claim",
@@ -3641,7 +3641,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#adobe-markenpruefung",
-      "dateModified": "2026-09-20",
+      "dateModified": "2026-12-13",
       "text": "Adobe checks campaign drafts against stored brand guidelines and shows the result as a percentage: the share of guidelines a draft passes out of the guidelines tested, recalculated after every edit.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3669,7 +3669,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#markup-ai-stilpruefung",
-      "dateModified": "2026-09-20",
+      "dateModified": "2026-12-13",
       "text": "Markup AI checks content against a brand’s own voice and style rules, and is itself reachable over MCP: the vendor runs an MCP server at api.markup.ai that assistants such as Claude or Cursor connect to. The tool flags what does not fit, explains why and supplies wording to apply in place.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3805,14 +3805,14 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#shopify-knowledge-base",
-      "dateModified": "2026-09-21",
-      "text": "Since 16 May 2025, Shopify has offered merchants a free app of its own for deciding what AI shopping agents answer about their store. The answers do not appear in the store; they serve AI platforms as a data source.",
+      "dateModified": "2026-12-13",
+      "text": "Shopify lets merchants decide what AI shopping agents answer about their store, since 16 May 2025 through a free app of its own. According to Shopify’s help page the app can no longer be installed and will be discontinued on 15 January 2027; it is being replaced by a knowledge base in the AI channels section that agents query through an interface.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Shopify, help page “Shopify Knowledge Base” and the app’s App Store listing: launched 16 May 2025, free, developer Shopify, 29 reviews, language English · retrieved 21 September 2026",
+        "name": "Shopify, help page “Shopify Knowledge Base” and the app’s App Store listing: launched 16 May 2025, free, developer Shopify, language English · retrieved 21 September 2026 · replacement per the help pages “Shopify Knowledge Base” and “Answering customer questions with the agentic storefronts knowledge base”, retrieved 13 December 2026, App Store listing on the same day with 27 reviews",
         "url": "https://help.shopify.com/en/manual/promoting-marketing/knowledge-base"
       },
-      "disambiguatingDescription": "What this entry does not establish: use or effect. These are the vendor’s statements without usage figures; the App Store listing shows 29 reviews averaging 3.6 of 5 stars. What the app promises and what it does not: According to Shopify it improves the accuracy of answers about the store, not how often the store appears in AI answers. The help page does not name the platforms that take up the answers, and the app is available in English only. In detail: Merchants see automatically generated facts and common customer questions and can adjust answers or write new ones. The app shows how many questions come from agents and whether the AI can answer them.",
+      "disambiguatingDescription": "What this entry does not establish: use or effect. These are the vendor’s statements without usage figures; on 13 December 2026 the App Store listing still showed 27 reviews averaging 3.5 of 5 stars, without mentioning the replacement. The answers do not appear in the store; they serve AI platforms as a data source. What the app promises and what it does not: According to Shopify it improves the accuracy of answers about the store, not how often the store appears in AI answers. None of the help pages names the platforms that take up the answers; according to Shopify the published knowledge base is publicly available through the Ask MCP interface and open to Shopify’s own Shop app and to third-party platforms alike. The app is available in English only. In detail: Merchants see automatically generated facts and common customer questions and can adjust answers or write new ones. The app shows how many questions come from agents and whether the AI can answer them. The new knowledge base sits in the Shopify admin under Sales channels › Agentic; according to the help page Shopify transfers up to 1,000 facts from the app automatically.",
       "position": 107,
       "id": "shopify-knowledge-base",
       "url": "https://robert-haase.de/en/evidence.html#shopify-knowledge-base",
@@ -3821,18 +3821,22 @@
         "name": "Vendor documentation",
         "group": "strong"
       },
-      "sourceText": "Shopify, help page “Shopify Knowledge Base” and the app’s App Store listing: launched 16 May 2025, free, developer Shopify, 29 reviews, language English · retrieved 21 September 2026 · to the App Store listing · Source",
+      "sourceText": "Shopify, help page “Shopify Knowledge Base” and the app’s App Store listing: launched 16 May 2025, free, developer Shopify, language English · retrieved 21 September 2026 · replacement per the help pages “Shopify Knowledge Base” and “Answering customer questions with the agentic storefronts knowledge base”, retrieved 13 December 2026, App Store listing on the same day with 27 reviews · to the App Store listing · to the new knowledge base · Source",
       "sourceLinks": [
         {
           "name": "to the App Store listing",
           "url": "https://apps.shopify.com/shopify-knowledge-base"
         },
         {
+          "name": "to the new knowledge base",
+          "url": "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/knowledge-base"
+        },
+        {
           "name": "Source",
           "url": "https://help.shopify.com/en/manual/promoting-marketing/knowledge-base"
         }
       ],
-      "citationText": "Since 16 May 2025, Shopify has offered merchants a free app of its own for deciding what AI shopping agents answer about their store. The answers do not appear in the store; they serve AI platforms as a data source. (Shopify, help page “Shopify Knowledge Base” and App Store listing, retrieved 21 September 2026). https://help.shopify.com/en/manual/promoting-marketing/knowledge-base · via https://robert-haase.de/en/evidence.html#shopify-knowledge-base"
+      "citationText": "Shopify lets merchants decide what AI shopping agents answer about their store, since 16 May 2025 through a free app of its own. According to Shopify’s help page the app can no longer be installed and will be discontinued on 15 January 2027; it is being replaced by a knowledge base in the AI channels section that agents query through an interface. (Shopify, help pages “Shopify Knowledge Base” and “Answering customer questions with the agentic storefronts knowledge base”, retrieved 13 December 2026). https://help.shopify.com/en/manual/promoting-marketing/knowledge-base · via https://robert-haase.de/en/evidence.html#shopify-knowledge-base"
     },
     {
       "@type": "Claim",
@@ -3997,14 +4001,14 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#commerce-agent-freigabe",
-      "dateModified": "2026-09-23",
+      "dateModified": "2026-12-13",
       "text": "Anthropic’s template for shopping and merchant agents explicitly leaves business rules, authorization and compliance to the company that deploys the agents. No agent in the template places an order, charges a card or changes a listing, and every change by the merchant agent waits for a person to approve it.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Anthropic, repository “Claude Commerce Agents” (anthropics/commerce-agents), created 1 September 2026, Apache 2.0 licence · README with the note on orders, approvals and responsibility and the configuration fields brand_name, assistant_name and brand_voice · retrieved 23 September 2026",
+        "name": "Anthropic, repository “Claude Commerce Agents” (anthropics/commerce-agents), created 1 September 2026, Apache 2.0 licence · README with the note on orders, approvals and responsibility and the configuration fields brand_name, assistant_name and brand_voice · retrieved 23 September 2026 · README pointer to the commerce page since 11 December 2026, commerce page undated, both retrieved 13 December 2026",
         "url": "https://github.com/anthropics/commerce-agents"
       },
-      "disambiguatingDescription": "What this entry does not establish: use. It is a template to build on, every company in it is fictional and called ACME, and Anthropic names no customers or figures. And what it leaves open: who in the company decides which rules the agent follows and what it says in the brand’s name, the template does not answer; it explicitly passes the question on. That buying directly in the chat has already been rolled back by the market leader, the entry on the rollback of Instant Checkout shows. In detail: The template states: “Business rules, authorization, and compliance are the deployment’s.” The checkout step only renders the cart, and the company’s own application completes the purchase. Brand name, assistant name and brand voice are configuration fields.",
+      "disambiguatingDescription": "What this entry does not establish: use. It is a template to build on, every company in it is fictional and called ACME, and the repository names no customers or figures; since 11 December 2026 its README has pointed to Anthropic’s commerce page for customer stories, which credits merchants running shopping agents on Claude with carts up to 35 percent larger, without saying there how this was measured. And what it leaves open: who in the company decides which rules the agent follows and what it says in the brand’s name, the template does not answer; it explicitly passes the question on. That buying directly in the chat has already been rolled back by the market leader, the entry on the rollback of Instant Checkout shows. In detail: The template states: “Business rules, authorization, and compliance are the deployment’s.” The checkout step only renders the cart, and the company’s own application completes the purchase. Brand name, assistant name and brand voice are configuration fields.",
       "position": 113,
       "id": "commerce-agent-freigabe",
       "url": "https://robert-haase.de/en/evidence.html#commerce-agent-freigabe",
@@ -4013,8 +4017,12 @@
         "name": "Vendor documentation",
         "group": "strong"
       },
-      "sourceText": "Anthropic, repository “Claude Commerce Agents” (anthropics/commerce-agents), created 1 September 2026, Apache 2.0 licence · README with the note on orders, approvals and responsibility and the configuration fields brand_name, assistant_name and brand_voice · retrieved 23 September 2026 · Source",
+      "sourceText": "Anthropic, repository “Claude Commerce Agents” (anthropics/commerce-agents), created 1 September 2026, Apache 2.0 licence · README with the note on orders, approvals and responsibility and the configuration fields brand_name, assistant_name and brand_voice · retrieved 23 September 2026 · README pointer to the commerce page since 11 December 2026, commerce page undated, both retrieved 13 December 2026 · to the commerce page · Source",
       "sourceLinks": [
+        {
+          "name": "to the commerce page",
+          "url": "https://claude.com/solutions/commerce"
+        },
         {
           "name": "Source",
           "url": "https://github.com/anthropics/commerce-agents"
@@ -4053,14 +4061,14 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#agent-vorgesetzter",
-      "dateModified": "2026-09-28",
+      "dateModified": "2026-12-13",
       "text": "Microsoft gives autonomous agents a line manager: whoever hires a so-called autopilot in Microsoft Foundry becomes its manager. Almost anyone can stop it, but according to the documentation the obligation to stop it always lies with that manager, “regardless of who is at fault”: fault and obligation are kept apart by design.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Microsoft Learn, “Autopilot lifecycle in Microsoft Foundry”, dated 25 August 2026, updated 26 August 2026, sections “Who does what”, “Accountability compared with governance” and “Hire” · launch in Microsoft 365 according to Microsoft’s blog of 25 September 2026: autopilot “lives in your tenant with its own identity” and is “expanding to private preview at the end of the month” · both retrieved 28 September 2026",
+        "name": "Microsoft Learn, “Autopilot lifecycle in Microsoft Foundry”, dated 25 August 2026, updated 26 August 2026, sections “Who does what”, “Accountability compared with governance” and “Hire” · launch in Microsoft 365 according to Microsoft’s blog of 25 September 2026: autopilot “lives in your tenant with its own identity” and is “expanding to private preview at the end of the month” · both retrieved 28 September 2026 · state of the rollout: Microsoft, page “Microsoft 365 Copilot Frontier features”, section on autopilot, undated, retrieved 13 December 2026",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/autopilot-lifecycle"
       },
-      "disambiguatingDescription": "What this entry does not establish: use or legal consequence. It is product documentation for a feature that Microsoft opens in Microsoft 365 only from the end of September 2026, as a private preview. It sets roles inside the tool, not liability towards others: who answers for what an agent tells a customer is decided by law, as the entry on the ruling of the Higher Regional Court of Hamm shows, not by the org chart. One sentence on fault: if the agent fails outside the conditions it was built and tested for, fault, according to the documentation, depends on whether those conditions were ever written down. In detail: The agent gets its own user account with a mailbox, Teams presence and a place in the org chart.",
+      "disambiguatingDescription": "What this entry does not establish: use or legal consequence. It is product documentation for a feature that, according to Microsoft’s page on its early-access programme Frontier, has been rolling out progressively in Microsoft 365 to eligible Frontier customers since 17 November 2026, with a Copilot licence and usage-based billing; Microsoft gives no date for general availability. It sets roles inside the tool, not liability towards others: who answers for what an agent tells a customer is decided by law, as the entry on the ruling of the Higher Regional Court of Hamm shows, not by the org chart. One sentence on fault: if the agent fails outside the conditions it was built and tested for, fault, according to the documentation, depends on whether those conditions were ever written down. In detail: The agent gets its own user account with a mailbox, Teams presence and a place in the org chart.",
       "position": 115,
       "id": "agent-vorgesetzter",
       "url": "https://robert-haase.de/en/evidence.html#agent-vorgesetzter",
@@ -4069,11 +4077,15 @@
         "name": "Vendor documentation",
         "group": "strong"
       },
-      "sourceText": "Microsoft Learn, “Autopilot lifecycle in Microsoft Foundry”, dated 25 August 2026, updated 26 August 2026, sections “Who does what”, “Accountability compared with governance” and “Hire” · launch in Microsoft 365 according to Microsoft’s blog of 25 September 2026: autopilot “lives in your tenant with its own identity” and is “expanding to private preview at the end of the month” · both retrieved 28 September 2026 · Microsoft blog of 25 September 2026 · Source",
+      "sourceText": "Microsoft Learn, “Autopilot lifecycle in Microsoft Foundry”, dated 25 August 2026, updated 26 August 2026, sections “Who does what”, “Accountability compared with governance” and “Hire” · launch in Microsoft 365 according to Microsoft’s blog of 25 September 2026: autopilot “lives in your tenant with its own identity” and is “expanding to private preview at the end of the month” · both retrieved 28 September 2026 · state of the rollout: Microsoft, page “Microsoft 365 Copilot Frontier features”, section on autopilot, undated, retrieved 13 December 2026 · Microsoft blog of 25 September 2026 · to the Frontier page · Source",
       "sourceLinks": [
         {
           "name": "Microsoft blog of 25 September 2026",
           "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/"
+        },
+        {
+          "name": "to the Frontier page",
+          "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features"
         },
         {
           "name": "Source",
@@ -4357,7 +4369,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#chatgpt-plugin-pruefung",
-      "dateModified": "2026-09-30",
+      "dateModified": "2026-12-13",
       "text": "Anyone who wants to bring a plugin with an MCP connection into the ChatGPT directory has to state what it must not do: for the initial review, OpenAI requires exactly five positive and three negative test cases. After publication, OpenAI scans the MCP server daily, and new tools remain unavailable until approved.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4425,14 +4437,14 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#agentenkanal-voreinstellung",
-      "dateModified": "2026-09-30",
-      "text": "Shopify’s so-called agentic storefronts are “active by default for eligible stores”: products appear in AI channels such as ChatGPT, Google AI Mode and Gemini, Microsoft Copilot and Meta. Merchants who keep the default setting “Allow Shopify to manage for me” are automatically enrolled in all future channels as well.",
+      "dateModified": "2026-12-13",
+      "text": "Shopify’s so-called agentic storefronts are “active by default for eligible stores”: products appear in AI channels such as ChatGPT, Google AI Mode and Gemini, Microsoft Copilot and Meta. Merchants who keep the default setting “Manage for me” are automatically enrolled in all future channels and in new features as well.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Shopify Help Center, “Shopify agentic storefronts” and “Managing agentic storefronts”, undated, retrieved 30 September 2026",
+        "name": "Shopify Help Center, “Shopify agentic storefronts”, “Managing agentic storefronts” and “Selling on ChatGPT”, undated, retrieved 30 September and 13 December 2026",
         "url": "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts"
       },
-      "disambiguatingDescription": "What this entry does not establish: how many merchants are affected or what sells through these channels; the help pages give no figures and carry no date. Which stores are eligible, and in which countries, is not stated on the pages read. Merchants can opt out, per channel or entirely, but if a merchant turns off Shopify Catalog access, it can take up to seven days before its product data is no longer shared. Context: the entry on Shopify’s Knowledge Base shows how merchants control what agents say about them; this one shows that the question of where is already answered by a default. In detail: Where supported, direct checkout in the channel is switched on.",
+      "disambiguatingDescription": "What this entry does not establish: how many merchants are affected or what sells through these channels; the help pages give no figures and carry no date. According to the help page, a store is eligible if its products are approved for Shopify Catalog and it has published terms of service, a privacy policy and a return and refund policy; each channel sets its own countries, ChatGPT for instance requires selling to customers in the US. Merchants can opt out per channel after switching to “Manual”; Google AI Mode and Gemini and Shopify’s own Shop app have no switch there. If a merchant turns off Shopify Catalog access, it can take up to seven days, according to Shopify, before its product data is no longer shared, and the products remain discoverable through web crawling. Context: the entry on Shopify’s Knowledge Base shows how merchants control what agents say about them; this one shows that the question of where is already answered by a default. In detail: Where supported, direct checkout in the channel is switched on, though according to Shopify not for stores on the Agentic plan.",
       "position": 125,
       "id": "agentenkanal-voreinstellung",
       "url": "https://robert-haase.de/en/evidence.html#agentenkanal-voreinstellung",
@@ -4441,7 +4453,7 @@
         "name": "Vendor documentation",
         "group": "strong"
       },
-      "sourceText": "Shopify Help Center, “Shopify agentic storefronts” and “Managing agentic storefronts”, undated, retrieved 30 September 2026 · Managing agentic storefronts · Source",
+      "sourceText": "Shopify Help Center, “Shopify agentic storefronts”, “Managing agentic storefronts” and “Selling on ChatGPT”, undated, retrieved 30 September and 13 December 2026 · Managing agentic storefronts · Source",
       "sourceLinks": [
         {
           "name": "Managing agentic storefronts",
@@ -4452,7 +4464,7 @@
           "url": "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts"
         }
       ],
-      "citationText": "Shopify’s so-called agentic storefronts are “active by default for eligible stores”: products appear in AI channels such as ChatGPT, Google AI Mode and Gemini, Microsoft Copilot and Meta. Merchants who keep the default setting “Allow Shopify to manage for me” are automatically enrolled in all future channels as well. (Shopify Help Center, “Shopify agentic storefronts” and “Managing agentic storefronts”, retrieved 30 September 2026). https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts · via https://robert-haase.de/en/evidence.html#agentenkanal-voreinstellung"
+      "citationText": "Shopify’s so-called agentic storefronts are “active by default for eligible stores”: products appear in AI channels such as ChatGPT, Google AI Mode and Gemini, Microsoft Copilot and Meta. Merchants who keep the default setting “Manage for me” are automatically enrolled in all future channels and in new features as well. (Shopify Help Center, “Shopify agentic storefronts” and “Managing agentic storefronts”, retrieved 13 December 2026). https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts · via https://robert-haase.de/en/evidence.html#agentenkanal-voreinstellung"
     },
     {
       "@type": "Claim",
@@ -4629,14 +4641,14 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#mcp-server-cards",
-      "dateModified": "2026-10-15",
+      "dateModified": "2026-12-13",
       "text": "The Model Context Protocol has finalised an extension that lets an agent recognise a remote MCP server before connecting: a Server Card describes identity, endpoints and protocol versions. It deliberately leaves out tools, resources and prompts.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Model Context Protocol, SEP-2127 “MCP Server Cards”, Extensions Track, status Final, created 21 January 2026, last substantive revision in pull request 3242 of 20 August 2026 · retrieved 15 October 2026 · Lighthouse: pull requests 17258 and 17259 moving to Agent Resource Discovery v0.91, merged 9 October 2026, latest release 13.5.0 of 18 September 2026",
+        "name": "Model Context Protocol, SEP-2127 “MCP Server Cards”, Extensions Track, status Final, created 21 January 2026, last substantive revision in pull request 3242 of 20 August 2026 · retrieved 15 October 2026 · Lighthouse: pull requests 17258 and 17259 moving to Agentic Resource Discovery v0.91, merged 9 October 2026, shipped in release 13.6.0 of 27 October 2026, retrieved 13 December 2026",
         "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/seps/2127-mcp-server-cards.md"
       },
-      "disambiguatingDescription": "What this entry does not establish: spread and use. The extension is optional; according to Cloudflare, 0.51 percent of scanned domains carried a Server Card on 12 October 2026, as the entry on the adoption of agent standards shows. Where it lives is not settled: the extension recommends the server’s own address with the suffix /server-card and allows a website to list its cards in a catalogue at /.well-known/ai-catalog.json. Cloudflare’s count looks under /.well-known/mcp/server-card.json, and Google’s audit tool Lighthouse is moving its check to a third format, Agent Resource Discovery; a release with it is still pending. What follows for brands: a Server Card tells an agent that a brand server exists and where; what the brand permits through it is not in it.",
+      "disambiguatingDescription": "What this entry does not establish: spread and use. The extension is optional; according to Cloudflare, 0.51 percent of scanned domains carried a Server Card on 12 October 2026, as the entry on the adoption of agent standards shows. Where it lives is not settled: the extension recommends the server’s own address with the suffix /server-card and allows a website to list its cards in a catalogue at /.well-known/ai-catalog.json. Cloudflare’s count looks under /.well-known/mcp/server-card.json, and Google’s audit tool Lighthouse has checked a third format since version 13.6.0 of 27 October 2026, Agentic Resource Discovery with the file /.well-known/ard.json, and warns about catalogues under the old name ai-catalog.json, that is, at the address the extension names. What follows for brands: a Server Card tells an agent that a brand server exists and where; what the brand permits through it is not in it.",
       "position": 131,
       "id": "mcp-server-cards",
       "url": "https://robert-haase.de/en/evidence.html#mcp-server-cards",
@@ -4645,7 +4657,7 @@
         "name": "Standardisation",
         "group": "plain"
       },
-      "sourceText": "Model Context Protocol, SEP-2127 “MCP Server Cards”, Extensions Track, status Final, created 21 January 2026, last substantive revision in pull request 3242 of 20 August 2026 · retrieved 15 October 2026 · Lighthouse: pull requests 17258 and 17259 moving to Agent Resource Discovery v0.91, merged 9 October 2026, latest release 13.5.0 of 18 September 2026 (to the pull request) · Source",
+      "sourceText": "Model Context Protocol, SEP-2127 “MCP Server Cards”, Extensions Track, status Final, created 21 January 2026, last substantive revision in pull request 3242 of 20 August 2026 · retrieved 15 October 2026 · Lighthouse: pull requests 17258 and 17259 moving to Agentic Resource Discovery v0.91, merged 9 October 2026, shipped in release 13.6.0 of 27 October 2026, retrieved 13 December 2026 (to the pull request) · Source",
       "sourceLinks": [
         {
           "name": "to the pull request",

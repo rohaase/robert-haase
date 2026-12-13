@@ -212,7 +212,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Content Authenticity Initiative (Adobe), Entwicklerdokumentation · FAQ, sieben Fragen · Stand 10. September 2026 · [Zur Quelle](https://opensource.contentauthenticity.org/docs/getting-started/faqs/)
 
-**Geprüft am:** 10. September 2026
+**Geprüft am:** 13. Dezember 2026
 
 **Einstufung:** Herstellerdokumentation · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
@@ -240,11 +240,11 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Aussage:** Microsoft gibt autonomen Agenten einen Vorgesetzten: Wer in Microsoft Foundry einen sogenannten Autopilot einstellt, wird sein Manager. Anhalten können ihn fast alle, verpflichtet dazu ist laut Dokumentation immer dieser Manager, „regardless of who is at fault“: Schuld und Pflicht sind ausdrücklich getrennt.
 
-**Was der Eintrag nicht belegt:** Nutzung oder Rechtsfolge. Es ist Produktdokumentation für eine Funktion, die Microsoft in Microsoft 365 erst ab Ende September 2026 als geschlossene Vorschau öffnet. Geregelt sind Rollen im Werkzeug, nicht die Haftung nach außen: Wer für eine Aussage des Agenten gegenüber Kunden einsteht, entscheidet das Recht, wie der Eintrag zum Urteil des OLG Hamm zeigt, nicht das Organigramm. **Ein Satz zur Schuld:** Scheitert der Agent außerhalb der Bedingungen, für die er gebaut und getestet wurde, hängt die Schuld laut Dokumentation davon ab, ob diese Bedingungen je festgeschrieben waren. **Im Einzelnen:** Der Agent bekommt ein eigenes Benutzerkonto mit Postfach, Teams-Präsenz und einem Platz im Organigramm.
+**Was der Eintrag nicht belegt:** Nutzung oder Rechtsfolge. Es ist Produktdokumentation für eine Funktion, die Microsoft in Microsoft 365 laut seiner Seite zum Vorabprogramm Frontier seit dem 17. November 2026 schrittweise für berechtigte Kunden dieses Programms freischaltet, mit Copilot-Lizenz und nutzungsbasierter Abrechnung; einen Termin für die allgemeine Verfügbarkeit nennt Microsoft nicht. Geregelt sind Rollen im Werkzeug, nicht die Haftung nach außen: Wer für eine Aussage des Agenten gegenüber Kunden einsteht, entscheidet das Recht, wie der Eintrag zum Urteil des OLG Hamm zeigt, nicht das Organigramm. **Ein Satz zur Schuld:** Scheitert der Agent außerhalb der Bedingungen, für die er gebaut und getestet wurde, hängt die Schuld laut Dokumentation davon ab, ob diese Bedingungen je festgeschrieben waren. **Im Einzelnen:** Der Agent bekommt ein eigenes Benutzerkonto mit Postfach, Teams-Präsenz und einem Platz im Organigramm.
 
-**Quelle:** Microsoft Learn, „Autopilot lifecycle in Microsoft Foundry“, Stand 25. August 2026, aktualisiert am 26. August 2026, Abschnitte „Who does what“, „Accountability compared with governance“ und „Hire“ · Start in Microsoft 365 laut Microsoft-Blog vom 25. September 2026: Autopilot „lives in your tenant with its own identity“ und ist „expanding to private preview at the end of the month“ · beide abgerufen am 28. September 2026 · [Microsoft-Blog vom 25. September 2026](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/) · [Zur Quelle](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/autopilot-lifecycle)
+**Quelle:** Microsoft Learn, „Autopilot lifecycle in Microsoft Foundry“, Stand 25. August 2026, aktualisiert am 26. August 2026, Abschnitte „Who does what“, „Accountability compared with governance“ und „Hire“ · Start in Microsoft 365 laut Microsoft-Blog vom 25. September 2026: Autopilot „lives in your tenant with its own identity“ und ist „expanding to private preview at the end of the month“ · beide abgerufen am 28. September 2026 · Stand der Einführung: Microsoft, Seite „Microsoft 365 Copilot Frontier features“, Abschnitt zu Autopilot, ohne Datum, abgerufen am 13. Dezember 2026 · [Microsoft-Blog vom 25. September 2026](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/) · [zur Frontier-Seite](https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features) · [Zur Quelle](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/autopilot-lifecycle)
 
-**Geprüft am:** 28. September 2026
+**Geprüft am:** 13. Dezember 2026
 
 **Einstufung:** Herstellerdokumentation · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 

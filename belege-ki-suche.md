@@ -66,9 +66,9 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Was die Aussage nicht sagt:** Sie gilt für die Google-Suche einschließlich ihrer generativen Funktionen, ausdrücklich nicht für andere Systeme. Für Dienste, die solche Dateien nutzen, hält Google sie im selben Text für unbedenklich. Und zu strukturierten Daten sagt Google nicht „nutzlos“, sondern rät weiter dazu, weil sie für Rich Results in der klassischen Suche qualifizieren. Aus Googles Sicht ist KI-Such-Optimierung weiterhin SEO.
 
-**Quelle:** Google Search Central, offizieller Leitfaden · Stand 10. Juli 2026 · [Zur Quelle](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+**Quelle:** Google Search Central, offizieller Leitfaden · Stand 2. Dezember 2026 · [Zur Quelle](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
 
-**Geprüft am:** 28. August 2026
+**Geprüft am:** 13. Dezember 2026
 
 **Einstufung:** Herstellerdokumentation · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 

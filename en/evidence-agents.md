@@ -116,7 +116,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Google, Build agent-friendly websites (web.dev) · as of 1 April 2026 · [Source](https://web.dev/articles/ai-agent-site-ux)
 
-**Checked:** 28 August 2026
+**Checked:** 13 December 2026
 
 **Grade:** Vendor documentation · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
