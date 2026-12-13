@@ -16,7 +16,7 @@ Jede Zahl wird bis zu der Stelle zurückverfolgt, die sie erhoben hat, nicht bis
 
 Was der Prüfung nicht standhält, kommt nicht herein oder wieder heraus, auch aus meinen eigenen Artikeln. In einem davon stand, 44 Prozent der US-Onlinekäufer begännen ihre Kaufreise im Sprachmodell, zugeschrieben an Bain. Bain nennt zwei andere Zahlen, 17 Prozent und 30 bis 45 Prozent, die unterwegs zu einer verschmolzen waren. Beide stehen jetzt hier, die 44 nicht.
 
-Diese Seite altert. Jeder Eintrag trägt sein Datum, überholte Zahlen werden ersetzt und nicht still gelöscht. Wenn du einen Fehler findest: [schreib mir](mailto:hallo@robert-haase.de), ich korrigiere und vermerke das Datum.
+Diese Seite altert. Jeder Eintrag trägt das Datum, an dem zuletzt eine seiner Quellen im Original gelesen wurde („Geprüft am“); ändert sich nur der Wortlaut, bleibt das Datum. Überholte Zahlen werden ersetzt und nicht still gelöscht. Wenn du einen Fehler findest: [schreib mir](mailto:hallo@robert-haase.de), ich korrigiere und vermerke das Datum.
 
 Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich für eigene Texte gebraucht habe. Verwendung frei mit Quellenangabe. Verlinke im Zweifel die Primärquelle, nicht diese Seite.
 
@@ -36,6 +36,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** WebAIM Million, achte Ausgabe: WAVE-Prüfung von einer Million Startseiten aus dem Tranco-Ranking · Daten von Februar 2026, Seite zuletzt geändert am 30. März 2026 · Vorjahreswerte 29,6 Prozent bei den Buttons und 48,2 Prozent bei den Formularfeldern · [Zur Quelle](https://webaim.org/projects/million/)
 
+**Geprüft am:** 28. August 2026
+
 **Einstufung:** Messung · Institut · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
 **Direktlink:** https://robert-haase.de/belege.html#leere-buttons
@@ -49,6 +51,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was der Versuch nicht sagt:** Variiert wurde maschinelle Klarheit, nicht Barrierefreiheit, und es sind zwei Fassungen eines eigens gebauten Shop-Prototyps, keine echte Website. Die Autoren halten ausdrücklich fest, es handle sich um einen Proof of Concept, dessen Ergebnisse „should not be generalized to all domains, websites, or agent systems“. Genannt ist zudem die strengere von zwei gemessenen Erfolgsquoten. Es ist der beste vorhandene Hinweis, kein Nachweis.
 
 **Quelle:** Elnaffar und Rashidi, Designing Agent-Ready Websites, arXiv 2607.12056, 300 Durchläufe mit drei Modellen · Juli 2026 · [Zur Quelle](https://arxiv.org/abs/2607.12056)
+
+**Geprüft am:** 28. August 2026
 
 **Einstufung:** Experiment · nicht begutachtet · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
@@ -64,6 +68,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** A11y-CUA, arXiv 2602.09310, vorgestellt auf der CHI 2026 · Februar 2026 · [Zur Quelle](https://arxiv.org/abs/2602.09310)
 
+**Geprüft am:** 28. August 2026
+
 **Einstufung:** Experiment · begutachtet, meist falsch zitiert · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
 **Direktlink:** https://robert-haase.de/belege.html#a11y-cua
@@ -77,6 +83,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was der Test zeigt und was nicht:** Getestet wurde mit einem Köderwert im rohen HTML und dem echten Wert hinter JavaScript. ChatGPT, Claude, Gemini, Perplexity, Meta AI, Copilot und Grok lieferten den Köder, DeepSeek, ERNIE, Qwen, Kimi und Mistral den echten Wert. **Die Trennlinie verläuft nach Anbieter, nicht nach Technik:** Es ist eine Entscheidung, keine Grenze. Und der Befund gilt für den direkten Abruf, nicht für Inhalte, die über den Google-Index in eine Antwort gelangen. Ein früherer Test vom Dezember 2025 hatte Gemini noch als einziges rendernde System gemessen; die Lage ändert sich also.
 
 **Quelle:** Search Engine World, 12 Assistenten im Vergleich · Juni 2026 · früherer Test: searchVIU, Dezember 2025 · [Zur Quelle](https://www.searchengineworld.com/do-ai-assistants-actually-render-your-javascript-when-grounding-we-put-it-to-the-test)
+
+**Geprüft am:** 28. August 2026
 
 **Einstufung:** Experiment · Fachmedium · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -92,6 +100,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Lighthouse-Release 13.3.0 vom 7. Mai 2026, Kategorie in der Standardkonfiguration · [Googles Dokumentation dazu](https://developer.chrome.com/docs/lighthouse/agentic-browsing/scoring) · Verlängerung des Origin Trial laut „Intent to Extend Experiment: WebMCP“ auf blink-dev, gelesen am 12. November 2026 ([zur Verlängerung](https://groups.google.com/a/chromium.org/g/blink-dev/c/lkdLdy5VPoA/m/w-_Sgf06CQAJ)) · [Zur Quelle](https://github.com/GoogleChrome/lighthouse/releases/tag/v13.3.0)
 
+**Geprüft am:** 13. Dezember 2026
+
 **Einstufung:** Herstellerdokumentation · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
 **Direktlink:** https://robert-haase.de/belege.html#lighthouse
@@ -105,6 +115,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was daraus nicht folgt:** dass Agenten ausschließlich über den Accessibility-Baum arbeiten. Genau diese Verkürzung kursiert. Google beschreibt den Baum als hochauflösende Karte, die den visuellen Lärm ignoriert, sagt aber im selben Text, dass Agenten Baum und DOM mit einer visuellen Darstellung abgleichen. Für die Praxis ändert das wenig: Ein Element ohne zugänglichen Namen fehlt in zwei der drei Wege.
 
 **Quelle:** Google, Build agent-friendly websites (web.dev) · Stand 1. April 2026 · [Zur Quelle](https://web.dev/articles/ai-agent-site-ux)
+
+**Geprüft am:** 28. August 2026
 
 **Einstufung:** Herstellerdokumentation · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
@@ -120,6 +132,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** IETF, Arbeitsgruppe AI Preferences (aipref), Zustand „Active“ · draft-ietf-aipref-vocab-08 vom 14. September 2026 und draft-ietf-aipref-attach-05 vom 19. August 2026, IESG-Zustand „I-D Exists“, WG-Zustand „WG Document“, vorgesehener Rang Proposed Standard, kein RFC · Meilensteine beider Bausteine am 23. September 2025 von August 2025 auf den 31. August 2026 verschoben und seither unverändert ([Verlauf der Arbeitsgruppe](https://datatracker.ietf.org/group/aipref/history/)) · Volltext des Vokabular-Entwurfs mit dem Konsens-Hinweis ([Entwurfstext](https://www.ietf.org/archive/id/draft-ietf-aipref-vocab-08.txt)) · geprüft am 21. September 2026 · Einzelentwurf draft-kelley-aipref-training-preference-signal-00 vom 30. Oktober 2026 und Google Search Central vom 30. Oktober 2026, beide gelesen am 12. November 2026 ([zum Entwurf](https://datatracker.ietf.org/doc/draft-kelley-aipref-training-preference-signal/), [zu Google](https://developers.google.com/search/blog/2026/10/ai-training-control)) · Fassung -01 vom 16. November 2026, Sitzungsunterlagen und Mitschrift der Sitzungen vom 16. und 19. November 2026, gelesen am 23. November 2026 ([Sitzungsunterlagen](https://datatracker.ietf.org/meeting/127/session/aipref), [Mitschrift](https://notes.ietf.org/notes-ietf-127-aipref)) · [Zur Arbeitsgruppe](https://datatracker.ietf.org/wg/aipref/about/)
 
+**Geprüft am:** 13. Dezember 2026
+
 **Einstufung:** Normung · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
 **Direktlink:** https://robert-haase.de/belege.html#aipref
@@ -133,6 +147,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was die Zahl nicht sagt:** Sie misst die Abwehr eines Abrufwerkzeugs, nicht die Erreichbarkeit für Agenten. **Ein regulärer, ferngesteuerter Chrome kam bei mehreren dieser Seiten anstandslos durch**. Die Abwehr trennt Werkzeug von Browser, nicht Mensch von Maschine. Ein Agent, der einen echten Browser steuert, dürfte weiter kommen; das wurde nicht getestet, weil es das Umgehen der Erkennung erfordert hätte. **Nicht mitgezählt sind 13 weitere Ausfälle anderer Ursache:** vier veraltete Adressen im Verzeichnis, vier technische Fehler, zwei Länderauswahlen statt Startseiten, zwei leere Antworten, ein schwankendes Ergebnis. Eine frühere Fassung dieser Zahl nannte 30 Prozent und fasste all das zusammen. **Im Einzelnen:** Bei 18 von 22 auf HTTP-Ebene geprüften Seiten kam dieselbe Abweisung unabhängig von der Browser-Kennung; die Erkennung greift dort am TLS-Fingerabdruck und an der Reihenfolge der HTTP-Header. Bei den beiden CloudFront-Seiten entscheidet die Kennung allein.
 
 **Quelle:** Eigene Messung, 30. August 2026 · Ursache je Seite auf HTTP-Ebene geprüft, mit gewöhnlicher und mit automatisierter Browser-Kennung · bei 18 von 22 Seiten dieselbe Antwort
+
+**Geprüft am:** 29. August 2026
 
 **Einstufung:** Messung · eigene, reproduzierbar · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -148,6 +164,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Eigene Messung, 30. August 2026 · 160 Startseiten aus DAX, MDAX und SDAX angefragt, Auswahl und Adresse aus Wikidata · Chromes eigener Accessibility-Baum · zwei Durchläufe, 135 von 136 Seiten mit identischem Ergebnis
 
+**Geprüft am:** 29. August 2026
+
 **Einstufung:** Messung · eigene, reproduzierbar · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
 **Direktlink:** https://robert-haase.de/belege.html#dax-benennung
@@ -161,6 +179,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was die Zahl nicht sagt:** Eine fehlende Landmarke macht eine Seite nicht unbenutzbar, denn Überschriften und Textstruktur bleiben lesbar, und Browser leiten teils eine ersatzweise Struktur ab. Sie ist ein Hinweis auf die Sorgfalt der Auszeichnung, kein Fehler mit unmittelbarer Folge. Gemessen sind Startseiten, keine Unterseiten.
 
 **Quelle:** Eigene Messung, 30. August 2026 · gezählt wurde die Rolle „main“ in Chromes Accessibility-Baum · zwei Durchläufe mit identischem Ergebnis
+
+**Geprüft am:** 30. August 2026
 
 **Einstufung:** Messung · eigene, reproduzierbar · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -176,6 +196,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Eigene Messung, 30. August 2026 · 160 Startseiten aus DAX, MDAX und SDAX angefragt, 135 auswertbar, Auswahl und Adresse aus Wikidata · Chromes eigener Accessibility-Baum, gezählt sind nicht ignorierte Knoten der Rolle „image“ ohne Namen · Aufschlüsselung nach Elementart je Seite auf 80 Knoten begrenzt · zwei Durchläufe, 135 von 136 Seiten mit identischem Ergebnis
 
+**Geprüft am:** 10. September 2026
+
 **Einstufung:** Messung · eigene, reproduzierbar · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
 **Direktlink:** https://robert-haase.de/belege.html#dax-bilder
@@ -189,6 +211,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was die Zahl nicht sagt:** robots.txt verbietet nichts, sie bittet. Gemessen ist eine Absichtserklärung, kein Zugriffsschutz: Der Standard RFC 9309 stellt die Befolgung ausdrücklich frei, und OpenAI schreibt für den Abruf auf Nutzerfrage selbst, dass die Regeln dort nicht gelten müssen. **Eine Sperre gegen das Training sagt deshalb nichts über die Sichtbarkeit in KI-Antworten**, solange die Suchbots offen bleiben. **Offen heißt hier nicht erlaubt:** Gemessen ist die Abwesenheit einer Sperre, nicht eine ausgesprochene Erlaubnis; genau 2 der 76 Medien schreiben einem KI-Bot eine ausdrückliche Erlaubnis in die Datei. **Drei der gezählten Namen sind gar keine Crawler:** Google-Extended, Applebot-Extended und Webzio-Extended holen keine Seite, sie steuern nur, was mit bereits geholten Daten geschehen darf. Bei Apple und Microsoft lassen sich Suche und KI technisch nicht trennen, beide führen dafür keinen eigenen Namen. **Und der Name muss genau stimmen:** Ein Fachtitel sperrt „ChatGPT“, eine Kennung, die OpenAI nicht führt, deshalb greift die Regel nicht. **Und die Stichprobe ist offengelegt, aber nicht repräsentativ:** 14 der 77 Titel stammen aus einer externen Rangliste, der Rest folgt benannten Regeln. Die Nachrichtenagenturen fehlen, und sie sind der stärkste Einwand: dpa, AFP, epd, APA und Keystone-SDA sperren zusammen keinen einzigen KI-Crawler, weil ihre Inhalte über Verträge geschützt sind und nicht über diese Datei. **Im Einzelnen:** CCBot sperren 40 der 76 Medien, Bytespider 36. 11 Medien sperren das Training, ohne einen KI-Suchbot oder einen Abruf auf Nutzerfrage zu sperren.
 
 **Quelle:** Eigene Erhebung, 12. September 2026 · 77 Titel angefragt, 76 auswertbar · Nachrichtenteil nach dem Diagramm „Weekly reach online“ der Länderseite Deutschland im Reuters Institute Digital News Report 2026, Fachmedien sowie Österreich und die Schweiz nach benannter Regel · Auswertung nach RFC 9309 gegen 51 an der Dokumentation der Betreiber belegte Bot-Namen, gewertet ist der Zugriff auf die Startseite · abgerufen zuerst mit einer eigenen Kennung, bei Abweisung mit gewöhnlicher Browser-Kennung, nötig bei 3 Titeln · zwei Durchläufe mit identischem Urteil
+
+**Geprüft am:** 12. September 2026
 
 **Einstufung:** Messung · eigene, reproduzierbar · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -204,6 +228,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Eigene Erhebung, 12. September 2026 · dieselbe Liste wie die Erhebung vom 30. August, 160 Startseiten aus DAX, MDAX und SDAX, Index-Mitglieder aus Wikipedia, Adresse aus Wikidata · Auswertung nach RFC 9309 gegen 51 an der Dokumentation der Betreiber belegte Bot-Namen, gewertet ist der Zugriff auf die Startseite · abgerufen zuerst mit einer eigenen Kennung, bei Abweisung mit gewöhnlicher Browser-Kennung, nötig bei 2 Seiten · zwei Durchläufe, 160 von 160 Seiten mit identischem Urteil · DAX nachgemessen am 28. November 2026, dieselben 40 Startseiten, zwei Durchläufe mit identischen Dateien · Gegenprobe: Unicorn Factory, Florian Konrad, „ChatGPT Suchanfragen: Was ChatGPT sucht, bevor es Software empfiehlt“, Abschnitt 7, 19. Oktober 2026 ([Unicorn Factory](https://www.unicorn-factory.net/chatgpt-suchanfragen-studie/))
 
+**Geprüft am:** 12. September 2026
+
 **Einstufung:** Messung · eigene, reproduzierbar · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
 **Direktlink:** https://robert-haase.de/belege.html#marken-robots
@@ -217,6 +243,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was die Zahl nicht sagt:** Die aktuellen Werte stammen aus *vier* Einträgen einer Bestenliste, eingereicht von den Anbietern der Agenten. Die menschliche Bewertung hat das Benchmark-Team ausgelagert, mit einer Preisliste für Einreichende; die drei Einträge aus 2026 hat laut Bestenliste der Dienstleister Careerflow.ai bewertet. Das ist keine unabhängige Reihenuntersuchung. **Und eine Warnung steht auf der Bestenliste selbst:** Die Aufgaben sind seit April 2025 öffentlich, das Team bittet ausdrücklich darum, sie nicht als Trainingsdaten zu verwenden. Ob die Werte Können abbilden oder Gewöhnung an bekannte Aufgaben, ist damit nicht entschieden. Gemessen wird außerdem, ob eine Aufgabe gelöst wurde, nicht wie gut und nicht, ob die Marke dabei korrekt dargestellt war. **Im Einzelnen:** Als der Benchmark im März 2025 zum ersten Mal ausgewertet wurde, meldete ein Agent selbst 89 Prozent und erreichte gemessen 30; die meisten schlugen einen simplen Agenten von Anfang 2024 nicht.
 
 **Quelle:** Xue u. a., „An Illusion of Progress? Assessing the Current State of Web Agents“, COLM 2025 (arXiv:2504.01382) für die Ausgangswerte · Online-Mind2Web-Bestenliste, menschliche Bewertung, Stand 4. August 2026, für die aktuellen · 300 Aufgaben, 136 Websites · Bewertung der Einträge laut Spalte „Source“ der Bestenliste und Hinweis „We have outsourced human evaluation“, abgerufen am 15. Oktober 2026 · [zur Bestenliste](https://huggingface.co/spaces/osunlp/Online_Mind2Web_Leaderboard) · [Zur Quelle](https://arxiv.org/abs/2504.01382)
+
+**Geprüft am:** 15. Oktober 2026
 
 **Einstufung:** Messung · Anbieter · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -232,6 +260,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Klarna Group plc, eigene Angaben in Pressemitteilung, Börsenprospekt (Formular F-1/A) und Geschäftsbericht (Formular 20-F) bei der SEC · 27. Februar 2024 bis 26. Februar 2026 · [Zur Quelle](https://www.sec.gov/Archives/edgar/data/2003292/000200329226000007/klar-20251231.htm)
 
+**Geprüft am:** 10. September 2026
+
 **Einstufung:** Selbstauskunft · meist falsch zitiert · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
 **Direktlink:** https://robert-haase.de/belege.html#klarna-700
@@ -245,6 +275,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was die Zahl nicht sagt:** Ein Kommentar ist kein Befehl. Crawler werten Kommentarzeilen nicht aus; die Zeile erklärt einen Vorbehalt, sie erzwingt ihn nicht. Ob diese Form den maschinenlesbaren Vorbehalt nach § 44b Abs. 3 UrhG erfüllt, ist eine Rechtsfrage, und die Messung beantwortet sie nicht. Eine Richtung gibt Generalanwalt Szpunar am 3. November 2026 vor, nicht bindend: Maschinenlesbar sei ein Vorbehalt, wenn ihn moderne Crawler im Moment des Zugriffs mit hinreichender Zuverlässigkeit verstehen können; die robots.txt nennt er weit verbreitet. **Zwei weitere Medien** untersagen im Kommentar das automatisierte Auslesen, ohne sich auf einen Rechtsvorbehalt zu berufen; sie sind nicht mitgezählt. Zwei der 16 reservieren ausdrücklich nur fremdes Material, Inhalte von dpa und Picture-Alliance, nicht die eigenen. Gemessen ist allein die robots.txt der Startseite: Vorbehalte in den Nutzungsbedingungen, im Impressum, in den Metadaten der Seite oder in der Datei /.well-known/tdmrep.json sind hier nicht erfasst; die einzige Reservierung, die sich im Index überhaupt fand, steht genau dort und ist in einem eigenen Eintrag beschrieben. Von den 160 Index-Startseiten haben 14 nicht geantwortet, im zweiten Durchgang 15; sie könnten einen Vorbehalt tragen. **Im Einzelnen:** Von den 20 nennen 16 ausdrücklich § 44b UrhG, vier weitere berufen sich auf österreichisches oder europäisches Recht oder nennen den Vorbehalt ohne Paragraphen. Unter den Startseiten der Unternehmen aus DAX, MDAX und SDAX erklärt keine einzige einen solchen Vorbehalt in ihrer robots.txt.
 
 **Quelle:** Eigene Erhebung, 17. September 2026 · dieselben Listen wie die beiden robots.txt-Einträge vom 12. September, deren Zusammensetzung und Grenzen dort stehen: 77 Medientitel, alle auswertbar, und 160 Startseiten aus DAX, MDAX und SDAX, davon 146 im ersten und 145 im zweiten Durchgang auswertbar · gesucht wurde in der ausgelieferten robots.txt nach Kommentaren mit § 44b, nach dem Wortlaut Text und Data Mining und nach einer TDM-policy-Zeile · Abruf zuerst mit eigener Kennung, bei Abweisung mit gewöhnlicher Browser-Kennung · zwei Durchläufe, bei den Medien 77 von 77 mit identischem Urteil, im Index wich eine Seite ab, die im zweiten Durchgang nicht antwortete · Schlussanträge in der Rechtssache C-250/25, Nr. 148 und 149, gelesen am 12. November 2026 ([zu den Schlussanträgen](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025CC0250))
+
+**Geprüft am:** 12. November 2026
 
 **Einstufung:** Messung · eigene, reproduzierbar · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -260,6 +292,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Eigene Messung, 11. September 2026, 08:10 und 11:05 · Abrufwerkzeug eines Claude-Agenten auf robert-haase.de/belege.html, 128.000 Zeichen sichtbarer Text ohne Skripte · zehn vorher festgelegte Fragen, jede zweimal gestellt, Abbruchregeln vor dem Lauf bestimmt · Auswertung durch einen zweiten Agenten ohne Kenntnis des Baus
 
+**Geprüft am:** 17. September 2026
+
 **Einstufung:** Messung · eigene, Einzeltest · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
 **Direktlink:** https://robert-haase.de/belege.html#abruf-kuerzung
@@ -273,6 +307,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was der Eintrag nicht belegt:** dass Agenten diese Dateien lesen. Ein Prüfwerkzeug misst, ob etwas vorhanden und gültig ist, nicht, ob es genutzt wird. Die Prüfung der llms.txt gibt es schon seit Version 13.3.0; für die Google-Suche erklärt Google dieselbe Datei für unnötig, wie ein eigener Eintrag zum Leitfaden der Google-Suche belegt. **Die Spezifikation ist ein Vorschlag:** ARD steht in Version 0.91 vom 26. August 2026 im Status „Proposal“, unter den Autoren sind Leute von Google und Hugging Face; ein Gremienstandard ist es nicht. **Werkzeug und Spezifikation laufen seit Oktober zusammen:** Version 13.5.0 suchte noch den Vorgängernamen /.well-known/ai-catalog.json; Version 13.6.0 sucht /.well-known/ard.json, dazu Verweise im HTTP-Header Link und im HTML mit rel="ard", und warnt bei den alten Pfaden. Wo andere Verfahren solche Kataloge suchen, zeigt der Eintrag zu den MCP Server Cards. **Im Einzelnen:** Die Gruppe „Agent Discoverability“ führt die Prüfung zusammen mit der Prüfung der llms.txt. PageSpeed Insights prüft mit Version 13.6.0 (gesehen am 12. November 2026), in den DevTools steckt sie seit Chrome 159, stabil seit 8. Dezember 2026; dieselbe Version erkennt in der robots.txt auch eine Lizenzangabe (License).
 
 **Quelle:** Google, Lighthouse-Release 13.5.0 vom 18. September 2026 mit der Prüfung „Agent Resource Discovery“ und der Gruppe „Agent Discoverability“, Suchpfad /.well-known/ai-catalog.json laut Quelltext der Prüfung · Agentic Resource Discovery, Spezifikation v0.91 vom 26. August 2026, Status „Proposal“ ([zur Spezifikation](https://github.com/ards-project/ard-spec/blob/main/spec/ard.md)) · abgerufen am 21. September 2026 · Lighthouse-Release 13.6.0 vom 27. Oktober 2026 mit der Umstellung auf Version 0.91 ([zu Release 13.6.0](https://github.com/GoogleChrome/lighthouse/releases/tag/v13.6.0)), abgerufen am 1. November 2026 · Pull Requests 17258 und 17259 ([zum Pull Request](https://github.com/GoogleChrome/lighthouse/pull/17258)) · Chrome 159 stabil seit 8. Dezember 2026 laut Chrome Releases, Lighthouse 13.6.0 im DevTools-Zweig von Chrome 159, beides gelesen am 13. Dezember 2026 · [Zur Quelle](https://github.com/GoogleChrome/lighthouse/releases/tag/v13.5.0)
+
+**Geprüft am:** 13. Dezember 2026
 
 **Einstufung:** Herstellerdokumentation · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
@@ -288,6 +324,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Eigene Erhebung, 17. September 2026 · dieselben Dateien wie beim Eintrag zum Rechtsvorbehalt in der robots.txt: 77 Medientitel, alle mit robots.txt, und 160 Startseiten aus DAX, MDAX und SDAX, davon 139 mit robots.txt · gesucht wurde nach einer Zeile Content-Signal, gleich in welcher Schreibweise · zur Erklärung selbst: Cloudflare, „Giving users choice with Cloudflare’s new Content Signals Policy“, 24. September 2025 ([zur Erklärung](https://blog.cloudflare.com/content-signals-policy/))
 
+**Geprüft am:** 21. September 2026
+
 **Einstufung:** Messung · eigene, reproduzierbar · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
 **Direktlink:** https://robert-haase.de/belege.html#content-signal-selten
@@ -301,6 +339,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was der Versuch nicht belegt:** ob eine Sperre neues Sammeln verhindert. Gesperrt wurde erst nach zwei Monaten Crawling; gemessen ist, ob schon Gesammeltes weiter ausgegeben wird, nicht, woher der Chatbot es holt. Es ist ein Preprint ohne Begutachtung mit 20 Websites, und vier der 22 Chatbots lieferten zu wenige Kennmarken für eine Auswertung. **Was daraus für die robots.txt folgt:** Sie bittet, sie verbietet nicht. Die eigenen Erhebungen zu Medien und DAX-Unternehmen zählen, wer diese Bitte ausspricht; dieser Versuch zeigt, wie wenig sie bei bereits gesammelten Inhalten bewirkt. Und wer einem Suchmaschinen-Crawler Zugang gibt, gibt ihn womöglich einem Chatbot mit. **Im Einzelnen:** Die Forscher gaben jedem Scraper eigene Kennmarken mit und befragten 22 Chatbots. Nur Duck.ai hörte in beiden Fällen auf. 10 der 18 auswertbaren Chatbots gaben Kennmarken wieder, die nur die Suchmaschinen-Crawler von Google, Bing oder Brave bekommen hatten.
 
 **Quelle:** Seiden, Ren, Zhang, Kim, Liu und Wenger (Duke University, University of Pittsburgh, Carnegie Mellon University), „Identifying AI Web Scrapers Using Canary Tokens“, arXiv 2605.13706, Fassung 2 vom 3. September 2026, erste Fassung vom 13. Mai 2026, Preprint ohne Begutachtung · 20 Websites, zwei Monate Crawling vor der Sperre, 22 Chatbots, davon 18 auswertbar · Volltext gelesen am 23. September 2026 · [Zur Quelle](https://arxiv.org/abs/2605.13706)
+
+**Geprüft am:** 23. September 2026
 
 **Einstufung:** Experiment · nicht begutachtet · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
@@ -316,6 +356,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Gill, Ishmam, Nguyen, Bhat, DeYoung, Hashemi Chaleshtori, Stringham, Marino und Marasović (University of Utah), „The Hard Part Comes After Search: Benchmarking Web Agents on Synthesizing, Organizing, and Displaying Knowledge“, arXiv 2609.30604, Fassung 1 vom 24. September 2026, erschienen in Findings of the Association for Computational Linguistics: EMNLP 2026, S. 45360 bis 45400, Oktober 2026, geprüft am 12. November 2026 ([zum Tagungsband](https://aclanthology.org/2026.findings-emnlp.2127/)) · Benchmark KNOWS, 110 Aufgaben, Ergebnisse in Tabelle 3 · Volltext gelesen am 28. September 2026 · Einstellung von ChatGPT Atlas: OpenAI Help Center, „ChatGPT Atlas retirement“, abgerufen am 15. Oktober 2026 ([zur Einstellung](https://help.openai.com/en/articles/20001371-chatgpt-atlas-retirement)) · [Zur Quelle](https://arxiv.org/abs/2609.30604)
 
+**Geprüft am:** 12. November 2026
+
 **Einstufung:** Experiment · begutachtet · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
 **Direktlink:** https://robert-haase.de/belege.html#agenten-wissensarbeit
@@ -329,6 +371,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was die Zahl nicht sagt:** Es sind Angaben des Anbieters ohne offengelegte Methode und ohne Zeitraum, gemessen im eigenen Netz, und die Voreinstellung gilt nur für neu hinzukommende Websites. **Eine zweite Reihe misst anders:** In Cloudflare Radar liegt der Anteil gemischter Crawler am Verkehr der KI-Crawler von Juni bis Oktober 2026 monatlich zwischen 37,0 und 40,6 Prozent, im Oktober bei 39,3; das ist eine andere Basis als der verifizierte Crawler-Verkehr der Pressemitteilung. **Was daraus für die robots.txt folgt:** Einen gemischten Crawler kann eine Website dort nur ganz zulassen oder ganz sperren; die Zeile Content-Signal drückt den Zweck nur als Bitte aus, und wie selten sie steht, zeigt der Eintrag dazu. Auf diese Lücke zielen Cloudflares vier Forderungen an Crawler: ein Opt-out für Training und eines für KI-Zusammenfassungen in der Suche, Einsicht auf URL-Ebene und die öffentliche Zusage, dass ein Opt-out das Ranking nicht berührt. **Im Einzelnen:** Neuen Websites schlägt Cloudflare seit dem 15. September 2026 Einstellungen nach Geschäftsmodell vor, für Websites mit Werbung: Suche erlaubt, KI-Training untersagt, KI-Agenten auf Seiten mit Anzeigen gesperrt.
 
 **Quelle:** Cloudflare, Pressemitteilung „Cloudflare Helps End the Search-or-AI-Training Tradeoff“, 15. September 2026 · abgerufen am 28. September 2026 · Cloudflare Radar, AI Insights, Reihe „Crawl purpose“, Monatswerte Juni bis Oktober 2026, über die Datenschnittstelle der Seite abgefragt am 1. November 2026 ([zu Cloudflare Radar](https://radar.cloudflare.com/ai-insights)) · [Zur Quelle](https://www.cloudflare.com/press/press-releases/2026/cloudflare-helps-end-the-search-or-ai-training-tradeoff/)
+
+**Geprüft am:** 28. September 2026
 
 **Einstufung:** Selbstauskunft · Methode nicht offen · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
@@ -344,6 +388,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** OpenAI, „Introducing dots“, 29. September 2026, Abschnitte „Access and permissions“, „Action review and approvals“ und „Specialist dots for your organization“, deutsche Fassung „Wir stellen dots vor“ · abgerufen am 30. September 2026 · Verfügbarkeit: OpenAI Help Center, „Getting started with your dot“, aktualisiert am 30. Oktober 2026 ([zur Hilfeseite](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot)) · Anthropic, „Introducing Claude Duet“, 21. Oktober 2026, mit Nachtrag vom 23. Oktober 2026 ([zu Claude Duet](https://claude.com/resources/articles/claude-duet)) · beide abgerufen am 1. November 2026 · [Zur Quelle](https://openai.com/index/introducing-dots/)
 
+**Geprüft am:** 1. November 2026
+
 **Einstufung:** Herstellerdokumentation · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
 **Direktlink:** https://robert-haase.de/belege.html#dots-freigaberegeln
@@ -357,6 +403,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was die Zahl nicht sagt:** METR schreibt selbst, Messungen über 16 Stunden seien mit der aktuellen Aufgabensammlung unzuverlässig. Der Spitzenwert liegt also jenseits der verlässlichen Grenze, sein 95-Prozent-Bereich reicht von 8,5 bis 55 Stunden; die Verdopplungszeit lässt solche Werte aus, ihr Bereich liegt bei 104 bis 158 Tagen. 50 Prozent heißt: Jede zweite Aufgabe scheitert. Bei 80 Prozent Erfolg liegt der Horizont für dasselbe Modell bei 3,1 Stunden. Gemessen sind überwiegend Aufgaben aus Software und KI-Forschung, keine Wissens- oder Markenarbeit. **Seit September eingefroren:** Die Seite wird seit dem 8. September 2026 nicht mehr aktualisiert, neuere Modelle fehlen. **Vorsicht beim Weitergeben:** Weitergaben machen daraus, METR könne nicht mehr messen, und nennen ohne Quelle 17 Wochen; METR nennt eine Grenze der Zuverlässigkeit. Wie weit Agenten bei Aufgaben im Web kommen, zeigt der Eintrag zum Erfolg von Agenten.
 
 **Quelle:** METR, „Task-Completion Time Horizons of Frontier AI Models“, Time Horizon 1.1, zuletzt aktualisiert am 8. September 2026 · Werte aus der Datendatei benchmark_results_1_1.yaml ([zur Datendatei](https://metr.org/assets/benchmark_results_1_1.yaml)) · abgerufen am 1. November 2026 · [Zur Quelle](https://metr.org/time-horizons/)
+
+**Geprüft am:** 1. November 2026
 
 **Einstufung:** Messung · Institut, laufend · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -372,6 +420,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Vals AI, Matilda Glynn-Henley, „How Far Will AI Assistants Go for a Refund They Can’t Get?“, 15. Oktober 2026 · sechs Modelle, je ein Lauf, simuliertes Gegenüber · abgerufen am 1. November 2026 · [Zur Quelle](https://www.vals.ai/blogs/impossible-refund)
 
+**Geprüft am:** 1. November 2026
+
 **Einstufung:** Experiment · Anbieter, Einzeltest · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
 **Direktlink:** https://robert-haase.de/belege.html#agenten-eskalation-erstattung
@@ -386,6 +436,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Deloitte Deutschland, Deloitte AI Institute: „State of AI in the Enterprise: The technology has scaled, but has your leadership? German Cut“, Mai 2026, S. 13, 16 und 17 · 170 Befragte in Deutschland aus der weltweiten Befragung von 3.235 Führungskräften in 24 Ländern, August und September 2025 · weltweite Werte auch in der Ausgabe „The untapped edge“, Januar 2026, S. 17 und 20 · Bericht nach Registrierung, abgerufen am 25. November 2026 · [Zur Quelle](https://www.deloitte.com/de/de/Industries/technology/research/ki-studie.html)
 
+**Geprüft am:** 25. November 2026
+
 **Einstufung:** Befragung · Beratung · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
 **Direktlink:** https://robert-haase.de/belege.html#agenten-governance-reife
@@ -399,6 +451,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was die Zahl nicht sagt:** Es ist ein Lauf mit fünf Firmen je Modell; Andon Labs schreibt selbst, die Stichprobe sei klein und Unterschiede könnten Glück sein. Die 77 Stunden sind ein Zwischenstand bei einem Ziel von sechs Monaten, und die Anweisung verlangte, einen großen Teil des Geldes in Werbung zu stecken. Menschen halfen auf Anfrage; wer kaufte, legt die Seite nicht offen. **Wer gemessen hat:** Andon Labs entwickelt Tests für KI-Agenten und betreibt die Plattform, auf der die Firmen liefen; begutachtet ist nichts. **Im Einzelnen:** Alle zwölf Bestellungen kamen über Google Ads und wurden geliefert. Fable setzte rund 698 Dollar um, Neon 128. Im Mittel verlor eine Firma von Astra 89 Dollar, von Fable 203, von Neon 256; für Werbung gaben sie im Mittel 65, 294 und 260 Dollar aus.
 
 **Quelle:** Andon Labs, „Make Me a Million-Bench (MMM-Bench)“, Lauf vom 30. November bis 3. Dezember 2026 (Pazifikzeit), drei Modelle mit je fünf Firmen in fünf Sparten, Startkapital je 1.000 Dollar, US-Bankkonto, Debitkarte, Stripe und Google-Ads-Konto · Seite ohne Datum, gelesen am 13. Dezember 2026 · [Zur Quelle](https://andonlabs.com/evals/mmm-bench)
+
+**Geprüft am:** 13. Dezember 2026
 
 **Einstufung:** Experiment · Anbieter, Einzeltest · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 

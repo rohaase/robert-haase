@@ -16,7 +16,7 @@ Every figure is traced back to the body that measured it, not to the article cit
 
 What does not survive the check does not get in, or gets taken out, my own articles included. One of them claimed that 44 percent of US online shoppers begin their purchase journey in a language model, attributed to Bain. Bain gives two other figures, 17 percent and 30 to 45 percent, which had merged into one along the way. Both are here now; the 44 is not.
 
-This page ages. Every entry carries its date; superseded numbers get replaced, not quietly deleted. If you find an error, [write to me](mailto:hallo@robert-haase.de) and I will correct it and note the date.
+This page ages. Every entry carries the date on which one of its sources was last read in the original (“Checked”); if only the wording changes, the date stays. Superseded numbers get replaced, not quietly deleted. If you find an error, [write to me](mailto:hallo@robert-haase.de) and I will correct it and note the date.
 
 The collection does not map the state of the research, only the figures I needed for my own texts. Free to use with attribution. When in doubt, link the primary source rather than this page.
 
@@ -36,6 +36,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Astryx by Meta, “Introducing Astryx”, 18 June 2026, and “Who needs a Figma Library?”, 5 August 2026 · repository under MIT licence · [Source](https://astryx.atmeta.com/blog/introducing-astryx)
 
+**Checked:** 6 September 2026
+
 **Grade:** Vendor documentation · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
 **Permalink:** https://robert-haase.de/en/evidence.html#astryx-agenten
@@ -49,6 +51,8 @@ The collection does not map the state of the research, only the figures I needed
 **What the number does not say, and this is the first stumbling block when you check:** The survey carries two series. The essay counts first-party, official offerings only and arrives at 18, 18 and 15; the systems table on the landing page counts community offerings too and arrives at 20, 19 and 15. Both are correct, they measure different things. Anyone quoting the narrower figure has to say “first-party”. The figure moves: on 10 September 2026 the site still listed 20 systems with 17, 17 and 14, on 17 September 21. **The weightier caveat:** what was measured are *design systems*, so components and code for developers, not brand guidelines. The survey says nothing about brands outside the software industry. It is also a three-day snapshot and the work of a single person, not an institute.
 
 **Source:** Kaelig Deloumeau-Prigent, 21 open-source design systems, data collected 26 to 28 July 2026 according to the site, list extended since · report 1 September 2026 · CC BY 4.0 · the narrower figures sit in the essay section of the site · retrieved 17 September 2026 · [Source](https://state-of-ai-in-design-systems.netlify.app/)
+
+**Checked:** 17 September 2026
 
 **Grade:** Measurement · single author · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -64,6 +68,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** GitLab Handbook, public repository gitlab-com/content-sites/handbook, checked 10 September 2026 · brand voice with the three traits in content/handbook/marketing/brand-experience/content-style-guide.md, naming rules in naming.md, trademark guidelines in trademark-guidelines.md, values in content/handbook/values/\_index.md, mission in content/handbook/company/mission.md · commit e692ba4b of 22 May 2025, 17:11 UTC, merge request 13766 · diverging version of the same traits in the design system repository gitlab-org/gitlab-services/design.gitlab.com, contents/brand-messaging/brand-voice.md ([design system repository](https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com)) · [Commit](https://gitlab.com/gitlab-com/content-sites/handbook/-/commit/e692ba4bade85fa0f35552cecc7d69abba3779a1)
 
+**Checked:** 10 September 2026
+
 **Grade:** Case · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
 **Permalink:** https://robert-haase.de/en/evidence.html#gitlab-markenrepo
@@ -77,6 +83,8 @@ The collection does not map the state of the research, only the figures I needed
 **What the number does not say:** 49 is a snapshot, and it moves: 54 on 10 September 2026, 53 a week later, 47 on 15 October, 48 on 1 November, 49 on 12 November. The help centre has dropped the beta label from its title since September 2026. The vendor’s documentation says 52 in two places and 25 for the read-only pack; the figures here count the tools listed on the server pages. The pack figures are overlapping subsets of the 49 and must not be added up. The Frontify guide’s headline speaks of ten tools; it means the ten packs. **What this entry does not establish:** what is established is a vendor’s own account of its own product, independently verified nowhere: the size of an interface, not its spread, its use, its effect or the quality of the brand rules it serves. No tool decides a claim, the packs read, write and administer. The repository, the server pages and the help centre do not describe an access log. The server is not on by default. Since mid-September 2026 account admins switch it on themselves, at no additional cost and without customer support according to the help centre; on 10 September access still ran through customer support, free with pricing subject to change. Frontify is now also listed as an official connector in Claude’s directory. Frontify states that it does not control how the connected AI provider processes the data. **In detail:** The read-only Discovery pack holds 27 tools, among them the brand’s colour palettes and font families, the Admin pack all 49, seven of them flagged as destructive, such as moving or updating assets and deleting comments.
 
 **Source:** Frontify, MCP server overview and pack pages (/mcp/packs/admin and /mcp/packs/discovery), tools listed individually and 49 and 27 tools respectively per the server overview on 12 November 2026 (counted: 54 and 24 on 10 September, 53 and 24 on 17 September, 47 and 24 on 15 October, 48 and 26 on 1 November) · repository with the table of ten packs, MIT licence ([repository](https://github.com/Frontify/mcp-servers)) · help centre “Frontify MCP” (titled Beta until early September), as of 17 September 2026, unchanged on 1 November 2026, gives 52 tools and 25 for Discovery and states that account admins enable the server at no additional cost ([help centre](https://help.frontify.com/en/articles/14787214-frontify-mcp)) · guide “Choosing a DAM for the AI era”, published 22 May 2026, last changed 30 July 2026, also gives 52 ([guide](https://www.frontify.com/en/guide/dam-mcp)) · [Server](https://mcp.frontify-integrations.com/)
+
+**Checked:** 10 September 2026
 
 **Grade:** Vendor documentation · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
@@ -92,6 +100,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Canva, tool list of the MCP server with plan tiers and legend in the developer documentation, 46 entries counted individually, retrieved 15 October 2026 (33 on 10 September 2026) · Canva, “Canva Model Context Protocol (MCP)”, server address mcp.canva.com/mcp, authentication and plan overview ([server documentation](https://www.canva.dev/docs/apps/mcp/)), retrieved 10 September 2026 · [Tool catalogue](https://www.canva.dev/docs/apps/mcp/tools/)
 
+**Checked:** 15 October 2026
+
 **Grade:** Vendor documentation · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
 **Permalink:** https://robert-haase.de/en/evidence.html#canva-mcp
@@ -105,6 +115,8 @@ The collection does not map the state of the research, only the figures I needed
 **The triad is in the overview, not in the rules:** The table with Model, Application, User appears in the explainer “Understanding MCP servers” and again in the specification overview “Server Features”. Neither page carries MUST or SHOULD rules; in the three chapters that do, resources are “application-driven”. No server has to offer all three: “Servers offer any of the following features to clients”. **And it ages fast:** since 5 November 2024 there have been five revisions, two of them since November 2025. Methods get replaced: resources/subscribe appears twice in the resources chapter of 2025-06-18 and 2025-11-25, and not once in 2026-07-28, which uses subscriptions/listen three times. **In detail:** All three chapters carry the same trailing clause on the interaction model. In the tools chapter a SHOULD rule follows immediately: a human should always be able to deny a tool invocation.
 
 **Source:** Model Context Protocol, stewarded by Model Context Protocol a Series of LF Projects, LLC, specification revision 2026-07-28, chapters Tools, Resources and Prompts, each the section “User Interaction Model”, plus the overview pages /specification/2026-07-28, section Features, and /specification/2026-07-28/server, section Server Features, and the explainer “Understanding MCP servers” · revision list and method change from own path and text sampling · 10 September 2026 · [Source](https://modelcontextprotocol.io/specification/2026-07-28/server/tools)
+
+**Checked:** 10 September 2026
 
 **Grade:** Standardisation · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -120,6 +132,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Invariant Labs (now Snyk), Luca Beurer-Kellner and Marc Fischer, two experiments with the MCP client Cursor, 1 April 2025, updates 7 and 11 April 2025 · Zhiqiang Wang and eight others (University of Science and Technology of China, Beihang University), “MCPTox”, 45 MCP servers, 353 tools, 1,348 test cases, 20 model settings, figures from section 4.2 and table 2, AAAI-26, Proceedings of the AAAI Conference on Artificial Intelligence 40(42), pages 35811 to 35819, 14 March 2026, doi:10.1609/aaai.v40i42.40895, preprint arXiv:2508.14925v1, 19 August 2025 · [Peer-reviewed version](https://doi.org/10.1609/aaai.v40i42.40895) · [Source](https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks)
 
+**Checked:** 10 September 2026
+
 **Grade:** Experiment · peer-reviewed · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
 **Permalink:** https://robert-haase.de/en/evidence.html#mcp-tool-poisoning
@@ -133,6 +147,8 @@ The collection does not map the state of the research, only the figures I needed
 **What the statement does not say:** it comes from the vendor, and no report to be found checks anything itself. The check flags, it does not refuse: the product page says unapproved fonts are flagged, and the Labs post expressly denies that the connector replaces brand, legal or production review. **The customer is the one who approves:** the prerequisite is approved production fonts configured in the customer’s own instance, which the connector merely enforces. The object is a typeface, not a claim. Web and HTML are the first stage, access is limited to selected enterprise Monotype Fonts customers, and there are no figures on use or effect. **In detail:** The connector runs on the Model Context Protocol, matches AI-generated drafts against the library and returns CSS in chat when the project fonts are part of the library.
 
 **Source:** Monotype Labs, “Bringing font governance into AI-native content creation”, the beta workflow in seven steps, 15 July 2026 · press release “Monotype Introduces Enterprise Connector Beta, Exploring How Brand Governance Works Inside AI-Native Workflows”, Woburn, Massachusetts, 15 July 2026 · product page “Monotype Enterprise Connector” carrying the status “Now in BETA” and the access prerequisites, retrieved 10 September 2026 · negative check against the press release listing, 15 July to 10 September 2026 with no change of status · [Source](https://www.monotype.com/resources/monotype-labs/bringing-font-governance-ai-native-content-creation)
+
+**Checked:** 10 September 2026
 
 **Grade:** Vendor documentation · beta · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 
@@ -148,6 +164,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Own request to the Pulumi Brand MCP Server, version 0.1.0, session protocol 2025-06-18 (client-chosen; the server names 2025-11-25), via JSON-RPC over Streamable HTTP · methods initialize, resources/list, resources/templates/list, tools/list, prompts/list, resources/read on brand://guidelines and tools/call on check_color_accessibility and find_nearest_brand_color · all calls HTTP 200 without an authentication header, no list carrying nextCursor, counts repeated three times and stable · brand://guidelines in full, 3,053 characters, text/markdown · vendor documentation brand.pulumi.com/mcp-server for the classification of the prompts · retrieved 10 September 2026, again on 17 September 2026 with the same counts, plus prompts/get on review_copy (context marketing, one message, 32,957 characters) · [Source](https://brand.pulumi.com/mcp-server/)
 
+**Checked:** 10 September 2026
+
 **Grade:** Measurement · own, reproducible · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
 **Permalink:** https://robert-haase.de/en/evidence.html#pulumi-brand-mcp
@@ -161,6 +179,8 @@ The collection does not map the state of the research, only the figures I needed
 **What the tiering does not say:** What a credit costs in money appears nowhere in the documentation; the only pricing page gives ratios. It shows what is expensive, not how expensive. Four of the six tools cover Market and Consumer Insights, market forecasts and survey data rather than the statistics catalogue; only two of them return data, the other two return search hits. **What this entry does not prove:** Vendor statements about a vendor’s own product. The only independent measurement is that the endpoint answers and refuses without a key, nothing about reach or use. The stock figures from the press release of 20 November 2025 are unused: over one million statistics is the share reachable through MCP there, 1.5 million the full database, both vendor figures without a counting rule.
 
 **Source:** Statista, developer documentation MCP Server and Credit Logic, six tools and credit costs counted individually · own request to the endpoint without a key · press release of 20 November 2025 · retrieved 10 September 2026 · [Press release](https://www.statista.com/press/p/statista_next_ai_leap/) · [Source](https://docs.platform.statista.ai/pricing/credit-logic)
+
+**Checked:** 10 September 2026
 
 **Grade:** Vendor documentation · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
@@ -176,6 +196,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Veeva Systems, press releases on the availability of the Veeva AI Agents and on the Copli acquisition, both read in full · 3 December 2025 and 23 June 2026 · the 57 per cent is advertised by Veeva today on the product page Veeva PromoMats Review and Approve, accessed 10 September 2026 · age of the figure: Veeva datasheet “Ensuring End-to-End Commercial Content Compliance” (PromoMats for EU), PDF created 2 May 2017, veeva.com/eu/wp-content/uploads/2017/05/PromoMats-for-EU-Datasheet.pdf, the same figure in the version with PDF created 21 March 2016, veeva.com/eu/wp-content/uploads/2012/07/PromoMats-for-EU-Datasheet-1.pdf · [Product page](https://www.veeva.com/products/veeva-promomats/mlr-review/) · [Source](https://www.veeva.com/resources/veeva-ai-agents-now-available-to-increase-productivity-and-customer-centricity/)
 
+**Checked:** 10 September 2026
+
 **Grade:** Self-reported · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 
 **Permalink:** https://robert-haase.de/en/evidence.html#veeva-mlr
@@ -189,6 +211,8 @@ The collection does not map the state of the research, only the figures I needed
 **What the figures do not say:** These are product limits, not a measurement. The feature runs as an "experimental beta", Google itself notes possible limitations, and both the caps and the behaviour can change. The rules sit with the campaign, not with the brand: ten campaigns mean ten sets of rules, and outside Google Ads they do not apply. Whether the generated text follows the guidelines is not documented; the page only states that the guidelines are taken into account. **In detail:** The restrictions name concepts, associations or styles to avoid. On the help page Google warns that unsuitable guidelines may remove a large number of good text assets and hurt performance.
 
 **Source:** Google Ads Help, "Use text guidelines with Performance Max and Search campaigns (beta)", retrieved 17 September 2026 · beta access extended to all advertisers worldwide per the Google blog of 26 February 2026 · [Source](https://support.google.com/google-ads/answer/16489313)
+
+**Checked:** 17 September 2026
 
 **Grade:** Vendor documentation · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
@@ -204,6 +228,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Microsoft, support page “Create and manage official Brand kits in the Microsoft Copilot app”, last updated in October 2026 according to the page, sections “Make a Brand Kit official” and “Frequently asked questions” · retrieved 1 November 2026 · earlier page “Use guidelines to manage brand kits in the Microsoft Copilot app” describing the import from one PDF, retrieved 17 September 2026, redirected since October 2026 ([archived version of 16 September 2026](https://web.archive.org/web/20260916022323/https://support.microsoft.com/en-us/microsoft-365-copilot/use-guidelines-to-manage-brand-kits-in-the-microsoft-365-copilot-app)) · [Source](https://support.microsoft.com/en-us/microsoft-365-copilot/create-and-manage-official-brand-kits-in-the-microsoft-365-copilot-app)
 
+**Checked:** 1 November 2026
+
 **Grade:** Vendor documentation · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
 **Permalink:** https://robert-haase.de/en/evidence.html#microsoft-brand-kit
@@ -217,6 +243,8 @@ The collection does not map the state of the research, only the figures I needed
 **What this entry does not establish:** reach, use or revenue. These are the vendor’s statements about its own product on launch day. **The technology stays open:** neither page names the protocol behind the connectors, and MCP does not appear there. **So does the reach:** Muse is available to adults in the US and Canada, and how many businesses have submitted a connector is stated nowhere. The small-business version names 15 connectors, among them Canva, Figma, Notion, Shopify and Slack, and promises that nothing is published, sent or spent without approval. **In detail:** People choose which apps Muse connects to and how much access it gets, and it checks back before sensitive steps such as sending an email or making a purchase.
 
 **Source:** Meta, newsroom “Introducing Muse”, 8 September 2026, for the launch, the access decision and the check-back before sensitive steps; submission, review against functional, security and legal requirements and the directory on the platform page · both retrieved 19 September 2026 · Meta, “The Future Is for Everyone: Muse for Small Business”, 29 September 2026, updated 8 October 2026 ([small-business version](https://about.fb.com/news/2026/09/introducing-muse-small-business/)), retrieved 1 November 2026 · [Muse platform page](https://muse.ai/platform) · [Source](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/)
+
+**Checked:** 1 November 2026
 
 **Grade:** Vendor documentation · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
@@ -232,6 +260,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Olivares, repository olivaresai/olivares, README with inventory, access map, four enforcement points, budgets and signed ledger; core under AGPL-3.0, SDK and connectors under Apache-2.0, self-hosted · retrieved 20 September and 12 November 2026 · [Source](https://github.com/olivaresai/olivares)
 
+**Checked:** 12 November 2026
+
 **Grade:** Vendor documentation · beta · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 
 **Permalink:** https://robert-haase.de/en/evidence.html#olivares-access-map
@@ -245,6 +275,8 @@ The collection does not map the state of the research, only the figures I needed
 **What this entry does not establish:** an effect. These are the vendor’s statements about its own product, independently verified nowhere, with no sample and no indication of how well the check performs. **What the percentage does not say:** it counts rules, it does not weigh them. A failed logo rule counts the same in that number as a failed comma rule. **And what it does not prevent:** the documentation describes the panel as pointing to opportunities for improvement and names no block; the individual checks can also be switched off. Who decided a rule and since when it applies is in none of these answers. **In detail:** Besides the percentage there are pass-or-fail results for channel guidelines such as Meta and LinkedIn and for ADA accessibility.
 
 **Source:** Adobe, documentation “Brand Validation in Adobe GenStudio for Performance Marketing” (Experience League), the sections on how the score is calculated, on the three kinds of check and on rechecking · retrieved 20 September 2026 · [Source](https://experienceleague.adobe.com/en/docs/genstudio-for-performance-marketing/user-guide/guidelines/brand-validation)
+
+**Checked:** 20 September 2026
 
 **Grade:** Vendor documentation · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
@@ -260,6 +292,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Markup AI, own site and documentation: checking content against brand voice and style rules with flag, reason and suggestion, scoring against the stored standards, origin in Acrolinx · connection and authentication from the MCP server guide ([MCP server guide](https://docs.markup.ai/mcp/vscode-mcp)) · retrieved 20 September 2026 · [Source](https://markup.ai/)
 
+**Checked:** 20 September 2026
+
 **Grade:** Vendor documentation · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
 **Permalink:** https://robert-haase.de/en/evidence.html#markup-ai-stilpruefung
@@ -273,6 +307,8 @@ The collection does not map the state of the research, only the figures I needed
 **What the number does not say:** The scan counts files and endpoints it finds at fixed locations, such as /.well-known/mcp/server-card.json, not their use; whether an agent reads them, Radar does not measure. It is the vendor’s own measurement with its own selection: search engines and empty or unreachable infrastructure are excluded, and not every standard fits every website: x402, for instance, fits only sites with paid content, and WebMCP only sites that offer tools to agents. **The WebMCP figure is the least certain:** on 21 September 2026 Radar did not yet report a value for it; since then the count has swung from week to week between 1,501 and 4,761 domains (28 September 4,338, 5 October 4,761, 12 October 2,853, 19 October 3,995, 26 October 1,501, 9 November 1,636). Cloudflare does not describe how Radar detects WebMCP or whether detection has changed, and a scan can miss tools that a page registers only via JavaScript. Other values also jump between snapshots, UCP for instance from 4.8 via 3.4 to 4.7 percent, and Content Signals from 2.4 to 5.3 percent within two weeks and to 9.3 percent by 9 November. On 9 November the data interface reports 161,022 domains in total, while the page still speaks of the 200,000 most visited. **Measured on a small scale:** this collection’s own surveys of robots.txt at German-language media and at DAX, MDAX and SDAX companies and the entry on Content-Signal count the same question on known lists. How many merchants run UCP, the participating companies do not say themselves, as the entry on the UCP council shows; Radar is a second count from outside. **In detail:** An MCP Server Card describes the site’s own MCP server. Among the commerce protocols, UCP reaches 4.4 percent and AP2 four domains. Since November Radar also reports an agent catalog under ARD, at 0.31 percent.
 
 **Source:** Cloudflare Radar, “AI Insights” page, section “Adoption of AI agent standards”, as of 9 November 2026 · 117,018 successfully scanned among the 200,000 most visited domains, values queried through the page’s data interface · method and checked paths in the blog post “Introducing the Agent Readiness score” of 17 April 2026 ([to the method post](https://blog.cloudflare.com/agent-readiness/)) · earlier snapshots 21 September 2026 with 107,155, 12 October 2026 with 109,493 and 26 October 2026 with 114,605 domains, weekly values via the dateEnd parameter · retrieved 9 November 2026, cross-read 12 November · [Source](https://radar.cloudflare.com/ai-insights)
+
+**Checked:** 9 November 2026
 
 **Grade:** Measurement · vendor · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -288,6 +324,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Google Workspace Blog, Ali Douvre, “Teach Gemini your team’s know-hows with skills in Google Workspace”, 17 September 2026 · Google Cloud, “Create and manage skills | Gemini Enterprise”, last updated 24 September 2026 · both retrieved 28 September 2026 · Google Workspace Updates, “Introducing skills in the Gemini app and Workspace, plus what’s next for Gems”, 30 September 2026, with an update of 13 October 2026 ([announcement](https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html)) · Google Workspace Help, “About the transition from Gems to skills” ([help page](https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/about-the-transition-to-skills)) · both retrieved 16 October 2026 · Google Workspace Updates, “An update on the launch of skills in the Gemini app and Workspace”, 13 October 2026 ([rollout status](https://workspaceupdates.googleblog.com/2026/10/an-update-on-launch-of-skills-in-gemini-app-and-workspace.html)), retrieved 1 November 2026 · [Gemini Enterprise documentation](https://docs.cloud.google.com/gemini/enterprise/docs/skills) · Google Workspace Updates, “Scale customized AI across your team with skills in Google Workspace and Workspace Studio”, 10 November 2026, read 12 November 2026 ([rollout](https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html)) · Google, Hafsah Ismail, “Get more done in Chrome with 3 updates to skills”, 10 December 2026, and Chrome for Developers, “Build and import agent skills in Gemini in Chrome”, 17 November 2026, both read on 13 December 2026 ([skills in Chrome](https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/)) · [Source](https://workspace.google.com/blog/product-announcements/teach-gemini-your-teams-know-hows-with-skills-in-google-workspace)
 
+**Checked:** 13 December 2026
+
 **Grade:** Vendor documentation · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
 **Permalink:** https://robert-haase.de/en/evidence.html#markenstimme-als-skill
@@ -301,6 +339,8 @@ The collection does not map the state of the research, only the figures I needed
 **What this entry does not establish:** that the answers are correct. There is no systematic test, only journalists’ samples: CBS News asked 37 health questions; emergencies were answered correctly, other answers were outdated or left out a court order, and the agency pages partly contradict each other. The 29,000 sites and the immediate updates are launch statements. According to Gebbia, models from Google (Gemini) and xAI (Grok) run behind it; the White House did not answer questions about privacy and contracts. **The operator on itself:** “The accuracy of our answers is never influenced by third parties.” Its FAQ at the same time advises checking the sources given with each answer before an important decision. **The legal basis:** Executive Order 14432 of 29 September 2026 makes America.gov the “single point of entry” for federal services with more than 100,000 users in twelve months; the technology used is to be “accurate, reliable, and transparent”, and the order sets no requirements on citing sources. **In detail:** According to the government’s Chief Design Officer, Joe Gebbia, changes on agency pages are meant to reach the answers immediately.
 
 **Source:** America.gov, “How it works” · launch statements according to FedScoop (Madison Alder) and Nextgov/FCW (Christian Robles), both 29 September 2026 · FedScoop gives the 29,000 websites as America.gov’s own figure, and they were not on “How it works” on 1 October 2026; on 16 October 2026 the FAQ carries the figure, without deriving it · CBS News, Céline Gounder, 30 September 2026 · all retrieved 30 September 2026 · Executive Order 14432, “Streamlining Access to Government Services Through America.gov”, 29 September 2026 ([the order](https://www.whitehouse.gov/presidential-actions/2026/09/streamlining-access-to-government-services-through-america-gov/)) · America.gov, FAQ ([FAQ](https://america.gov/faq)) · both retrieved 16 October 2026 · [FedScoop](https://fedscoop.com/trump-launches-ai-site-america-gov/) · [CBS News](https://www.cbsnews.com/news/america-gov-chatbot-health-questions/) · [Source](https://america.gov/how-it-works)
+
+**Checked:** 16 October 2026
 
 **Grade:** Case · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -316,6 +356,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** OpenAI Developers, “Submission”, submitting plugins to the ChatGPT directory, with a sample manifest, undated, retrieved 30 September 2026 · plugins as an announcement: OpenAI, “DevDay 2026 Recap”, 29 September 2026 · [DevDay 2026 Recap](https://openai.com/index/devday-2026-recap/) · [Source](https://developers.openai.com/plugins/deploy/submission)
 
+**Checked:** 30 September 2026
+
 **Grade:** Vendor documentation · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
 **Permalink:** https://robert-haase.de/en/evidence.html#chatgpt-plugin-pruefung
@@ -329,6 +371,8 @@ The collection does not map the state of the research, only the figures I needed
 **What this entry does not establish:** spread and use. The extension is optional; according to Cloudflare, 0.51 percent of scanned domains carried a Server Card on 12 October 2026, as the entry on the adoption of agent standards shows. **Where it lives is not settled:** the extension recommends the server’s own address with the suffix /server-card and allows a website to list its cards in a catalogue at /.well-known/ai-catalog.json. Cloudflare’s count looks under /.well-known/mcp/server-card.json, and Google’s audit tool Lighthouse is moving its check to a third format, Agent Resource Discovery; a release with it is still pending. **What follows for brands:** a Server Card tells an agent that a brand server exists and where; what the brand permits through it is not in it.
 
 **Source:** Model Context Protocol, SEP-2127 “MCP Server Cards”, Extensions Track, status Final, created 21 January 2026, last substantive revision in pull request 3242 of 20 August 2026 · retrieved 15 October 2026 · Lighthouse: pull requests 17258 and 17259 moving to Agent Resource Discovery v0.91, merged 9 October 2026, latest release 13.5.0 of 18 September 2026 ([to the pull request](https://github.com/GoogleChrome/lighthouse/pull/17259)) · [Source](https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/seps/2127-mcp-server-cards.md)
+
+**Checked:** 15 October 2026
 
 **Grade:** Standardisation · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -344,6 +388,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** OpenAI Help Center, “Creative enhancements for ChatGPT Ads”, sections “What can change”, “Manage creative enhancements” and “Frequently asked questions”, updated late October 2026 · retrieved 1 November 2026 · [Source](https://help.openai.com/en/articles/20001614-creative-enhancements-for-chatgpt-ads)
 
+**Checked:** 1 November 2026
+
 **Grade:** Vendor documentation · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
 **Permalink:** https://robert-haase.de/en/evidence.html#chatgpt-anzeigen-umschreiben
@@ -357,6 +403,8 @@ The collection does not map the state of the research, only the figures I needed
 **What the numbers do not say:** how repositories fare in general. The study took the 500 most-starred projects in each of six languages (JavaScript, Python, Ruby, C/C++, Java, PHP) and filtered 3,000 down to 1,932, dropping projects with incomplete history, under two years of development or no software. These are large, popular projects, and the data are from 2019. Core developers are the smallest group that together accounts for at least half of the files; the authors chose the one-year threshold as the least error-prone of five they tested. **What follows:** even popular public repositories lose their maintainers, and some are saved only because someone else takes over. Anyone who runs a repository in public needs a named owner for it. **In detail:** in a survey of 33 developers who had taken over, their own use of the software was the main motive; lack of time and missing push access were the biggest barriers.
 
 **Source:** Guilherme Avelino, Eleni Constantinou, Marco Tulio Valente and Alexander Serebrenik, “On the abandonment and survival of open source projects: An empirical investigation”, ESEM 2019, IEEE, arXiv 1906.08058 of 19 June 2019 · retrieved 1 November 2026 · [Source](https://arxiv.org/abs/1906.08058)
+
+**Checked:** 1 November 2026
 
 **Grade:** Measurement · peer-reviewed · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
@@ -372,6 +420,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Own measurement, 2 November 2026 · Claude Sonnet 5.5 in Claude Code 2.1.220, page fetch only · eight questions in English, three runs each with and without the cite-evidence skill, 48 runs · scored per answer: figure, limit, primary source, grade, permalink · setup, questions, patterns and all results in the measurement file · [Source](https://robert-haase.de/messungen/agenten-skill-2026-11-02.md)
 
+**Checked:** 2 November 2026
+
 **Grade:** Experiment · own, reproducible · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
 **Permalink:** https://robert-haase.de/en/evidence.html#agenten-skill-zitieren
@@ -385,6 +435,8 @@ The collection does not map the state of the research, only the figures I needed
 **What the numbers do not say:** Both appear in a request by the WebMCP team for an exception from the trial’s usage limit and in a reply to it on the public blink-dev list; they are not a published statistic. They count different things: pages that register tools through a trial token, and queries of the tool list, including those that return nothing. It is a trial with registered partners; WebMCP has not shipped, and the trial runs until Chrome 162, stable on 2 February 2027 per the schedule. According to the request, partner registrations have plateaued for months. **In detail:** three API owners approved the exception up to 2.0 percent between 28 October and 4 November 2026. How many websites offer WebMCP is counted in the entry on the adoption of agent standards.
 
 **Source:** Chromium, blink-dev list, thread “Intent to Extend Experiment: WebMCP”: request by the Chrome WebMCP team of 28 October 2026, reply by Rick Byers of 2 November 2026, approvals on 28 October, 2 and 4 November 2026 · ModelContextGetTools counter on Chrome Platform Status ([counter](https://chromestatus.com/metrics/feature/timeline/popularity/5904)) · read 12 November 2026 · [Source](https://groups.google.com/a/chromium.org/g/blink-dev/c/lkdLdy5VPoA/m/w-_Sgf06CQAJ)
+
+**Checked:** 13 December 2026
 
 **Grade:** Self-reported · beta · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 

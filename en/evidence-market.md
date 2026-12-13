@@ -16,7 +16,7 @@ Every figure is traced back to the body that measured it, not to the article cit
 
 What does not survive the check does not get in, or gets taken out, my own articles included. One of them claimed that 44 percent of US online shoppers begin their purchase journey in a language model, attributed to Bain. Bain gives two other figures, 17 percent and 30 to 45 percent, which had merged into one along the way. Both are here now; the 44 is not.
 
-This page ages. Every entry carries its date; superseded numbers get replaced, not quietly deleted. If you find an error, [write to me](mailto:hallo@robert-haase.de) and I will correct it and note the date.
+This page ages. Every entry carries the date on which one of its sources was last read in the original (“Checked”); if only the wording changes, the date stays. Superseded numbers get replaced, not quietly deleted. If you find an error, [write to me](mailto:hallo@robert-haase.de) and I will correct it and note the date.
 
 The collection does not map the state of the research, only the figures I needed for my own texts. Free to use with attribution. When in doubt, link the primary source rather than this page.
 
@@ -36,6 +36,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Gartner, CEO survey, cited in the Think Again series · archive snapshot July 2026 · [Source](https://www.gartner.com/en/experts/think-again-series/machine-customers)
 
+**Checked:** 28 August 2026
+
 **Grade:** Forecast · surveyed CEOs · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 
 **Permalink:** https://robert-haase.de/en/evidence.html#machine-customers
@@ -49,6 +51,8 @@ The collection does not map the state of the research, only the figures I needed
 **Why the comparison limps:** One number counts **weekly** and across all of a vendor’s offerings, the other **monthly** and for a single product. Placed side by side they still read as equivalent, and that is exactly how they travel through presentations. Neither is independently audited. **A third number, counted differently again:** since 11 August 2026 Google has given more than one billion people a month for the Gemini app, for the app alone and without a counting method. **How quickly a number loses its frame of reference** is shown by OpenAI itself: the German version of the same page speaks of “insgesamt 1,2 Milliarden Menschen” who use its offerings, with no period. The earlier figure, around 900 million weekly ChatGPT users in February 2026, circulated only in reports about the company. Usable as an order of magnitude, not as evidence.
 
 **Source:** OpenAI, “DevDay 2026 Recap”, 29 September 2026 (“our collective 1.2B weekly users”), German version “Rückblick auf den DevDay 2026”, both retrieved 30 September 2026 · Google, AI Mode blog post, 19 May 2026 · Google, “Google’s Gemini app hits 1 billion monthly active users”, 11 August 2026 ([Gemini app](https://blog.google/innovation-and-ai/products/gemini-app/one-billion-monthly-users/)), retrieved 1 November 2026 · [German version](https://openai.com/de-DE/index/devday-2026-recap/) · [Google blog post](https://blog.google/products-and-platforms/products/search/search-io-2026/) · [Source](https://openai.com/index/devday-2026-recap/)
+
+**Checked:** 1 November 2026
 
 **Grade:** Self-reported · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 
@@ -64,6 +68,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** German Federal Statistical Office, ICT usage survey, companies with 10 or more employees · November 2025 · [Source](https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Unternehmen/IKT-in-Unternehmen-IKT-Branche/Tabellen/ikti-unternehmen-kuenstliche-intelligenz.html)
 
+**Checked:** 28 August 2026
+
 **Grade:** Official statistics · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
 **Permalink:** https://robert-haase.de/en/evidence.html#ki-nutzung-deutschland
@@ -77,6 +83,8 @@ The collection does not map the state of the research, only the figures I needed
 **What the number does not say:** For the majority claim Cloudflare states *neither what traffic was measured nor over what period*. Whether page requests or all requests are meant remains open; the post of 30 September 2026 also repeats the claim without a metric. It rests on their own network, which is large but is not the Internet. The crawler figure is dated and carries a prior-year comparison, making it the more usable of the two. **Cloudflare Radar keeps a defined series:** for HTML page requests, the human share was 42.7 percent in June 2026, 39.1 in September and 35.1 percent in October; Cloudflare does not say whether the majority claim rests on this series. The training share of AI crawler traffic fell from 52.7 percent in June to 44.0 in September and stood at 43.8 percent in October, while the share for search rose from 5.0 to 11.6 percent. **A forecast to go with it:** on the second-quarter earnings call of 6 August 2026, Cloudflare CEO Matthew Prince said non-human traffic could be as much as 1,000 times human traffic in five years, “humans will be a rounding error on the internet”; he added that he had called it wrong at every point along the way and named no metric. Several outlets attribute the line to the CFO. **Care when reusing:** secondary sources circulate the figure as “57.5 percent”; that number appears nowhere at Cloudflare.
 
 **Source:** Cloudflare, “Content Independence Day, one year on”, 1 July 2026 · data basis per the report: Cloudflare Radar and Investor Day 2026 · Cloudflare, “The Internet has a second audience”, 30 September 2026 ([the post](https://blog.cloudflare.com/agentic-web/)) · Cloudflare Radar, AI Insights, series “HTML page requests by client type” and “Crawl purpose”, monthly values June to October 2026, queried through the page’s data interface on 1 November 2026 ([Cloudflare Radar](https://radar.cloudflare.com/ai-insights)) · forecast: Cloudflare, Q2 2026 earnings call, 6 August 2026, Matthew Prince answering in the Q&A, per a third-party transcript ([transcript](https://allmind.ai/earnings/event/2942445)), retrieved 1 November 2026 · [Source](https://blog.cloudflare.com/agentic-internet-bot-report/)
+
+**Checked:** 1 November 2026
 
 **Grade:** Measurement · vendor · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -92,6 +100,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Anthropic, “Donating the Model Context Protocol and establishing the Agentic AI Foundation”, 9 December 2025, the originating source for both figures · Linux Foundation, press release on the founding of the Agentic AI Foundation, 9 December 2025, for the membership list ([press release](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation)) · own cross-check against the official registry registry.modelcontextprotocol.io on 10 September 2026 · MCP blog, post on the specification of 28 July 2026, David Soria Parra and Den Delimarsky ([MCP blog](https://blog.modelcontextprotocol.io/posts/2026-07-28/)), retrieved 1 November 2026 · [Source](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation)
 
+**Checked:** 1 November 2026
+
 **Grade:** Self-reported · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 
 **Permalink:** https://robert-haase.de/en/evidence.html#mcp-verbreitung
@@ -105,6 +115,8 @@ The collection does not map the state of the research, only the figures I needed
 **Why the overlap is not agreement:** Bain counts purchases “initiated, influenced, or completed” by agents and excludes only journeys using nothing but AI-assisted search or discovery. Morgan Stanley states no rule; its assistants search, compare prices and anticipate repeat purchases, with minimal user intervention. Recalculated: both imply roughly two trillion dollars of online retail, so the difference sits largely in the numerator. **What no figure says:** how much the agent closes itself. Bain’s closing line puts AI at “up to a quarter of transactions”, the same upper bound as the share figure, counted in transactions rather than sales. Both sell advice on this, neither gives a base or a method for 2030, only adoption figures are sourced, both figures cover the US only. **In detail:** As market shares, Morgan Stanley’s figure means a likely 10 percent and up to 20 percent in the optimistic case, Bain’s roughly 15 to 25 percent. Bain gave its figure nine days after Morgan Stanley.
 
 **Source:** Morgan Stanley Research, “Here Come the Shopping Bots”, house forecast for US online retail · 8 December 2025 · Bain & Company, Snap Chart “2030 Forecast: How Agentic AI Will Reshape US Retail” by Aaron Cheris, Mikey Vu, Stephanie Koszyk and Katherine Hall, house forecast for US online retail · 17 December 2025 · bain.com blocks automated retrieval, HTTP 403 on 10 September 2026, read in the archive capture of 17 December 2025 · [Archive capture](https://web.archive.org/web/20251217213656/https://www.bain.com/insights/2030-forecast-how-agentic-ai-will-reshape-us-retail-snap-chart/) · [Source](https://www.morganstanley.com/insights/articles/agentic-commerce-market-impact-outlook)
+
+**Checked:** 10 September 2026
 
 **Grade:** Forecast · not comparable · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 
@@ -120,6 +132,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** The CMO Survey, 35th edition, conducted by Christine Moorman at Duke University’s Fuqua School of Business, sponsored by Duke, Deloitte and the American Marketing Association · 2,111 marketing leaders at U.S. for-profit companies invited, 308 responses, 14.6 percent response rate, 191 of them to this question, 97 percent VP level or above · fielded 7 to 29 January 2026, report published April 2026 · Highlights Report page 21 (AI and machine learning) and page 23 (generative AI), figures in the Topline Report page 11, sector cell sizes in the Firm and Industry Breakout Report pages 35 and 44 · generative AI values for spring and autumn 2024 (7.0 and 11.1 percent) in the Highlights Report Fall 2024, page 34 · [Highlights Report Fall 2024](https://cmosurvey.org/wp-content/uploads/2024/11/The_CMO_Survey-Highlights_and_Insights_Report-Fall_2024.pdf) · [Breakout Report](https://cmosurvey.org/wp-content/uploads/2026/03/The_CMO_Survey-Firm_and_Industry_Breakout_Report-2026-1.pdf) · [Source](https://cmosurvey.org/wp-content/uploads/2026/04/The_CMO_Survey-Highlights_and_Insights_Report-2026.pdf)
 
+**Checked:** 10 September 2026
+
 **Grade:** Survey · university · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
 **Permalink:** https://robert-haase.de/en/evidence.html#cmo-ki-anteil
@@ -133,6 +147,8 @@ The collection does not map the state of the research, only the figures I needed
 **What the number actually covers:** Percent of what stays open, and the report names neither unit nor period nor the statistic used. The only definition put to respondents was “Information that can be captured, quantified and analyzed”. On pages 3 and 12 it reads as a fact, only the regional and country sections from page 10 onwards reveal it as an estimate: US 56 percent, Germany 53, China 50 “compared with a global 55 percent”. An estimate across organisations is not a share of any total, and 1,357 is the sum of the market samples, while the report says 1,300 respondents. **What gets routinely mixed in with it:** 60 percent of respondents say half or more of their data is dark, 33 percent say 75 percent or more. Those are shares of respondents, not shares of data. Splunk still circulates the figure without a year, on 26 March 2025 as “recent” and there without a sample either.
 
 **Source:** TRUE Global Intelligence (FleishmanHillard) for Splunk, The State of Dark Data, 1,357 respondents from IT and business across seven countries · fielded October 2018 to January 2019, report May 2019 · [Source](https://www.splunk.com/content/dam/splunk2/en_us/gated/white-paper/the-state-of-dark-data.pdf)
+
+**Checked:** 10 September 2026
 
 **Grade:** Survey · vendor, usually miscited · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 
@@ -148,6 +164,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** The CMO Survey, 35th edition, run at the Fuqua School of Business, Duke University, sponsored by Duke, Deloitte and the American Marketing Association · Topline Report 2026, page 12, answer option “GEO (i.e., Generative Engine Optimization to get content to appear in AI-generated search results)”: 78 of 188 cases, 41.5 percent, plus or minus 7.1 percentage points · 308 respondents out of 2,111 marketing leaders contacted at US for-profit companies · fielded 7 to 29 January 2026 · take care when looking it up: the row above, “Predictive analytics for customer insights”, carries the same 41.5 percent and likewise 78 cases · [Source](https://cmosurvey.org/wp-content/uploads/2026/03/The_CMO_Survey-Topline_Report-2026.pdf)
 
+**Checked:** 10 September 2026
+
 **Grade:** Survey · university · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
 **Permalink:** https://robert-haase.de/en/evidence.html#geo-verbreitung
@@ -161,6 +179,8 @@ The collection does not map the state of the research, only the figures I needed
 **What the figures do not say:** They measure where work sits, not whether it gets better or more on-brand. An industry association surveys its own members, participation is voluntary, and respondents may belong to the in-house agency themselves. **Careful with the 65 percent:** The ANA states a base for each question, regularly smaller than the participant count. In 2018 the base for this question was 166 of 412 respondents; for 2023 it is not published and must not be applied to the 162 participants. The gap between 70 and 65 percent carries no turning point: the interval runs from 63 to 77 percent in 2018 and, on at most 162 answers, from 58 to 72 percent in 2023, and the waves differ in size. The ANA report of June 2026 does not continue the series, it surveys award jurors; the next member wave would be 2028.
 
 **Source:** Association of National Advertisers, member survey “The Continued Rise of the In-House Agency: 2023 Edition”, 162 respondents, fielded February and March 2023 · press release of 2 May 2023, the report itself sits behind the membership wall · comparison values and per-question bases from the predecessor report of October 2018, 412 respondents, 57 pages · [Predecessor report](https://www.ana.net/content/show/id/pr-2018-inhouse-rising) · [Source](https://www.ana.net/content/show/id/79185)
+
+**Checked:** 10 September 2026
 
 **Grade:** Survey · association · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -176,6 +196,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Graphite, growth agency · about 55,400 English-language articles randomly drawn from Common Crawl, carrying article markup and at least 100 words, published between January 2020 and March 2026 · classified by averaging three detectors (Pangram, Copyleaks, GPTZero), whose false positive rates of 1.844, 1.836 and 1.355 percent were measured on about 15,700 articles from the same sample published before ChatGPT · quarterly data openly available · May 2026 · [Source](https://graphite.io/five-percent/research/ai-now-writes-as-many-online-articles-as-humans-do)
 
+**Checked:** 10 September 2026
+
 **Grade:** Measurement · vendor · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
 **Permalink:** https://robert-haase.de/en/evidence.html#ki-anteil-artikel
@@ -189,6 +211,8 @@ The collection does not map the state of the research, only the figures I needed
 **What the numbers do not say:** They count clicks arriving with an identifiable AI referral source, not how often a brand is named in answers. Google AI Mode sits outside the two values that address it: Semrush tracks it as a separate channel at 0.01 percent, and Conductor notes that Google Analytics does not separate it from organic traffic. **Why the three values do not belong side by side:** Contentsquare measures 6,500 websites worldwide, Semrush more than 50,000 worldwide, Conductor 1,215 of its own customer domains in the US and calls its figures averages. The near eightfold gap between them, 0.14 to 1.08 percent, is largely a question of who was measured. All three sell analytics tools; Contentsquare and Conductor measure their own customer base, Semrush estimates from a bought-in clickstream panel. None of the values is independently audited. **A fourth measurement on a different base:** the SEO consultant Marie Haynes analysed twelve months of Google Analytics data from 100 websites with more than 145 million sessions: ChatGPT brought 0.62 percent as many sessions as organic Google search, all language models together 0.73 percent. That is a ratio to Google search, not a share of total traffic. Visitors from ChatGPT converted more often (13.8 against 3.02 percent, at the 55 sites that track conversions), yet Google search still brought 96.5 percent of all measured conversions.
 
 **Source:** Contentsquare, 2026 Digital Experience Benchmarks, 99 billion sessions and 6,500 websites worldwide, fourth quarter 2024 against fourth quarter 2025 · 29 January 2026 · Semrush, Traffic & Market Toolkit, more than 50,000 websites and 17 industries worldwide, January to December 2025 · 27 April 2026 · Conductor, AEO/GEO Benchmarks, traffic section from 1,215 of its own enterprise customer domains in the US, more than 3.3 billion sessions, 35.7 million of them from language models and chatbots, May to September 2025 · last updated 6 July 2026 · Marie Haynes, “GEO is a distraction”, 21 October 2026, 100 websites, more than 145 million sessions, twelve months without an exact period ([Marie Haynes](https://mariehaynes.com/geo-is-a-distraction/)), retrieved 1 November 2026 · [Source](https://www.semrush.com/blog/traffic-channel-mix-study/)
+
+**Checked:** 1 November 2026
 
 **Grade:** Measurement · vendor · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -204,6 +228,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Netcraft, guide to detecting and disrupting phishing websites, the vendor’s own operations from March 2024 to March 2025 · 12 December 2025, last modified 12 March 2026 · [Source](https://www.netcraft.com/guide/phishing-website-detection-disruption)
 
+**Checked:** 10 September 2026
+
 **Grade:** Self-reported · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 
 **Permalink:** https://robert-haase.de/en/evidence.html#markenklone
@@ -217,6 +243,8 @@ The collection does not map the state of the research, only the figures I needed
 **What the number does not say:** It counts not searches but visits and sessions: a Google visit 6.7 page views on average, an app session an unknown number of prompts. And unevenly: search engines web only, AI web and app. Search apps it excludes as “relatively low”, without a figure, though 83 percent of AI use is in apps. Of AI, only the 52 percent of “asking” count, which the authors call an upper bound. The 71 percent are Google Search and Gemini combined; per day the growth is 23.1, not 26. It cites those same 26 percent elsewhere for 2025 against 2024, where its open raw data yields 17.3. **Where the data comes from:** Similarweb estimates without server measurement, validated only for the search engine figures, across eight websites, only as a trend correlation; the AI figures not against first-party data at all. The author sells visibility in search engines and AI answers and discloses that calling both large serves him.
 
 **Source:** Graphite (Ethan Smith) · analysis of Similarweb estimates for web visits and app sessions worldwide, July 2020 to December 2025, raw data public · March 2026 · [Source](https://graphite.io/five-percent/research/ai-is-much-bigger-than-you-think)
+
+**Checked:** 10 September 2026
 
 **Grade:** Measurement · vendor, estimated data · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 
@@ -232,6 +260,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** GWA KI-Whitepaper 2026, "KI-Studien" section, question 6 · 170 executives at German companies with budget and decision authority · 1 to 9 April 2026 · descriptive online survey with self-reports · conducted by Handelsblatt Research Institute and techconsult in cooperation with GWA · [Source](https://www.gwa.de/content/uploads/2026/09/GWA-KI-Whitepaper-2026-KI-Studien.pdf)
 
+**Checked:** 17 September 2026
+
 **Grade:** Survey · association · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
 **Permalink:** https://robert-haase.de/en/evidence.html#insourcing-absicht
@@ -245,6 +275,8 @@ The collection does not map the state of the research, only the figures I needed
 **What the figures do not say:** Both are self-assessments, not a test and not a comparison with actual use. The two questions are not comparable: one's own maturity is asked in three steps, beginner, advanced, expert, the industry's level of knowledge on a scale from 1 for very poor to 5 for very good; there is no conversion between them. That the same people rate themselves above their surroundings is plausible, it is not measured. The 3.8 percent are three agencies. 78 answers from within an association, given voluntarily; those who take part are working on the topic. The comparison with the previous wave of 2024/25 does not hold, that sample was smaller and differently composed (n = 52). **In detail:** 71.8 percent rate their agency as “advanced”, 24.4 percent as “expert” and 3.8 percent as “beginner”. The industry’s level of knowledge is rated at 2 by 19.2 percent and at 4 by 23.1 percent; nobody picks the extremes 1 or 5.
 
 **Source:** GWA KI-Whitepaper 2026, "KI-Studien" section · 78 executives from GWA member agencies · 12 February to 6 March 2026 · descriptive online survey with self-reports · published by GWA Tech & Innovation Forum · questions: "How would you rate your agency's current level of AI maturity?" and "How do you rate the current average level of AI knowledge across the agency industry in the DACH region?" · [Source](https://www.gwa.de/content/uploads/2026/09/GWA-KI-Whitepaper-2026-KI-Studien.pdf)
+
+**Checked:** 17 September 2026
 
 **Grade:** Survey · association · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -260,6 +292,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Forrester, Ian Bruce, “New Analysis Suggests The CMO’s Role In The Fortune 500 Is At A Crossroads”, blog post of 7 July 2026, third annual analysis · full report “The Representation And Tenure Of Fortune 500 CMOs in 2026” for clients only · retrieved 23 September 2026 · [Source](https://www.forrester.com/blogs/new-analysis-suggests-the-cmo-role-in-the-fortune-500-is-at-a-crossroads/)
 
+**Checked:** 23 September 2026
+
 **Grade:** Measurement · analyst firm, method not disclosed · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 
 **Permalink:** https://robert-haase.de/en/evidence.html#cmo-titel-schwindet
@@ -273,6 +307,8 @@ The collection does not map the state of the research, only the figures I needed
 **What the number does not say:** it is a vendor forecast, not a measurement, and growth from a small base. The release does not say what share of total traffic AI visits make up; the entry on the AI traffic share puts it at fractions of a percent up to just over one percent. The 69 percent is self-report, not a measured return rate, and only the US is covered. **Self-interest:** with the LLM Optimizer, Adobe itself sells a tool meant to show how a brand appears in AI-driven search. **In detail:** In a survey of 5,000 consumers in July 2026, 77 percent of those who had used AI for online shopping said they felt more confident in their purchase; 69 percent said they were less likely to return such purchases.
 
 **Source:** Adobe, press release “Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY”, 28 September 2026 · basis according to Adobe: Adobe Analytics with more than one trillion visits to US retail sites, 100 million SKUs and 18 product categories, plus a survey of 5,000 consumers in July 2026 · retrieved 28 September 2026 · [Adobe on the LLM Optimizer, 20 April 2026](https://news.adobe.com/news/2026/04/adobe-introduces-brand-visibility-solution) · [Source](https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record)
+
+**Checked:** 28 September 2026
 
 **Grade:** Forecast · vendor · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 
@@ -288,6 +324,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Pew Research Center, Michelle Faverio, “Why Don’t Some People Use Chatbots?”, 9 October 2026 · American Trends Panel, 5,119 US adults, surveyed 17 to 23 February 2026 · retrieved 15 October 2026 · [Source](https://www.pewresearch.org/short-reads/2026/10/09/why-dont-some-people-use-chatbots/)
 
+**Checked:** 15 October 2026
+
 **Grade:** Survey · research institute · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
 **Permalink:** https://robert-haase.de/en/evidence.html#chatbot-nichtnutzung
@@ -301,6 +339,8 @@ The collection does not map the state of the research, only the figures I needed
 **What the number does not say:** the press release does not define what counts as an AI initiative; tools, staff and agency services may all be in it. These are self-reports from 401 marketing leaders in North America, the United Kingdom and Europe, most of them at companies with more than 1 billion dollars in annual revenue; for smaller companies the figure says little. The full report is reserved for Gartner clients, only the press release is public, and Gartner itself sells advice on AI. **What follows:** the money for AI comes from a budget that is not growing, so according to Gartner from reallocation. The entry on the AI share of marketing time measures something else, the estimated share of time at US companies. **In detail:** Organisations with mature AI capabilities spend 21.3 percent of their marketing budget on AI and have budgets of 8.9 percent of revenue. 70 percent call becoming an AI leader a critical goal for 2026; just as many say their processes are not mature enough for it. The survey ran from January to March 2026.
 
 **Source:** Gartner, press release “Gartner 2026 CMO Spend Survey Finds CMOs Allocate 15.3% of Marketing Budgets to AI, But Only 30% Are Ready to Scale AI Capabilities”, London, 11 May 2026 · CMO Spend Survey 2026, 401 marketing leaders in North America, the United Kingdom and Europe, January to March 2026 · retrieved 20 October 2026 · [Source](https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-2026-cmo-spend-survey-finds-cmos-allocate-15-point-3-percent-of-marketing-budgets-to-ai-but-only-30-percent-are-ready-to-scale-ai-capabilities)
+
+**Checked:** 20 October 2026
 
 **Grade:** Survey · analyst firm · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -316,6 +356,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** McKinsey, Aurélia Bettati, Jesko Perrey et al., “Past forward: The modern rethinking of marketing’s core”, State of Marketing Europe 2026 report, 20 November 2025 · survey of 500 marketing decision-makers in five countries, complemented by expert interviews, methodology in the box “About our research” · retrieved 20 October 2026 · [Source](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/past-forward-the-modern-rethinking-of-marketings-core)
 
+**Checked:** 20 October 2026
+
 **Grade:** Survey · consultancy · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
 **Permalink:** https://robert-haase.de/en/evidence.html#marketing-prioritaeten
@@ -329,6 +371,8 @@ The collection does not map the state of the research, only the figures I needed
 **What the number does not say:** who pays how much. Reddit names neither the partners nor individual amounts in the report. The much-quoted 60 million dollars a year from Google rests on anonymous sources: Bloomberg reported the deal first without naming the buyer; Reuters attributed it to Google and based the annual sum on a single source; Reddit and Google declined to comment. **What follows:** revenue from content licensing can be read in a mandatory filing. It is growing, but it is small and depends on two contracts, which according to Reddit may not be renewed or may be renewed on less favourable terms.
 
 **Source:** Reddit, Inc., Form 10-K for fiscal year 2025, February 2026, revenue note (other revenue 140.0 million dollars, total revenue 2.2 billion) and risk factors on licensing · Reuters, Anna Tong, Echo Wang and Martin Coulter, “Exclusive: Reddit in AI content licensing deal with Google, sources say”, 22 February 2024, syndicated by Yahoo ([Reuters report](https://tech.yahoo.com/ai/articles/exclusive-reddit-ai-content-licensing-041012503.html)) · retrieved 1 November 2026 · [Source](https://www.sec.gov/Archives/edgar/data/1713445/000171344526000022/rddt-20251231.htm)
+
+**Checked:** 1 November 2026
 
 **Grade:** Annual report · audited · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
@@ -344,6 +388,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Pablo Villalobos, Anson Ho, Jaime Sevilla, Tamay Besiroglu, Lennart Heim and Marius Hobbhahn, “Will we run out of data? Limits of LLM scaling based on human-generated data”, Epoch AI, 6 June 2024, arXiv 2211.04325 · retrieved 1 November 2026 · [Source](https://epoch.ai/publications/will-we-run-out-of-data-limits-of-llm-scaling-based-on-human-generated-data)
 
+**Checked:** 1 November 2026
+
 **Grade:** Forecast · research institute · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 
 **Permalink:** https://robert-haase.de/en/evidence.html#trainingsdaten-vorrat
@@ -357,6 +403,8 @@ The collection does not map the state of the research, only the figures I needed
 **What the figure does not say:** this is the Head of Brand Design's own account in a LinkedIn post, checked by nobody. What is counted is use, not whether the results were used or fit the brand. **What stays open** is the form in which the brand rules are stored, who approves results, and which year is meant; from context it is 2026. It is a single company with its own team of designers and engineers.
 
 **Source:** Christian W., Head of Brand Design at Block, LinkedIn post of 11 November 2026, checked 12 November 2026 · [Source](https://www.linkedin.com/posts/widlic_excited-to-finally-share-brand-hub-it-brings-ugcPost-7526395419313225729-yZJn/)
+
+**Checked:** 12 November 2026
 
 **Grade:** Self-reported · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 
@@ -372,6 +420,8 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Deloitte AI Institute: "State of AI in the Enterprise: The untapped edge", January 2026, pp. 4 and 8 · survey of 3,235 leaders (director to C-suite, split equally between IT and line of business) in 24 countries, August and September 2025 · accessed 25 November 2026 · [Source](https://www.deloitte.com/content/dam/assets-shared/docs/about/2025/state-of-ai-2026-global.pdf)
 
+**Checked:** 25 November 2026
+
 **Grade:** Survey · consultancy · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
 **Permalink:** https://robert-haase.de/en/evidence.html#ki-zugang-nutzung
@@ -385,6 +435,8 @@ The collection does not map the state of the research, only the figures I needed
 **What the number does not say:** how large the market is or how many of these tools are in use. G2 counts listings on its own platform and does not say what counts as a product; a listing is neither a customer nor revenue. The “over 2,000%” G2 advertises is the step from seven to more than 150, growth from almost nothing. The counter has an interest: the figures appear in G2’s own posts about its category, and according to Gartner G2 feeds AI visibility data from Profound, one of the vendors, into its own dashboards. **How far counts diverge:** Gartner’s Market Guide names 14 representative and 53 sample vendors, explicitly not an exhaustive list, selected by client interest, previous research and market presence. **What the tools measure:** by Gartner’s definition they continuously run many brand-relevant prompts across several platforms, read every generated answer and compare mentions of the brand and its competitors. How much such answers vary from run to run is shown in the entry on inconsistency. **On the name:** the Market Guide is not the first Gartner report to use it; it itself recommends the earlier “Innovation Insight: Assess AEO and GEO With Answer Engine Visibility Tools”. The name is therefore older than March 2026.
 
 **Source:** G2, Emily Malis Greathouse, “Inside the 2,000% Growth of the AEO Software Category on G2”, 30 January 2026 · G2, Noor Hamouda, “G2 Data Solutions’ Market Movers in Answer Engine Optimization (AEO) Software”, 1 April 2026 ([G2, April 2026](https://company.g2.com/news/g2-data-solutions-market-movers-in-answer-engine-optimization-aeo-software)) · Gartner, Noam Dorros, Isoke Mitchell and Serena Philip, “Market Guide for Answer Engine Visibility Tools”, 9 March 2026, ID G00841100, tables 1 and 2, read in the reprint distributed by Siteimprove ([Market Guide](https://discover.siteimprove.com/hubfs/PDF%20Assets/Integration%20pages/Gartner_Market_Guide_2026_AEO.pdf)) · G2’s own figures about its own platform, with no counting rule; the G2 category page and gartner.com reject automated requests, no count after April 2026 has been checked · read on 5 December 2026 · [Source](https://company.g2.com/news/inside-the-2000-percent-growth-of-the-aeo-software-category-on-g2)
+
+**Checked:** 5 December 2026
 
 **Grade:** Self-reported · method not disclosed · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 

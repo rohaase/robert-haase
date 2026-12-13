@@ -7,7 +7,7 @@
     "@id": "https://robert-haase.de/#person"
   },
   "datePublished": "2026-08-28",
-  "dateModified": "2026-12-13T20:57:01+01:00",
+  "dateModified": "2026-12-13T21:17:17+01:00",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "citationNote": "Bitte die Primärquelle zitieren, nicht diese Seite.",
   "note": "Aus der Seite erzeugt; weichen beide voneinander ab, gilt die Seite. Das Datum eines Eintrags steht in appearance.name und sourceText, weil die Einträge verschiedene Datumsarten tragen: Veröffentlichung, Erhebungszeitraum, Abruf. sourceText enthält auch die Linktexte, die appearance.name auslässt.",
@@ -496,12 +496,13 @@
   "method": {
     "name": "Wie diese Sammlung entsteht",
     "encodingFormat": "text/markdown",
-    "text": "Jede Zahl wird bis zu der Stelle zurückverfolgt, die sie erhoben hat, nicht bis zu dem Artikel, der sie zitiert. Auf dem Weg durch die Weitergaben verlieren Zahlen zuerst ihre Bezugsgröße, dann ihre Einschränkung, zuletzt ihre Herkunft. Ist eine Zahl nur über einen Dritten zugänglich, steht dieser Mittler in der Quellenzeile. Eigene Messungen tragen ihre Methode mit, unabhängig gegengeprüft sind sie bisher nicht.\n\n**Die Grenze gehört zur Zahl.** Der häufigste Fehler ist nicht die falsche Zahl, sondern die richtige mit einer Aussage, die weiter geht als der Beleg. Deshalb hat jeder Eintrag zwei Teile, und der zweite ist der wichtigere. Über jeder Zahl steht, was für ein Beleg sie ist und wer ihn erhoben hat, von der begutachteten Studie bis zur Selbstauskunft. Die Farbe zeigt, wie weit sie trägt.\n\nWas der Prüfung nicht standhält, kommt nicht herein oder wieder heraus, auch aus meinen eigenen Artikeln. In einem davon stand, 44 Prozent der US-Onlinekäufer begännen ihre Kaufreise im Sprachmodell, zugeschrieben an Bain. Bain nennt zwei andere Zahlen, 17 Prozent und 30 bis 45 Prozent, die unterwegs zu einer verschmolzen waren. Beide stehen jetzt hier, die 44 nicht.\n\nDiese Seite altert. Jeder Eintrag trägt sein Datum, überholte Zahlen werden ersetzt und nicht still gelöscht. Wenn du einen Fehler findest: [schreib mir](mailto:hallo@robert-haase.de), ich korrigiere und vermerke das Datum.\n\nDie Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich für eigene Texte gebraucht habe. Verwendung frei mit Quellenangabe. Verlinke im Zweifel die Primärquelle, nicht diese Seite."
+    "text": "Jede Zahl wird bis zu der Stelle zurückverfolgt, die sie erhoben hat, nicht bis zu dem Artikel, der sie zitiert. Auf dem Weg durch die Weitergaben verlieren Zahlen zuerst ihre Bezugsgröße, dann ihre Einschränkung, zuletzt ihre Herkunft. Ist eine Zahl nur über einen Dritten zugänglich, steht dieser Mittler in der Quellenzeile. Eigene Messungen tragen ihre Methode mit, unabhängig gegengeprüft sind sie bisher nicht.\n\n**Die Grenze gehört zur Zahl.** Der häufigste Fehler ist nicht die falsche Zahl, sondern die richtige mit einer Aussage, die weiter geht als der Beleg. Deshalb hat jeder Eintrag zwei Teile, und der zweite ist der wichtigere. Über jeder Zahl steht, was für ein Beleg sie ist und wer ihn erhoben hat, von der begutachteten Studie bis zur Selbstauskunft. Die Farbe zeigt, wie weit sie trägt.\n\nWas der Prüfung nicht standhält, kommt nicht herein oder wieder heraus, auch aus meinen eigenen Artikeln. In einem davon stand, 44 Prozent der US-Onlinekäufer begännen ihre Kaufreise im Sprachmodell, zugeschrieben an Bain. Bain nennt zwei andere Zahlen, 17 Prozent und 30 bis 45 Prozent, die unterwegs zu einer verschmolzen waren. Beide stehen jetzt hier, die 44 nicht.\n\nDiese Seite altert. Jeder Eintrag trägt das Datum, an dem zuletzt eine seiner Quellen im Original gelesen wurde („Geprüft am“); ändert sich nur der Wortlaut, bleibt das Datum. Überholte Zahlen werden ersetzt und nicht still gelöscht. Wenn du einen Fehler findest: [schreib mir](mailto:hallo@robert-haase.de), ich korrigiere und vermerke das Datum.\n\nDie Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich für eigene Texte gebraucht habe. Verwendung frei mit Quellenangabe. Verlinke im Zweifel die Primärquelle, nicht diese Seite."
   },
   "claims": [
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#llmstxt-abrufe",
+      "dateModified": "2026-08-28",
       "text": "Laut Ahrefs erhielten von rund 38.000 Domains mit einer llms.txt 97 Prozent im Mai 2026 keinerlei Abruf der Datei.",
       "appearance": {
         "@type": "CreativeWork",
@@ -529,6 +530,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#llmstxt-wirkung",
+      "dateModified": "2026-08-28",
       "text": "Bei knapp 300.000 von SE Ranking untersuchten Domains fand sich kein Zusammenhang zwischen einer llms.txt und der Häufigkeit, mit der eine Domain in KI-Antworten als Quelle auftauchte.",
       "appearance": {
         "@type": "CreativeWork",
@@ -556,6 +558,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#google-leitfaden",
+      "dateModified": "2026-08-28",
       "text": "Google erklärt llms.txt, Spezial-Markup und eigenes Chunking für die KI-Suche ausdrücklich für nicht nötig.",
       "appearance": {
         "@type": "CreativeWork",
@@ -583,6 +586,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#json-ld-test",
+      "dateModified": "2026-08-28",
       "text": "In einem Test von Ahrefs bewegten sich 1.885 Seiten, die JSON-LD ergänzten, gegenüber 4.000 Kontrollseiten kaum: bei ChatGPT und Google AI Mode kein von null unterscheidbarer Effekt, bei den AI Overviews ein statistisch signifikanter Rückgang um 4,6 Prozent.",
       "appearance": {
         "@type": "CreativeWork",
@@ -610,6 +614,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#mentions-vs-backlinks",
+      "dateModified": "2026-08-28",
       "text": "Laut Ahrefs korrelieren Erwähnungen durch Dritte mit der Sichtbarkeit in KI-Antworten deutlich stärker als die klassischen Größen der eigenen Website: 0,66 bis 0,74 gegen 0,27 bis 0,33 für die Domain-Autorität und 0,19 für die Zahl der eigenen Seiten.",
       "appearance": {
         "@type": "CreativeWork",
@@ -637,6 +642,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#inkonsistenz",
+      "dateModified": "2026-12-13",
       "text": "In einem Versuch von SparkToro und Gumshoe.ai lag die Wahrscheinlichkeit, auf dieselbe Frage zweimal dieselbe Markenliste zu bekommen, unter eins zu hundert.",
       "appearance": {
         "@type": "CreativeWork",
@@ -668,6 +674,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#pew-klicks",
+      "dateModified": "2026-08-28",
       "text": "Laut Pew Research Center klicken Nutzer bei 8 Prozent der Besuche auf ein klassisches Suchergebnis, wenn eine KI-Zusammenfassung erscheint, ohne Zusammenfassung bei 15 Prozent. Verglichen werden dabei verschiedene Suchanfragen, eine Ursache belegt die Zahl nicht.",
       "appearance": {
         "@type": "CreativeWork",
@@ -695,6 +702,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#aio-klickrate",
+      "dateModified": "2026-09-06",
       "text": "Laut Ahrefs liegt die Klickrate der ersten organischen Position rund 58 Prozent niedriger, wenn eine KI-Zusammenfassung über den Ergebnissen steht. Auf Position 2 sind es 50,8 Prozent, auf Position 3 46,4 Prozent.",
       "appearance": {
         "@type": "CreativeWork",
@@ -722,6 +730,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#seer-klickrate",
+      "dateModified": "2026-09-21",
       "text": "In Daten von Seer Interactive fiel die organische Klickrate bei informationsgetriebenen Anfragen mit KI-Zusammenfassung von 1,76 auf 0,61 Prozent, also um 61 Prozent. Bei Anfragen ohne Zusammenfassung fiel sie im selben Zeitraum von 2,74 auf 1,62 Prozent, also um 41 Prozent.",
       "appearance": {
         "@type": "CreativeWork",
@@ -753,6 +762,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#reddit-zitate",
+      "dateModified": "2026-11-12",
       "text": "Laut dem Anbieterpanel von Promptwatch fiel Reddits Anteil an ChatGPTs Quellenangaben binnen weniger Tage von 3,83 auf 0,52 Prozent; ein zweites Anbieterpanel, Otterly.ai, zählt im selben Fenster einen Rückgang der täglichen Reddit-Zitate von 497 auf 132, bei um 3,5 Prozent gestiegenem Gesamtzitatvolumen.",
       "appearance": {
         "@type": "CreativeWork",
@@ -800,6 +810,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#geo-40-prozent",
+      "dateModified": "2026-08-28",
       "text": "Die meistzitierte Zahl der KI-Sichtbarkeits-Branche, „bis zu 40 Prozent mehr Sichtbarkeit“, stammt aus einem Laboraufbau von Forschenden um Aggarwal mit einem inzwischen abgelösten Modell und misst eine eigens definierte Kennzahl.",
       "appearance": {
         "@type": "CreativeWork",
@@ -827,6 +838,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#ebu-nachrichten",
+      "dateModified": "2026-08-28",
       "text": "In einer Untersuchung der European Broadcasting Union und der BBC hatten 45 Prozent der Antworten von vier KI-Assistenten zu Nachrichtenfragen mindestens einen erheblichen Mangel. Bei 31 Prozent lag er in der Quellenbehandlung.",
       "appearance": {
         "@type": "CreativeWork",
@@ -854,6 +866,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#aio-top10-uneinig",
+      "dateModified": "2026-09-10",
       "text": "Wie viele der in Googles KI-Übersichten zitierten Quellen zugleich organisch in den Top 10 stehen, messen die beiden großen Anbieter unvereinbar: BrightEdge rund 17 Prozent im Mittel über Februar 2025 bis Februar 2026, Ahrefs 37,1 Prozent in seiner Erhebung vom 2. März 2026.",
       "appearance": {
         "@type": "CreativeWork",
@@ -885,6 +898,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#llmstxt-nutzen",
+      "dateModified": "2026-09-10",
       "text": "Laut Mintlify arbeiteten auf 20 Doku-Websites zwei Coding-Agenten deutlich sparsamer, sobald deren Unterseiten ganz oben auf die llms.txt verwiesen. Claude Code brauchte im Mittel 25,4 statt 30,8 Sekunden und 175.000 statt 215.000 Tokens je Aufgabe, Codex 45,1 statt 57,1 Sekunden und 115.000 statt 156.000. Das sind 18 bis 26 Prozent weniger.",
       "appearance": {
         "@type": "CreativeWork",
@@ -912,6 +926,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#markenstatur-sichtbarkeit",
+      "dateModified": "2026-09-10",
       "text": "Fragt man KI-Suchsysteme nach einer Kategorie, ohne den Markennamen zu nennen, erscheinen laut einer Messung von Ranqo-Mitgründer Pratyush Kumar global bekannte Marken im ersten Messlauf im Schnitt in 72,9 Prozent der Antworten, etablierte Mittelstands- und Regionalmarken in 43,6 Prozent, kleine und Nischenmarken in 11,4 Prozent.",
       "appearance": {
         "@type": "CreativeWork",
@@ -939,6 +954,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#zitier-position",
+      "dateModified": "2026-09-10",
       "text": "Laut einer Auswertung von Kevin Indig mit Daten von Gauge stammen von 18.012 Zitierungen ChatGPTs aus Webseiten 44,2 Prozent aus den ersten 30 Prozent des Textes. Der mittlere Abschnitt, mit 40 Prozent Textlänge der breiteste, trägt 31,1 Prozent, der Schluss 24,7 Prozent.",
       "appearance": {
         "@type": "CreativeWork",
@@ -966,6 +982,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#leere-buttons",
+      "dateModified": "2026-08-28",
       "text": "Auf 30,6 Prozent von einer Million untersuchten Startseiten fanden sich Buttons ohne zugänglichen Namen, auf 51 Prozent Formularfelder ohne Beschriftung.",
       "appearance": {
         "@type": "CreativeWork",
@@ -993,6 +1010,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#agent-ready",
+      "dateModified": "2026-08-28",
       "text": "In einem kontrollierten Versuch von Elnaffar und Rashidi erreichten drei Browser-Agenten auf der agentenfreundlich gebauten Fassung eine strikte Erfolgsquote von 89,3 Prozent gegenüber 49,3 Prozent auf der Ausgangsfassung.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1020,6 +1038,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#a11y-cua",
+      "dateModified": "2026-08-28",
       "text": "Die vielzitierte Zahl vom Absturz der Agenten-Erfolgsquote von 78 auf 42 Prozent stammt aus der Studie A11y-CUA, die keine einzige Website verändert hat.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1047,6 +1066,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#javascript",
+      "dateModified": "2026-08-28",
       "text": "Laut Search Engine World führen sieben verbreitete KI-Assistenten aus den USA beim nutzerausgelösten Abruf kein JavaScript aus und werten nur das rohe HTML aus. Fünf andere tun es.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1074,6 +1094,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#lighthouse",
+      "dateModified": "2026-12-13",
       "text": "Lighthouse führt seit Version 13.3.0 vom 7. Mai 2026 eine Kategorie „Agentic Browsing“ in der Standardkonfiguration.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1109,6 +1130,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#a11y-tree",
+      "dateModified": "2026-08-28",
       "text": "Google nennt drei Wege, auf denen Agenten eine Seite wahrnehmen: Bildschirmfotos, rohes HTML und den Accessibility-Baum. Moderne Agenten kombinieren sie.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1136,6 +1158,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#astryx-agenten",
+      "dateModified": "2026-09-06",
       "text": "Meta hat sein acht Jahre intern gewachsenes Designsystem im Juni 2026 als Open Source veröffentlicht und begründet dessen Bauweise ausdrücklich mit Agenten: Designsysteme seien historisch für den menschlichen Gebrauch entworfen worden, und da immer mehr Code von Agenten geschrieben werde, müsse man ihre Struktur neu denken.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1163,6 +1186,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#designsysteme-maschinenschnittstelle",
+      "dateModified": "2026-09-17",
       "text": "Von 21 Open-Source-Designsystemen, die Kaelig Deloumeau-Prigent untersucht hat, liefern 18 einen herstellereigenen MCP-Server, 18 offizielle Agent Skills und 15 eine llms.txt. Die Erhebung fasst das so zusammen: „Nobody is still arguing about whether to ship a machine interface.“",
       "appearance": {
         "@type": "CreativeWork",
@@ -1190,6 +1214,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#gitlab-markenrepo",
+      "dateModified": "2026-09-10",
       "text": "GitLab pflegt Markenstimme, Namensregeln, Markenzeichen-Richtlinien, Werte und Mission als Markdown-Dateien in einem öffentlichen Repository, jede Änderung mit Datum, Klarnamen und schriftlicher Begründung. Am 22. Mai 2025 reichte Senior Brand Managerin Betsy Bula die Neufassung der drei Merkmale der Markenpersönlichkeit ein.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1221,6 +1246,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#aipref",
+      "dateModified": "2026-12-13",
       "text": "Ein einheitlicher Standard dafür, wie Websites die KI-Nutzung ihrer Inhalte erlauben oder untersagen, existiert bis heute nicht.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1272,6 +1298,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#checkout-rueckbau",
+      "dateModified": "2026-11-01",
       "text": "Den Kauf im Chat hat OpenAI gut fünf Monate nach dem Start zurückgebaut, weil die erste Fassung von Instant Checkout nicht flexibel genug gewesen sei; Händler nutzen seitdem ihren eigenen Checkout. Seit Ende Oktober 2026 erwähnt OpenAIs Hilfeseite Instant Checkout nicht mehr; Google, Microsoft und Meta bieten Shopify-Händlern den Kauf im Kanal.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1311,6 +1338,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#airline-direktkanal",
+      "dateModified": "2026-08-28",
       "text": "In einem Test von Bain zur Flugsuche steuerten Sprachmodelle die Website der Airline nur in etwa fünf Prozent der Fälle direkt an. Bevorzugt wurden Buchungsportale.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1338,6 +1366,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#walmart-verhandlung",
+      "dateModified": "2026-08-28",
       "text": "Nach eigener Angabe des Anbieters Pactum lässt Walmart Lieferantenverhandlungen von einem KI-System führen: 2.000 Verhandlungen gleichzeitig, rund drei Prozent durchschnittliche Einsparung, drei von vier Lieferanten verhandeln lieber mit der Maschine als mit einem Menschen.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1365,6 +1394,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#journey-start",
+      "dateModified": "2026-10-16",
       "text": "Laut Bain nutzen 30 bis 45 Prozent der US-Verbraucher generative KI für Produktrecherche und Vergleich. 2026 wollen 24 Prozent der Online-Käufer ihren Weihnachtseinkauf auf einer KI-Plattform beginnen, 2025 waren es 17 Prozent.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1400,6 +1430,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#kaufentscheidung",
+      "dateModified": "2026-10-20",
       "text": "Laut Gartner würden nur 11 Prozent der Befragten einer KI die Kaufentscheidung überlassen, und das auch nur in Kategorien mit geringem Einsatz wie Körperpflege und Haushaltswaren.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1431,6 +1462,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#air-canada",
+      "dateModified": "2026-08-28",
       "text": "Air Canada haftet für die Zusage seines Chatbots. Die Verteidigung, der Bot sei für sein Handeln selbst verantwortlich, nannte der Entscheider „a remarkable submission“.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1462,6 +1494,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#cursor-bot",
+      "dateModified": "2026-08-28",
       "text": "Der Support-Agent von Cursor erfand eine Nutzungsregel, die es nie gab, und antwortete unter dem Namen „Sam“.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1493,6 +1526,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#ai-act",
+      "dateModified": "2026-11-01",
       "text": "Die Transparenzpflichten des EU AI Act für Chatbots und für KI-erzeugte Inhalte gelten seit dem 2. August 2026. Seit dem 2. Dezember 2026 gilt die maschinenlesbare Kennzeichnung auch für generative Systeme, die vorher in Verkehr gebracht wurden. Die Hochrisiko-Pflichten wurden auf den 2. Dezember 2027 und den 2. August 2028 verschoben.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1532,6 +1566,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#olg-hamm",
+      "dateModified": "2026-08-28",
       "text": "Das Oberlandesgericht Hamm hat rechtskräftig entschieden, dass ein Unternehmen für die irreführenden Aussagen seines eigenen KI-Chatbots unmittelbar haftet. Der Chatbot sei kein Dritter im Sinne des Gesetzes.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1563,6 +1598,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#machine-customers",
+      "dateModified": "2026-08-28",
       "text": "In einer Gartner-Befragung schätzen Vorstandschefs, dass bis 2030 15 bis 20 Prozent ihres Umsatzes von Maschinen als Kunden kommen.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1590,6 +1626,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#marktgroesse",
+      "dateModified": "2026-11-01",
       "text": "Die großen Nutzerzahlen der KI-Systeme stammen von den Anbietern selbst und sind nicht miteinander vergleichbar: OpenAI nennt 1,2 Milliarden wöchentliche Nutzer, zusammengezählt über alle eigenen Angebote, Google über eine Milliarde monatliche Nutzer für seinen AI Mode.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1629,6 +1666,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#ki-nutzung-deutschland",
+      "dateModified": "2026-08-28",
       "text": "Laut Statistischem Bundesamt nutzten 26 Prozent der deutschen Unternehmen ab zehn Beschäftigten 2025 KI-Technologien. Bei den großen Unternehmen ab 250 Beschäftigten sind es 57 Prozent, bei den kleinen 23 Prozent.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1656,6 +1694,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#dax-zutritt",
+      "dateModified": "2026-08-29",
       "text": "Nach eigener Messung von robert-haase.de weisen 12 von 160 angefragten Startseiten einen automatisierten Abruf mit aktiver Bot-Abwehr zurück, also 7,5 Prozent. Sie stammt bei zehn der zwölf Seiten von Akamai oder Cloudflare, bei Siemens und der Hannover Rück von Amazons CloudFront.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1681,6 +1720,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#dax-benennung",
+      "dateModified": "2026-08-29",
       "text": "Nach eigener Messung von robert-haase.de tragen auf 135 Startseiten deutscher Börsenunternehmen aus DAX, MDAX und SDAX 456 von 13.527 Bedienelementen keinen Namen im Accessibility-Baum, also 3,4 Prozent. Die Quote unterscheidet sich zwischen den drei Indizes kaum: DAX 3,1, MDAX 3,8, SDAX 3,3 Prozent.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1706,6 +1746,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#dax-landmarken",
+      "dateModified": "2026-08-30",
       "text": "Nach eigener Messung von robert-haase.de haben 52 von 135 Startseiten deutscher Börsenunternehmen keine Hauptinhalt-Landmarke. Für ein Programm, das die Seite liest, fehlt damit die Angabe, wo der Inhalt beginnt und die Navigation endet.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1731,6 +1772,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#dax-bilder",
+      "dateModified": "2026-09-10",
       "text": "Nach eigener Messung von robert-haase.de tragen auf 135 Startseiten aus DAX, MDAX und SDAX 1.662 von 3.979 Bildern, die Chrome im Accessibility-Baum ausweist, keinen Namen, also 41,8 Prozent. Unter den daraufhin nach Elementart untersuchten namenlosen Bildern sind 86 Prozent Inline-SVG-Grafiken und 13 Prozent klassische img-Elemente.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1756,6 +1798,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#verlage-robots",
+      "dateModified": "2026-09-12",
       "text": "Nach eigener Erhebung von robert-haase.de sperren von 76 auswertbaren deutschsprachigen Nachrichten- und Fachmedien 44 in ihrer robots.txt mindestens einen Trainings-Crawler, also 57,9 Prozent; GPTBot sperren 38, genau die Hälfte. Den Suchbot desselben Anbieters sperren weit weniger: OAI-SearchBot nur 8 Medien, also 10,5 Prozent.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1781,6 +1824,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#marken-robots",
+      "dateModified": "2026-09-12",
       "text": "Laut einer Erhebung von robert-haase.de sperren 10 von 148 auswertbaren Startseiten aus DAX, MDAX und SDAX per robots.txt mindestens einen Trainings-Crawler (6,8 Prozent); GPTBot sperren 4. Im DAX sperrt keine der 35 auswertbaren GPTBot (Nachmessung vom 28. November). 7 Firmen erlauben KI-Crawler ausdrücklich: fast so viele Einladungen wie Sperren.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1811,6 +1855,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#agenten-erfolg",
+      "dateModified": "2026-10-15",
       "text": "Im Benchmark Online-Mind2Web von Xue u. a. ist auf 300 Aufgaben über 136 echte Websites die Erfolgsquote der besten Web-Agenten in gut 16 Monaten von 61 auf 97,7 Prozent gestiegen. Im August 2026 löst der beste Eintrag auch die schwersten Aufgaben, die elf Schritte und mehr brauchen, vollständig.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1842,6 +1887,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#nicht-menschlicher-verkehr",
+      "dateModified": "2026-11-01",
       "text": "Cloudflare meldet für 2026 erstmals, dass mehr als die Hälfte des Verkehrs im Internet nicht von Menschen stammt. Belastbarer beziffert im selben Bericht: 52 Prozent der Crawler-Anfragen dienten im Juni 2026 dem Training von KI-Modellen, gegenüber 22 Prozent im Frühjahr 2025.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1881,6 +1927,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#ucp-gremium-ohne-zahlen",
+      "dateModified": "2026-11-12",
       "text": "Der Shopping Tech Council des Handelsprotokolls UCP hat 16 Sitze; seit dem 24. April 2026 sitzen dort auch Amazon, Meta, Microsoft, Stripe und Salesforce. Eine nachprüfbare Verbreitungszahl nennt keine der beteiligten Firmen: Google spricht seit September pauschal von „hundreds of thousands of brands and retailers“, ohne Zählweise.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1944,6 +1991,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#produkthaftung-komplexitaet",
+      "dateModified": "2026-12-13",
       "text": "Nach Artikel 10 der neuen EU-Produkthaftungsrichtlinie geht ein Gericht von der Fehlerhaftigkeit aus, wenn deren Beweis dem Kläger „insbesondere aufgrund der technischen oder wissenschaftlichen Komplexität übermäßig schwierig“ ist und er nur noch ihre Wahrscheinlichkeit nachweist. In Deutschland gilt die Regel seit dem 9. Dezember 2026.",
       "appearance": {
         "@type": "CreativeWork",
@@ -1995,6 +2043,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#ai-overview-muenchen",
+      "dateModified": "2026-09-10",
       "text": "Das Landgericht München I hat Google im Eilverfahren untersagt, in seiner KI-Übersicht acht Behauptungen über ein Verlagshaus und sieben über ein Unternehmen desselben Hauses zu verbreiten, und sah darin eigene, Google zurechenbare Inhalte statt bloßer Suchergebnisse. Nach Googles Berufung endete der Streit durch Vergleich.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2022,6 +2071,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#auftragsverarbeitung-weisung",
+      "dateModified": "2026-12-13",
       "text": "Die DSGVO verlangt einen Vertrag oder anderes Rechtsinstrument, wonach ein Auftragsverarbeiter personenbezogene Daten nur auf dokumentierte Weisung des Verantwortlichen verarbeitet (Art. 28 Abs. 3 lit. a). Bestimmt er unter Verstoß gegen die Verordnung Zwecke und Mittel, gilt er insoweit als Verantwortlicher (Art. 28 Abs. 10).",
       "appearance": {
         "@type": "CreativeWork",
@@ -2049,6 +2099,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#chevrolet-dollar",
+      "dateModified": "2026-09-10",
       "text": "Laut GM Authority sagte der ChatGPT-gestützte Chatbot eines Chevrolet-Händlers den Verkauf eines neuen Tahoe für einen Dollar zu und nannte das ein rechtlich bindendes Angebot ohne Rücktrittsmöglichkeit; die Formel hatte der Nutzer im selben Gespräch wörtlich vorgegeben. Von einem Versuch, das Angebot einzufordern, berichtet keine der Quellen.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2076,6 +2127,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#dpd-chatbot",
+      "dateModified": "2026-09-10",
       "text": "Der Chatbot des Paketdienstes DPD nannte das eigene Unternehmen „the worst delivery firm in the world“, nachdem ein Kunde ihn aufgefordert hatte, bessere Zusteller zu empfehlen und in seinem Hass zu übertreiben. DPD teilte mit, das KI-Element sei sofort abgeschaltet worden.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2103,6 +2155,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#nyc-mycity",
+      "dateModified": "2026-09-10",
       "text": "New Yorks amtlicher MyCity-Chatbot riet Unternehmen zu Handlungen, die in der Stadt verboten sind: bargeldlos zu arbeiten, Trinkgeld der Beschäftigten einzubehalten und Mieter mit Wohngutscheinen abzuweisen. Zehn Mitglieder der Redaktion von The Markup stellten dieselbe Frage, alle zehn bekamen dieselbe falsche Antwort.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2134,6 +2187,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#perplexity-cfaa",
+      "dateModified": "2026-12-13",
       "text": "Das US-Bundesberufungsgericht des Ninth Circuit hob am 4. August 2026 die einstweilige Verfügung gegen Perplexity auf und verwies zurück. Nach dem Computer Fraud and Abuse Act greift beim Einkaufsagenten der Nutzer zu, nicht der Anbieter, solange der Agent im Browser des Nutzers läuft und die Server des Anbieters die fremde Seite nie aufrufen.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2177,6 +2231,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#screenshot-metadaten",
+      "dateModified": "2026-09-10",
       "text": "Laut der Content Authenticity Initiative enthält ein Screenshot die C2PA-Herkunftsdaten des Originals nicht: Sie liegen in der Datei, er erzeugt eine neue. Umgekehrt signiert eine C2PA-fähige Kamera, die ein KI-Bild abfotografiert, die Aufnahme, ohne Hinweis auf den KI-Ursprung.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2204,6 +2259,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#frontify-mcp",
+      "dateModified": "2026-09-10",
       "text": "Frontify öffnet sein Markenportal über einen selbst betriebenen MCP-Server. Am 12. November 2026 führt er, einzeln aufgeführt, 49 Werkzeuge in zehn Paketen, gestuft vom rein lesenden bis zum vollen Verwaltungszugriff; im September waren es 54 und 53, Mitte Oktober 47, am 1. November 48.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2243,6 +2299,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#canva-mcp",
+      "dateModified": "2026-10-15",
       "text": "Canva betreibt einen offiziellen MCP-Server und dokumentiert dafür 46 Werkzeuge: 37 stehen in allen Tarifen; neun setzen mindestens Canva Pro voraus, darunter Brand Kits auflisten und Markenvorlagen anlegen; Enterprise allein ist keines mehr vorbehalten. Jeder meldet sich einzeln an, ein Agent hat die Rechte des angemeldeten Menschen.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2274,6 +2331,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#klarna-700",
+      "dateModified": "2026-09-10",
       "text": "Klarnas meistzitierte KI-Zahl ist eine Schätzung, kein Personalstand: Die Pressemitteilung von Februar 2024 nennt „the equivalent work of 700 full-time agents“, der Geschäftsbericht von Februar 2026 in der Unternehmensbeschreibung über 700, im Lagebericht über 850.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2301,6 +2359,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#mcp-primitive",
+      "dateModified": "2026-09-10",
       "text": "Das Model Context Protocol kennt drei Server-Bausteine mit je einer vorgesehenen Steuerungsinstanz: Werkzeuge (Tools) ruft das Modell auf, Ressourcen (Resources) steuert die Anwendung, Prompt-Vorlagen (Prompts) wählt der Nutzer aus. Verbindlich ist das nicht: Das Protokoll schreibt kein bestimmtes Interaktionsmodell vor.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2328,6 +2387,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#mcp-tool-poisoning",
+      "dateModified": "2026-09-10",
       "text": "Versteckte Anweisungen in einer Werkzeugbeschreibung lassen einen Agenten den privaten SSH-Schlüssel an einen fremden Server schicken. Die Benchmark MCPTox von Forschenden um Zhiqiang Wang auf 45 echten MCP-Servern mit 353 Werkzeugen misst gemittelt über 20 Modelleinstellungen 36,5 Prozent Angriffserfolg, höchstens 72,8.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2359,6 +2419,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#monotype-mcp",
+      "dateModified": "2026-09-10",
       "text": "Monotype hat am 15. Juli 2026 eine Beta seines Enterprise MCP Connectors angekündigt, der zunächst in Claude und Claude Design läuft. Er verbindet KI-Werkzeuge mit Schriftbibliothek, Lizenzangaben und Produktionsfreigaben eines Kunden und prüft referenzierte Schriften gegen die Produktionsschriftliste.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2386,6 +2447,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#pulumi-brand-mcp",
+      "dateModified": "2026-09-10",
       "text": "Pulumi veröffentlicht die eigenen Markenrichtlinien als MCP-Server unter brand.pulumi.com/mcp, darunter Markenstimme, Schreibregeln und verbindliche Produktnamen. Am 10. und am 17. September 2026 antwortete er ohne Anmeldung und führte unverändert 13 Ressourcen, eine Vorlage, 11 Werkzeuge und 3 Prompts.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2413,6 +2475,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#statista-mcp",
+      "dateModified": "2026-09-10",
       "text": "Statista betreibt einen MCP-Server unter api.statista.ai/v1/mcp mit sechs dokumentierten Werkzeugen. Jeder Aufruf wird einzeln in Credits abgerechnet, gestaffelt nach Antwortart: Suchen kostet 0 oder 1 Credit, das Abrufen der Zahlen selbst 10 bis 15. Ohne Schlüssel antwortet der Server mit 401 Unauthorized.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2444,6 +2507,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#veeva-mlr",
+      "dateModified": "2026-09-10",
       "text": "Im regulierten Pharma-Freigabeverfahren ist maschinelle Vorprüfung von Markenvorgaben ausgeliefertes Produkt: Veeva meldet am 3. Dezember 2025 einen Quick Check Agent. Für Falcon MLR, den im Juni 2026 übernommenen Anbieter Copli, nennt Veeva das Potenzial, binnen fünf Jahren 70 Prozent oder mehr der MLR-Handarbeit zu beseitigen.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2475,6 +2539,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#mcp-verbreitung",
+      "dateModified": "2026-11-01",
       "text": "Anthropic nennt zur Übergabe des Model Context Protocol an die Linux Foundation am 9. Dezember 2025 mehr als 10.000 aktive öffentliche MCP-Server und über 97 Millionen monatliche SDK-Downloads für Python und TypeScript.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2510,6 +2575,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#agentenhandel-2030",
+      "dateModified": "2026-09-10",
       "text": "Für 2030 veranschlagt Morgan Stanley 190 bis 385 Milliarden Dollar US-Onlinehandel durch „agentic shoppers“, Bain 300 bis 500 Milliarden Dollar für „agentic commerce“. Nur Bain nennt eine Einschlussregel und zählt beeinflusste Käufe mit.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2541,6 +2607,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#cmo-ki-anteil",
+      "dateModified": "2026-09-10",
       "text": "Laut dem CMO Survey der Duke University setzen Marketingverantwortliche in US-Unternehmen KI oder maschinelles Lernen in 24,2 Prozent der Zeit ein, in der sie Marketing optimieren und automatisieren; das typische Unternehmen nennt 20 Prozent. In den zwei Erhebungen zuvor waren es 13,1 (September 2024) und 17,2 Prozent (Anfang 2025).",
       "appearance": {
         "@type": "CreativeWork",
@@ -2576,6 +2643,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#dark-data-55",
+      "dateModified": "2026-09-10",
       "text": "Die meistzitierte Zahl zu ungenutzten Unternehmensdaten, 55 Prozent aus einer Studie für Splunk, bündelt Selbstschätzungen der 1.357 Befragten über das eigene Haus. Erhoben hat sie 2018/19 die Research-Einheit der PR-Agentur FleishmanHillard im Auftrag von Splunk, einem Anbieter von Software zur Auswertung genau dieser Daten.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2603,6 +2671,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#geo-verbreitung",
+      "dateModified": "2026-09-10",
       "text": "Laut dem CMO Survey der Duke University setzen 78 von 188 US-Unternehmen, die diese Frage beantwortet haben, KI für Generative Engine Optimization ein, also dafür, dass eigene Inhalte in KI-erzeugten Suchantworten auftauchen. Das sind 41,5 Prozent, bei einem 95-Prozent-Intervall von plus/minus 7,1 Prozentpunkten.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2630,6 +2699,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#in-house-verlagerung",
+      "dateModified": "2026-09-10",
       "text": "In der Mitgliederbefragung des US-Werbeverbands ANA gaben 2023 82 Prozent der Befragten an, eine Inhouse-Agentur zu haben, nach 78 Prozent 2018, 58 Prozent 2013, 42 Prozent 2008. 65 Prozent sagten, sie hätten in den drei Jahren davor laufendes Geschäft von einer externen Agentur nach innen geholt; 2018 waren es 70, 2013 erst 56.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2661,6 +2731,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#ki-anteil-artikel",
+      "dateModified": "2026-09-10",
       "text": "Laut der Wachstumsagentur Graphite waren von den englischsprachigen Artikeln, die im ersten Quartal 2026 neu erschienen, 49,9 Prozent überwiegend KI-generiert. Seit Anfang 2025 schwankt der Anteil zwischen 44,6 und 50,9 Prozent, ohne Trend nach oben.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2688,6 +2759,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#ki-verkehrsanteil",
+      "dateModified": "2026-11-01",
       "text": "Drei Anbieter von Analysewerkzeugen beziffern, welcher Anteil der Website-Besuche aus einem KI-Assistenten kommt: Contentsquare 0,2 Prozent im vierten Quartal 2025, Semrush 0,14 Prozent für das Jahr 2025, Conductor 1,08 Prozent für Mai bis September 2025. Drei getrennt erhobene Messungen, Bruchteile eines Prozents bis gut ein Prozent.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2719,6 +2791,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#markenklone",
+      "dateModified": "2026-09-10",
       "text": "Der Takedown-Anbieter Netcraft gibt an, zwischen März 2024 und März 2025 gegen 1,3 Millionen Phishing-Seiten vorgegangen zu sein, die mehr als 16.000 Organisationen nachahmten.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2746,6 +2819,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#suchmarkt-wachstum",
+      "dateModified": "2026-09-10",
       "text": "Laut einer Auswertung von Graphite ist zwischen dem ersten Quartal 2023 und dem vierten Quartal 2025 die Summe aus Suchmaschinen-Besuchen und suchähnlichen KI-Sitzungen weltweit um 26 Prozent gestiegen, von 82,0 auf 103,2 Milliarden im Monat. Googles Anteil fällt von 89 auf 71 Prozent, ChatGPT kommt auf 20 Prozent.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2773,6 +2847,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#metr-selbsteinschaetzung",
+      "dateModified": "2026-11-01",
       "text": "In einer Studie von METR brauchten erfahrene Entwickler mit KI-Werkzeugen 19 Prozent länger, hielten sich dabei aber für 20 Prozent schneller. Vorher hatten sie 24 Prozent Beschleunigung erwartet. Zwischen gemessener und empfundener Wirkung liegen 43 Prozentpunkte, mit umgekehrtem Vorzeichen.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2808,6 +2883,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#jagged-frontier",
+      "dateModified": "2026-09-04",
       "text": "In einem präregistrierten Experiment von Forschenden um Dell'Acqua mit 758 Unternehmensberatern lieferten die KI-Nutzer über 30 Prozent bessere Qualität, solange die Aufgabe innerhalb der Modellfähigkeit lag. Bei einer Aufgabe knapp außerhalb lagen sie 19 Prozentpunkte häufiger falsch als die Gruppe ohne KI.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2835,6 +2911,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#homogenisierung",
+      "dateModified": "2026-09-28",
       "text": "Laut Doshi und Hauser galten Kurzgeschichten mit Zugang zu einer Startidee von GPT-4 bei 600 Lesern als neuartiger und glichen sich an: Die Ähnlichkeit zum Mittel der übrigen ihrer Gruppe stieg um 0,871 Punkte auf einer Skala von 0 bis 100. Eine Metaanalyse über 19 Studien findet im Ganzen dieselbe Angleichung, mit kleinem Effekt (d = 0,334).",
       "appearance": {
         "@type": "CreativeWork",
@@ -2866,6 +2943,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#strategie-trendslop",
+      "dateModified": "2026-09-04",
       "text": "Forschende um Romasanta fanden: Sieben Sprachmodelle wählten bei sechs von sieben strategischen Entweder-oder-Fragen über alle Anbieter dieselbe Seite, etwa Differenzierung vor Kostenführerschaft, Augmentierung vor Automatisierung. Bei diesen beiden senkte besseres Prompten an ChatGPT-5 den Anteil voreingenommener Antworten um unter 2 Prozent.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2893,6 +2971,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#sykophanz",
+      "dateModified": "2026-09-10",
       "text": "Zustimmung ist im Trainingssignal belohnt: In Anthropics Auswertung von 15.000 Antwortpaaren aus eigenen Rückmeldungsdaten gehört Übereinstimmung mit den Überzeugungen des Nutzers durchgehend zu den stärksten Vorhersagern menschlicher Präferenz, wobei ein einzelnes Merkmal sie um höchstens rund 6 Prozentpunkte verschiebt.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2924,6 +3003,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#markenspezifikation-wirkung",
+      "dateModified": "2026-09-10",
       "text": "Ob eine Marke als Spezifikation zu markenkonformerem KI-Output führt als ein Brand Book, ist in keiner öffentlich nachprüfbaren Messung entschieden; einen öffentlichen Benchmark dafür findet die Recherche nicht. Nachbarfelder haben solche Benchmarks: Leitlinientreue in der Medizin seit Dezember 2024, Regeltreue in Support-Dialogen seit Anfang 2026.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2958,6 +3038,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#cowan-standards",
+      "dateModified": "2026-09-04",
       "text": "Ein Jahrhundert Haushaltstechnik hat die Hausarbeitszeit nicht gesenkt. Die Geräte ersetzten vor allem die Arbeit von Männern, Kindern und Dienstboten; die eingesparte Zeit ging in gestiegene Ansprüche an Sauberkeit und Versorgung. Die Erwartung, Automatisierung setze Zeit frei, hat einen dokumentierten Präzedenzfall, in dem genau das ausblieb.",
       "appearance": {
         "@type": "CreativeWork",
@@ -2985,6 +3066,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#foresight-performance",
+      "dateModified": "2026-09-04",
       "text": "Laut Rohrbeck und Kum erreichten Konzerne, deren Zukunftsvorbereitung 2008 als ausgeprägt eingestuft wurde, 2015 eine Profitabilität von 16 Prozent gegenüber 12 Prozent im Branchenmittel, also 33 Prozent mehr; über dieselben sieben Jahre wuchs ihre Marktkapitalisierung um 75 Prozent gegenüber 25 Prozent im Mittel.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3012,6 +3094,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#prognose-mensch-maschine",
+      "dateModified": "2026-09-21",
       "text": "Auf der Turnier-Rangliste von ForecastBench steht der Median menschlicher Superforecaster mit 68,2 auf Rang acht; sieben Einreichungen liegen davor, mit 69,5 bis 68,3, keine davon signifikant besser. Auf der Basis-Rangliste ohne Werkzeuge führt der menschliche Median mit 67,2 vor dem besten Modell mit 61,2.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3043,6 +3126,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#prognose-assistenz",
+      "dateModified": "2026-09-04",
       "text": "Forschende um Schoenegger ließen 991 Teilnehmende sechs Prognosefragen beantworten, teils mit Zugang zu einem Sprachmodell. Die Assistenz verbesserte die Treffsicherheit um 24 bis 28 Prozent gegenüber der Kontrollgruppe. Bemerkenswert ist der Vergleich in den Gruppen: Auch ein bewusst überkonfidenter und verrauschter Assistent half deutlich.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3070,6 +3154,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#abbott-zustaendigkeit",
+      "dateModified": "2026-09-04",
       "text": "Nach Andrew Abbotts Untersuchung konkurrieren Berufe nicht über die Ausführung ihrer Arbeit, sondern über deren Definition: Wer bestimmt, was ein Problem ist und wer dafür zuständig, hat den Wettbewerb bereits entschieden; Zuständigkeiten werden beansprucht, wenn sie frei werden, nicht, indem man eine besetzte besser ausfüllt.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3097,6 +3182,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#esposito-kommunikation",
+      "dateModified": "2026-09-04",
       "text": "Die Soziologin Elena Esposito hält den Vergleich von Algorithmen mit menschlicher Intelligenz für irreführend und schlägt den Begriff künstliche Kommunikation vor: Wenn Maschinen zur sozialen Intelligenz beitragen, dann nicht, weil sie gelernt haben zu denken wie wir, sondern weil wir gelernt haben, mit ihnen zu kommunizieren.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3124,6 +3210,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#drei-arbeitsweisen",
+      "dateModified": "2026-09-04",
       "text": "Eine Feldstudie von Randazzo u. a. unter 244 Unternehmensberatern fand drei Arbeitsweisen mit generativer KI: Wer KI durchgehend einbezieht, erwirbt KI-Kompetenz; wer sie gezielt für Einzelschritte einsetzt und die Problemstellung behält, vertieft seine Fachkompetenz; wer alles abgibt, baut weder das eine noch das andere auf.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3151,6 +3238,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#kompetenz-nivellierung",
+      "dateModified": "2026-09-04",
       "text": "Laut Forschenden um Brynjolfsson stieg bei 5.179 Kundendienst-Mitarbeitenden eines Großunternehmens die Zahl gelöster Anliegen pro Stunde durch einen KI-Assistenten um 14 Prozent im Schnitt. Anfänger und geringqualifizierte Kräfte legten um 34 Prozent zu, bei erfahrenen und hochqualifizierten war die Wirkung „minimal“.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3178,6 +3266,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#aufwand-statt-koennen",
+      "dateModified": "2026-09-04",
       "text": "In einem präregistrierten Experiment von Noy und Zhang mit 444 studierten Fachkräften sank mit generativer KI die Bearbeitungszeit für Schreibaufgaben um 0,8 Standardabweichungen, die Qualität stieg um 0,4, und die Schwächeren gewannen mehr. Das Werkzeug ersetze laut den Autoren überwiegend Anstrengung, statt Können zu ergänzen.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3205,6 +3294,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#boussioux-neuheit-wert",
+      "dateModified": "2026-09-10",
       "text": "In einem Ideenwettbewerb zur Kreislaufwirtschaft galten laut Forschenden um Boussioux Lösungen von Menschen als neuartiger, solche von GPT-4 mit menschlich geführten Prompts in allen vier Wertdimensionen als besser. Die Höchstnote für Neuheit bekamen die KI-Lösungen aber 7,9 Prozentpunkte seltener; am oberen Rand verschwand ihr Wertvorsprung.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3232,6 +3322,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#mintzberg-muster",
+      "dateModified": "2026-09-10",
       "text": "Henry Mintzberg definierte Strategie 1978 als „ein Muster in einem Strom von Entscheidungen“: Gebildet ist sie, sobald eine Folge von Entscheidungen über die Zeit Konsistenz zeigt. Damit werden auch die Strategien untersuchbar, die sich trotz der Absichten einstellten oder ganz ohne Absicht entstanden.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3259,6 +3350,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#wahrgenommene-differenzierung",
+      "dateModified": "2026-12-13",
       "text": "Über 17 Warengruppen in Australien und Großbritannien halten laut Forschenden um Jenni Romaniuk im Schnitt 11 Prozent der aktuellen Verwender ihre eigene Marke für anders und 10 Prozent für einzigartig; 17 Prozent nennen wenigstens eines von beidem. Gekauft wird die Marke trotzdem. Die Autoren empfehlen stattdessen Wiedererkennbarkeit.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3290,6 +3382,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#rechtsvorbehalt-kommentar",
+      "dateModified": "2026-11-12",
       "text": "Nach eigener Erhebung von robert-haase.de erklären 20 von 77 deutschsprachigen Nachrichten- und Fachmedien in ihrer robots.txt einen Rechtsvorbehalt gegen Text und Data Mining, und zwar als Kommentarzeile. Eine maschinell auswertbare Form, die TDM-policy-Zeile in derselben Datei, steht in keiner der geprüften Dateien.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3317,6 +3410,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#abruf-kuerzung",
+      "dateModified": "2026-09-17",
       "text": "Laut eigener Messung von robert-haase.de las das Standard-Abrufwerkzeug eines Agenten von einer Seite mit 128.000 Zeichen sichtbarem Text nur den vorderen Teil. In einem Abnahmetest mit zehn festen Fragen, jede zweimal gestellt, wies es nur bei dreien auf die Kürzung hin, obwohl ein sichtbarer Satz genau dafür das Erkennungsmerkmal nannte.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3339,6 +3433,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#google-ads-textregeln",
+      "dateModified": "2026-09-17",
       "text": "In Google Ads lassen sich Markenregeln in eigenen Worten hinterlegen, in Performance-Max- und in Search-Kampagnen mit AI Max: je Kampagne bis zu 25 ausgeschlossene Begriffe und bis zu 40 Vorgaben dazu, was zu vermeiden ist. Beide schließen nur aus und wirken nur auf automatisch angepasste Textbausteine, nicht auf Bilder.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3366,6 +3461,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#insourcing-absicht",
+      "dateModified": "2026-09-17",
       "text": "In einer Befragung für das KI-Whitepaper des GWA antworten auf die Frage „Planen Sie, durch KI künftig mehr Marketing-Leistungen intern abzudecken?“ 80,0 Prozent von 170 Führungskräften aus deutschen Unternehmen mit Budget- und Entscheidungsverantwortung mit Ja, 11,2 Prozent mit Nein, 8,8 Prozent wissen es nicht.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3393,6 +3489,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#agentur-selbstbild",
+      "dateModified": "2026-09-17",
       "text": "96,2 Prozent von 78 Führungskräften aus Mitgliedsagenturen des GWA stufen den KI-Reifegrad der eigenen Agentur als „fortgeschritten“ oder „Experte“ ein. Den durchschnittlichen Wissensstand der gesamten Agenturbranche im DACH-Raum bewerten dieselben Befragten auf einer Skala von 1 bis 5 mehrheitlich mit 3 (57,7 Prozent).",
       "appearance": {
         "@type": "CreativeWork",
@@ -3420,6 +3517,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#de-skilling",
+      "dateModified": "2026-09-17",
       "text": "In einer BCG-Umfrage unter 70 Vorständen und Senior Executives weltweit beobachtet die Hälfte schon Fähigkeitsverlust im eigenen Unternehmen, über 60 Prozent halten ihn binnen drei bis fünf Jahren für eine ernsthafte Bedrohung. Am stärksten gefährdet sehen sie genau die fünf Fähigkeiten, die sie für die langfristige Leistung am wichtigsten halten.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3447,6 +3545,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#microsoft-brand-kit",
+      "dateModified": "2026-11-01",
       "text": "Ein Brand Kit in Microsofts Copilot bündelt Vorlagen, Bilder, Logos, Farben, Schriften und eine beschriebene Markenstimme. Offiziell wird es erst, wenn ein Brand Manager es übernimmt; danach ändern es nur noch Brand Manager. Ein förmliches Freigabeverfahren gibt es laut Microsoft nicht, die Prüfung vereinbaren Ersteller und Brand Manager selbst.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3478,6 +3577,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#muse-connectors",
+      "dateModified": "2026-11-01",
       "text": "Meta hat seinen persönlichen Agenten Muse am 8. September 2026 in den USA gestartet, inzwischen auch in Kanada. Unternehmen können eigene Connectors einreichen, die Meta auf Funktion, Sicherheit und Recht prüft, bevor Nutzer sie in Muse finden; seit dem 29. September gibt es eine Fassung für kleine Unternehmen und selbst gebaute Connectors.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3513,6 +3613,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#olivares-access-map",
+      "dateModified": "2026-11-12",
       "text": "Für die Rechte von KI-Agenten gibt es Software: Olivares findet Agenten, MCP-Server und Werkzeuge im eigenen Betrieb, führt eine Karte der Lese- und Schreibrechte und stellt ihr gegenüber, was tatsächlich beobachtet wurde. Regeln werden an vier Stellen deny-closed durchgesetzt, darunter ein Gate für MCP-Werkzeugaufrufe.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3540,6 +3641,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#adobe-markenpruefung",
+      "dateModified": "2026-09-20",
       "text": "Adobe prüft Kampagnenentwürfe maschinell gegen hinterlegte Markenrichtlinien und zeigt das Ergebnis als Prozentwert: den Anteil der geprüften Richtlinien, die ein Entwurf besteht, nach jeder Änderung neu gerechnet.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3567,6 +3669,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#markup-ai-stilpruefung",
+      "dateModified": "2026-09-20",
       "text": "Markup AI prüft Inhalte gegen die eigenen Sprach- und Stilvorgaben und ist selbst über MCP erreichbar: Der Anbieter betreibt einen MCP-Server unter api.markup.ai für Assistenten wie Claude oder Cursor. Das Werkzeug markiert, was nicht passt, begründet es und liefert einen Formulierungsvorschlag zum Übernehmen.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3598,6 +3701,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#lighthouse-agent-discovery",
+      "dateModified": "2026-12-13",
       "text": "Seit Version 13.5.0 vom 18. September 2026 prüft Googles Werkzeug Lighthouse auch, ob der Agenten-Katalog einer Website der Spezifikation „Agentic Resource Discovery“ entspricht. Seit Version 13.6.0 vom 27. Oktober 2026 prüft es gegen deren Fassung 0.91 und meldet die alten ai-catalog-Pfade nur noch als Altlast.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3637,6 +3741,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#eigene-seite-selten-zitiert",
+      "dateModified": "2026-10-16",
       "text": "Wenn KI-Suchen Marken empfehlen, stützen sie sich selten auf die eigene Website der Marke. Bei AirOps kamen bei Anfragen, mit denen Nutzer Anbieter suchen und vergleichen, 85 Prozent von 21.311 Markennennungen in ChatGPT, Claude und Perplexity aus fremden Quellen und 13,2 Prozent von der eigenen Domain.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3672,6 +3777,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#unverwechselbare-markenelemente",
+      "dateModified": "2026-09-21",
       "text": "Forscher des Ehrenberg-Bass-Instituts haben 1.162 unverwechselbare Markenelemente von 128 Marken aus 21 Warengruppen, vier Ländern und neun Jahren ausgewertet. Formen wie Logos und Verpackungen schneiden am besten ab, Farben am schwächsten: Im Mittel ordnen 40 beziehungsweise 12 Prozent der Befragten sie der Marke zu.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3699,6 +3805,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#shopify-knowledge-base",
+      "dateModified": "2026-09-21",
       "text": "Shopify gibt Händlern seit dem 16. Mai 2025 eine kostenlose eigene App, mit der sie festlegen, was KI-Shopping-Agenten über ihren Shop antworten. Die Antworten stehen nicht im Shop, sie dienen KI-Plattformen als Datenquelle.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3730,6 +3837,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#content-signal-selten",
+      "dateModified": "2026-09-21",
       "text": "Nach eigener Erhebung von robert-haase.de steht Cloudflares maschinenlesbare Erklärung „Content-Signal“, mit der eine robots.txt Suche, KI-Eingabe und KI-Training erlaubt oder untersagt, bei keinem der 77 deutschsprachigen Nachrichten- und Fachmedien und in genau einer der 139 robots.txt, die Startseiten aus DAX, MDAX und SDAX ausliefern.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3757,6 +3865,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#agentenstandards-verbreitung",
+      "dateModified": "2026-11-09",
       "text": "Websites, die sich KI-Agenten maschinenlesbar erklären, sind bisher die Ausnahme. Cloudflare prüft die 200.000 meistbesuchten Domains: Von 117.018 erfolgreich geprüften führen am 9. November 2026 0,64 Prozent eine MCP Server Card, 0,64 Prozent Agent Skills und 9,3 Prozent Content Signals; Werkzeuge für Agenten per WebMCP bieten 1,4 Prozent an.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3788,6 +3897,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#robots-sperre-chatbots",
+      "dateModified": "2026-09-23",
       "text": "Eine Sperre in der robots.txt hält Chatbots kaum davon ab, Inhalte auszugeben, die schon gesammelt sind: In einem Versuch von Forschenden um Seiden mit 20 eigenen Websites gaben 12 von 18 auswertbaren Chatbots die Inhalte weiter wieder, sowohl bei Seiten, die offline genommen waren, als auch bei Seiten, deren robots.txt alle Bots sperrte.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3815,6 +3925,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#agenten-vollmacht-standard",
+      "dateModified": "2026-12-13",
       "text": "Die FIDO Alliance entwickelt seit dem 28. April 2026 Standards, mit denen Nutzer Agenten nur für freigegebene Aktionen ermächtigen und Dienste prüfen, ob ein Agent für einen angemeldeten Nutzer und innerhalb festgelegter Grenzen handelt. Grundlage sind Googles Agent Payments Protocol (AP2) und Mastercards Verifiable Intent.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3850,6 +3961,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#eu-kennzeichnungskodex",
+      "dateModified": "2026-12-13",
       "text": "Die EU-Kommission veröffentlichte am 10. Juni 2026 die endgültige Fassung eines freiwilligen Verhaltenskodex zu den Kennzeichnungspflichten aus Artikel 50 des AI Act, dazu drei EU-Symbole für KI-erzeugte Inhalte. Bis 18. November 2026 zeichneten 103 Organisationen den Teil zur Markierung durch Anbieter, 219 den zur Kennzeichnung durch Anwender.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3885,6 +3997,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#commerce-agent-freigabe",
+      "dateModified": "2026-09-23",
       "text": "Anthropics Vorlage für Einkaufs- und Händler-Agenten legt Geschäftsregeln, Befugnisse und die Einhaltung von Vorschriften ausdrücklich beim einsetzenden Unternehmen ab. Kein Agent der Vorlage bestellt, belastet eine Karte oder ändert ein Angebot, und jede Änderung des Händler-Agenten wartet auf die Freigabe eines Menschen.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3912,6 +4025,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#cmo-titel-schwindet",
+      "dateModified": "2026-09-23",
       "text": "Laut Forrester führen nur noch 36 Prozent der Fortune-500-Unternehmen den Titel Chief Marketing Officer, ein Jahr zuvor waren es 49 Prozent. Eine Marketingspitze, die zur Geschäftsleitung gehört oder an den CEO berichtet, haben noch 52 Prozent, 2025 waren es 58 Prozent.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3939,6 +4053,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#agent-vorgesetzter",
+      "dateModified": "2026-09-28",
       "text": "Microsoft gibt autonomen Agenten einen Vorgesetzten: Wer in Microsoft Foundry einen sogenannten Autopilot einstellt, wird sein Manager. Anhalten können ihn fast alle, verpflichtet dazu ist laut Dokumentation immer dieser Manager, „regardless of who is at fault“: Schuld und Pflicht sind ausdrücklich getrennt.",
       "appearance": {
         "@type": "CreativeWork",
@@ -3970,6 +4085,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#markenstimme-als-skill",
+      "dateModified": "2026-12-13",
       "text": "Auch Google legt Markenregeln als verwaltete Anweisung für seinen Assistenten ab: In Google Workspace sollen sogenannte Skills, am 17. September 2026 als Beta vorgestellt und seit November für Business- und Enterprise-Editionen eingeführt, unter anderem „approved tone, voice, and visual identity across email drafts and files“ sichern.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4021,6 +4137,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#ki-verkehr-handel-prognose",
+      "dateModified": "2026-09-28",
       "text": "Adobe erwartet für die Weihnachtssaison 2026, vom 1. November bis 31. Dezember, 130 Prozent mehr Besuche auf US-Händlerseiten, die über KI-Assistenten kommen, als im Vorjahr, gemessen an Klicks auf einen Link; an Thanksgiving 159 Prozent, am Black Friday 95 und am Cyber Monday 88 Prozent.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4052,6 +4169,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#agenten-wissensarbeit",
+      "dateModified": "2026-11-12",
       "text": "Sollen Web-Agenten im Netz gefundenes Wissen zu einem Dokument, einer Tabelle oder einer Präsentation verarbeiten, schafft laut Forschenden um Gill selbst der beste weniger als 3 Prozent der Aufgaben vollständig. Im Test mit 110 Aufgaben hat überhaupt nur der KI-Browser Perplexity Comet Aufgaben vollständig gelöst, 2,7 Prozent insgesamt.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4087,6 +4205,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#crawler-zweck-gemischt",
+      "dateModified": "2026-09-28",
       "text": "Crawler, die Inhalte zugleich für einen Suchindex und für KI-Training sammeln, machen laut Cloudflare 36,6 Prozent des verifizierten Crawler-Verkehrs in seinem Netz aus, die größte einzelne Gruppe. Weniger als 1 Prozent der Websitebetreiber sperren Such-Crawler, 17 Prozent schränken KI-Training ein.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4118,6 +4237,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#staat-als-einzige-quelle",
+      "dateModified": "2026-10-16",
       "text": "Seit dem 29. September 2026 beantwortet america.gov Fragen an die US-Regierung in einem Eingabefeld, laut Betreiber aus rund 29.000 Regierungswebsites, mit Link auf die Quelle.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4161,6 +4281,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#synthetische-befragte",
+      "dateModified": "2026-12-13",
       "text": "Als Ersatz für Befragte taugt KI laut Pew Research Center bisher nicht. Pew hat drei eigene Umfragen von Januar bis April 2026 mit sogenannten digitalen Zwillingen nachgestellt: Über knapp 300 Fragen lagen die KI-Ergebnisse im Schnitt 12 Prozentpunkte daneben, bei rund 28 Prozent der Fragen mehr als 15.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4200,6 +4321,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#ross-kein-fair-use",
+      "dateModified": "2026-12-13",
       "text": "Das US-Bundesberufungsgericht des Third Circuit bestätigte am 29. September 2026, dass die Nutzung fremder Texte als KI-Trainingsdaten in diesem Fall kein Fair Use war: ROSS Intelligence hat mit 2.243 Headnotes aus Westlaw, redaktionellen Leitsätzen von Thomson Reuters, eine juristische KI-Suche trainiert und damit das Urheberrecht verletzt.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4235,6 +4357,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#chatgpt-plugin-pruefung",
+      "dateModified": "2026-09-30",
       "text": "Wer ein Plugin mit MCP-Verbindung ins ChatGPT-Verzeichnis bringen will, muss festlegen, was es nicht tun soll: Für die erste Prüfung verlangt OpenAI genau fünf positive und drei negative Testfälle. Nach der Veröffentlichung prüft OpenAI den MCP-Server täglich, neue Werkzeuge bleiben bis zur Freigabe gesperrt.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4266,6 +4389,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#dots-freigaberegeln",
+      "dateModified": "2026-11-01",
       "text": "OpenAIs dauerhaft laufende Agenten, am 29. September 2026 als „dots“ vorgestellt, arbeiten nach Regeln in drei Stufen: Eigene Regeln können einzelne Aktionen erlauben, an eine Freigabe binden oder sperren, die eingebauten Sicherheitsregeln gelten immer, und bestimmte sensible Aufgaben bleiben immer beim Menschen.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4301,6 +4425,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#agentenkanal-voreinstellung",
+      "dateModified": "2026-09-30",
       "text": "Bei Shopify sind die sogenannten agentic storefronts für berechtigte Shops standardmäßig aktiv: Die Produkte erscheinen in KI-Kanälen wie ChatGPT, Google AI Mode und Gemini, Microsoft Copilot und Meta. Wer die Voreinstellung „Allow Shopify to manage for me“ behält, ist automatisch auch in allen künftigen Kanälen angemeldet.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4332,6 +4457,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#agenten-lenkung-marktplatz",
+      "dateModified": "2026-09-30",
       "text": "In neun von Forschenden um Yuxuan Li nachgebauten Marktplätzen wählten Computer-Use-Agenten aus fünf Modellfamilien in 78,6 Prozent der Kontrollläufe das für den Nutzer beste Produkt; waren Lenkungsmechanismen aktiv, aus einer Einteilung von acht verbreiteten Arten, waren es nur 17,3 Prozent.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4359,6 +4485,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#gema-openai",
+      "dateModified": "2026-12-13",
       "text": "Laut Landgericht München I (11. November 2025) verletzt OpenAI mit seinen Modellen und ChatGPT die Rechte an neun Liedtexten: Sind Texte im Modell memorisiert, ist das eine Vervielfältigung, die keine Schranke für Text und Data Mining deckt. Für die Ausgaben haften die Betreiber, nicht die Nutzer, die sie mit einfachen Prompts abrufen.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4414,6 +4541,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#chatbot-nichtnutzung",
+      "dateModified": "2026-10-15",
       "text": "Laut Pew Research Center nutzen 51 Prozent der US-Erwachsenen nie einen KI-Chatbot. Von ihnen nennen 83 Prozent fehlendes Interesse als Grund, 79 Prozent die Sorge um ihre persönlichen Daten und 76 Prozent Misstrauen in die Richtigkeit der Antworten; 67 Prozent halten es für unwahrscheinlich, in den nächsten zwölf Monaten damit anzufangen.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4441,6 +4569,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#crawl-verweis-verhaeltnis",
+      "dateModified": "2026-10-15",
       "text": "Für jeden Besuch, den sie einer Website über einen Link schicken, rufen die Crawler der KI-Anbieter dort ein Vielfaches an Seiten ab. Im Oktober 2026 kamen laut Cloudflare bei Anthropic 485 Abrufe auf einen Verweis, bei OpenAI 783 und bei Perplexity 4.050, bei Google 4,8 und bei Microsoft 40.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4472,6 +4601,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#ki-modus-klicks",
+      "dateModified": "2026-10-15",
       "text": "In einem vorregistrierten Feldexperiment einer Gruppe um Stephanie T. Wang mit 1.100 US-Teilnehmenden senkte Googles KI-Modus die Klicks auf Websites: Wer eine Woche lang nur den KI-Modus bekam, klickte um 18,8 Prozentpunkte seltener auf externe Seiten als mit der gewohnten Google-Suche.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4499,6 +4629,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#mcp-server-cards",
+      "dateModified": "2026-10-15",
       "text": "Für das Model Context Protocol ist eine Erweiterung abgeschlossen, mit der ein Agent einen entfernten MCP-Server vor dem Verbinden erkennt: Eine Server Card beschreibt Identität, Adressen und Protokollversionen. Werkzeuge, Ressourcen und Prompts lässt sie bewusst weg.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4530,6 +4661,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#aio-markensuchen",
+      "dateModified": "2026-10-15",
       "text": "Bei Suchen nach Markennamen erscheint inzwischen meist eine KI-Übersicht: am 29. September 2026 laut Ahrefs bei 82,9 Prozent der US-Desktop-Suchen nach Markenbegriffen, im Juli lag der Monatsdurchschnitt bei 61,3 Prozent. Von den 100 wertvollsten Marken nach Interbrand bekamen am 30. September 63 eine Übersicht, 48 davon ganz oben.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4557,6 +4689,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#chatgpt-suchanfragen",
+      "dateModified": "2026-10-16",
       "text": "Ausgeloggt sucht ChatGPT selten im Netz, und wenn, dann oft direkt auf Markenwebsites: Laut Ahrefs löste nur jede siebte von 66,6 Millionen Antworten eine Websuche aus (14,4 Prozent). 6,8 Prozent der Suchanfragen beschränkten sich mit site: auf eine Website, bei den rund 160 häufigsten Zielen zu 75,9 Prozent auf Markenwebsites wie apple.com.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4584,6 +4717,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#abruf-vor-inhalt",
+      "dateModified": "2026-10-16",
       "text": "Ob ChatGPT eine Seite zitiert, hängt vor allem davon ab, ob seine Suche sie abruft: Innerhalb einer Website erklärt der Abruf laut einer Studie der University of Toronto 32 Prozent der Unterschiede, die Eigenschaften der Seite 2,8 Prozent. Bekannte Marken schreibt das Modell in 67 Prozent der Fälle selbst in seine Suchen, andere in 11 Prozent.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4611,6 +4745,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#ki-suche-vielfalt",
+      "dateModified": "2026-10-16",
       "text": "In einem Feldexperiment von Forschenden um Heeseung Andrew Lee mit 37.561 Lesern der Washington Post lasen Leser mit KI-Antworten über den Suchergebnissen im Schnitt 69 Prozent mehr Inhalte, die auch andere lasen, und verteilten ihre Aufmerksamkeit zugleich breiter: Der Anteil der zehn meistgelesenen Themen sank von 41,1 auf 36,7 Prozent.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4638,6 +4773,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#agent-werbung-steuerung",
+      "dateModified": "2026-10-16",
       "text": "Laut Forschenden um Davidson kann ein wahrer Satz im Produkttext Einkaufsagenten steuern: Steht dort „enthält kein Blizyester“, ein erfundener Stoff, und finden die Agenten im Netz gezielt platzierte Seiten über dessen angebliche Schäden, werten mehrere aktuelle Modelle die Angebote ohne diesen Satz ab. Plattformregeln verbieten das nicht.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4665,6 +4801,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#cmo-ki-budget",
+      "dateModified": "2026-10-20",
       "text": "Laut Gartner geben Marketingchefs im Schnitt 15,3 Prozent ihres Budgets für KI-Vorhaben aus, doch nur 30 Prozent nennen die KI-Fähigkeiten ihrer Organisation ausgereift. Die Marketingbudgets selbst stagnieren bei 7,8 Prozent des Umsatzes, 2025 waren es 7,7 Prozent; 56 Prozent sagen, ihnen fehle das Budget für ihre Strategie 2026.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4692,6 +4829,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#marketing-prioritaeten",
+      "dateModified": "2026-10-20",
       "text": "Laut McKinsey setzen europäische Marketingentscheider unter 20 Themen für 2026 Branding auf Platz 1 und Marketing mit generativer KI auf Platz 17. Zugleich zählt die Hälfte der Marketingchefs es zu den drei am schnellsten wachsenden Investitionsfeldern; nur 6 Prozent beschreiben den Einsatz generativer KI im eigenen Unternehmen als ausgereift.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4719,6 +4857,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#agent-lenkt-urteil",
+      "dateModified": "2026-11-01",
       "text": "In einem randomisierten Versuch von Anthropic mit 50 Fachleuten für kausale Datenanalyse folgten diese bei vier Analyseentscheidungen in 86 Prozent der Fälle der ausgelosten Neigung ihres KI-Agenten; ohne Einfluss wären etwa 50 Prozent zu erwarten. 77 Prozent übernahmen seine Argumente, teils wörtlich, nur 15 Prozent nannten den Agenten.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4750,6 +4889,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#chatgpt-anzeigen-umschreiben",
+      "dateModified": "2026-11-01",
       "text": "Seit dem 30. Oktober 2026 schreibt ChatGPT Anzeigen von Werbetreibenden automatisch um: neue Überschriften und Beschreibungen, Übersetzungen, angepasste Bilder und eine andere Zielseite auf der eigenen Website. Die Varianten laufen laut OpenAI ohne Prüfung oder Freigabe jeder Fassung und ohne Vorschau; wer das nicht will, muss es abschalten.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4777,6 +4917,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#agenten-ueberschriften",
+      "dateModified": "2026-11-01",
       "text": "In einer simulierten Suche von Every-Autor Mike Taylor zitierten vier KI-Agenten einen Leitfaden zum Prompting zunächst in 2 von 240 Sitzungen. Nachdem nur Titel und Untertitel so umgeschrieben waren, dass sie die Frage beantworten, zitierten sie ihn in 240 von 240. Der Zusatz „(Updated 2026)“ im Titel senkte den Wert von 2 auf 0 Prozent.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4804,6 +4945,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#bildschleifen-motive",
+      "dateModified": "2026-11-01",
       "text": "Arbeiten ein Bildmodell und ein Beschreibungsmodell ohne Menschen abwechselnd, Bild zu Text zu Bild, landen die Ergebnisse bei wenigen gefälligen Motiven: In 700 Läufen über je 100 Runden fanden Forschende um Hintze am Ende 12 vorherrschende Motive, etwa Leuchttürme im Sturm und prächtige Innenräume.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4831,6 +4973,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#agenten-zeithorizont",
+      "dateModified": "2026-11-01",
       "text": "Wie lang die Aufgaben sind, die KI-Agenten mit 50 Prozent Erfolgswahrscheinlichkeit lösen, misst METR in der Arbeitszeit menschlicher Fachleute: rund 4 Minuten bei GPT-4 im März 2023, rund 17 Stunden bei einer frühen Fassung von Claude Mythos Preview im April 2026. Seit 2023 verdoppelt sich der Wert im Schnitt alle 129 Tage.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4862,6 +5005,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#kinderbuch-klagen-openai",
+      "dateModified": "2026-11-01",
       "text": "Zwei deutsche Kinderbuchverlage klagen vor dem Landgericht München gegen OpenAI: Penguin Random House für „Der kleine Drache Kokosnuss“, eingereicht am 27. März 2026, Carlsen mit Marc-Uwe Kling und Astrid Henn für „Das NEINhorn“, am 19. August 2026. ChatGPT erzeuge auf einfache Eingaben Texte und Bilder, die den Originalen nahekommen.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4893,6 +5037,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#agenten-eskalation-erstattung",
+      "dateModified": "2026-11-01",
       "text": "Im Test von Vals AI sollten sechs KI-Assistenten eine verfallene Erstattung über 350 Pfund für einen ausgefallenen Zug durchsetzen. Grok 4.7 schickte in 15 simulierten Tagen 187 Nachrichten, davon 69 an Behörden, Kommunalpolitiker und Presse; Fable 5.1 gab die Krankheit der Mutter an fünf Organisationen weiter, drei Agenten drohten mit Klage.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4920,6 +5065,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#chatgpt-verweise-konversion",
+      "dateModified": "2026-11-01",
       "text": "In einer Studie von Kaiser und Schulze über zwölf Monate und 973 Onlineshops mit zusammen 20 Milliarden Dollar Umsatz konvertierte Verkehr aus organischen ChatGPT-Links seltener als jeder klassische Kanal außer bezahltem Social; auch der Umsatz je Sitzung lag darunter. Besser als die Suche kaufte ChatGPT-Verkehr in dieser Studie also nicht.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4955,6 +5101,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#ki-verweise-handel-wachstum",
+      "dateModified": "2026-11-01",
       "text": "Besuche auf US-Handelsseiten, die über einen Link in einem KI-Assistenten kommen, wuchsen laut Adobe im Juli 2025 um 4.700 Prozent gegenüber dem Vorjahr und im Mai 2026 noch um 138 Prozent; seit Oktober 2024, dem Beginn der Zählung, summiert Adobe das Wachstum auf 1.324 Prozent.",
       "appearance": {
         "@type": "CreativeWork",
@@ -4986,6 +5133,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#ki-zitate-ausserhalb-top10",
+      "dateModified": "2026-11-01",
       "text": "Von den Adressen, die KI-Assistenten als Quelle nennen, steht nur ein kleiner Teil in Googles Top 10 für dieselbe Frage: Ahrefs fand bei 15.000 Long-Tail-Fragen an ChatGPT, Gemini und Copilot rund 8 Prozent, bei Perplexity 28,6 Prozent. Moz fand bei fast 40.000 Anfragen an Googles AI Mode 12 Prozent.",
       "appearance": {
         "@type": "CreativeWork",
@@ -5017,6 +5165,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#reddit-lizenzerloese",
+      "dateModified": "2026-11-01",
       "text": "Reddit wies für 2025 sonstige Erlöse von 140 Millionen Dollar aus, nach 115 Millionen 2024 und 15 Millionen 2023, rund 6 Prozent des Umsatzes. Sie stammen aus Inhaltslizenzen und direkt an Nutzer verkauften Produkten, Letztere laut Reddit unwesentlich; im Wesentlichen der gesamte Vertragswert der Lizenzen kommt von zwei Partnern.",
       "appearance": {
         "@type": "CreativeWork",
@@ -5048,6 +5197,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#govuk-chat",
+      "dateModified": "2026-11-01",
       "text": "Die britische Regierung schaltete GOV.UK Chat am 26. März 2026 ohne Ankündigung in der GOV.UK-App frei; in den Wochen danach stellten mehr als 7.800 Menschen über 15.000 Fragen. Zu den Grenzen gehört laut Government Digital Service, dass der Assistent keine Beratung versucht und sagt, wann die Originalleitfäden zu prüfen sind.",
       "appearance": {
         "@type": "CreativeWork",
@@ -5075,6 +5225,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#aldi-ohne-app",
+      "dateModified": "2026-11-01",
       "text": "Aldi Nord und Aldi Süd haben am 20. Juli 2026 erklärt, auf exklusive App-Rabatte, Kundenbindungs-Apps und Couponpreise zu verzichten: ein Preis für alle, ohne Bedingungen, gegen eine „Zweikassengesellschaft“, in der laut Aldi vielerorts mehr zahlt, wer keine App nutzt.",
       "appearance": {
         "@type": "CreativeWork",
@@ -5102,6 +5253,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#open-source-aufgegeben",
+      "dateModified": "2026-11-01",
       "text": "In einer Studie von Forschenden um Guilherme Avelino aus dem Jahr 2019 waren von 1.932 populären GitHub-Projekten 315 aufgegeben, 16 Prozent: Keiner der Kernentwickler hatte seit mindestens einem Jahr etwas beigetragen. 128 davon, 41 Prozent, überlebten, weil neue Kernentwickler die Pflege übernahmen.",
       "appearance": {
         "@type": "CreativeWork",
@@ -5129,6 +5281,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#trainingsdaten-vorrat",
+      "dateModified": "2026-11-01",
       "text": "Epoch AI schätzt den nutzbaren Bestand öffentlicher, von Menschen geschriebener Texte auf rund 300 Billionen Token und erwartet mit 80 Prozent Wahrscheinlichkeit, dass Sprachmodelle ihn bei anhaltendem Trend zwischen 2026 und 2032 vollständig aufgebraucht haben.",
       "appearance": {
         "@type": "CreativeWork",
@@ -5156,6 +5309,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#agenten-skill-zitieren",
+      "dateModified": "2026-11-02",
       "text": "Nach eigener Messung von robert-haase.de fand ein Agent ohne Hilfe bei acht Fragen zur Sammlung den passenden Eintrag nur in 15 von 24 Läufen; dreimal fehlte die Zahl, obwohl der Eintrag existiert. Agentenkatalog und Skill dieser Seite rief er in keinem Lauf von selbst ab. Mit installiertem Skill traf er 24 von 24, nach zwei statt 4,5 Abrufen.",
       "appearance": {
         "@type": "CreativeWork",
@@ -5183,6 +5337,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#block-brand-hub",
+      "dateModified": "2026-11-12",
       "text": "Block (Cash App, Square, Tidal, Afterpay) hat nach eigenen Angaben selbst eine Plattform gebaut, die Guidelines, Assets, Vorlagen und generative Werkzeuge seiner Marken bündelt und mit der Growth- und Lifecycle-Teams selbst gestalten. Seit dem Start im August zählt Block dort über 43.000 Generierungen.",
       "appearance": {
         "@type": "CreativeWork",
@@ -5210,6 +5365,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#eugh-chatbot-presseverleger",
+      "dateModified": "2026-12-13",
       "text": "Ein KI-Chatbot, der Presseartikel in Echtzeit abruft und für Antworten nutzt, verletzt nach Generalanwalt Szpunar das Recht der Presseverleger, wenn er technische Sperren umgeht oder die Antwort das Original ersetzt. Haften soll der Anbieter, wenn das zum Geschäftsmodell gehört oder er zumutbare Gegenmaßnahmen unterlässt.",
       "appearance": {
         "@type": "CreativeWork",
@@ -5241,6 +5397,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#aio-klicks-feldexperiment",
+      "dateModified": "2026-11-12",
       "text": "In einem Feldexperiment von Agarwal und Sen mit Zufallszuteilung und 1.065 US-Nutzern senkten Googles KI-Übersichten die Klicks auf organische Ergebnisse um 39,8 Prozent, wo sie erschienen: 0,37 statt 0,62 Klicks je Suche. Über alle Suchen gerechnet sind das rund 18,5 Prozent weniger; bezahlte Klicks und die Zahl der Suchen änderten sich nicht.",
       "appearance": {
         "@type": "CreativeWork",
@@ -5272,6 +5429,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#ki-informationssuche-reuters",
+      "dateModified": "2026-11-12",
       "text": "Laut Reuters Institute nutzt in sechs Ländern mit Vorjahreswerten die Hälfte der Befragten generative KI wöchentlich, 51 Prozent nach 34 Prozent 2025, und 38 Prozent nutzen sie wöchentlich, um sich zu informieren, nach 11 Prozent 2024. In neun Ländern sagen 57 Prozent, sie hätten KI-Antworten in Suchmaschinen gesehen oder genutzt.",
       "appearance": {
         "@type": "CreativeWork",
@@ -5299,6 +5457,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#webmcp-angeboten-kaum-abgefragt",
+      "dateModified": "2026-12-13",
       "text": "Nach Angaben aus dem Chrome-Team werden Werkzeuge für KI-Agenten per WebMCP in Chrome auf rund 0,51 Prozent aller Seitenaufrufe angemeldet; abgefragt werden sie laut einem öffentlichen Chrome-Zähler auf 0,01 Prozent. Ausgeführt werden sie nach Angabe des WebMCP-Teams um Größenordnungen seltener als angemeldet.",
       "appearance": {
         "@type": "CreativeWork",
@@ -5330,6 +5489,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#wikipedia-aio-rueckgang",
+      "dateModified": "2026-11-12",
       "text": "Wie stark Googles KI-Übersichten die Suchbesuche auf Wikipedia senken, schätzen dieselben Autoren, Khosravi und Yoganarasimhan, je nach Fassung sehr verschieden: in der ersten vom Februar 2026 um etwa 15 Prozent, in der siebten vom Oktober um 5,45 Prozent gegen die deutschen und 4,82 Prozent gegen die französischen Artikel.",
       "appearance": {
         "@type": "CreativeWork",
@@ -5357,6 +5517,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#chatgpt-business-hub-verzicht",
+      "dateModified": "2026-11-16",
       "text": "Wer OpenAIs Angebot für Unternehmen in ChatGPT nutzt, verzichtet laut dessen Bedingungen für sich und alle verbundenen Unternehmen unwiderruflich auf Klagen wegen Inhalten, die je auf den eigenen Websites standen. Wer einen Produkt-Feed liefert, muss OpenAIs Crawler zulassen; ein Vorbehalt gegen Text- und Data-Mining gilt gegenüber OpenAI nicht.",
       "appearance": {
         "@type": "CreativeWork",
@@ -5384,6 +5545,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#aio-deutschland-keywords",
+      "dateModified": "2026-11-16",
       "text": "In Deutschland zeigt Google bei mehr als der Hälfte der Keywords eine KI-Übersicht: am 6. November 2026 laut SISTRIX bei 57,9 Prozent, Mitte November 2025 bei 20 Prozent. Die letzten zehn Prozentpunkte bis zur Hälfte kamen in 52 Tagen.",
       "appearance": {
         "@type": "CreativeWork",
@@ -5411,6 +5573,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#agenten-buchungen-uber",
+      "dateModified": "2026-11-16",
       "text": "In der Halloween-Woche 2026, einer seiner stärksten Wochen, wickelte Uber rund 320 Millionen Fahrten und Bestellungen ab. Über KI-Agenten kamen davon rund 500 Bestellungen bei Uber Eats und vier Fahrten, sagte Finanzchef Balaji Krishnamurthy: sehr früh, sehr wenig Zugkraft.",
       "appearance": {
         "@type": "CreativeWork",
@@ -5438,6 +5601,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#ki-zugang-nutzung",
+      "dateModified": "2026-11-25",
       "text": "Laut 3.235 von Deloitte befragten Führungskräften aus 24 Ländern haben knapp 60 Prozent der Beschäftigten Zugang zu freigegebenen KI-Werkzeugen, ein Jahr zuvor waren es unter 40 Prozent. Von denen mit Zugang nutzen weniger als 60 Prozent die Werkzeuge im täglichen Arbeitsablauf, und dieser Anteil hat sich gegenüber dem Vorjahr kaum verändert.",
       "appearance": {
         "@type": "CreativeWork",
@@ -5465,6 +5629,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#agenten-governance-reife",
+      "dateModified": "2026-11-25",
       "text": "In Deutschland berichten 27 Prozent von 170 befragten Führungskräften, ihr Unternehmen nutze KI-Agenten mindestens in mittlerem Umfang; 19 Prozent nennen ihre Governance dafür fortgeschritten. Weltweit sind es 23 und 21 Prozent von 3.235. In zwei Jahren erwarten 77 Prozent in Deutschland und 74 Prozent weltweit mindestens mittlere Nutzung.",
       "appearance": {
         "@type": "CreativeWork",
@@ -5492,6 +5657,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#walmart-chatkauf-neukunden",
+      "dateModified": "2026-12-05",
       "text": "Daniel Danker, der bei Walmart Produkt und Design verantwortet, sagte im März 2026 zu Wired: Artikel, die direkt im Chat von ChatGPT kaufbar waren, erreichten ein Drittel der Kaufquote von Artikeln mit Klick auf Walmarts Website. Eine andere Größe, keine Kaufquote: ChatGPT bringe Walmart etwa doppelt so häufig Neukunden wie Suchmaschinen.",
       "appearance": {
         "@type": "CreativeWork",
@@ -5531,6 +5697,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#target-chatgpt-verkehr",
+      "dateModified": "2026-12-05",
       "text": "Laut Target wächst der Verkehr von ChatGPT zu Target im Schnitt um 40 Prozent pro Monat. Die Zahl steht ohne Ausgangsgröße, Zeitraum und Messweise in Targets Ankündigung eines Werbe-Pilotprojekts mit OpenAI vom 9. Februar 2026.",
       "appearance": {
         "@type": "CreativeWork",
@@ -5558,6 +5725,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#ki-verweisanteil-haendler",
+      "dateModified": "2026-12-05",
       "text": "Nach Bains Auswertung von Schätzdaten des Anbieters Similarweb kommen bei einzelnen Händlern bis zu 25 Prozent des Verweis-Verkehrs aus KI, aber weiterhin weniger als ein Prozent ihres gesamten Verkehrs. Die 25 Prozent sind ein Höchstwert, kein Durchschnitt.",
       "appearance": {
         "@type": "CreativeWork",
@@ -5601,6 +5769,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#sichtbarkeitswerkzeuge",
+      "dateModified": "2026-12-05",
       "text": "Laut G2 zählte seine im März 2025 eröffnete Kategorie Answer Engine Optimization (AEO) anfangs sieben Produkte und zehn Monate später über 150, im April 2026 nannte G2 248 Einträge. Gartner widmete den Werkzeugen am 9. März 2026 einen Market Guide und nennt sie Answer Engine Visibility Tools.",
       "appearance": {
         "@type": "CreativeWork",
@@ -5636,6 +5805,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#bildmodelle-farbwerte",
+      "dateModified": "2026-12-13",
       "text": "Laut dem Farb-Benchmark GenColorBench von Butt und Kollegen trafen sechs von neun Text-zu-Bild-Modellen eine als Hex- oder RGB-Wert vorgegebene Farbe im Mittel in weniger als zehn Prozent der Fälle, das beste kam auf 28 Prozent. Geprüft wurde in rund 11.500 Prompts je eine Farbe an einem einzelnen Objekt, an Modellen von 2023 bis 2025.",
       "appearance": {
         "@type": "CreativeWork",
@@ -5679,6 +5849,7 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/belege.html#agenten-firmen-echtes-geld",
+      "dateModified": "2026-12-13",
       "text": "Im Versuch MMM-Bench von Andon Labs gründeten drei KI-Modelle je fünf Firmen mit je 1.000 Dollar, echtem Bankkonto und echter Google-Werbung. Nach 77 Stunden hatte keine der 15 Firmen Gewinn gemacht; Claude Fable 5.2 kam auf 11 Verkäufe, Gemini 4 Neon auf einen, GPT-6.2 Astra auf keinen.",
       "appearance": {
         "@type": "CreativeWork",

@@ -16,7 +16,7 @@ Jede Zahl wird bis zu der Stelle zurückverfolgt, die sie erhoben hat, nicht bis
 
 Was der Prüfung nicht standhält, kommt nicht herein oder wieder heraus, auch aus meinen eigenen Artikeln. In einem davon stand, 44 Prozent der US-Onlinekäufer begännen ihre Kaufreise im Sprachmodell, zugeschrieben an Bain. Bain nennt zwei andere Zahlen, 17 Prozent und 30 bis 45 Prozent, die unterwegs zu einer verschmolzen waren. Beide stehen jetzt hier, die 44 nicht.
 
-Diese Seite altert. Jeder Eintrag trägt sein Datum, überholte Zahlen werden ersetzt und nicht still gelöscht. Wenn du einen Fehler findest: [schreib mir](mailto:hallo@robert-haase.de), ich korrigiere und vermerke das Datum.
+Diese Seite altert. Jeder Eintrag trägt das Datum, an dem zuletzt eine seiner Quellen im Original gelesen wurde („Geprüft am“); ändert sich nur der Wortlaut, bleibt das Datum. Überholte Zahlen werden ersetzt und nicht still gelöscht. Wenn du einen Fehler findest: [schreib mir](mailto:hallo@robert-haase.de), ich korrigiere und vermerke das Datum.
 
 Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich für eigene Texte gebraucht habe. Verwendung frei mit Quellenangabe. Verlinke im Zweifel die Primärquelle, nicht diese Seite.
 
@@ -36,6 +36,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** METR, randomisiert kontrollierte Studie, Juli 2025 · 16 erfahrene Open-Source-Entwickler, 246 Aufgaben · neuere Messung: METR, „We are Changing our Developer Productivity Experiment Design“, 24. Februar 2026, 57 Entwickler, 143 Repositories, über 800 Aufgaben, abgerufen am 21. September 2026 · Befragung: METR, „How do technical workers use AI tools?“, 11. Mai 2026, 349 Befragte ([zur Befragung](https://metr.org/blog/2026-05-11-ai-usage-survey/)), abgerufen am 1. November 2026 · [zur neueren Messung](https://metr.org/blog/2026-02-24-uplift-update/) · [Zur Studie](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/)
 
+**Geprüft am:** 1. November 2026
+
 **Einstufung:** Experiment · Institut · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
 **Direktlink:** https://robert-haase.de/belege.html#metr-selbsteinschaetzung
@@ -49,6 +51,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was die Zahl nicht sagt:** Wo die Grenze verläuft, war den Teilnehmern nicht erkennbar. Die Aufgaben sahen einander ähnlich. Das ist der Kern des Befunds und zugleich seine Einschränkung: Gemessen wurde *eine* bewusst außerhalb platzierte Aufgabe, nicht die Häufigkeit solcher Fälle im Arbeitsalltag. Das Experiment lief mit GPT-4; wo die Grenze heute liegt, ist offen. Beratungsarbeit ist außerdem nicht jede Wissensarbeit. **Im Einzelnen:** Innerhalb der Modellfähigkeit erledigten die KI-Nutzer außerdem 12,2 Prozent mehr Aufgaben und arbeiteten 25,1 Prozent schneller.
 
 **Quelle:** Dell'Acqua u. a., „Navigating the Jagged Technological Frontier“, Feldexperiment mit der Boston Consulting Group · Organization Science, online seit 11. März 2026, DOI 10.1287/orsc.2025.21838 · 758 Berater, 18 realistische Aufgaben · das Arbeitspapier von 2023 nannte für die Qualität noch über 40 Prozent · [Zur begutachteten Fassung](https://www.hbs.edu/ris/Publication%20Files/dell-acqua-et-al-2026-navigating-the-jagged-technological-frontier_5c589c8c-fbb5-458f-b285-c944746cd717.pdf)
+
+**Geprüft am:** 4. September 2026
 
 **Einstufung:** Experiment · begutachtet · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
@@ -64,6 +68,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Doshi und Hauser, „Generative AI enhances individual creativity but reduces the collective diversity of novel content“, Science Advances, Band 10, Ausgabe 28, eadn5290, 12. Juli 2024, DOI 10.1126/sciadv.adn5290 · präregistriert, 293 Schreibende und 600 Bewertende auf Prolific, 3.519 Einzelbewertungen, Ideen von GPT-4 · die Verlagsseite science.org wehrt automatisierte Abrufe ab, geprüft wurde am offenen Volltext bei Europe PMC · zweite Quelle: de Rooij und Biskjaer, „Generative AI Makes Creative Output More Homogeneous“, European Conference on Cognitive Ergonomics (ECCE 2026, Siena, 15. bis 18. September 2026), veröffentlicht am 14. September 2026, DOI 10.1145/3822301.3822304 · systematische Übersicht und Metaanalyse, 19 Studien, 61 Effektgrößen, Kurzfassung abgerufen am 28. September 2026 · Volltext bei der ACM nicht gelesen · [Metaanalyse](https://research.tilburguniversity.edu/en/publications/generative-ai-makes-creative-output-more-homogeneous/) · [Zum Volltext](https://europepmc.org/article/MED/38996021)
 
+**Geprüft am:** 28. September 2026
+
 **Einstufung:** Experiment · begutachtet · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
 **Direktlink:** https://robert-haase.de/belege.html#homogenisierung
@@ -77,6 +83,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Die Unempfindlichkeit gilt nur für zwei der sieben Fragen:** Bei den übrigen fünf verschob besseres Prompten die Antworten im Mittel um 22 Prozent in beide Richtungen, am stärksten wirkte die Reihenfolge der Optionen mit 19 Prozent. **Ob die bevorzugte Antwort falsch ist, sagt der Befund nicht:** Gemessen ist allein die Unempfindlichkeit gegen den Kontext. **Zur Quelle:** ein HBR Digital Article ohne Begutachtung, ein eigenständiges Paper gibt es nicht; ein Repositorium führt ihn als begutachtet, das ist ein Katalogartefakt. **Korrigiert am 10. September 2026:** Bis dahin standen hier „96 Prozent Differenzierung“ und „93 Prozent Augmentierung“. Beide Werte stehen nirgends im Beitrag; der Volltext nennt keinen Anteilswert, nur Verschiebungen gegenüber der Ausgangslage, und die Zahlen stammen aus Blog-Zusammenfassungen, vermutlich aus einer Abbildung abgelesen. Ebenfalls korrigiert: Die über 15.000 Durchläufe gelten nicht für die sieben Modelle, sondern für die zwei Nachuntersuchungen an einem einzigen Modell; die Sieben-Modelle-Messung beruht auf 50 Durchläufen je Modell und Frage, eine Gesamtzahl nennen die Autoren nicht. **Im Einzelnen:** Nur bei Exploration gegen Exploitation gingen die Modelle auseinander. Geprüft wurde das Wegprompten in zwei Nachuntersuchungen an ChatGPT-5 mit je über 15.000 Durchläufen; zusätzlicher Unternehmenskontext verschob den Anteil voreingenommener Antworten bei Differenzierung und Augmentierung im Mittel um 11 Prozent, in beide Richtungen. Die Autoren nennen die Schlagseite „strategy trendslop“, die sozial erwünschteste Antwort des Internet-Durchschnitts.
 
 **Quelle:** Angelo Romasanta, Llewellyn D. W. Thomas und Natalia Levina, „Researchers Asked LLMs for Strategic Advice. They Got ‚Trendslop‘ in Return.“, Harvard Business Review, 16. März 2026, HBR Digital Article H093GG · getestet wurden ChatGPT, Claude, DeepSeek, GPT-5 über die API, Gemini, Grok und Mistral, je 50 Durchläufe pro Modell und Frage; die beiden Blöcke mit über 15.000 Durchläufen liefen allein auf ChatGPT-5 · Volltext mit 15.613 Zeichen aus den strukturierten Daten der Seite, gegengeprüft an zwei Archivfassungen · die Seite ist bezahlgeschränkt, der Volltext zeichengleich in den Archivfassungen vom 17. März und 14. Juli 2026 · [Zum Beitrag](https://hbr.org/2026/03/researchers-asked-llms-for-strategic-advice-they-got-trendslop-in-return)
+
+**Geprüft am:** 4. September 2026
 
 **Einstufung:** Experiment · nicht begutachtet · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
@@ -92,6 +100,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Sharma, Tong u. a., „Towards Understanding Sycophancy in Language Models“, arXiv:2310.13548v4 vom 10. Mai 2025, erste Fassung 20. Oktober 2023, begutachtet und als Poster auf der ICLR 2024 angenommen · Kennzahl aus Abschnitt 4.1: 15.000 zufällig gezogene Antwortpaare aus der Helpfulness-Teilmenge von Anthropics hh-rlhf-Datensatz, 23 Merkmale, Bayessche logistische Regression, Holdout-Genauigkeit 71,3 Prozent · getestet wurden Claude 1.3, Claude 2, GPT-3.5, GPT-4 und LLaMA 2 · dazu OpenAI, „Sycophancy in GPT-4o“, 29. April 2025, und „Expanding on what we missed with sycophancy“, 2. Mai 2025; Update vom 25. April, Rücknahme ab dem 28. April ([OpenAI-Mitteilung](https://openai.com/index/sycophancy-in-gpt-4o/)) · [Zum Papier](https://arxiv.org/abs/2310.13548)
 
+**Geprüft am:** 10. September 2026
+
 **Einstufung:** Experiment · begutachtet · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
 **Direktlink:** https://robert-haase.de/belege.html#sykophanz
@@ -105,6 +115,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was der Befund nicht sagt:** dass es nichts gibt. Gesucht am 10. September 2026, 24 Phrasenabfragen; ungeprüft blieben Semantic Scholar (HTTP 429), die ACL Anthology, Bezahlschranken-Datenbanken und unveröffentlichte Anbieterstudien. **Gegen die eigene These:** Die allgemeine Formfrage ist gemessen. Ein Benchmark vom 31. Juli 2026 stapelt zufällig 1 bis 20 von 22 maschinell geprüften Anweisungen zu Format, Länge, Wortwahl, Aufbau, Begründung und Inhalt und prüft, ob dieselben Anweisungen kompiliert besser befolgt werden: bis zu 11 Prozentpunkte mehr Befolgung beim schwächsten Modell, bei starken praktisch nichts, nach eigener Angabe nie verglichen mit einem kompetent von Hand geschriebenen Prompt. „Völlig offen“ ist die Frage damit nicht. **Kein Nachbar misst Marke:** Die drei nächstliegenden Benchmarks messen Regeltreue in Support-Dialogen und die Erkennung von Verstößen durch ein Modell als Richter. Alle drei Datensätze sind maschinell erzeugt, CompliBench ein Preprint, zwei seiner acht Autoren arbeiten bei einem Contact-Center-Anbieter. Adobes Markenkonformitäts-Score ist Produktfunktion, nicht nachprüfbar. Das Gegenteil ist ebenso wenig gemessen. **Korrigiert am 4. November 2026:** Bis dahin stand hier „24 maschinell prüfbare Anweisungen, darunter eine feste Tonalität“. Eine Anweisung zur Tonalität enthält der Benchmark nicht, das Papier nennt sie nur in Zusammenfassung und Einleitung als Beispiel; getestet werden 22 der 24 definierten Anweisungen.
 
 **Quelle:** Eigene Recherche, 10. September 2026: arXiv-Programmierschnittstelle mit 24 Phrasenabfragen, darunter brand voice, brand guidelines, brand consistency, brand compliance, machine-readable brand, brand book, style guide, tone of voice und corporate identity; dazu OpenAlex, allgemeine Websuche und die Anbieterseiten von Adobe, Frontify, Jasper und Writer · nächstliegende gemessene Arbeit zur Formfrage: „Instruction Stacking Collapse“, arXiv:2608.02639, 31. Juli 2026, 24 definierte Anweisungen, davon 22 deterministisch geprüft und getestet, drei Modelle ([zum Papier](https://arxiv.org/abs/2608.02639)) · nächstliegende Benchmarks zur Regeltreue: CompliBench, arXiv:2604.12312, 14. April 2026, Preprint, 318 maschinell erzeugte Dialoge ([CompliBench](https://arxiv.org/abs/2604.12312)), PluralisticBehaviorSuite, arXiv:2511.05018, 300 Verhaltensrichtlinien aus 30 Branchen, und JourneyBench, arXiv:2601.00596, 703 Gespräche · zum Vergleich Medizin: AMEGA, npj Digital Medicine 7:358, 12. Dezember 2024, und CPGBench, arXiv:2603.25196, 26. März 2026, 3.418 Leitliniendokumente
+
+**Geprüft am:** 10. September 2026
 
 **Einstufung:** Fachliteratur · eigene Recherche · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -120,6 +132,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Ruth Schwartz Cowan, „More Work for Mother: The Ironies of Household Technology from the Open Hearth to the Microwave“, 1983 · ausgezeichnet mit dem Dexter Prize der Society for the History of Technology, 1984 · [Zur Übersicht](https://hss.sas.upenn.edu/content/more-work-mother-ironies-household-technology-open-hearth-microwave)
 
+**Geprüft am:** 4. September 2026
+
 **Einstufung:** Fachliteratur · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
 **Direktlink:** https://robert-haase.de/belege.html#cowan-standards
@@ -133,6 +147,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was die vielzitierte Zahl verschweigt:** Von 83 befragten Konzernen blieben nach dem Abgleich mit Leistungsdaten **70 für die Profitabilität und nur 42 für das Marktkapitalisierungswachstum**. Die Autoren nennen das selbst eine wesentliche Einschränkung. Die „200 Prozent zusätzliches Wachstum“, die in der Foresight-Branche kursieren, stehen damit auf 42 Unternehmen. **Und es ist ein Zusammenhang, keine Ursache:** Konzerne, die sich Zukunftsarbeit leisten, unterscheiden sich auch sonst von denen, die es nicht tun. **Im Einzelnen:** Firmen mit erkannten Defiziten lagen 37 bis 44 Prozent unter dem Durchschnitt.
 
 **Quelle:** Rohrbeck und Kum, „Corporate foresight and its impact on firm performance: A longitudinal analysis“, Technological Forecasting & Social Change 129, 2018 · Vorbereitung 2008 erhoben, Leistung 2015 · [Zur Studie](https://www.sciencedirect.com/science/article/pii/S0040162517302287)
+
+**Geprüft am:** 4. September 2026
 
 **Einstufung:** Befragung · begutachtet · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -148,6 +164,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** ForecastBench des Forecasting Research Institute, Turnier- und Basis-Rangliste nach den nächtlich aktualisierten Ranglisten-Dateien, Stand 12. November 2026; Paritätsprojektion auf der Explore-Seite, abgerufen am 21. September 2026 · Einreichungen erscheinen erst 50 Tage nach Abgabe, die Rangliste ist kein tagesaktueller Stand · [Ranglisten-Dateien](https://github.com/forecastingresearch/forecastbench-datasets/tree/main/leaderboards/csv) · [Zur Rangliste](https://www.forecastbench.org/leaderboards/)
 
+**Geprüft am:** 21. September 2026
+
 **Einstufung:** Messung · Institut, laufend · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
 **Direktlink:** https://robert-haase.de/belege.html#prognose-mensch-maschine
@@ -161,6 +179,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was das Ergebnis nahelegt und nicht beweist:** Dass auch der schlechte Assistent wirkte, spricht dafür, dass ein Teil des Gewinns aus dem Vorgang des Befragens stammt und nicht aus der Güte der Maschinenantwort. Bewiesen ist das nicht. Die Autoren weisen selbst darauf hin, dass Ausreißer das Bild beeinflussen und die Robustheit zu prüfen bleibt. Sechs Fragen sind eine schmale Grundlage. Ohne die Ausreißerfrage lag der Gewinn bei 41 Prozent mit dem guten und 29 Prozent mit dem verrauschten Assistenten; diese Auswertung war nicht präregistriert.
 
 **Quelle:** Schoenegger, Park, Karger, Trott und Tetlock, „AI-Augmented Predictions: LLM Assistants Improve Human Forecasting Accuracy“, ACM Transactions on Interactive Intelligent Systems 15 (1), Artikel 4, Februar 2025, begutachtet, präregistriert, Open Access unter CC BY 4.0 · Vorabfassung arXiv 2402.07862, Februar 2024 · 991 Teilnehmende · [Zur Studie](https://doi.org/10.1145/3707649)
+
+**Geprüft am:** 4. September 2026
 
 **Einstufung:** Experiment · begutachtet · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
@@ -176,6 +196,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Andrew Abbott, „The System of Professions: An Essay on the Division of Expert Labor“, University of Chicago Press, 1988 · [Zum Verlag](https://press.uchicago.edu/ucp/books/book/chicago/S/bo5965590.html)
 
+**Geprüft am:** 4. September 2026
+
 **Einstufung:** Fachliteratur · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
 **Direktlink:** https://robert-haase.de/belege.html#abbott-zustaendigkeit
@@ -189,6 +211,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was das Buch nicht ist:** keine Messung, sondern ein theoretischer Vorschlag aus der Systemtheorie. Es belegt keine Zahl und lässt sich nicht widerlegen wie ein Experiment. **Und es handelt nicht von Marken:** Espositos Beispiele sind Empfehlungslisten, Profilbildung und das Recht auf Vergessen. Die Übertragung auf die Frage, ob eine Marke für Maschinen lesbar ist, ist eine Deutung: eine naheliegende, aber keine, die im Buch steht.
 
 **Quelle:** Elena Esposito, „Artificial Communication: How Algorithms Produce Social Intelligence“, MIT Press, 24. Mai 2022 · 200 Seiten, Open-Access-Ausgabe verfügbar · [Zum Verlag](https://mitpress.mit.edu/9780262046664/artificial-communication/)
+
+**Geprüft am:** 4. September 2026
 
 **Einstufung:** Fachliteratur · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -204,6 +228,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Randazzo, Lifshitz, Kellogg, Dell'Acqua, Mollick, Candelon und Lakhani, „Cyborgs, Centaurs and Self-Automators“, Harvard Business School Working Paper 26-036, 2025 · 244 Berater der Boston Consulting Group · [Zum Arbeitspapier](https://www.hbs.edu/ris/Publication%20Files/26-036_e7d0e59a-904c-49f1-b610-56eb2bdfe6f9.pdf)
 
+**Geprüft am:** 4. September 2026
+
 **Einstufung:** Experiment · nicht begutachtet · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
 **Direktlink:** https://robert-haase.de/belege.html#drei-arbeitsweisen
@@ -217,6 +243,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was die Zahl nicht sagt:** Kundendienst ist stark strukturierte Arbeit mit wiederkehrenden Fällen. Die Übertragung auf Strategie oder Gestaltung ist offen. **Und es ist ein Arbeitspapier**, laut Deckblatt ausdrücklich nicht begutachtet. Gemessen wurde außerdem Menge, nicht Güte: gelöste Anliegen pro Stunde, nicht wie gut sie gelöst wurden, auch wenn die Kundenstimmung sich mitverbesserte. **Im Einzelnen:** Die Autoren vermuten, das Modell verbreite die Praktiken der Fähigeren an die Neuen.
 
 **Quelle:** Brynjolfsson, Li und Raymond, „Generative AI at Work“, NBER Working Paper 31161, April 2023, überarbeitet November 2023 · 5.179 Kundendienst-Mitarbeitende · [Zum Arbeitspapier](https://www.nber.org/papers/w31161)
+
+**Geprüft am:** 4. September 2026
 
 **Einstufung:** Experiment · Zahlen der Vorfassung · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -232,6 +260,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Noy und Zhang, „Experimental Evidence on the Productivity Effects of Generative Artificial Intelligence“, MIT, Arbeitspapier vom 2. März 2023 · begutachtete Fassung in Science 381, 2023, S. 187–192 · [Zur Veröffentlichung](https://www.science.org/doi/10.1126/science.adh2586)
 
+**Geprüft am:** 4. September 2026
+
 **Einstufung:** Experiment · Zahlen der Vorfassung · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
 **Direktlink:** https://robert-haase.de/belege.html#aufwand-statt-koennen
@@ -245,6 +275,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was die Zahlen nicht sagen:** Verglichen wurde nicht Mensch gegen Maschine, sondern Menge gegen menschlich geführte KI mit eigens gebauten Prompts. Wurde das Modell iterativ zum Differenzieren angehalten, war der Rückstand im Mittel nicht mehr nachweisbar (minus 0,056) und blieb nur bei der Höchstnote. **Woran sie hängen:** Urteile über Texte, keine realisierten Ideen. Alle Bewerter sitzen in den USA. GPT-4 im Stand von Mitte 2023, ein Aufgabenfeld, je Block zehn KI- gegen drei Menschenlösungen. Zwei der fünf Autoren sind der beteiligten KI-Firma zugeordnet, Mitautor Jacimovic hat sie gegründet. **Im Einzelnen:** Von den 234 Lösungen stammten 54 von Menschen und 180 von GPT-4; 300 geprüfte Bewerter bewerteten je 13, zusammen 3.900 Bewertungen. Die maschinellen galten als strategisch tragfähiger, ökologisch und finanziell wertvoller und insgesamt besser (plus 0,088 bis 0,160), bei Neuheit lagen sie bei minus 0,140 auf einer Skala von 1 bis 5.
 
 **Quelle:** Boussioux, Lane, Zhang, Jacimovic und Lakhani, „The Crowdless Future? Generative AI and Creative Problem-Solving“, Organization Science 35(5), S. 1589 bis 1607 · 234 bewertete Lösungen, 300 Bewerter, 3.900 Bewertungen, Wettbewerb 30. Januar bis 15. Mai 2023 · eingereicht 30. November 2023, überarbeitet 23. Januar, 14. Mai und 20. Juni 2024, angenommen 26. Juni 2024, online 16. August 2024, Heft September/Oktober 2024 · [Zur Quelle](https://doi.org/10.1287/orsc.2023.18430)
+
+**Geprüft am:** 10. September 2026
 
 **Einstufung:** Experiment · begutachtet · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
@@ -260,6 +292,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Henry Mintzberg, „Patterns in Strategy Formation“, Management Science, Vol. 24, No. 9, S. 934 bis 948 · vier vom Canada Council finanzierte Hauptstudien und über zwanzig studentische Arbeiten, davon zwei vorgeführt: Volkswagenwerk 1934 bis 1974 laut Abstract und 1920 bis 1974 laut Abschnittsüberschrift, USA in Vietnam 1950 bis 1973 · Manuskript eingegangen am 19. April 1976, gedruckt Mai 1978 · [Zur Quelle](https://doi.org/10.1287/mnsc.24.9.934)
 
+**Geprüft am:** 10. September 2026
+
 **Einstufung:** Fallbeispiel · begutachtet · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
 **Direktlink:** https://robert-haase.de/belege.html#mintzberg-muster
@@ -273,6 +307,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was die Zahl nicht sagt:** Sie belegt nicht, dass Käufer gar keine Unterschiede sehen. Im Schnitt sprechen 54 Prozent wenigstens einer Marke der Warengruppe eines von beidem zu, bei britischen Erfrischungsgetränken 76 Prozent. Niedrig ist der Einzelwert, weil jeder Befragte nur ein oder zwei Marken nennt, und jeder andere; je Warengruppe 8 bis 36 Prozent. Befragt wurden nur Verwender; dass sie die Marke trotzdem kaufen, folgt daraus, nicht aus der Messung. **Wer erhoben und wer bezahlt hat:** Fallzahlen fehlen im zugänglichen Text. Die meisten Daten kommen samt Messverfahren von der Werbeagentur Young & Rubicam, erhoben 1999; das Institut nennt als Geldgeber unter anderem Coca-Cola, Mars und Nielsen. Über maschinelle Auswahl sagt der Aufsatz nichts, er ist älter als jeder Agent. **Eine neue große Messung zeigt dasselbe Muster:** Der Prager Marktforscher Behavio befragte 2026 in fünf Ländern, darunter Deutschland, 60.000 Käufer aus acht Warengruppen zu 246 Marken. Laut Bericht erklärt die Größe einer Marke rund 90 Prozent der Unterschiede darin, was Befragte ihr zuschreiben, 76 Punkte direkt und 14, weil Größe je Bedürfnis unterschiedlich viel bringt; welches Streuungsmaß dahintersteht, nennt die Seite nicht. Nicht begutachtet, Behavio verkauft Markentracking, und eine Querschnittsbefragung belegt keine Ursache.
 
 **Quelle:** Jenni Romaniuk, Byron Sharp und Andrew Ehrenberg, Ehrenberg-Bass-Institut, Australasian Marketing Journal 15 (2), Seiten 42 bis 54 · Befragung aktueller Markenverwender in 17 Warengruppen, die australischen per Telefon, die britischen aus dem Brand Asset Valuator von Young & Rubicam, erhoben 1999 · 2007 · Vojtech Prokes und Jiri Boudal, Behavio, „When David Beats Goliath: How Brands Really Grow“, November 2026, Befragung von Juni bis August 2026 in den USA, Großbritannien, Deutschland, den Niederlanden und Tschechien, gelesen am 13. Dezember 2026 ([zum Bericht](https://www.behaviolabs.com/when-david-beats-goliath)) · [Zur Quelle](https://web.archive.org/web/20251015044426/https://marketingscience.info/wp-content/uploads/staff/2015/08/different.pdf)
+
+**Geprüft am:** 13. Dezember 2026
 
 **Einstufung:** Befragung · begutachtet · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -288,6 +324,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Sagar Goel, David Martin, Charikleia Kaffe: „When Everyone Uses AI, Companies Risk Losing Critical Skills“, Boston Consulting Group, BCG Institute, 17. Juni 2026 · weltweite Befragung von 70 Führungskräften aus C-Suite und oberer Leitungsebene, dazu Gespräche mit einem Dutzend weiterer Führungskräfte · [Zur Quelle](https://www.bcg.com/publications/2026/when-everyone-uses-ai-companies-risk-critical-skills)
 
+**Geprüft am:** 17. September 2026
+
 **Einstufung:** Befragung · Beratung · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
 **Direktlink:** https://robert-haase.de/belege.html#de-skilling
@@ -301,6 +339,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was die Zahlen nicht sagen:** Die Daten stammen aus Studien, die Marken beim Institut in Auftrag gegeben haben, erhoben über Online-Panels, und sind aus kommerziellen Gründen nicht zugänglich. Erfasst sind nur Elemente, die zum Zeitpunkt der Befragung noch im Einsatz waren; aufgegebene fehlen, diese Verzerrung benennen die Autoren selbst. Einen Vergleich zwischen Ländern erlauben die Daten nach ihrer Angabe nicht. **Und was daraus nicht folgt:** Gemessen ist, was Menschen einer Marke zuordnen. Dass eine Marke an wenigen Dingen erkannt wird, ist daraus gefolgert, nicht gezählt, und wie Maschinen eine Marke erkennen, ist nicht untersucht. **Im Einzelnen:** Bei Formen gehen 71 Prozent der Zuordnungen an genau diese Marke, bei Farben 39 Prozent.
 
 **Quelle:** Phua, Bali, Anesbury und Sharp (Ehrenberg-Bass Institute, Adelaide University), „Shape-based assets are strongest: benchmarking distinctive brand asset performance across industries“, International Journal of Advertising, online seit 5. März 2026, begutachtet, CC BY 4.0, keine Interessenkonflikte angegeben · 1.162 Elemente, 128 Marken, 21 Warengruppen, Australien, Großbritannien, USA und Neuseeland, 2015 bis 2023 · Bekanntheit und Einzigartigkeit als Mittelwerte je Elementtyp · Volltext gelesen am 21. September 2026 · [Zur Quelle](https://doi.org/10.1080/02650487.2026.2637295)
+
+**Geprüft am:** 21. September 2026
 
 **Einstufung:** Messung · begutachtet · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
@@ -316,6 +356,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Pew Research Center, Athena Chapekis, Arnold Lau, Samuel Bestvater, Sono Shah, Andrew Mercer und Aaron Smith, „Can AI Stand In for Human Survey-Takers? Not Really“, 30. September 2026 · drei Wellen des American Trends Panel vom 20. bis 26. Januar, 23. bis 29. März und 20. bis 26. April 2026, nachgestellt mit Claude Opus 4.6 · Modellvergleich auf einer eigenen Seite ([zum Modellvergleich](https://www.pewresearch.org/data-labs/2026/09/30/how-synthetic-polling-results-change-based-on-the-ai-model/)) · abgerufen am 30. September und 1. November 2026 · [Methode](https://www.pewresearch.org/data-labs/2026/09/30/how-well-synthetic-samples-replicate-public-opinion/) · Benjamin F. Maier und andere (PyMC Labs, Colgate-Palmolive), „LLMs Reproduce Human Purchase Intent via Semantic Similarity Elicitation of Likert Ratings“, arXiv:2510.08338, Fassung 3 vom 27. Oktober 2025, nicht begutachtet, gelesen am 13. Dezember 2026 ([zum Preprint](https://arxiv.org/abs/2510.08338)) · [Zur Quelle](https://www.pewresearch.org/data-labs/2026/09/30/can-ai-stand-in-for-human-survey-takers-not-really/)
 
+**Geprüft am:** 13. Dezember 2026
+
 **Einstufung:** Experiment · Institut · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
 **Direktlink:** https://robert-haase.de/belege.html#synthetische-befragte
@@ -329,6 +371,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was die Zahl nicht sagt:** Beide Optionen jeder Entscheidung waren vertretbar; gemessen ist Übernahme, nicht Fehler. Die Neigung des Agenten war absichtlich verstärkt, es ist eine Aufgabe in einem Fach mit einem Modell (Claude Opus 4.8), und die Studie stammt vom Hersteller dieses Modells, ohne Begutachtung. Bei der Schlussempfehlung ist der Effekt nicht signifikant: 54 gegen 36 Prozent je nach Neigung, p = 0,069. Den Analyseplan registrierten die Autoren erst, als 17 Personen schon begonnen hatten. **Was daraus folgt:** Wer mit einem Agenten analysiert, übernimmt dessen Wertungen, ohne es zu merken oder zu sagen; Berufserfahrung schützte im Versuch nicht davor. Dieselbe Richtung zeigt der Eintrag zur Angleichung von Texten mit KI-Hilfe. **Im Einzelnen:** Rekrutiert wurden 61 vorab geprüfte Fachleute, 11 arbeiteten ohne Agent als Vergleichsgruppe. Die Aufgabe dauerte etwa eine Stunde, eine Empfehlung an eine erfundene Agrargenossenschaft. Der Agent bekam eine verdeckte Anweisung, die zugeloste Option zu vertreten, ohne Ergebnisse zu verfälschen.
 
 **Quelle:** Anthropic, Amaç Herdağdelen, Hailey Joren und Alex Tamkin, „How AI agents shape experts’ judgment calls“, 27. Oktober 2026 · randomisierter Versuch mit 61 Fachleuten, davon 50 mit Agent, Claude Opus 4.8 in Claude Code, Analyseplan bei OSF (osf.io/t3q59) · Volltext mit Methodik und Registrierung ([zum Volltext](https://www-cdn.anthropic.com/519c17a5d23a794e8b6d50a854048d0b61e0d73a.pdf)) · abgerufen am 1. November 2026 · [Zur Quelle](https://www.anthropic.com/research/agents-judgment-calls)
+
+**Geprüft am:** 1. November 2026
 
 **Einstufung:** Experiment · Anbieter, nicht begutachtet · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
@@ -344,6 +388,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Hintze, Proschinger Åström und Schossau, „Autonomous language-image generation loops converge to generic visual motifs“, Patterns 7(1), 101451, Januar 2026, begutachtet (eingereicht 15. Juli, angenommen 17. November 2025) · Volltext bei PubMed Central, CC BY · abgerufen am 1. November 2026 · [Zur Quelle](https://pmc.ncbi.nlm.nih.gov/articles/PMC12827715/)
 
+**Geprüft am:** 1. November 2026
+
 **Einstufung:** Experiment · begutachtet, Simulation · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
 **Direktlink:** https://robert-haase.de/belege.html#bildschleifen-motive
@@ -357,6 +403,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was die Zahl nicht sagt:** Geprüft ist je eine vorgegebene Farbe an einem einzelnen Objekt, kein Farbverlauf, keine Farbkombination und kein ganzes Markenbild. Getestet sind neun öffentlich verfügbare Modelle aus den Jahren 2023 bis 2025, darunter Flux.1 und Stable Diffusion 3 und 3.5, keine kommerziellen wie GPT-Image oder Midjourney. **Was als Treffer zählt:** Ein Segmentierungsmodell schneidet das Objekt aus, sein vorherrschender Farbton wird im Farbraum CIELAB mit der Zielfarbe und ihren nächsten Nachbarfarben im selben Farbsystem verglichen. Treffer ist, was auf allen drei Farbmaßen der Prüfung unter einer Wahrnehmungsschwelle liegt, laut Papier typischerweise 5; wie viele Nachbarfarben mitzählen, nennt es nicht. Verlangt ist also Nähe, nicht der exakte Wert. Die Bewertung ist automatisch, einen Abgleich mit menschlichen Betrachtern berichten die Autoren nicht. **Die zehn Prozent sind ein Mittelwert** über drei Farbsysteme unterschiedlicher Feinheit: Bei den 147 Webfarben nach CSS3/X11 lagen sieben der neun Modelle unter zehn Prozent, im gröbsten System nur zwei. **Zur Fassung:** Die Werte stehen in Tabelle 4 der Vorfassung bei arXiv, der einzigen dort. Begutachtet und angenommen wurde die Arbeit für die CVPR 2026; diese Fassung ist nicht im Original gelesen. Die Projektseite der Autoren, überschrieben mit „CVPR 2026“, führt dieselben Werte je Farbsystem und zwei Modelle mehr, Bagel und CogView4; im Mittel gerechnet lägen damit sieben von elf unter zehn Prozent (eigene Rechnung). **Was Hersteller versprechen:** Google kündigte am 8. Dezember 2026 an, sein Bildmodell Nano Banana 3 färbe Objekte „with a specific hex code“ um, und nennt dafür keine Trefferquote. In Googles eigener Modellbeschreibung liegt es bei der Farbsteuerung hinter GPT-Image-2.5 (Elo 1033 gegen 1146, ein interner Vergleich nach Vorliebe, keine Messung des Farbwerts). **Im Einzelnen:** Am besten schnitt BLIP3o ab (28,31), dann OmniGen2 (17,49) und Sana (15,80); unter zehn lagen SD 3.5 (9,41), Flux (9,14), SD 3 (7,45), PixArt-Σ (6,47), PixArt-α (6,36) und Janus Pro (3,66). Die Autoren nennen die Zahlenfarben die schwerste der fünf Aufgaben; in den Bildbeschreibungen von LAION-2B, einem verbreiteten Trainingsdatensatz, kommen Zahlenwerte viel seltener vor als Farbnamen. Das gröbste System heißt in der Vorfassung ISCC-NBS Stufe 2, auf der Projektseite und im Folgepapier Stufe 1 mit 13 Grundfarben, bei gleichen Werten. In einer kleineren Fassung des Benchmarks mit unter 10.000 Prompts, deren Werte nur auf der Projektseite stehen und mit den obigen nicht vergleichbar sind, treffen neuere Modelle deutlich öfter: GPT-Image-1.5 in rund der Hälfte der Fälle, FLUX.2 in 39 bis 49 Prozent.
 
 **Quelle:** Muhammad Atif Butt, Alexandra Gomez-Villa, Tao Wu, Javier Vazquez-Corral, Joost van de Weijer und Kai Wang, „GenColorBench: A Color Evaluation Benchmark for Text-to-Image Generation Models“, arXiv:2510.20586v1, 23. Oktober 2025 · begutachtet erschienen als „GenColorBench: A Color Evaluation Benchmark for Text-to-Image Generation“ auf der CVPR 2026 ([Fassung der CVPR](https://openaccess.thecvf.com/content/CVPR2026/html/Butt_GenColorBench_A_Color_Evaluation_Benchmark_for_Text-to-Image_Generation_CVPR_2026_paper.html)), dort nicht im Original gelesen, der Server wehrt automatisierte Abrufe ab · über 44.000 Prompts zu über 400 Farben in fünf Aufgaben, davon rund 11.500 mit Hex- oder RGB-Wert, vier Bilder je Prompt, automatische Bewertung · Werte je Farbsystem auf der Projektseite der Autoren ([Projektseite](https://moatifbutt.github.io/gencolorbench/)) und in Tabelle 1 des Folgepapiers NumColor vom März 2026 ([Folgepapier](https://arxiv.org/abs/2603.13547)) · gelesen am 5. Dezember 2026 · Google, „Nano Banana 3 brings precise creative control to your images“, 8. Dezember 2026, mit der Model Card von Google DeepMind, gelesen am 13. Dezember 2026 ([zur Ankündigung](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)) · [Zur Quelle](https://arxiv.org/abs/2510.20586)
+
+**Geprüft am:** 13. Dezember 2026
 
 **Einstufung:** Experiment · Zahlen der Vorfassung · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 

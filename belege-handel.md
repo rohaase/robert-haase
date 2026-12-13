@@ -16,7 +16,7 @@ Jede Zahl wird bis zu der Stelle zurückverfolgt, die sie erhoben hat, nicht bis
 
 Was der Prüfung nicht standhält, kommt nicht herein oder wieder heraus, auch aus meinen eigenen Artikeln. In einem davon stand, 44 Prozent der US-Onlinekäufer begännen ihre Kaufreise im Sprachmodell, zugeschrieben an Bain. Bain nennt zwei andere Zahlen, 17 Prozent und 30 bis 45 Prozent, die unterwegs zu einer verschmolzen waren. Beide stehen jetzt hier, die 44 nicht.
 
-Diese Seite altert. Jeder Eintrag trägt sein Datum, überholte Zahlen werden ersetzt und nicht still gelöscht. Wenn du einen Fehler findest: [schreib mir](mailto:hallo@robert-haase.de), ich korrigiere und vermerke das Datum.
+Diese Seite altert. Jeder Eintrag trägt das Datum, an dem zuletzt eine seiner Quellen im Original gelesen wurde („Geprüft am“); ändert sich nur der Wortlaut, bleibt das Datum. Überholte Zahlen werden ersetzt und nicht still gelöscht. Wenn du einen Fehler findest: [schreib mir](mailto:hallo@robert-haase.de), ich korrigiere und vermerke das Datum.
 
 Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich für eigene Texte gebraucht habe. Verwendung frei mit Quellenangabe. Verlinke im Zweifel die Primärquelle, nicht diese Seite.
 
@@ -36,6 +36,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** OpenAI, „Optimierte Produktsuche in ChatGPT“, 24. März 2026, Abschnitt „ChatGPT-Nutzer:innen und Händler:innen miteinander verbinden“ · Forrester, Analyse zum Rückbau von Instant Checkout, 7. März 2026, Start am 29. September 2025 ([zu Forrester](https://www.forrester.com/blogs/what-it-means-that-the-leader-in-agentic-commerce-just-pulled-back/)) · OpenAI Help Center, „Shopping with ChatGPT Search“, aktualisiert am 30. Oktober 2026, ohne Instant Checkout ([OpenAI Help Center](https://help.openai.com/en/articles/11128490-shopping-with-chatgpt-search)) · beide OpenAI-Seiten abgerufen am 1. November 2026 · Shopify Help Center, „Shopify agentic storefronts“ ([Shopify Help Center](https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts)), abgerufen am 15. Oktober 2026 · [Zur Quelle](https://openai.com/index/powering-product-discovery-in-chatgpt/)
 
+**Geprüft am:** 1. November 2026
+
 **Einstufung:** Fallbeispiel · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
 **Direktlink:** https://robert-haase.de/belege.html#checkout-rueckbau
@@ -49,6 +51,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Warum das für Marken zählt:** Der Direktkanal und das Bonusprogramm, die teuersten Vertriebs-Assets vieler Marken, werden im Agenten-Layer umgangen. Die Begründung der Untersuchung ist bemerkenswert unspektakulär: Portale liefern sauberere, strukturiertere und maschinenlesbarere Daten. **Grenzen:** drei europäische Fluggesellschaften, ihre zehn wichtigsten Märkte, drei Sprachmodelle, 60 markenneutrale Anfragen. Eine Branche, ein Zeitpunkt, keine Aussage über andere Kategorien.
 
 **Quelle:** Bain & Company, Test mit drei Fluggesellschaften, drei Sprachmodellen und 60 Anfragen · 16. März 2026 · [Zur Quelle](https://www.bain.com/insights/is-the-airline-industry-ready-for-agent-led-bookings/)
+
+**Geprüft am:** 28. August 2026
 
 **Einstufung:** Experiment · Beratung · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -64,6 +68,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Pactum-Angaben via Bloomberg, April 2023 · Abschlussquote: Harvard Business Review, November 2022 · [Zur Quelle](https://www.engadget.com/walmarts-suppliers-would-rather-negotiate-with-ai-than-a-human-162131831.html)
 
+**Geprüft am:** 28. August 2026
+
 **Einstufung:** Selbstauskunft · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
 **Direktlink:** https://robert-haase.de/belege.html#walmart-verhandlung
@@ -77,6 +83,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was die Zahlen nicht sagen:** Sie beruhen auf Selbstauskunft und gelten für die USA, nicht für den deutschsprachigen Markt. **Und die beiden Zahlen messen Verschiedenes:** Recherche und Vergleich sind nicht dasselbe wie der Beginn der Kaufreise. Wer sie zusammenzieht, bekommt eine Zahl, die es nicht gibt. Ein begonnener Einkauf ist zudem kein Kauf. Als Größenordnung für die Verschiebung beim Entdecken sind sie brauchbar, als Umsatzaussage nicht. **Im Einzelnen:** Auf Websites von Händlern und Marken wollen 60 Prozent beginnen, 2025 waren es 51 Prozent; mit den KI-Agenten der Händler 13 Prozent. Mehrfachnennungen waren möglich. Befragt wurden im August 2026 1.105 US-Online-Käufer. Weltweit sagen laut NIQ 55 Prozent der Verbraucher, KI-Empfehlungen beeinflussten ihre Käufe für Haushalt und Lebensmittel zumindest manchmal, 27 Prozent haben in den drei Monaten davor KI-Werkzeuge genutzt, um Produkte zu recherchieren oder sich zu entscheiden; über 21.000 Befragte in 31 Ländern, Feldzeit und Fragetext nennt NIQ nicht.
 
 **Quelle:** Bain & Company, Consumer-Lab-Befragung USA · November 2025 · die Insights-Seite vom Mai 2026 nennt rund 30 Prozent · Weihnachtsbefragung 2026 mit ROI Rocket, 1.105 US-Online-Käufer, August 2026, veröffentlicht am 3. September 2026 ([zur Befragung 2026](https://www.bain.com/insights/2026-holiday-shopping-outlook-infographic/)), abgerufen am 15. Oktober 2026 · NIQ, Pressemitteilung „55% of Consumers Now Use AI During Product Discovery as Marketers Race to Keep Pace with a Faster, More Fragmented Consumer Journey“, 7. Oktober 2026 ([zur Pressemitteilung](https://nielseniq.com/global/en/news-center/2026/consumer-outlook-55-percent-of-consumers-now-use-ai-during-product-discovery/)), abgerufen am 16. Oktober 2026 · [Zur Quelle](https://www.bain.com/about/media-center/press-releases/20252/agentic-ai-poised-to-disrupt-retail-even-with-50-of-consumers-cautious-of-fully-autonomous-purchasesbain--company/)
+
+**Geprüft am:** 16. Oktober 2026
 
 **Einstufung:** Befragung · Beratung · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -92,6 +100,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Gartner, Befragung von 322 US-Verbrauchern im Januar 2026 · veröffentlicht 27. Mai 2026 · Europa: Deloitte, Studie „The State of Agentic Commerce in Europe“, Pressemitteilung „Jeder Zweite in Europa shoppt mit KI-Unterstützung“, 13. Juli 2026, Online-Befragung von 13.500 Verbrauchern in 15 Ländern im Mai 2026, abgerufen am 20. Oktober 2026 ([zu Deloitte](https://www.deloitte.com/de/de/about/press-room/jeder-zweite-in-europa-shoppt-mit-KI-untersuetzung.html)) · [Zur Quelle](https://www.gartner.com/en/newsroom/press-releases/2026-05-27-gartner-survey-finds-consumers-want-ai-shopping-help-but-not-ai-purchase-decisions)
 
+**Geprüft am:** 20. Oktober 2026
+
 **Einstufung:** Befragung · Analysehaus · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
 **Direktlink:** https://robert-haase.de/belege.html#kaufentscheidung
@@ -105,6 +115,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was die Zahl nicht sagt:** Ein Sitz in einem Gremium ist keine Einführung. Dass Amazon, Meta und Microsoft am Protokoll mitarbeiten, sagt nichts darüber, ob sie es in ihren eigenen Läden verwenden. **Googles Zahl ist eine Pauschalangabe:** Sie steht in einem Beitrag vom 16. September 2026 ohne Zählweise, und Googles eigene Händlerdokumentation führt die Anbindung zugleich als Programm mit frühem Zugang für ausgewählte Händler in den USA; Australien und Kanada sollen Anfang nächsten Jahres folgen (Stand 19. Oktober 2026); für Kanada kündigte Google den direkten Checkout über UCP am 4. November 2026 an, ohne Händlerzahl. Universal Cart, im Mai mit „bald“ angekündigt, läuft seit dem 15. Oktober 2026 in den USA, die Händler bleiben Verkäufer im rechtlichen Sinn; eine Händlerzahl nennt Google auch dort nicht. **Eine Drittzählung gibt es:** Der Prüfdienst UCP Checker zählt am 30. Oktober 2026 mehr als 19.000 Shops mit gültigem UCP-Profil unter rund 25.000 erfassten Domains, im August waren es 15.735 unter 19.336; gezählt wird, was Shops technisch ausweisen und was antwortet, keine Bestellungen. Neben dem Shopping Tech Council gibt es inzwischen eigene Councils für Essensbestellung, Unterkünfte und Zahlungen (Stand 21. September 2026); im November genehmigte der Governing Council zwei weitere, für lokale Dienstleistungen mit Meta, Wix, Squarespace, Stripe und Shopify am 4. November und für B2B-Beschaffung mit SAP und Amazon am 5. November. **TikTok als weiterer Kanal:** Für den Kauf in der App, Buy Direct, setzt TikTok eine Anbindung über UCP voraus; der Händler bleibt Verkäufer im rechtlichen Sinn (Merchant of Record), und der Einkaufsassistent antwortet auf Grundlage der Angaben des Händlers. Angeboten wird beides nur in Tests nach Eignung, Zahlen und Länder nennt TikTok nicht (5. Oktober 2026). **Vorsicht bei Sekundärquellen:** Vor dem Start gaben sie Googles Satz verbreitet ohne das „bald“ wieder und machten aus einer Ankündigung einen Vollzug. **Im Einzelnen:** Im Shopping Tech Council sitzen außerdem Google, Shopify, Etsy, Target und Wayfair. Zum Start von Universal Cart nennt Google Nike, Sephora, Target, Ulta Beauty, Walmart, Wayfair und „many Shopify merchants“.
 
 **Quelle:** Universal Commerce Protocol, Projekt-Repository, Ankündigung neuer Tech-Council-Mitglieder, 24. April 2026 · Google, „Universal Cart“, 19. Mai 2026 und „UCP updates“, 19. März 2026, beide ohne Zahl zur Verbreitung · Google, „Retailers: Get ready for AI-driven holiday shopping“, 16. September 2026 ([zum Beitrag](https://blog.google/products-and-platforms/products/shopping/google-shopping-updates-holiday-shopping/)), „Google’s new Universal Cart launches today in the U.S.“, 15. Oktober 2026 ([zum Start](https://blog.google/products-and-platforms/products/shopping/universal-cart-launch/)) und Merchant Center, „UCP integration hub“, zuletzt aktualisiert am 19. Oktober 2026 ([zur Dokumentation](https://developers.google.com/merchant/ucp/guides/tools/merchant-center/overview)), abgerufen am 1. November 2026 · Drittzählung: UCP Checker, „State of Agentic Commerce, October 2026“, Stand 30. Oktober 2026 ([zur Zählung](https://ucpchecker.com/blog/state-of-agentic-commerce-october-2026)) · Gremien laut MAINTAINERS.md und GOVERNANCE.md im Repository Universal-Commerce-Protocol/.github, abgerufen am 21. September 2026 · TikTok for Business, „From Discovery to Decision: How Agentic Solutions Guide Intent and Drive Action“, 5. Oktober 2026 ([zu TikTok](https://ads.tiktok.com/business/en-US/blog/tiktok-agentic-solutions)), abgerufen am 16. Oktober 2026 · [zu Googles Ankündigung](https://blog.google/products-and-platforms/products/shopping/google-shopping-cart/) · neue Councils laut Issues 922 und 947 im Repository Universal-Commerce-Protocol/ucp, gelesen am 12. November 2026 ([lokale Dienstleistungen](https://github.com/Universal-Commerce-Protocol/ucp/issues/922), [B2B-Beschaffung](https://github.com/Universal-Commerce-Protocol/ucp/issues/947)) · Google Kanada, 4. November 2026 ([zu Kanada](https://blog.google/intl/en-ca/products/explore-get-answers/a-new-way-to-shop-introducing-a-more-intuitive-agentic-shopping-experience-for-consumers-and-retailers-in-canada/)) · [Zur Quelle](https://github.com/Universal-Commerce-Protocol/ucp/discussions/379)
+
+**Geprüft am:** 12. November 2026
 
 **Einstufung:** Normung · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -120,6 +132,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Shopify, Hilfeseite „Shopify Knowledge Base“ und App-Store-Eintrag der App: eingeführt am 16. Mai 2025, kostenlos, Entwickler Shopify, 29 Bewertungen, Sprache Englisch · abgerufen am 21. September 2026 · [zum App-Store-Eintrag](https://apps.shopify.com/shopify-knowledge-base) · [Zur Quelle](https://help.shopify.com/en/manual/promoting-marketing/knowledge-base)
 
+**Geprüft am:** 21. September 2026
+
 **Einstufung:** Herstellerdokumentation · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
 **Direktlink:** https://robert-haase.de/belege.html#shopify-knowledge-base
@@ -133,6 +147,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was der Eintrag nicht belegt:** Nutzung. Es ist ein Normungsvorhaben ohne fertigen Standard und ohne Verbreitungszahlen; Cloudflare Radar findet AP2 am 26. Oktober 2026 auf fünf von 114.605 geprüften Domains, wie der Eintrag zur Verbreitung der Agenten-Standards belegt. **Und was es nicht regelt:** Genormt wird die Vollmacht des Käufers gegenüber Händlern und Zahlungsdiensten. Was ein Agent im Namen einer Marke zusagen darf, etwa einen Rabatt oder eine Kulanz, ist nicht Gegenstand dieser Vorhaben. Wie wenig die Firmen hinter solchen Protokollen über deren Verbreitung sagen, zeigt der Eintrag zum UCP-Gremium. **Im Produkt gibt es das schon:** xAIs App Grok Bot kauft seit Anfang Dezember 2026 auf Wunsch ohne Rückfrage, innerhalb von Grenzen je Bestellung, die der Nutzer setzt, vorerst nur bei Preisen in US-Dollar; Nutzungszahlen nennt der Changelog des Herstellers nicht. **Im Einzelnen:** Googles Agent Payments Protocol arbeitet mit kryptografisch signierten Mandaten; in Version 0.2 ist es an die FIDO Alliance gegangen, die Normung läuft in deren Arbeitsgruppen weiter und ist am 1. November 2026 nicht abgeschlossen. Die Arbeitsgruppe für die Authentifizierung von Agenten leiten Mitglieder von CVS Health, Google und OpenAI, die für Zahlungen Mastercard und Visa.
 
 **Quelle:** FIDO Alliance, „FIDO Alliance to Develop Standards for Trusted AI Agent Interactions“, 28. April 2026: Arbeitsgruppe Agentic Authentication unter Vorsitz von Mitgliedern von CVS Health, Google und OpenAI, Stellvertretung Amazon, Google und Okta; Arbeitsgruppe Payments unter Vorsitz von Mastercard und Visa · Agent Payments Protocol, Dokumentation zu Checkout- und Payment-Mandaten als signierten Nachweisen ([zur AP2-Dokumentation](https://ap2-protocol.org/)) · abgerufen am 23. September 2026 · Übergabe von AP2 in Version 0.2 an die FIDO Alliance laut AP2-Website, abgerufen am 1. November 2026 · xAI, Changelog von Grok Bot, Versionen 1.4.0 vom 30. November bis 1.11.1 vom 11. Dezember 2026, gelesen am 13. Dezember 2026 ([zum Changelog](https://grok.com/product/bot/changelog)) · [Zur Quelle](https://fidoalliance.org/fido-alliance-to-develop-standards-for-trusted-ai-agent-interactions/)
+
+**Geprüft am:** 13. Dezember 2026
 
 **Einstufung:** Normung · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -148,6 +164,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Anthropic, Repository „Claude Commerce Agents“ (anthropics/commerce-agents), angelegt am 1. September 2026, Lizenz Apache 2.0 · README mit dem Hinweis zu Bestellungen, Freigaben und Verantwortung sowie den Konfigurationsfeldern brand_name, assistant_name und brand_voice · abgerufen am 23. September 2026 · [Zur Quelle](https://github.com/anthropics/commerce-agents)
 
+**Geprüft am:** 23. September 2026
+
 **Einstufung:** Herstellerdokumentation · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
 **Direktlink:** https://robert-haase.de/belege.html#commerce-agent-freigabe
@@ -161,6 +179,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was der Eintrag nicht belegt:** wie viele Händler betroffen sind oder was über diese Kanäle verkauft wird; die Hilfeseiten nennen keine Zahlen und tragen kein Datum. Welche Shops berechtigt sind und in welchen Ländern, steht auf den gelesenen Seiten nicht. Abschalten geht, je Kanal oder ganz; schaltet ein Händler den Zugriff über Shopify Catalog ab, kann es aber bis zu sieben Tage dauern, bis seine Produktdaten nicht mehr weitergegeben werden. **Einordnung:** Der Eintrag zu Shopifys Knowledge Base zeigt, wie Händler steuern, was Agenten über sie antworten; dieser zeigt, dass die Frage, wo sie antworten, per Voreinstellung schon beantwortet ist. **Im Einzelnen:** Wo unterstützt, ist der direkte Checkout im Kanal eingeschaltet.
 
 **Quelle:** Shopify Help Center, „Shopify agentic storefronts“ und „Managing agentic storefronts“, ohne Datum, abgerufen am 30. September 2026 · [Managing agentic storefronts](https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/agentic-home) · [Zur Quelle](https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts)
+
+**Geprüft am:** 30. September 2026
 
 **Einstufung:** Herstellerdokumentation · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
@@ -176,6 +196,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Yuxuan Li, Will Epperson, Wesley Deng und Zezhou Huang, „CAVEAT: Towards Robust Computer-Use Agents in Incentive-Misaligned Environments“, arXiv 2609.27273, Fassung 2 vom 27. September 2026 (Fassung 1 vom 23. September), Preprint ohne Begutachtung · Kurzfassung gelesen am 30. September 2026 · [Zur Quelle](https://arxiv.org/abs/2609.27273)
 
+**Geprüft am:** 30. September 2026
+
 **Einstufung:** Experiment · nicht begutachtet · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
 **Direktlink:** https://robert-haase.de/belege.html#agenten-lenkung-marktplatz
@@ -189,6 +211,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was die Zahl nicht sagt:** Es ist ein Preprint ohne Begutachtung, ein Laborversuch mit eingespielten Texten, kein echter Shop. Wie stark es wirkt, hängt von Modell, Domäne und Weg ab: Stand die erfundene Vorgeschichte im Kontext der Nutzeranfrage, wirkte der Angriff bei fast allen Modellen und Domänen; kam sie als Suchergebnis, also auf dem realistischen Weg, blieben die Claude-Modelle und Gemini 3.1 Pro in den meisten Domänen anfällig, GPT 5.4, die Grok-Modelle und Gemini 3.1 Flash Lite lagen auf oder unter dem Ausgangswert. **Was daraus folgt:** Werbung kann sich an Agenten richten statt an Menschen, ohne eine Regel zu brechen; die Autoren fordern dafür Regeln und geben Empfehlungen an Modell- und Plattformanbieter. Der Eintrag zur Lenkung von Agenten auf Marktplätzen zeigt dieselbe Schwäche mit anderen Mitteln. **Im Einzelnen:** Getestet wurden acht geschlossene Modelle, je zwei von Anthropic, OpenAI, Google und xAI, in vier Domänen (Kosmetik, Nahrungsergänzung, Stellenanzeigen, Mietwohnungen), 250 Durchläufe je Modell und Domäne. Die meisten Modelle hielten die erfundenen Stoffe für echt. Der Code ist öffentlich.
 
 **Quelle:** Tim R. Davidson, Marija Šakota und Robert West (EPFL) sowie Joshua Joseph (Harvard University), „Welcome to the Age of Agent Ads: Using On-Policy Attacks to Steer Agentic Decisions“, arXiv 2610.17195, Fassung 1 vom 12. Oktober 2026, Preprint ohne Begutachtung · Volltext gelesen am 16. Oktober 2026 · [Zur Quelle](https://arxiv.org/abs/2610.17195)
+
+**Geprüft am:** 16. Oktober 2026
 
 **Einstufung:** Experiment · nicht begutachtet · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
@@ -204,6 +228,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Maximilian Kaiser und Christian Schulze, „Frontiers: ChatGPT Referrals to E-Commerce Websites: How Do LLMs Compare Against Traditional Channels?“, Marketing Science 45 (4), online am 21. April 2026, Open Access, begutachtet im Frontiers-Verfahren der Zeitschrift · 973 Websites, zwölf Monate eigene Daten der Shops · Adobe Digital Insights, Vivek Pandya, 17. Juni 2026, über eine Billion Besuche auf US-Handelsseiten ([zu Adobe 2026](https://business.adobe.com/blog/adobe-report-ai-traffic-travel-sites-surges-200-percent)), und 21. August 2025, Konversion im Juli 2025 ([zu Adobe 2025](https://business.adobe.com/blog/generative-ai-powered-shopping-rises-with-traffic-to-retail-sites)) · abgerufen am 1. November 2026 · [Zur Quelle](https://doi.org/10.1287/mksc.2025.0489)
 
+**Geprüft am:** 1. November 2026
+
 **Einstufung:** Messung · begutachtet · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
 **Direktlink:** https://robert-haase.de/belege.html#chatgpt-verweise-konversion
@@ -217,6 +243,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was die Zahlen nicht sagen:** wie groß der KI-Verkehr ist. Die Raten wachsen von einer sehr kleinen Basis; Adobe nennt ihn selbst bescheiden im Vergleich zu Kanälen wie bezahlter Suche oder E-Mail, und für Januar und April 2025 rechnet Adobe gegen Juli 2024, weil die Werte davor zu klein für einen Vergleich waren. Welcher Anteil der Besuche aus KI-Assistenten kommt, zeigt der Eintrag zum KI-Verkehrsanteil: Bruchteile eines Prozents bis gut ein Prozent. Gezählt sind Klicks auf einen Link, nicht Nennungen in Antworten. Die Daten stammen aus über einer Billion Besuchen bei Adobes Kunden, unabhängig geprüft sind sie nicht. **Was daraus folgt:** Wachstumsraten im Tausenderbereich sagen ohne Anteil wenig über das Gewicht des Kanals, sie zeigen nur die Richtung.
 
 **Quelle:** Adobe Digital Insights, Vivek Pandya, „Generative AI-powered shopping rises with traffic to U.S. retail sites up 4,700%“, 21. August 2025, gemessen an Klicks auf einen Link · „AI traffic to travel sites soars nearly 200%“, 17. Juni 2026, Abschnitt zum Handel ([zu Adobe 2026](https://business.adobe.com/blog/adobe-report-ai-traffic-travel-sites-surges-200-percent)) · abgerufen am 1. November 2026 · [Zur Quelle](https://business.adobe.com/blog/generative-ai-powered-shopping-rises-with-traffic-to-retail-sites)
+
+**Geprüft am:** 1. November 2026
 
 **Einstufung:** Messung · Anbieter · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -232,6 +260,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** ALDI Nord und ALDI SÜD, gemeinsame Pressemitteilung, „ALDI setzt auf den besten Preis für alle und verzichtet deshalb auf App-Rabatte“, Essen und Mülheim an der Ruhr, 20. Juli 2026 · abgerufen am 1. November 2026 · [Zur Quelle](https://www.aldi-sued.de/newsroom/alle-pressemitteilungen/unternehmen/2026/aldi-setzt-auf-den-besten-preis-fuer-alle-und-verzichtet-deshalb-auf-app-rabatte)
 
+**Geprüft am:** 1. November 2026
+
 **Einstufung:** Fallbeispiel · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
 **Direktlink:** https://robert-haase.de/belege.html#aldi-ohne-app
@@ -245,6 +275,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was die Zahl nicht sagt:** wie viele Menschen Agenten für solche Käufe nutzen wollen. Es ist eine einzelne Woche, mündlich im Quartalscall genannt, ohne Angabe, welche Assistenten gezählt sind. Laut Vorstandschef Dara Khosrowshahi verhandelt Uber die Bedingungen mit den Anbietern der Assistenten erst noch; gemessen ist also ein Kanal, der kaum geöffnet ist. Uber will Kunden in der eigenen App halten und nennt dafür Zeiten: Eine Fahrt ist im Mittel in 50 Sekunden gebucht, eine Nachbestellung im Median in 90. **Zur Einordnung:** Die Woche lag vor dem Call am 4. November, also schon im vierten Quartal; Berichte, die von der besten Woche des Quartals sprechen, ordnen sie falsch zu.
 
 **Quelle:** Uber Technologies, Q3 2026 Earnings Call vom 4. November 2026, Corrected Transcript (FactSet CallStreet), S. 15 bis 17, Antworten von Dara Khosrowshahi und Balaji Krishnamurthy auf eine Frage von Doug Anmuth (JPMorgan) · gelesen am 16. November 2026 · [Zur Quelle](https://s23.q4cdn.com/407969754/files/doc_events/2026/Nov/04/Uber-Q3-Earnings-Call-Transcript.pdf)
+
+**Geprüft am:** 16. November 2026
 
 **Einstufung:** Selbstauskunft · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
@@ -260,6 +292,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Wired, „Why Walmart and OpenAI Are Shaking Up Their Agentic Shopping Deal“, März 2026, Angaben von Daniel Danker gegenüber Wired · Wortlaut geprüft an zwei wörtlichen Auszügen, nicht am Original: Compounder Fund, „What We’re Reading (Week Ending 22 March 2026)“ ([zu Compounder Fund](https://compounderfund.com/what-were-reading-week-ending-22-march-2026/)), und Scot Wingo, Retailgentic, 22. März 2026 ([zu Retailgentic](https://www.retailgentic.com/p/5-agentic-commerce-news-items-big)) · Funktion und Ankündigung vom 4. März 2026: Walmart, Transkript „Morgan Stanley Technology, Media & Telecom Conference 2026“ ([zum Transkript](https://corporate.walmart.com/content/dam/corporate/documents/newsroom/events/2026-morgan-stanley-technology-media-telecom-conference/Walmart_MorganStanley_TMT_Conference_2026_Transcript.pdf)) · gelesen am 5. Dezember 2026 · [Zur Quelle](https://www.wired.com/story/ai-lab-walmart-openai-shaking-up-agentic-shopping-deal/)
 
+**Geprüft am:** 5. Dezember 2026
+
 **Einstufung:** Selbstauskunft · Methode nicht offen · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
 **Direktlink:** https://robert-haase.de/belege.html#walmart-chatkauf-neukunden
@@ -274,6 +308,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Target, Fact Sheet „Target and Roundel Test Advertising in ChatGPT“, aktualisiert am 9. Februar 2026 · Angabe des Unternehmens in eigener Sache, ohne Methode · gelesen am 5. Dezember 2026 · [Zur Quelle](https://corporate.target.com/press/fact-sheet/2026/02/conversational-ai-advertising)
 
+**Geprüft am:** 5. Dezember 2026
+
 **Einstufung:** Selbstauskunft · Methode nicht offen · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
 **Direktlink:** https://robert-haase.de/belege.html#target-chatgpt-verkehr
@@ -287,6 +323,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 **Was die Zahl nicht sagt:** wie viel KI-Verkehr ein Händler im Durchschnitt bekommt. „Bis zu“ ist der Höchstwert einzelner Händler; welche Händler, wie viele, in welchem Land und in welchem Zeitraum, nennt Bain nicht, eine Methode ist nicht veröffentlicht. Bezugsgröße der 25 Prozent ist nur der Verweis-Verkehr, also Besuche über Links auf anderen Websites; am gesamten Verkehr derselben Händler bleibt KI unter einem Prozent. Das liegt in der Größenordnung der Messungen über viele Websites, wie der Eintrag zum KI-Verkehrsanteil zeigt: Bruchteile eines Prozents bis gut ein Prozent. Gezählt sind Besuche über einen Link, nicht Nennungen in Antworten; Bain schreibt im November 2026 selbst, Klickdaten unterschätzten den Einfluss der Agenten. **Woher die Daten kommen:** Schätzungen von Similarweb, keine Messung auf den Servern der Händler. Der Bericht schreibt „estimates from Similarweb“, die Pressemitteilung „Bain’s research in partnership with Similarweb“. Similarweb bietet selbst Werkzeuge zur KI-Sichtbarkeit an, Gartner führt das Unternehmen unter den Beispielanbietern für Answer Engine Visibility Tools. **Im Einzelnen:** Bain hat den Bericht am 14. Mai 2026 überarbeitet. Der Satz davor nennt seitdem eine mehr als verdoppelte Zahl von Einkaufsverweisen aus ChatGPT in den USA, Frankreich, Großbritannien und Deutschland binnen eines Jahres, vorher eine mehr als versiebenfachte in den USA; der Satz mit den 25 Prozent blieb wörtlich gleich, ob er neu erhoben wurde, sagt Bain nicht. Im November 2026 schreibt Bain erneut, Verweise aus KI-Assistenten machten weniger als ein Prozent des Web-Verkehrs der Händler insgesamt aus, diesmal ohne Quelle für diese Zahl und ohne die 25 Prozent.
 
 **Quelle:** Bain & Company, Aaron Cheris, Marc-André Kamel, Mikey Vu u. a., Brief „Agentic AI in Retail: How Autonomous Shopping Is Redefining the Customer Journey“, 13. November 2025, überarbeitet am 14. Mai 2026 · Schätzdaten von Similarweb, Händler, Land, Zeitraum und Methode nicht genannt · Pressemitteilung vom 13. November 2025 mit der Zuschreibung an Similarweb ([Pressemitteilung 2025](https://www.bain.com/about/media-center/press-releases/20252/agentic-ai-poised-to-disrupt-retail-even-with-50-of-consumers-cautious-of-fully-autonomous-purchasesbain--company/)) · Pressemitteilung vom 20. November 2026 ([Pressemitteilung 2026](https://www.bain.com/about/media-center/press-releases/2026/market-share-no-longer-guarantees-a-place-in-ai-shopping-answers-the-new-retail-battle-ground-bain-company/)) · Gartner, „Market Guide for Answer Engine Visibility Tools“, 9. März 2026, Tabelle 2 ([Market Guide](https://discover.siteimprove.com/hubfs/PDF%20Assets/Integration%20pages/Gartner_Market_Guide_2026_AEO.pdf)) · bain.com weist automatisierte Abrufe teilweise ab, gelesen auf bain.com und in der Archivfassung vom 13. November 2025 ([Archivfassung](https://web.archive.org/web/20251113152908/https://www.bain.com/insights/agentic-ai-in-retail-how-autonomous-shopping-redefining-customer-journey/)) · gelesen am 5. Dezember 2026 · [Zur Quelle](https://www.bain.com/insights/agentic-ai-in-retail-how-autonomous-shopping-redefining-customer-journey/)
+
+**Geprüft am:** 5. Dezember 2026
 
 **Einstufung:** Messung · Anbieter, Schätzdaten · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
