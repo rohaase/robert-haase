@@ -1,6 +1,6 @@
 # Evidence: Judgement
 
-24 of 171 entries in the collection “Evidence” by Robert Haase, as of 14 December 2026.
+26 of 175 entries in the collection “Evidence” by Robert Haase, as of 14 December 2026.
 
 Page: https://robert-haase.de/en/evidence.html · Overview of all claims: https://robert-haase.de/en/evidence.md · JSON: https://robert-haase.de/en/evidence.json · Deutsch: https://robert-haase.de/belege-urteil.md
 
@@ -24,7 +24,7 @@ The collection does not map the state of the research, only the figures I needed
 
 + Peer-reviewed study, independent institute, official statistics, court or vendor documentation (10) → metr-selbsteinschaetzung, jagged-frontier, homogenisierung, sykophanz, prognose-assistenz, kompetenz-nivellierung, boussioux-neuheit-wert, unverwechselbare-markenelemente, synthetische-befragte, bildschleifen-motive
 + Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (3) → strategie-trendslop, drei-arbeitsweisen, agent-lenkt-urteil
-+ Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (11) → markenspezifikation-wirkung, cowan-standards, foresight-performance, prognose-mensch-maschine, abbott-zustaendigkeit, esposito-kommunikation, aufwand-statt-koennen, mintzberg-muster, wahrgenommene-differenzierung, de-skilling, bildmodelle-farbwerte
++ Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (13) → markenspezifikation-wirkung, cowan-standards, foresight-performance, prognose-mensch-maschine, abbott-zustaendigkeit, esposito-kommunikation, aufwand-statt-koennen, mintzberg-muster, wahrgenommene-differenzierung, de-skilling, bildmodelle-farbwerte, vertrauen-nur-pruefbar, ki-selbst-andere
 
 ---
 
@@ -412,4 +412,36 @@ The collection does not map the state of the research, only the figures I needed
 
 ---
 
-End of file: 24 of 24 entries on Judgement. Last entry: bildmodelle-farbwerte.
+## vertrauen-nur-pruefbar
+
+**Claim:** In Stack Overflow’s 2026 developer survey, 48 percent trust AI output when they can easily verify the result, and 6.6 percent trust it for important work decisions. Before using an AI-generated answer, 76.5 percent run it locally; 9.6 percent use it as-is.
+
+**What the headline makes of it:** Stack Overflow reports that more than 87 percent had some level of trust, a huge increase from 31 percent the year before. The questions are not comparable: in 2026, four of five answers offered a form of trust, including “I trust it when I can easily verify the output” and “I trust it for low-risk work tasks only”. In 2025 Stack Overflow asked about trust in accuracy, with trust and distrust at two levels each; the 2025 report gave 33 percent trust and 46 percent distrust. **What the number covers:** 14,304 responses to the trust question, 13,162 to the question on checking (multiple choice), from respondents who opted in. It measures what they say about how they work.
+
+**Source:** Stack Overflow, Developer Survey 2026, questions on trust in AI output and on steps before use ([checking steps](https://survey.stackoverflow.co/2026/ai/data)), [2025 survey](https://survey.stackoverflow.co/2025/ai) for comparison · fielded 23 June to 5 August 2026 · [Source](https://survey.stackoverflow.co/2026/ai/data/ai-trust)
+
+**Checked:** 14 December 2026
+
+**Grade:** Survey · vendor · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
+
+**Permalink:** https://robert-haase.de/en/evidence.html#vertrauen-nur-pruefbar
+
+---
+
+## ki-selbst-andere
+
+**Claim:** In Anthropic’s interviews with 490,074 Claude users, 76 percent of accounts of their own economic situation described AI as helpful, and 82 percent of accounts about others’ situation described it as harmful. Students described their own use positively in 74 percent of accounts, teachers their students’ use in 14 percent.
+
+**What the number covers:** It counts accounts, not people: 22,285 about one’s own situation, 9,062 about others’. Participants were Claude.ai and Claude Code users who opted in after a pop-up; the authors say they are not a representative sample, and Claude users may be more likely to find AI helpful. Claude conducted the interviews and assigned the categories, with spot checks by hand; the authors expect some noise in the numbers. **How the authors read it:** through the third-person effect, in which people rate media influence on others higher than on themselves, or because negative news about others is more memorable. Unprompted, 215,038 people mentioned relying on AI too much. The authors say the results are not directly comparable with their December 2025 study.
+
+**Source:** Anthropic Institute (Societal Impacts), Kunal Handa et al., “What Half a Million People Want from AI”, 490,074 interviews from 180 countries, [method and limitations](https://institute.anthropic.com/your-thoughts-on-ai/about/) · fielded 29 September to 7 October 2026, published 10 December 2026 · [Source](https://institute.anthropic.com/your-thoughts-on-ai/analysis/)
+
+**Checked:** 14 December 2026
+
+**Grade:** Survey · vendor · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
+
+**Permalink:** https://robert-haase.de/en/evidence.html#ki-selbst-andere
+
+---
+
+End of file: 26 of 26 entries on Judgement. Last entry: ki-selbst-andere.

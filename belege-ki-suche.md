@@ -1,6 +1,6 @@
 # Belege: KI-Suche
 
-30 von 171 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 14. Dezember 2026.
+32 von 175 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 14. Dezember 2026.
 
 Seite: https://robert-haase.de/belege.html · Übersicht aller Aussagen: https://robert-haase.de/belege.md · JSON: https://robert-haase.de/belege.json · English: https://robert-haase.de/en/evidence-ai-search.md
 
@@ -24,7 +24,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 + Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation (2) → google-leitfaden, pew-klicks
 + Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (13) → reddit-zitate, geo-40-prozent, aio-top10-uneinig, markenstatur-sichtbarkeit, zitier-position, eigene-seite-selten-zitiert, ki-modus-klicks, abruf-vor-inhalt, ki-suche-vielfalt, agenten-ueberschriften, govuk-chat, aio-klicks-feldexperiment, wikipedia-aio-rueckgang
-+ Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (15) → llmstxt-abrufe, llmstxt-wirkung, json-ld-test, mentions-vs-backlinks, inkonsistenz, aio-klickrate, seer-klickrate, ebu-nachrichten, llmstxt-nutzen, crawl-verweis-verhaeltnis, aio-markensuchen, chatgpt-suchanfragen, ki-zitate-ausserhalb-top10, ki-informationssuche-reuters, aio-deutschland-keywords
++ Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (17) → llmstxt-abrufe, llmstxt-wirkung, json-ld-test, mentions-vs-backlinks, inkonsistenz, aio-klickrate, seer-klickrate, ebu-nachrichten, llmstxt-nutzen, crawl-verweis-verhaeltnis, aio-markensuchen, chatgpt-suchanfragen, ki-zitate-ausserhalb-top10, ki-informationssuche-reuters, aio-deutschland-keywords, quellenangabe-vertrauen, stackoverflow-besuche
 
 ---
 
@@ -508,4 +508,36 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ---
 
-Ende der Datei: 30 von 30 Einträgen zum Thema KI-Suche. Letzter Eintrag: aio-deutschland-keywords.
+## quellenangabe-vertrauen
+
+**Aussage:** In der Entwicklerbefragung von Stack Overflow 2026 nennen 78,6 Prozent die Quellenangabe wichtig oder sehr wichtig, wenn sie entscheiden, ob sie einer KI-Antwort auf eine technische Frage trauen. Sehr wichtig ist sie für 52,1 Prozent.
+
+**Wofür die Zahl gilt:** Sie misst eine Einstellung, nicht ob die Befragten Quellen tatsächlich öffnen. Befragt wurden Entwicklerinnen und Entwickler, die über stackoverflow.com, den Blog oder die Mailingliste davon erfahren und sich selbst gemeldet haben; von den 21.149, die ihr Geschlecht angaben, sind 86 Prozent Männer. Die Methodenseite nennt keine Einschränkungen. **Was daneben steht:** Stack Overflow selbst schreibt von 93 Prozent und zählt dabei die Antwort „Somewhat important“ (14,0 Prozent) mit. Der Herausgeber betreibt eine Frage-Antwort-Seite, auf die KI-Antworten als Quelle verweisen können.
+
+**Quelle:** Stack Overflow, Developer Survey 2026, Frage zur Bedeutung der Quellenangabe für das Vertrauen in eine KI-Antwort, 13.945 Antworten; insgesamt 30.903 gültige Antworten aus 169 Ländern, [Methode](https://survey.stackoverflow.co/2026/methodology) · erhoben 23. Juni bis 5. August 2026, ein Veröffentlichungsdatum nennt die Seite nicht · [Zur Quelle](https://survey.stackoverflow.co/2026/knowledge/data/knowledge-source-ai)
+
+**Geprüft am:** 14. Dezember 2026
+
+**Einstufung:** Befragung · Anbieter · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
+
+**Direktlink:** https://robert-haase.de/belege.html#quellenangabe-vertrauen
+
+---
+
+## stackoverflow-besuche
+
+**Aussage:** In der Entwicklerbefragung von Stack Overflow 2026 sagen 64,1 Prozent, sie besuchten die Seite wegen KI seltener für einfache Fragen; 28,9 Prozent stellen weniger Fragen. Häufiger kommen 15,9 Prozent, um etwas zu überprüfen, etwa die Quelle, und 5,7 Prozent, weil KI-Antworten sie dorthin führen.
+
+**Was die Zahl nicht sagt:** Sie misst, was die Befragten über ihr Verhalten sagen, keinen Verkehr. Mehrfachauswahl, 16.985 Antworten; 26,5 Prozent tragen weniger bei, 21,8 Prozent sehen keine Änderung. Geworben wurde über stackoverflow.com, den Blog und die Mailingliste, wer die Seite nicht mehr besucht, ist also eher unterrepräsentiert. Die Zahl geht gegen das eigene Geschäft des Herausgebers. **Was daneben steht:** Bei allgemeinen Fragen suchen in derselben Befragung 82,7 Prozent mit einer Suchmaschine, 69,9 Prozent fragen einen KI-Agenten.
+
+**Quelle:** Stack Overflow, Developer Survey 2026, Frage, wie KI die Nutzung von Stack Overflow verändert hat, 16.985 Antworten, [Methode](https://survey.stackoverflow.co/2026/methodology) · erhoben 23. Juni bis 5. August 2026 · [Zur Quelle](https://survey.stackoverflow.co/2026/community/data/so-change)
+
+**Geprüft am:** 14. Dezember 2026
+
+**Einstufung:** Befragung · Anbieter · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
+
+**Direktlink:** https://robert-haase.de/belege.html#stackoverflow-besuche
+
+---
+
+Ende der Datei: 32 von 32 Einträgen zum Thema KI-Suche. Letzter Eintrag: stackoverflow-besuche.

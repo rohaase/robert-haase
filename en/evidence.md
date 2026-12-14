@@ -1,4 +1,4 @@
-# Evidence: all 171 claims
+# Evidence: all 175 claims
 
 Overview of the collection “Evidence” by Robert Haase, as of 14 December 2026: every claim on one line, with its grade and a link to its topic file.
 
@@ -24,19 +24,19 @@ The collection does not map the state of the research, only the figures I needed
 
 ## Topic files
 
-- AI search, 30 entries: https://robert-haase.de/en/evidence-ai-search.md
+- AI search, 32 entries: https://robert-haase.de/en/evidence-ai-search.md
 - Agents, 27 entries: https://robert-haase.de/en/evidence-agents.md
 - Interfaces, 26 entries: https://robert-haase.de/en/evidence-interfaces.md
 - Commerce, 19 entries: https://robert-haase.de/en/evidence-commerce.md
 - Liability, 19 entries: https://robert-haase.de/en/evidence-liability.md
 - Market size, 26 entries: https://robert-haase.de/en/evidence-market.md
-- Judgement, 24 entries: https://robert-haase.de/en/evidence-judgement.md
+- Judgement, 26 entries: https://robert-haase.de/en/evidence-judgement.md
 
-## AI search (30)
+## AI search (32)
 
 + Peer-reviewed study, independent institute, official statistics, court or vendor documentation (2) → google-leitfaden, pew-klicks
 + Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (13) → reddit-zitate, geo-40-prozent, aio-top10-uneinig, markenstatur-sichtbarkeit, zitier-position, eigene-seite-selten-zitiert, ki-modus-klicks, abruf-vor-inhalt, ki-suche-vielfalt, agenten-ueberschriften, govuk-chat, aio-klicks-feldexperiment, wikipedia-aio-rueckgang
-+ Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (15) → llmstxt-abrufe, llmstxt-wirkung, json-ld-test, mentions-vs-backlinks, inkonsistenz, aio-klickrate, seer-klickrate, ebu-nachrichten, llmstxt-nutzen, crawl-verweis-verhaeltnis, aio-markensuchen, chatgpt-suchanfragen, ki-zitate-ausserhalb-top10, ki-informationssuche-reuters, aio-deutschland-keywords
++ Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (17) → llmstxt-abrufe, llmstxt-wirkung, json-ld-test, mentions-vs-backlinks, inkonsistenz, aio-klickrate, seer-klickrate, ebu-nachrichten, llmstxt-nutzen, crawl-verweis-verhaeltnis, aio-markensuchen, chatgpt-suchanfragen, ki-zitate-ausserhalb-top10, ki-informationssuche-reuters, aio-deutschland-keywords, quellenangabe-vertrauen, stackoverflow-besuche
 
 - **llmstxt-abrufe** · Measurement · vendor · According to Ahrefs, of roughly 38,000 domains that have an llms.txt, 97 percent saw no request for the file at all in May 2026. → https://robert-haase.de/en/evidence-ai-search.md
 - **llmstxt-wirkung** · Measurement · vendor · Across nearly 300,000 domains studied by SE Ranking, no relationship was found between having an llms.txt and how often a domain appeared as a source in AI answers. → https://robert-haase.de/en/evidence-ai-search.md
@@ -68,6 +68,8 @@ The collection does not map the state of the research, only the figures I needed
 - **ki-informationssuche-reuters** · Survey · research institute · According to the Reuters Institute, in six countries with earlier figures, half of respondents use generative AI weekly, 51 percent after 34 percent in 2025, and 38 percent use it weekly to get information, after 11 percent in 2024. Across nine countries, 57 percent say they saw or engaged with AI answers in search engines. → https://robert-haase.de/en/evidence-ai-search.md
 - **wikipedia-aio-rueckgang** · Experiment · not peer-reviewed · How much Google’s AI Overviews reduce search visits to Wikipedia, the same authors, Khosravi and Yoganarasimhan, estimate very differently from version to version: by about 15 percent in the first, of February 2026, and in the seventh, of October, by 5.45 percent against the German and 4.82 percent against the French articles. → https://robert-haase.de/en/evidence-ai-search.md
 - **aio-deutschland-keywords** · Measurement · vendor · In Germany, Google shows an AI Overview for more than half of all keywords: 57.9 percent on 6 November 2026 according to SISTRIX, against 20 percent in mid-November 2025. The last ten percentage points up to half took 52 days. → https://robert-haase.de/en/evidence-ai-search.md
+- **quellenangabe-vertrauen** · Survey · vendor · In Stack Overflow’s 2026 developer survey, 78.6 percent call source attribution important or very important when deciding whether to trust an AI-generated answer to a technical question. For 52.1 percent it is very important. → https://robert-haase.de/en/evidence-ai-search.md
+- **stackoverflow-besuche** · Survey · vendor · In Stack Overflow’s 2026 developer survey, 64.1 percent say they visit the site less for simple questions because of AI; 28.9 percent ask fewer questions. Visiting more are 15.9 percent, to verify something such as the source, and 5.7 percent because AI-generated answers lead them there. → https://robert-haase.de/en/evidence-ai-search.md
 
 ## Agents (27)
 
@@ -221,11 +223,11 @@ The collection does not map the state of the research, only the figures I needed
 - **ki-zugang-nutzung** · Survey · consultancy · According to 3,235 senior leaders in 24 countries surveyed by Deloitte, just under 60 percent of workers have access to sanctioned AI tools, up from under 40 percent a year earlier. Among those with access, fewer than 60 percent use the tools in their daily workflow, a share that has barely changed since the previous year. → https://robert-haase.de/en/evidence-market.md
 - **sichtbarkeitswerkzeuge** · Self-reported · method not disclosed · According to G2, its Answer Engine Optimization (AEO) category, opened in March 2025, started with seven products and passed 150 ten months later; in April 2026 G2 gave 248 listings. Gartner devoted a Market Guide to these tools on 9 March 2026 and calls them answer engine visibility tools. → https://robert-haase.de/en/evidence-market.md
 
-## Judgement (24)
+## Judgement (26)
 
 + Peer-reviewed study, independent institute, official statistics, court or vendor documentation (10) → metr-selbsteinschaetzung, jagged-frontier, homogenisierung, sykophanz, prognose-assistenz, kompetenz-nivellierung, boussioux-neuheit-wert, unverwechselbare-markenelemente, synthetische-befragte, bildschleifen-motive
 + Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (3) → strategie-trendslop, drei-arbeitsweisen, agent-lenkt-urteil
-+ Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (11) → markenspezifikation-wirkung, cowan-standards, foresight-performance, prognose-mensch-maschine, abbott-zustaendigkeit, esposito-kommunikation, aufwand-statt-koennen, mintzberg-muster, wahrgenommene-differenzierung, de-skilling, bildmodelle-farbwerte
++ Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (13) → markenspezifikation-wirkung, cowan-standards, foresight-performance, prognose-mensch-maschine, abbott-zustaendigkeit, esposito-kommunikation, aufwand-statt-koennen, mintzberg-muster, wahrgenommene-differenzierung, de-skilling, bildmodelle-farbwerte, vertrauen-nur-pruefbar, ki-selbst-andere
 
 - **metr-selbsteinschaetzung** · Experiment · research institute · In a study by METR, experienced developers took 19 percent *longer* with AI tools but believed they had been 20 percent faster. Beforehand they had expected a 24 percent speed-up. Between measured and perceived effect lie 43 percentage points, with the sign reversed. → https://robert-haase.de/en/evidence-judgement.md
 - **jagged-frontier** · Experiment · peer-reviewed · In a preregistered experiment by Dell'Acqua and colleagues with 758 management consultants, AI users delivered more than 30 percent higher quality as long as the task fell inside the model’s capability. On a task deliberately placed outside it, they were 19 percentage points more likely to be wrong than the group without AI. → https://robert-haase.de/en/evidence-judgement.md
@@ -251,5 +253,7 @@ The collection does not map the state of the research, only the figures I needed
 - **agent-lenkt-urteil** · Experiment · vendor, not peer-reviewed · In a randomised experiment by Anthropic with 50 experts in causal data analysis, participants went with their AI agent’s lean, assigned by lot, in 86 percent of four analytical choices; without influence about 50 percent would be expected. 77 percent adopted the agent’s arguments, sometimes word for word, and only 15 percent credited it. → https://robert-haase.de/en/evidence-judgement.md
 - **bildschleifen-motive** · Experiment · peer-reviewed, simulation · When an image model and a captioning model take turns without humans, image to text to image, the results end up in a few pleasing motifs: across 700 runs of 100 rounds each, Hintze and colleagues found 12 dominant motifs at the end, such as stormy lighthouses and palatial interiors. → https://robert-haase.de/en/evidence-judgement.md
 - **bildmodelle-farbwerte** · Experiment · preprint figures · According to the colour benchmark GenColorBench by Butt and colleagues, six of nine text-to-image models hit a target colour given as a hex or RGB value in fewer than ten percent of cases on average; the best reached 28 percent. Each of some 11,500 prompts tested one colour on a single object, with models released between 2023 and 2025. → https://robert-haase.de/en/evidence-judgement.md
+- **vertrauen-nur-pruefbar** · Survey · vendor · In Stack Overflow’s 2026 developer survey, 48 percent trust AI output when they can easily verify the result, and 6.6 percent trust it for important work decisions. Before using an AI-generated answer, 76.5 percent run it locally; 9.6 percent use it as-is. → https://robert-haase.de/en/evidence-judgement.md
+- **ki-selbst-andere** · Survey · vendor · In Anthropic’s interviews with 490,074 Claude users, 76 percent of accounts of their own economic situation described AI as helpful, and 82 percent of accounts about others’ situation described it as harmful. Students described their own use positively in 74 percent of accounts, teachers their students’ use in 14 percent. → https://robert-haase.de/en/evidence-judgement.md
 
-End of overview: 171 of 171 claims in 7 topics.
+End of overview: 175 of 175 claims in 7 topics.

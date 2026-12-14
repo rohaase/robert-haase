@@ -7,11 +7,11 @@
     "@id": "https://robert-haase.de/#person"
   },
   "datePublished": "2026-08-28",
-  "dateModified": "2026-12-14T09:54:20+01:00",
+  "dateModified": "2026-12-14T10:58:49+01:00",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "citationNote": "Please cite the primary source, not this page.",
   "note": "Generated from the page; where the two differ, the page applies. An entry's date is part of appearance.name and sourceText, because entries carry different kinds of dates: publication, data collection, retrieval. sourceText also keeps the link labels that appearance.name leaves out.",
-  "numberOfItems": 171,
+  "numberOfItems": 175,
   "translation": "https://robert-haase.de/belege.json",
   "textFiles": {
     "overview": "https://robert-haase.de/en/evidence.md",
@@ -27,7 +27,7 @@
     {
       "id": "ki-suche",
       "name": "AI search",
-      "numberOfItems": 30,
+      "numberOfItems": 32,
       "textFile": "https://robert-haase.de/en/evidence-ai-search.md",
       "ids": [
         "llmstxt-abrufe",
@@ -59,7 +59,9 @@
         "aio-klicks-feldexperiment",
         "ki-informationssuche-reuters",
         "wikipedia-aio-rueckgang",
-        "aio-deutschland-keywords"
+        "aio-deutschland-keywords",
+        "quellenangabe-vertrauen",
+        "stackoverflow-besuche"
       ],
       "groups": {
         "strong": [
@@ -96,7 +98,9 @@
           "chatgpt-suchanfragen",
           "ki-zitate-ausserhalb-top10",
           "ki-informationssuche-reuters",
-          "aio-deutschland-keywords"
+          "aio-deutschland-keywords",
+          "quellenangabe-vertrauen",
+          "stackoverflow-besuche"
         ]
       }
     },
@@ -417,7 +421,7 @@
     {
       "id": "urteil",
       "name": "Judgement",
-      "numberOfItems": 24,
+      "numberOfItems": 26,
       "textFile": "https://robert-haase.de/en/evidence-judgement.md",
       "ids": [
         "metr-selbsteinschaetzung",
@@ -443,7 +447,9 @@
         "synthetische-befragte",
         "agent-lenkt-urteil",
         "bildschleifen-motive",
-        "bildmodelle-farbwerte"
+        "bildmodelle-farbwerte",
+        "vertrauen-nur-pruefbar",
+        "ki-selbst-andere"
       ],
       "groups": {
         "strong": [
@@ -474,7 +480,9 @@
           "mintzberg-muster",
           "wahrgenommene-differenzierung",
           "de-skilling",
-          "bildmodelle-farbwerte"
+          "bildmodelle-farbwerte",
+          "vertrauen-nur-pruefbar",
+          "ki-selbst-andere"
         ]
       }
     }
@@ -5917,6 +5925,138 @@
         }
       ],
       "citationText": "In the MMM-Bench experiment by Andon Labs, three AI models each founded five businesses with 1,000 dollars each, a real bank account and real Google ads. After 77 hours none of the 15 businesses had made a profit; Claude Fable 5.2 made 11 sales, Gemini 4 Neon one, GPT-6.2 Astra none. (Andon Labs, MMM-Bench, December 2026). https://andonlabs.com/evals/mmm-bench · via https://robert-haase.de/en/evidence.html#agenten-firmen-echtes-geld"
+    },
+    {
+      "@type": "Claim",
+      "@id": "https://robert-haase.de/en/evidence.html#quellenangabe-vertrauen",
+      "dateModified": "2026-12-14",
+      "text": "In Stack Overflow’s 2026 developer survey, 78.6 percent call source attribution important or very important when deciding whether to trust an AI-generated answer to a technical question. For 52.1 percent it is very important.",
+      "appearance": {
+        "@type": "CreativeWork",
+        "name": "Stack Overflow, Developer Survey 2026, question on how important source attribution is for trusting an AI answer, 13,945 responses; 30,903 valid responses in total from 169 countries, · fielded 23 June to 5 August 2026, the page gives no publication date",
+        "url": "https://survey.stackoverflow.co/2026/knowledge/data/knowledge-source-ai"
+      },
+      "disambiguatingDescription": "What the number covers: It measures an attitude, not whether respondents actually open sources. Respondents are developers who learned of the survey through stackoverflow.com, the blog or the mailing list and opted in; of the 21,149 who gave their gender, 86 percent are men. The methodology page states no limitations. What sits beside it: Stack Overflow itself reports 93 percent, counting “somewhat important” (14.0 percent) as well. The publisher runs a question-and-answer site that AI answers can cite as a source.",
+      "position": 172,
+      "id": "quellenangabe-vertrauen",
+      "url": "https://robert-haase.de/en/evidence.html#quellenangabe-vertrauen",
+      "topic": "ki-suche",
+      "grade": {
+        "name": "Survey · vendor",
+        "group": "plain"
+      },
+      "sourceText": "Stack Overflow, Developer Survey 2026, question on how important source attribution is for trusting an AI answer, 13,945 responses; 30,903 valid responses in total from 169 countries, methodology · fielded 23 June to 5 August 2026, the page gives no publication date · Source",
+      "sourceLinks": [
+        {
+          "name": "methodology",
+          "url": "https://survey.stackoverflow.co/2026/methodology"
+        },
+        {
+          "name": "Source",
+          "url": "https://survey.stackoverflow.co/2026/knowledge/data/knowledge-source-ai"
+        }
+      ],
+      "citationText": "In Stack Overflow’s 2026 developer survey, 78.6 percent call source attribution important or very important when deciding whether to trust an AI-generated answer to a technical question. For 52.1 percent it is very important. (Stack Overflow, Developer Survey 2026, 13,945 responses · fielded June to August 2026). https://survey.stackoverflow.co/2026/knowledge/data/knowledge-source-ai · via https://robert-haase.de/en/evidence.html#quellenangabe-vertrauen"
+    },
+    {
+      "@type": "Claim",
+      "@id": "https://robert-haase.de/en/evidence.html#vertrauen-nur-pruefbar",
+      "dateModified": "2026-12-14",
+      "text": "In Stack Overflow’s 2026 developer survey, 48 percent trust AI output when they can easily verify the result, and 6.6 percent trust it for important work decisions. Before using an AI-generated answer, 76.5 percent run it locally; 9.6 percent use it as-is.",
+      "appearance": {
+        "@type": "CreativeWork",
+        "name": "Stack Overflow, Developer Survey 2026, questions on trust in AI output and on steps before use, for comparison · fielded 23 June to 5 August 2026",
+        "url": "https://survey.stackoverflow.co/2026/ai/data/ai-trust"
+      },
+      "disambiguatingDescription": "What the headline makes of it: Stack Overflow reports that more than 87 percent had some level of trust, a huge increase from 31 percent the year before. The questions are not comparable: in 2026, four of five answers offered a form of trust, including “I trust it when I can easily verify the output” and “I trust it for low-risk work tasks only”. In 2025 Stack Overflow asked about trust in accuracy, with trust and distrust at two levels each; the 2025 report gave 33 percent trust and 46 percent distrust. What the number covers: 14,304 responses to the trust question, 13,162 to the question on checking (multiple choice), from respondents who opted in. It measures what they say about how they work.",
+      "position": 173,
+      "id": "vertrauen-nur-pruefbar",
+      "url": "https://robert-haase.de/en/evidence.html#vertrauen-nur-pruefbar",
+      "topic": "urteil",
+      "grade": {
+        "name": "Survey · vendor",
+        "group": "plain"
+      },
+      "sourceText": "Stack Overflow, Developer Survey 2026, questions on trust in AI output and on steps before use (checking steps), 2025 survey for comparison · fielded 23 June to 5 August 2026 · Source",
+      "sourceLinks": [
+        {
+          "name": "checking steps",
+          "url": "https://survey.stackoverflow.co/2026/ai/data"
+        },
+        {
+          "name": "2025 survey",
+          "url": "https://survey.stackoverflow.co/2025/ai"
+        },
+        {
+          "name": "Source",
+          "url": "https://survey.stackoverflow.co/2026/ai/data/ai-trust"
+        }
+      ],
+      "citationText": "In Stack Overflow’s 2026 developer survey, 48 percent trust AI output when they can easily verify the result, and 6.6 percent trust it for important work decisions. Before using an AI-generated answer, 76.5 percent run it locally; 9.6 percent use it as-is. (Stack Overflow, Developer Survey 2026, 14,304 and 13,162 responses · fielded June to August 2026). https://survey.stackoverflow.co/2026/ai/data/ai-trust · via https://robert-haase.de/en/evidence.html#vertrauen-nur-pruefbar"
+    },
+    {
+      "@type": "Claim",
+      "@id": "https://robert-haase.de/en/evidence.html#stackoverflow-besuche",
+      "dateModified": "2026-12-14",
+      "text": "In Stack Overflow’s 2026 developer survey, 64.1 percent say they visit the site less for simple questions because of AI; 28.9 percent ask fewer questions. Visiting more are 15.9 percent, to verify something such as the source, and 5.7 percent because AI-generated answers lead them there.",
+      "appearance": {
+        "@type": "CreativeWork",
+        "name": "Stack Overflow, Developer Survey 2026, question on how AI has changed respondents’ Stack Overflow usage, 16,985 responses, · fielded 23 June to 5 August 2026",
+        "url": "https://survey.stackoverflow.co/2026/community/data/so-change"
+      },
+      "disambiguatingDescription": "What the number does not say: It measures what respondents say about their behaviour, not traffic. Multiple choice, 16,985 responses; 26.5 percent contribute less, 21.8 percent see no change. The survey was promoted through stackoverflow.com, the blog and the mailing list, so people who no longer visit are likely underrepresented. The figure runs against the publisher’s own business. What sits beside it: For general questions, 82.7 percent in the same survey use a search engine and 69.9 percent ask an AI agent.",
+      "position": 174,
+      "id": "stackoverflow-besuche",
+      "url": "https://robert-haase.de/en/evidence.html#stackoverflow-besuche",
+      "topic": "ki-suche",
+      "grade": {
+        "name": "Survey · vendor",
+        "group": "plain"
+      },
+      "sourceText": "Stack Overflow, Developer Survey 2026, question on how AI has changed respondents’ Stack Overflow usage, 16,985 responses, methodology · fielded 23 June to 5 August 2026 · Source",
+      "sourceLinks": [
+        {
+          "name": "methodology",
+          "url": "https://survey.stackoverflow.co/2026/methodology"
+        },
+        {
+          "name": "Source",
+          "url": "https://survey.stackoverflow.co/2026/community/data/so-change"
+        }
+      ],
+      "citationText": "In Stack Overflow’s 2026 developer survey, 64.1 percent say they visit the site less for simple questions because of AI; 28.9 percent ask fewer questions. Visiting more are 15.9 percent, to verify something such as the source, and 5.7 percent because AI-generated answers lead them there. (Stack Overflow, Developer Survey 2026, 16,985 responses · fielded June to August 2026). https://survey.stackoverflow.co/2026/community/data/so-change · via https://robert-haase.de/en/evidence.html#stackoverflow-besuche"
+    },
+    {
+      "@type": "Claim",
+      "@id": "https://robert-haase.de/en/evidence.html#ki-selbst-andere",
+      "dateModified": "2026-12-14",
+      "text": "In Anthropic’s interviews with 490,074 Claude users, 76 percent of accounts of their own economic situation described AI as helpful, and 82 percent of accounts about others’ situation described it as harmful. Students described their own use positively in 74 percent of accounts, teachers their students’ use in 14 percent.",
+      "appearance": {
+        "@type": "CreativeWork",
+        "name": "Anthropic Institute (Societal Impacts), Kunal Handa et al., “What Half a Million People Want from AI”, 490,074 interviews from 180 countries, · fielded 29 September to 7 October 2026, published 10 December 2026",
+        "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+      },
+      "disambiguatingDescription": "What the number covers: It counts accounts, not people: 22,285 about one’s own situation, 9,062 about others’. Participants were Claude.ai and Claude Code users who opted in after a pop-up; the authors say they are not a representative sample, and Claude users may be more likely to find AI helpful. Claude conducted the interviews and assigned the categories, with spot checks by hand; the authors expect some noise in the numbers. How the authors read it: through the third-person effect, in which people rate media influence on others higher than on themselves, or because negative news about others is more memorable. Unprompted, 215,038 people mentioned relying on AI too much. The authors say the results are not directly comparable with their December 2025 study.",
+      "position": 175,
+      "id": "ki-selbst-andere",
+      "url": "https://robert-haase.de/en/evidence.html#ki-selbst-andere",
+      "topic": "urteil",
+      "grade": {
+        "name": "Survey · vendor",
+        "group": "plain"
+      },
+      "sourceText": "Anthropic Institute (Societal Impacts), Kunal Handa et al., “What Half a Million People Want from AI”, 490,074 interviews from 180 countries, method and limitations · fielded 29 September to 7 October 2026, published 10 December 2026 · Source",
+      "sourceLinks": [
+        {
+          "name": "method and limitations",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/about/"
+        },
+        {
+          "name": "Source",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+        }
+      ],
+      "citationText": "In Anthropic’s interviews with 490,074 Claude users, 76 percent of accounts of their own economic situation described AI as helpful, and 82 percent of accounts about others’ situation described it as harmful. Students described their own use positively in 74 percent of accounts, teachers their students’ use in 14 percent. (Anthropic Institute, What Half a Million People Want from AI, 490,074 interviews · 10 December 2026). https://institute.anthropic.com/your-thoughts-on-ai/analysis/ · via https://robert-haase.de/en/evidence.html#ki-selbst-andere"
     }
   ]
 }

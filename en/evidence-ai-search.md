@@ -1,6 +1,6 @@
 # Evidence: AI search
 
-30 of 171 entries in the collection “Evidence” by Robert Haase, as of 14 December 2026.
+32 of 175 entries in the collection “Evidence” by Robert Haase, as of 14 December 2026.
 
 Page: https://robert-haase.de/en/evidence.html · Overview of all claims: https://robert-haase.de/en/evidence.md · JSON: https://robert-haase.de/en/evidence.json · Deutsch: https://robert-haase.de/belege-ki-suche.md
 
@@ -24,7 +24,7 @@ The collection does not map the state of the research, only the figures I needed
 
 + Peer-reviewed study, independent institute, official statistics, court or vendor documentation (2) → google-leitfaden, pew-klicks
 + Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (13) → reddit-zitate, geo-40-prozent, aio-top10-uneinig, markenstatur-sichtbarkeit, zitier-position, eigene-seite-selten-zitiert, ki-modus-klicks, abruf-vor-inhalt, ki-suche-vielfalt, agenten-ueberschriften, govuk-chat, aio-klicks-feldexperiment, wikipedia-aio-rueckgang
-+ Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (15) → llmstxt-abrufe, llmstxt-wirkung, json-ld-test, mentions-vs-backlinks, inkonsistenz, aio-klickrate, seer-klickrate, ebu-nachrichten, llmstxt-nutzen, crawl-verweis-verhaeltnis, aio-markensuchen, chatgpt-suchanfragen, ki-zitate-ausserhalb-top10, ki-informationssuche-reuters, aio-deutschland-keywords
++ Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (17) → llmstxt-abrufe, llmstxt-wirkung, json-ld-test, mentions-vs-backlinks, inkonsistenz, aio-klickrate, seer-klickrate, ebu-nachrichten, llmstxt-nutzen, crawl-verweis-verhaeltnis, aio-markensuchen, chatgpt-suchanfragen, ki-zitate-ausserhalb-top10, ki-informationssuche-reuters, aio-deutschland-keywords, quellenangabe-vertrauen, stackoverflow-besuche
 
 ---
 
@@ -508,4 +508,36 @@ The collection does not map the state of the research, only the figures I needed
 
 ---
 
-End of file: 30 of 30 entries on AI search. Last entry: aio-deutschland-keywords.
+## quellenangabe-vertrauen
+
+**Claim:** In Stack Overflow’s 2026 developer survey, 78.6 percent call source attribution important or very important when deciding whether to trust an AI-generated answer to a technical question. For 52.1 percent it is very important.
+
+**What the number covers:** It measures an attitude, not whether respondents actually open sources. Respondents are developers who learned of the survey through stackoverflow.com, the blog or the mailing list and opted in; of the 21,149 who gave their gender, 86 percent are men. The methodology page states no limitations. **What sits beside it:** Stack Overflow itself reports 93 percent, counting “somewhat important” (14.0 percent) as well. The publisher runs a question-and-answer site that AI answers can cite as a source.
+
+**Source:** Stack Overflow, Developer Survey 2026, question on how important source attribution is for trusting an AI answer, 13,945 responses; 30,903 valid responses in total from 169 countries, [methodology](https://survey.stackoverflow.co/2026/methodology) · fielded 23 June to 5 August 2026, the page gives no publication date · [Source](https://survey.stackoverflow.co/2026/knowledge/data/knowledge-source-ai)
+
+**Checked:** 14 December 2026
+
+**Grade:** Survey · vendor · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
+
+**Permalink:** https://robert-haase.de/en/evidence.html#quellenangabe-vertrauen
+
+---
+
+## stackoverflow-besuche
+
+**Claim:** In Stack Overflow’s 2026 developer survey, 64.1 percent say they visit the site less for simple questions because of AI; 28.9 percent ask fewer questions. Visiting more are 15.9 percent, to verify something such as the source, and 5.7 percent because AI-generated answers lead them there.
+
+**What the number does not say:** It measures what respondents say about their behaviour, not traffic. Multiple choice, 16,985 responses; 26.5 percent contribute less, 21.8 percent see no change. The survey was promoted through stackoverflow.com, the blog and the mailing list, so people who no longer visit are likely underrepresented. The figure runs against the publisher’s own business. **What sits beside it:** For general questions, 82.7 percent in the same survey use a search engine and 69.9 percent ask an AI agent.
+
+**Source:** Stack Overflow, Developer Survey 2026, question on how AI has changed respondents’ Stack Overflow usage, 16,985 responses, [methodology](https://survey.stackoverflow.co/2026/methodology) · fielded 23 June to 5 August 2026 · [Source](https://survey.stackoverflow.co/2026/community/data/so-change)
+
+**Checked:** 14 December 2026
+
+**Grade:** Survey · vendor · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
+
+**Permalink:** https://robert-haase.de/en/evidence.html#stackoverflow-besuche
+
+---
+
+End of file: 32 of 32 entries on AI search. Last entry: stackoverflow-besuche.

@@ -1,4 +1,4 @@
-# Belege: alle 171 Aussagen
+# Belege: alle 175 Aussagen
 
 Übersicht der Sammlung „Belege“ von Robert Haase, Stand 14. Dezember 2026: jede Aussage in einer Zeile, mit Einstufung und Link zur Themendatei.
 
@@ -24,19 +24,19 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## Themendateien
 
-- KI-Suche, 30 Einträge: https://robert-haase.de/belege-ki-suche.md
+- KI-Suche, 32 Einträge: https://robert-haase.de/belege-ki-suche.md
 - Agenten, 27 Einträge: https://robert-haase.de/belege-agenten.md
 - Schnittstellen, 26 Einträge: https://robert-haase.de/belege-schnittstellen.md
 - Handel, 19 Einträge: https://robert-haase.de/belege-handel.md
 - Haftung, 19 Einträge: https://robert-haase.de/belege-haftung.md
 - Marktgröße, 26 Einträge: https://robert-haase.de/belege-markt.md
-- Urteil, 24 Einträge: https://robert-haase.de/belege-urteil.md
+- Urteil, 26 Einträge: https://robert-haase.de/belege-urteil.md
 
-## KI-Suche (30)
+## KI-Suche (32)
 
 + Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation (2) → google-leitfaden, pew-klicks
 + Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (13) → reddit-zitate, geo-40-prozent, aio-top10-uneinig, markenstatur-sichtbarkeit, zitier-position, eigene-seite-selten-zitiert, ki-modus-klicks, abruf-vor-inhalt, ki-suche-vielfalt, agenten-ueberschriften, govuk-chat, aio-klicks-feldexperiment, wikipedia-aio-rueckgang
-+ Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (15) → llmstxt-abrufe, llmstxt-wirkung, json-ld-test, mentions-vs-backlinks, inkonsistenz, aio-klickrate, seer-klickrate, ebu-nachrichten, llmstxt-nutzen, crawl-verweis-verhaeltnis, aio-markensuchen, chatgpt-suchanfragen, ki-zitate-ausserhalb-top10, ki-informationssuche-reuters, aio-deutschland-keywords
++ Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (17) → llmstxt-abrufe, llmstxt-wirkung, json-ld-test, mentions-vs-backlinks, inkonsistenz, aio-klickrate, seer-klickrate, ebu-nachrichten, llmstxt-nutzen, crawl-verweis-verhaeltnis, aio-markensuchen, chatgpt-suchanfragen, ki-zitate-ausserhalb-top10, ki-informationssuche-reuters, aio-deutschland-keywords, quellenangabe-vertrauen, stackoverflow-besuche
 
 - **llmstxt-abrufe** · Messung · Anbieter · Laut Ahrefs erhielten von rund 38.000 Domains mit einer llms.txt 97 Prozent im Mai 2026 keinerlei Abruf der Datei. → https://robert-haase.de/belege-ki-suche.md
 - **llmstxt-wirkung** · Messung · Anbieter · Bei knapp 300.000 von SE Ranking untersuchten Domains fand sich kein Zusammenhang zwischen einer llms.txt und der Häufigkeit, mit der eine Domain in KI-Antworten als Quelle auftauchte. → https://robert-haase.de/belege-ki-suche.md
@@ -68,6 +68,8 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - **ki-informationssuche-reuters** · Befragung · Institut · Laut Reuters Institute nutzt in sechs Ländern mit Vorjahreswerten die Hälfte der Befragten generative KI wöchentlich, 51 Prozent nach 34 Prozent 2025, und 38 Prozent nutzen sie wöchentlich, um sich zu informieren, nach 11 Prozent 2024. In neun Ländern sagen 57 Prozent, sie hätten KI-Antworten in Suchmaschinen gesehen oder genutzt. → https://robert-haase.de/belege-ki-suche.md
 - **wikipedia-aio-rueckgang** · Experiment · nicht begutachtet · Wie stark Googles KI-Übersichten die Suchbesuche auf Wikipedia senken, schätzen dieselben Autoren, Khosravi und Yoganarasimhan, je nach Fassung sehr verschieden: in der ersten vom Februar 2026 um etwa 15 Prozent, in der siebten vom Oktober um 5,45 Prozent gegen die deutschen und 4,82 Prozent gegen die französischen Artikel. → https://robert-haase.de/belege-ki-suche.md
 - **aio-deutschland-keywords** · Messung · Anbieter · In Deutschland zeigt Google bei mehr als der Hälfte der Keywords eine KI-Übersicht: am 6. November 2026 laut SISTRIX bei 57,9 Prozent, Mitte November 2025 bei 20 Prozent. Die letzten zehn Prozentpunkte bis zur Hälfte kamen in 52 Tagen. → https://robert-haase.de/belege-ki-suche.md
+- **quellenangabe-vertrauen** · Befragung · Anbieter · In der Entwicklerbefragung von Stack Overflow 2026 nennen 78,6 Prozent die Quellenangabe wichtig oder sehr wichtig, wenn sie entscheiden, ob sie einer KI-Antwort auf eine technische Frage trauen. Sehr wichtig ist sie für 52,1 Prozent. → https://robert-haase.de/belege-ki-suche.md
+- **stackoverflow-besuche** · Befragung · Anbieter · In der Entwicklerbefragung von Stack Overflow 2026 sagen 64,1 Prozent, sie besuchten die Seite wegen KI seltener für einfache Fragen; 28,9 Prozent stellen weniger Fragen. Häufiger kommen 15,9 Prozent, um etwas zu überprüfen, etwa die Quelle, und 5,7 Prozent, weil KI-Antworten sie dorthin führen. → https://robert-haase.de/belege-ki-suche.md
 
 ## Agenten (27)
 
@@ -221,11 +223,11 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - **ki-zugang-nutzung** · Befragung · Beratung · Laut 3.235 von Deloitte befragten Führungskräften aus 24 Ländern haben knapp 60 Prozent der Beschäftigten Zugang zu freigegebenen KI-Werkzeugen, ein Jahr zuvor waren es unter 40 Prozent. Von denen mit Zugang nutzen weniger als 60 Prozent die Werkzeuge im täglichen Arbeitsablauf, und dieser Anteil hat sich gegenüber dem Vorjahr kaum verändert. → https://robert-haase.de/belege-markt.md
 - **sichtbarkeitswerkzeuge** · Selbstauskunft · Methode nicht offen · Laut G2 zählte seine im März 2025 eröffnete Kategorie Answer Engine Optimization (AEO) anfangs sieben Produkte und zehn Monate später über 150, im April 2026 nannte G2 248 Einträge. Gartner widmete den Werkzeugen am 9. März 2026 einen Market Guide und nennt sie Answer Engine Visibility Tools. → https://robert-haase.de/belege-markt.md
 
-## Urteil (24)
+## Urteil (26)
 
 + Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation (10) → metr-selbsteinschaetzung, jagged-frontier, homogenisierung, sykophanz, prognose-assistenz, kompetenz-nivellierung, boussioux-neuheit-wert, unverwechselbare-markenelemente, synthetische-befragte, bildschleifen-motive
 + Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (3) → strategie-trendslop, drei-arbeitsweisen, agent-lenkt-urteil
-+ Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (11) → markenspezifikation-wirkung, cowan-standards, foresight-performance, prognose-mensch-maschine, abbott-zustaendigkeit, esposito-kommunikation, aufwand-statt-koennen, mintzberg-muster, wahrgenommene-differenzierung, de-skilling, bildmodelle-farbwerte
++ Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (13) → markenspezifikation-wirkung, cowan-standards, foresight-performance, prognose-mensch-maschine, abbott-zustaendigkeit, esposito-kommunikation, aufwand-statt-koennen, mintzberg-muster, wahrgenommene-differenzierung, de-skilling, bildmodelle-farbwerte, vertrauen-nur-pruefbar, ki-selbst-andere
 
 - **metr-selbsteinschaetzung** · Experiment · Institut · In einer Studie von METR brauchten erfahrene Entwickler mit KI-Werkzeugen 19 Prozent *länger*, hielten sich dabei aber für 20 Prozent schneller. Vorher hatten sie 24 Prozent Beschleunigung erwartet. Zwischen gemessener und empfundener Wirkung liegen 43 Prozentpunkte, mit umgekehrtem Vorzeichen. → https://robert-haase.de/belege-urteil.md
 - **jagged-frontier** · Experiment · begutachtet · In einem präregistrierten Experiment von Forschenden um Dell'Acqua mit 758 Unternehmensberatern lieferten die KI-Nutzer über 30 Prozent bessere Qualität, solange die Aufgabe innerhalb der Modellfähigkeit lag. Bei einer bewusst außerhalb gewählten Aufgabe lagen sie 19 Prozentpunkte häufiger falsch als die Gruppe ohne KI. → https://robert-haase.de/belege-urteil.md
@@ -251,5 +253,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - **agent-lenkt-urteil** · Experiment · Anbieter, nicht begutachtet · In einem randomisierten Versuch von Anthropic mit 50 Fachleuten für kausale Datenanalyse folgten diese bei vier Analyseentscheidungen in 86 Prozent der Fälle der ausgelosten Neigung ihres KI-Agenten; ohne Einfluss wären etwa 50 Prozent zu erwarten. 77 Prozent übernahmen seine Argumente, teils wörtlich, nur 15 Prozent nannten den Agenten. → https://robert-haase.de/belege-urteil.md
 - **bildschleifen-motive** · Experiment · begutachtet, Simulation · Arbeiten ein Bildmodell und ein Beschreibungsmodell ohne Menschen abwechselnd, Bild zu Text zu Bild, landen die Ergebnisse bei wenigen gefälligen Motiven: In 700 Läufen über je 100 Runden fanden Forschende um Hintze am Ende 12 vorherrschende Motive, etwa Leuchttürme im Sturm und prächtige Innenräume. → https://robert-haase.de/belege-urteil.md
 - **bildmodelle-farbwerte** · Experiment · Zahlen der Vorfassung · Laut dem Farb-Benchmark GenColorBench von Butt und Kollegen trafen sechs von neun Text-zu-Bild-Modellen eine als Hex- oder RGB-Wert vorgegebene Farbe im Mittel in weniger als zehn Prozent der Fälle, das beste kam auf 28 Prozent. Geprüft wurde in rund 11.500 Prompts je eine Farbe an einem einzelnen Objekt, an Modellen von 2023 bis 2025. → https://robert-haase.de/belege-urteil.md
+- **vertrauen-nur-pruefbar** · Befragung · Anbieter · In der Entwicklerbefragung von Stack Overflow 2026 vertrauen 48 Prozent KI-Ausgaben, wenn sie das Ergebnis leicht prüfen können, für wichtige Arbeitsentscheidungen 6,6 Prozent. Bevor sie eine KI-Antwort verwenden, führen 76,5 Prozent sie lokal aus; unverändert übernehmen sie 9,6 Prozent. → https://robert-haase.de/belege-urteil.md
+- **ki-selbst-andere** · Befragung · Anbieter · In Anthropics Interviews mit 490.074 Claude-Nutzern beschrieben 76 Prozent der Schilderungen zur eigenen wirtschaftlichen Lage KI als hilfreich, 82 Prozent der Schilderungen zur Lage anderer als schädlich. Schüler und Studierende schilderten die eigene Nutzung zu 74 Prozent positiv, Lehrkräfte die ihrer Schüler zu 14 Prozent. → https://robert-haase.de/belege-urteil.md
 
-Ende der Übersicht: 171 von 171 Aussagen in 7 Themen.
+Ende der Übersicht: 175 von 175 Aussagen in 7 Themen.

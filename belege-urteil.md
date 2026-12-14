@@ -1,6 +1,6 @@
 # Belege: Urteil
 
-24 von 171 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 14. Dezember 2026.
+26 von 175 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 14. Dezember 2026.
 
 Seite: https://robert-haase.de/belege.html · Übersicht aller Aussagen: https://robert-haase.de/belege.md · JSON: https://robert-haase.de/belege.json · English: https://robert-haase.de/en/evidence-judgement.md
 
@@ -24,7 +24,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 + Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation (10) → metr-selbsteinschaetzung, jagged-frontier, homogenisierung, sykophanz, prognose-assistenz, kompetenz-nivellierung, boussioux-neuheit-wert, unverwechselbare-markenelemente, synthetische-befragte, bildschleifen-motive
 + Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (3) → strategie-trendslop, drei-arbeitsweisen, agent-lenkt-urteil
-+ Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (11) → markenspezifikation-wirkung, cowan-standards, foresight-performance, prognose-mensch-maschine, abbott-zustaendigkeit, esposito-kommunikation, aufwand-statt-koennen, mintzberg-muster, wahrgenommene-differenzierung, de-skilling, bildmodelle-farbwerte
++ Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (13) → markenspezifikation-wirkung, cowan-standards, foresight-performance, prognose-mensch-maschine, abbott-zustaendigkeit, esposito-kommunikation, aufwand-statt-koennen, mintzberg-muster, wahrgenommene-differenzierung, de-skilling, bildmodelle-farbwerte, vertrauen-nur-pruefbar, ki-selbst-andere
 
 ---
 
@@ -412,4 +412,36 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ---
 
-Ende der Datei: 24 von 24 Einträgen zum Thema Urteil. Letzter Eintrag: bildmodelle-farbwerte.
+## vertrauen-nur-pruefbar
+
+**Aussage:** In der Entwicklerbefragung von Stack Overflow 2026 vertrauen 48 Prozent KI-Ausgaben, wenn sie das Ergebnis leicht prüfen können, für wichtige Arbeitsentscheidungen 6,6 Prozent. Bevor sie eine KI-Antwort verwenden, führen 76,5 Prozent sie lokal aus; unverändert übernehmen sie 9,6 Prozent.
+
+**Was die Schlagzeile daraus macht:** Stack Overflow meldet, mehr als 87 Prozent hätten Vertrauen, ein enormer Anstieg gegenüber 31 Prozent im Vorjahr. Die Fragen sind nicht vergleichbar: 2026 boten vier von fünf Antworten eine Form von Vertrauen an, auch Vertrauen nur bei leicht prüfbarem Ergebnis und nur bei Aufgaben mit geringem Risiko. 2025 fragte Stack Overflow nach dem Vertrauen in die Genauigkeit, mit Vertrauen und Misstrauen in je zwei Stufen; der Bericht von 2025 nannte 33 Prozent Vertrauen und 46 Prozent Misstrauen. **Wofür die Zahl gilt:** 14.304 Antworten auf die Vertrauensfrage, 13.162 auf die Frage nach dem Prüfen (Mehrfachauswahl), von Befragten, die sich selbst gemeldet haben. Gemessen ist, was sie über ihr Vorgehen sagen.
+
+**Quelle:** Stack Overflow, Developer Survey 2026, Fragen zum Vertrauen in KI-Ausgaben und zu den Schritten vor der Nutzung ([Prüfschritte](https://survey.stackoverflow.co/2026/ai/data)), [Befragung 2025](https://survey.stackoverflow.co/2025/ai) zum Vergleich · erhoben 23. Juni bis 5. August 2026 · [Zur Quelle](https://survey.stackoverflow.co/2026/ai/data/ai-trust)
+
+**Geprüft am:** 14. Dezember 2026
+
+**Einstufung:** Befragung · Anbieter · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
+
+**Direktlink:** https://robert-haase.de/belege.html#vertrauen-nur-pruefbar
+
+---
+
+## ki-selbst-andere
+
+**Aussage:** In Anthropics Interviews mit 490.074 Claude-Nutzern beschrieben 76 Prozent der Schilderungen zur eigenen wirtschaftlichen Lage KI als hilfreich, 82 Prozent der Schilderungen zur Lage anderer als schädlich. Schüler und Studierende schilderten die eigene Nutzung zu 74 Prozent positiv, Lehrkräfte die ihrer Schüler zu 14 Prozent.
+
+**Wofür die Zahl gilt:** Gezählt sind Schilderungen, nicht Personen: 22.285 zur eigenen Lage, 9.062 zur Lage anderer. Teilgenommen haben Nutzer von Claude.ai und Claude Code, die sich auf eine Einblendung hin gemeldet haben; laut den Autoren keine repräsentative Stichprobe, wer Claude nutzt, findet KI womöglich eher hilfreich. Interviews geführt und Kategorien vergeben hat Claude, von Hand stichprobenartig geprüft; die Autoren rechnen mit Rauschen in den Zahlen. **Wie die Autoren es deuten:** mit dem Third-Person-Effekt, nach dem Menschen den Einfluss von Medien auf andere höher einschätzen als auf sich selbst, oder damit, dass schlechte Nachrichten über andere besser im Gedächtnis bleiben. Ungefragt sprachen 215.038 Menschen davon, sich zu sehr auf KI zu verlassen. Mit der Studie vom Dezember 2025 ist das Ergebnis laut den Autoren nicht direkt vergleichbar.
+
+**Quelle:** Anthropic Institute (Societal Impacts), Kunal Handa u. a., „What Half a Million People Want from AI“, 490.074 Interviews aus 180 Ländern, [Methode und Grenzen](https://institute.anthropic.com/your-thoughts-on-ai/about/) · erhoben 29. September bis 7. Oktober 2026, veröffentlicht am 10. Dezember 2026 · [Zur Quelle](https://institute.anthropic.com/your-thoughts-on-ai/analysis/)
+
+**Geprüft am:** 14. Dezember 2026
+
+**Einstufung:** Befragung · Anbieter · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
+
+**Direktlink:** https://robert-haase.de/belege.html#ki-selbst-andere
+
+---
+
+Ende der Datei: 26 von 26 Einträgen zum Thema Urteil. Letzter Eintrag: ki-selbst-andere.
