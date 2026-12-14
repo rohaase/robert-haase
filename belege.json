@@ -7,11 +7,11 @@
     "@id": "https://robert-haase.de/#person"
   },
   "datePublished": "2026-08-28",
-  "dateModified": "2026-12-14T10:58:49+01:00",
+  "dateModified": "2026-12-14T11:20:21+01:00",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "citationNote": "Bitte die Primärquelle zitieren, nicht diese Seite.",
   "note": "Aus der Seite erzeugt; weichen beide voneinander ab, gilt die Seite. Das Datum eines Eintrags steht in appearance.name und sourceText, weil die Einträge verschiedene Datumsarten tragen: Veröffentlichung, Erhebungszeitraum, Abruf. sourceText enthält auch die Linktexte, die appearance.name auslässt.",
-  "numberOfItems": 175,
+  "numberOfItems": 176,
   "translation": "https://robert-haase.de/en/evidence.json",
   "textFiles": {
     "overview": "https://robert-haase.de/belege.md",
@@ -245,7 +245,7 @@
     {
       "id": "handel",
       "name": "Handel",
-      "numberOfItems": 19,
+      "numberOfItems": 20,
       "textFile": "https://robert-haase.de/belege-handel.md",
       "ids": [
         "checkout-rueckbau",
@@ -266,7 +266,8 @@
         "agenten-buchungen-uber",
         "walmart-chatkauf-neukunden",
         "target-chatgpt-verkehr",
-        "ki-verweisanteil-haendler"
+        "ki-verweisanteil-haendler",
+        "agenten-kaeufe-black-friday"
       ],
       "groups": {
         "strong": [
@@ -292,7 +293,8 @@
           "ucp-gremium-ohne-zahlen",
           "agenten-vollmacht-standard",
           "ki-verweise-handel-wachstum",
-          "aldi-ohne-app"
+          "aldi-ohne-app",
+          "agenten-kaeufe-black-friday"
         ]
       }
     },
@@ -6057,6 +6059,46 @@
         }
       ],
       "citationText": "In Anthropics Interviews mit 490.074 Claude-Nutzern beschrieben 76 Prozent der Schilderungen zur eigenen wirtschaftlichen Lage KI als hilfreich, 82 Prozent der Schilderungen zur Lage anderer als schädlich. Schüler und Studierende schilderten die eigene Nutzung zu 74 Prozent positiv, Lehrkräfte die ihrer Schüler zu 14 Prozent. (Anthropic Institute, What Half a Million People Want from AI, 490.074 Interviews · 10. Dezember 2026). https://institute.anthropic.com/your-thoughts-on-ai/analysis/ · via https://robert-haase.de/belege.html#ki-selbst-andere"
+    },
+    {
+      "@type": "Claim",
+      "@id": "https://robert-haase.de/belege.html#agenten-kaeufe-black-friday",
+      "dateModified": "2026-12-14",
+      "text": "Um Black Friday 2026 liefen laut Zahlungsdienstleister Adyen weniger als 0,5 Prozent der Transaktionen im Onlinehandel über KI-Agenten. Beim Betrugsprüfer Accertify kamen Agenten-Käufe bei 55 Prozent der Händler vor, aber in deutlich unter einem Prozent der Käufe. Microsoft Clarity fand in 979 Shops in etwa jeder 500. Agenten-Sitzung einen Kauf.",
+      "appearance": {
+        "@type": "CreativeWork",
+        "name": "Microsoft Clarity, „What AI Agents Did on Black Friday and Cyber Monday 2026“, 3. Dezember 2026, 979 Shop-Projekte mit 1.047 Domains, 18. bis 30. November 2026 · · · · gelesen am 14. Dezember 2026",
+        "url": "https://clarity.microsoft.com/blog/ai-agents-black-friday-cyber-monday/"
+      },
+      "disambiguatingDescription": "Was die Zahl nicht sagt: Jeder Anbieter zählt anders. Adyen und Accertify sagen nicht, woran sie einen Agenten erkennen. Clarity zählt Sitzungen von Agenten von OpenAI, Meta, Google, Microsoft und Anthropic, und ein erkannter Kauf heißt laut Clarity nicht, dass der Agent ihn allein abgeschlossen hat: Menschen können übernommen haben. Accertify wertet nur den 27. November und nur die eigenen Kunden aus, ausdrücklich nicht den gesamten Onlinehandel. Was wächst: Bei Forter lagen die Agenten-Bestellungen vom 26. November bis 1. Dezember beim 205-Fachen der Saison 2025, die durchschnittliche Bestellung bei 223 gegen 99 Dollar; die Seite wird täglich neu berechnet, in der Presse stehen für dieselbe Woche auch 203 und 115. Rund 70 Prozent der Agenten-Bestellungen bei Accertify kamen von Metas Muse. Forter und Accertify messen aus der Betrugsprüfung für Händler, Clarity wirbt im selben Beitrag für eigene Funktionen zum Testen von Agenten. Dasselbe Bild zeigt der Eintrag zu Uber für die Halloween-Woche.",
+      "position": 176,
+      "id": "agenten-kaeufe-black-friday",
+      "url": "https://robert-haase.de/belege.html#agenten-kaeufe-black-friday",
+      "topic": "handel",
+      "grade": {
+        "name": "Messung · Anbieter",
+        "group": "plain"
+      },
+      "sourceText": "Microsoft Clarity, „What AI Agents Did on Black Friday and Cyber Monday 2026“, 3. Dezember 2026, 979 Shop-Projekte mit 1.047 Domains, 18. bis 30. November 2026 · Adyen, Bericht zu Black Friday und Cyber Monday 2026 · Accertify, Pressemitteilung vom 28. November 2026 · Forter, laufend aktualisierte Seite, Stand 13. Dezember 2026 · gelesen am 14. Dezember 2026 · Zur Quelle",
+      "sourceLinks": [
+        {
+          "name": "Adyen, Bericht zu Black Friday und Cyber Monday 2026",
+          "url": "https://bfcm.adyen.com/report"
+        },
+        {
+          "name": "Accertify, Pressemitteilung vom 28. November 2026",
+          "url": "https://www.accertify.com/resource/accertify-black-friday-data-shows-dollar-volume-up-24-3-as-agentic-commerce-emerges/"
+        },
+        {
+          "name": "Forter, laufend aktualisierte Seite, Stand 13. Dezember 2026",
+          "url": "https://ai.forter.com/agentic-bfcm"
+        },
+        {
+          "name": "Zur Quelle",
+          "url": "https://clarity.microsoft.com/blog/ai-agents-black-friday-cyber-monday/"
+        }
+      ],
+      "citationText": "Um Black Friday 2026 liefen laut Zahlungsdienstleister Adyen weniger als 0,5 Prozent der Transaktionen im Onlinehandel über KI-Agenten. Beim Betrugsprüfer Accertify kamen Agenten-Käufe bei 55 Prozent der Händler vor, aber in deutlich unter einem Prozent der Käufe. Microsoft Clarity fand in 979 Shops in etwa jeder 500. Agenten-Sitzung einen Kauf. (Microsoft Clarity, Adyen, Accertify und Forter, Messungen zu Black Friday und Cyber Monday 2026 · gelesen am 14. Dezember 2026). https://clarity.microsoft.com/blog/ai-agents-black-friday-cyber-monday/ · via https://robert-haase.de/belege.html#agenten-kaeufe-black-friday"
     }
   ]
 }

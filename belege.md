@@ -1,4 +1,4 @@
-# Belege: alle 175 Aussagen
+# Belege: alle 176 Aussagen
 
 Übersicht der Sammlung „Belege“ von Robert Haase, Stand 14. Dezember 2026: jede Aussage in einer Zeile, mit Einstufung und Link zur Themendatei.
 
@@ -27,7 +27,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - KI-Suche, 32 Einträge: https://robert-haase.de/belege-ki-suche.md
 - Agenten, 27 Einträge: https://robert-haase.de/belege-agenten.md
 - Schnittstellen, 26 Einträge: https://robert-haase.de/belege-schnittstellen.md
-- Handel, 19 Einträge: https://robert-haase.de/belege-handel.md
+- Handel, 20 Einträge: https://robert-haase.de/belege-handel.md
 - Haftung, 19 Einträge: https://robert-haase.de/belege-haftung.md
 - Marktgröße, 26 Einträge: https://robert-haase.de/belege-markt.md
 - Urteil, 26 Einträge: https://robert-haase.de/belege-urteil.md
@@ -138,11 +138,11 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - **agenten-skill-zitieren** · Experiment · eigenes, reproduzierbar · Nach eigener Messung von robert-haase.de fand ein Agent ohne Hilfe bei acht Fragen zur Sammlung den passenden Eintrag nur in 15 von 24 Läufen; dreimal fehlte die Zahl, obwohl der Eintrag existiert. Agentenkatalog und Skill dieser Seite rief er in keinem Lauf von selbst ab. Mit installiertem Skill traf er 24 von 24, nach zwei statt 4,5 Abrufen. → https://robert-haase.de/belege-schnittstellen.md
 - **webmcp-angeboten-kaum-abgefragt** · Selbstauskunft · Beta · Nach Angaben aus dem Chrome-Team werden Werkzeuge für KI-Agenten per WebMCP in Chrome auf rund 0,51 Prozent aller Seitenaufrufe angemeldet; abgefragt werden sie laut einem öffentlichen Chrome-Zähler auf 0,01 Prozent. Ausgeführt werden sie nach Angabe des WebMCP-Teams um Größenordnungen seltener als angemeldet. → https://robert-haase.de/belege-schnittstellen.md
 
-## Handel (19)
+## Handel (20)
 
 + Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation (4) → shopify-knowledge-base, commerce-agent-freigabe, agentenkanal-voreinstellung, chatgpt-verweise-konversion
 + Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (7) → walmart-verhandlung, agenten-lenkung-marktplatz, agent-werbung-steuerung, agenten-buchungen-uber, walmart-chatkauf-neukunden, target-chatgpt-verkehr, ki-verweisanteil-haendler
-+ Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (8) → checkout-rueckbau, airline-direktkanal, journey-start, kaufentscheidung, ucp-gremium-ohne-zahlen, agenten-vollmacht-standard, ki-verweise-handel-wachstum, aldi-ohne-app
++ Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (9) → checkout-rueckbau, airline-direktkanal, journey-start, kaufentscheidung, ucp-gremium-ohne-zahlen, agenten-vollmacht-standard, ki-verweise-handel-wachstum, aldi-ohne-app, agenten-kaeufe-black-friday
 
 - **checkout-rueckbau** · Fallbeispiel · Den Kauf im Chat hat OpenAI gut fünf Monate nach dem Start zurückgebaut, weil die erste Fassung von Instant Checkout nicht flexibel genug gewesen sei; Händler nutzen seitdem ihren eigenen Checkout. Seit Ende Oktober 2026 erwähnt OpenAIs Hilfeseite Instant Checkout nicht mehr; Google, Microsoft und Meta bieten Shopify-Händlern den Kauf im Kanal. → https://robert-haase.de/belege-handel.md
 - **airline-direktkanal** · Experiment · Beratung · In einem Test von Bain zur Flugsuche steuerten Sprachmodelle die Website der Airline nur in etwa fünf Prozent der Fälle direkt an. Bevorzugt wurden Buchungsportale. → https://robert-haase.de/belege-handel.md
@@ -163,6 +163,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - **walmart-chatkauf-neukunden** · Selbstauskunft · Methode nicht offen · Daniel Danker, der bei Walmart Produkt und Design verantwortet, sagte im März 2026 zu Wired: Artikel, die direkt im Chat von ChatGPT kaufbar waren, erreichten ein Drittel der Kaufquote von Artikeln mit Klick auf Walmarts Website. Eine andere Größe, keine Kaufquote: ChatGPT bringe Walmart etwa doppelt so häufig Neukunden wie Suchmaschinen. → https://robert-haase.de/belege-handel.md
 - **target-chatgpt-verkehr** · Selbstauskunft · Methode nicht offen · Laut Target wächst der Verkehr von ChatGPT zu Target im Schnitt um 40 Prozent pro Monat. Die Zahl steht ohne Ausgangsgröße, Zeitraum und Messweise in Targets Ankündigung eines Werbe-Pilotprojekts mit OpenAI vom 9. Februar 2026. → https://robert-haase.de/belege-handel.md
 - **ki-verweisanteil-haendler** · Messung · Anbieter, Schätzdaten · Nach Bains Auswertung von Schätzdaten des Anbieters Similarweb kommen bei einzelnen Händlern bis zu 25 Prozent des Verweis-Verkehrs aus KI, aber weiterhin weniger als ein Prozent ihres gesamten Verkehrs. Die 25 Prozent sind ein Höchstwert, kein Durchschnitt. → https://robert-haase.de/belege-handel.md
+- **agenten-kaeufe-black-friday** · Messung · Anbieter · Um Black Friday 2026 liefen laut Zahlungsdienstleister Adyen weniger als 0,5 Prozent der Transaktionen im Onlinehandel über KI-Agenten. Beim Betrugsprüfer Accertify kamen Agenten-Käufe bei 55 Prozent der Händler vor, aber in deutlich unter einem Prozent der Käufe. Microsoft Clarity fand in 979 Shops in etwa jeder 500. Agenten-Sitzung einen Kauf. → https://robert-haase.de/belege-handel.md
 
 ## Haftung (19)
 
@@ -256,4 +257,4 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - **vertrauen-nur-pruefbar** · Befragung · Anbieter · In der Entwicklerbefragung von Stack Overflow 2026 vertrauen 48 Prozent KI-Ausgaben, wenn sie das Ergebnis leicht prüfen können, für wichtige Arbeitsentscheidungen 6,6 Prozent. Bevor sie eine KI-Antwort verwenden, führen 76,5 Prozent sie lokal aus; unverändert übernehmen sie 9,6 Prozent. → https://robert-haase.de/belege-urteil.md
 - **ki-selbst-andere** · Befragung · Anbieter · In Anthropics Interviews mit 490.074 Claude-Nutzern beschrieben 76 Prozent der Schilderungen zur eigenen wirtschaftlichen Lage KI als hilfreich, 82 Prozent der Schilderungen zur Lage anderer als schädlich. Schüler und Studierende schilderten die eigene Nutzung zu 74 Prozent positiv, Lehrkräfte die ihrer Schüler zu 14 Prozent. → https://robert-haase.de/belege-urteil.md
 
-Ende der Übersicht: 175 von 175 Aussagen in 7 Themen.
+Ende der Übersicht: 176 von 176 Aussagen in 7 Themen.

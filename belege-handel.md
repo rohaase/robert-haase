@@ -1,6 +1,6 @@
 # Belege: Handel
 
-19 von 175 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 14. Dezember 2026.
+20 von 176 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 14. Dezember 2026.
 
 Seite: https://robert-haase.de/belege.html · Übersicht aller Aussagen: https://robert-haase.de/belege.md · JSON: https://robert-haase.de/belege.json · English: https://robert-haase.de/en/evidence-commerce.md
 
@@ -24,7 +24,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 + Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation (4) → shopify-knowledge-base, commerce-agent-freigabe, agentenkanal-voreinstellung, chatgpt-verweise-konversion
 + Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (7) → walmart-verhandlung, agenten-lenkung-marktplatz, agent-werbung-steuerung, agenten-buchungen-uber, walmart-chatkauf-neukunden, target-chatgpt-verkehr, ki-verweisanteil-haendler
-+ Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (8) → checkout-rueckbau, airline-direktkanal, journey-start, kaufentscheidung, ucp-gremium-ohne-zahlen, agenten-vollmacht-standard, ki-verweise-handel-wachstum, aldi-ohne-app
++ Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (9) → checkout-rueckbau, airline-direktkanal, journey-start, kaufentscheidung, ucp-gremium-ohne-zahlen, agenten-vollmacht-standard, ki-verweise-handel-wachstum, aldi-ohne-app, agenten-kaeufe-black-friday
 
 ---
 
@@ -332,4 +332,20 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ---
 
-Ende der Datei: 19 von 19 Einträgen zum Thema Handel. Letzter Eintrag: ki-verweisanteil-haendler.
+## agenten-kaeufe-black-friday
+
+**Aussage:** Um Black Friday 2026 liefen laut Zahlungsdienstleister Adyen weniger als 0,5 Prozent der Transaktionen im Onlinehandel über KI-Agenten. Beim Betrugsprüfer Accertify kamen Agenten-Käufe bei 55 Prozent der Händler vor, aber in deutlich unter einem Prozent der Käufe. Microsoft Clarity fand in 979 Shops in etwa jeder 500. Agenten-Sitzung einen Kauf.
+
+**Was die Zahl nicht sagt:** Jeder Anbieter zählt anders. Adyen und Accertify sagen nicht, woran sie einen Agenten erkennen. Clarity zählt Sitzungen von Agenten von OpenAI, Meta, Google, Microsoft und Anthropic, und ein erkannter Kauf heißt laut Clarity nicht, dass der Agent ihn allein abgeschlossen hat: Menschen können übernommen haben. Accertify wertet nur den 27. November und nur die eigenen Kunden aus, ausdrücklich nicht den gesamten Onlinehandel. **Was wächst:** Bei Forter lagen die Agenten-Bestellungen vom 26. November bis 1. Dezember beim 205-Fachen der Saison 2025, die durchschnittliche Bestellung bei 223 gegen 99 Dollar; die Seite wird täglich neu berechnet, in der Presse stehen für dieselbe Woche auch 203 und 115. Rund 70 Prozent der Agenten-Bestellungen bei Accertify kamen von Metas Muse. Forter und Accertify messen aus der Betrugsprüfung für Händler, Clarity wirbt im selben Beitrag für eigene Funktionen zum Testen von Agenten. Dasselbe Bild zeigt der Eintrag zu Uber für die Halloween-Woche.
+
+**Quelle:** Microsoft Clarity, „What AI Agents Did on Black Friday and Cyber Monday 2026“, 3. Dezember 2026, 979 Shop-Projekte mit 1.047 Domains, 18. bis 30. November 2026 · [Adyen, Bericht zu Black Friday und Cyber Monday 2026](https://bfcm.adyen.com/report) · [Accertify, Pressemitteilung vom 28. November 2026](https://www.accertify.com/resource/accertify-black-friday-data-shows-dollar-volume-up-24-3-as-agentic-commerce-emerges/) · [Forter, laufend aktualisierte Seite, Stand 13. Dezember 2026](https://ai.forter.com/agentic-bfcm) · gelesen am 14. Dezember 2026 · [Zur Quelle](https://clarity.microsoft.com/blog/ai-agents-black-friday-cyber-monday/)
+
+**Geprüft am:** 14. Dezember 2026
+
+**Einstufung:** Messung · Anbieter · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
+
+**Direktlink:** https://robert-haase.de/belege.html#agenten-kaeufe-black-friday
+
+---
+
+Ende der Datei: 20 von 20 Einträgen zum Thema Handel. Letzter Eintrag: agenten-kaeufe-black-friday.

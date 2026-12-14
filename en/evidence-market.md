@@ -1,6 +1,6 @@
 # Evidence: Market size
 
-26 of 175 entries in the collection “Evidence” by Robert Haase, as of 14 December 2026.
+26 of 176 entries in the collection “Evidence” by Robert Haase, as of 14 December 2026.
 
 Page: https://robert-haase.de/en/evidence.html · Overview of all claims: https://robert-haase.de/en/evidence.md · JSON: https://robert-haase.de/en/evidence.json · Deutsch: https://robert-haase.de/belege-markt.md
 

@@ -1,4 +1,4 @@
-# Evidence: all 175 claims
+# Evidence: all 176 claims
 
 Overview of the collection “Evidence” by Robert Haase, as of 14 December 2026: every claim on one line, with its grade and a link to its topic file.
 
@@ -27,7 +27,7 @@ The collection does not map the state of the research, only the figures I needed
 - AI search, 32 entries: https://robert-haase.de/en/evidence-ai-search.md
 - Agents, 27 entries: https://robert-haase.de/en/evidence-agents.md
 - Interfaces, 26 entries: https://robert-haase.de/en/evidence-interfaces.md
-- Commerce, 19 entries: https://robert-haase.de/en/evidence-commerce.md
+- Commerce, 20 entries: https://robert-haase.de/en/evidence-commerce.md
 - Liability, 19 entries: https://robert-haase.de/en/evidence-liability.md
 - Market size, 26 entries: https://robert-haase.de/en/evidence-market.md
 - Judgement, 26 entries: https://robert-haase.de/en/evidence-judgement.md
@@ -138,11 +138,11 @@ The collection does not map the state of the research, only the figures I needed
 - **agenten-skill-zitieren** · Experiment · own, reproducible · In robert-haase.de’s own test, an unaided agent answering eight questions about this collection found the matching entry in only 15 of 24 runs; three times it gave no figure although the entry exists. It never requested this site’s agent catalog or skill on its own. With the skill installed it hit 24 of 24, after two fetches instead of 4.5. → https://robert-haase.de/en/evidence-interfaces.md
 - **webmcp-angeboten-kaum-abgefragt** · Self-reported · beta · According to figures from the Chrome team, tools for AI agents via WebMCP are registered in Chrome on about 0.51 percent of all page loads; according to a public Chrome counter they are queried on 0.01 percent. According to the WebMCP team, they are executed orders of magnitude less often than they are registered. → https://robert-haase.de/en/evidence-interfaces.md
 
-## Commerce (19)
+## Commerce (20)
 
 + Peer-reviewed study, independent institute, official statistics, court or vendor documentation (4) → shopify-knowledge-base, commerce-agent-freigabe, agentenkanal-voreinstellung, chatgpt-verweise-konversion
 + Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (7) → walmart-verhandlung, agenten-lenkung-marktplatz, agent-werbung-steuerung, agenten-buchungen-uber, walmart-chatkauf-neukunden, target-chatgpt-verkehr, ki-verweisanteil-haendler
-+ Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (8) → checkout-rueckbau, airline-direktkanal, journey-start, kaufentscheidung, ucp-gremium-ohne-zahlen, agenten-vollmacht-standard, ki-verweise-handel-wachstum, aldi-ohne-app
++ Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (9) → checkout-rueckbau, airline-direktkanal, journey-start, kaufentscheidung, ucp-gremium-ohne-zahlen, agenten-vollmacht-standard, ki-verweise-handel-wachstum, aldi-ohne-app, agenten-kaeufe-black-friday
 
 - **checkout-rueckbau** · Case · OpenAI rolled back buying directly inside the chat a good five months after launch, saying the first version of Instant Checkout was not flexible enough; merchants now use their own checkout. Since late October 2026 OpenAI’s help page no longer mentions it; Google, Microsoft and Meta offer Shopify merchants checkout in their own channels. → https://robert-haase.de/en/evidence-commerce.md
 - **airline-direktkanal** · Experiment · consultancy · In a flight-search test by Bain, language models went to the airline’s own website directly in only about five percent of cases. They preferred booking portals. → https://robert-haase.de/en/evidence-commerce.md
@@ -163,6 +163,7 @@ The collection does not map the state of the research, only the figures I needed
 - **walmart-chatkauf-neukunden** · Self-reported · method not disclosed · Daniel Danker, who oversees product and design at Walmart, told Wired in March 2026 that items sold directly inside ChatGPT reached one third of the purchase rate of items requiring a click through to Walmart’s website. A different measure, not a purchase rate: ChatGPT brings Walmart new customers at about twice the rate of search engines. → https://robert-haase.de/en/evidence-commerce.md
 - **target-chatgpt-verkehr** · Self-reported · method not disclosed · According to Target, traffic from ChatGPT to Target is growing 40 percent per month on average. The figure appears without baseline, period or method in Target’s announcement of an advertising pilot with OpenAI dated 9 February 2026. → https://robert-haase.de/en/evidence-commerce.md
 - **ki-verweisanteil-haendler** · Measurement · vendor, estimated data · According to Bain’s analysis of estimates from the data vendor Similarweb, AI accounts for up to 25 percent of referral traffic at some retailers, yet still for less than one percent of their total traffic. The 25 percent is a maximum, not an average. → https://robert-haase.de/en/evidence-commerce.md
+- **agenten-kaeufe-black-friday** · Measurement · vendor · Around Black Friday 2026, fewer than 0.5 percent of online retail transactions went through AI agents, according to payment processor Adyen. At fraud-prevention firm Accertify, agent purchases reached 55 percent of merchants but well under 1 percent of purchases. Microsoft Clarity found a purchase in about 1 in 500 agent sessions across 979 shops. → https://robert-haase.de/en/evidence-commerce.md
 
 ## Liability (19)
 
@@ -256,4 +257,4 @@ The collection does not map the state of the research, only the figures I needed
 - **vertrauen-nur-pruefbar** · Survey · vendor · In Stack Overflow’s 2026 developer survey, 48 percent trust AI output when they can easily verify the result, and 6.6 percent trust it for important work decisions. Before using an AI-generated answer, 76.5 percent run it locally; 9.6 percent use it as-is. → https://robert-haase.de/en/evidence-judgement.md
 - **ki-selbst-andere** · Survey · vendor · In Anthropic’s interviews with 490,074 Claude users, 76 percent of accounts of their own economic situation described AI as helpful, and 82 percent of accounts about others’ situation described it as harmful. Students described their own use positively in 74 percent of accounts, teachers their students’ use in 14 percent. → https://robert-haase.de/en/evidence-judgement.md
 
-End of overview: 175 of 175 claims in 7 topics.
+End of overview: 176 of 176 claims in 7 topics.

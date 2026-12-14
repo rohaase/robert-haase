@@ -1,6 +1,6 @@
 # Evidence: Commerce
 
-19 of 175 entries in the collection “Evidence” by Robert Haase, as of 14 December 2026.
+20 of 176 entries in the collection “Evidence” by Robert Haase, as of 14 December 2026.
 
 Page: https://robert-haase.de/en/evidence.html · Overview of all claims: https://robert-haase.de/en/evidence.md · JSON: https://robert-haase.de/en/evidence.json · Deutsch: https://robert-haase.de/belege-handel.md
 
@@ -24,7 +24,7 @@ The collection does not map the state of the research, only the figures I needed
 
 + Peer-reviewed study, independent institute, official statistics, court or vendor documentation (4) → shopify-knowledge-base, commerce-agent-freigabe, agentenkanal-voreinstellung, chatgpt-verweise-konversion
 + Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (7) → walmart-verhandlung, agenten-lenkung-marktplatz, agent-werbung-steuerung, agenten-buchungen-uber, walmart-chatkauf-neukunden, target-chatgpt-verkehr, ki-verweisanteil-haendler
-+ Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (8) → checkout-rueckbau, airline-direktkanal, journey-start, kaufentscheidung, ucp-gremium-ohne-zahlen, agenten-vollmacht-standard, ki-verweise-handel-wachstum, aldi-ohne-app
++ Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (9) → checkout-rueckbau, airline-direktkanal, journey-start, kaufentscheidung, ucp-gremium-ohne-zahlen, agenten-vollmacht-standard, ki-verweise-handel-wachstum, aldi-ohne-app, agenten-kaeufe-black-friday
 
 ---
 
@@ -332,4 +332,20 @@ The collection does not map the state of the research, only the figures I needed
 
 ---
 
-End of file: 19 of 19 entries on Commerce. Last entry: ki-verweisanteil-haendler.
+## agenten-kaeufe-black-friday
+
+**Claim:** Around Black Friday 2026, fewer than 0.5 percent of online retail transactions went through AI agents, according to payment processor Adyen. At fraud-prevention firm Accertify, agent purchases reached 55 percent of merchants but well under 1 percent of purchases. Microsoft Clarity found a purchase in about 1 in 500 agent sessions across 979 shops.
+
+**What the number does not say:** Each vendor counts differently. Adyen and Accertify do not say how they recognise an agent. Clarity counts sessions from agents by OpenAI, Meta, Google, Microsoft and Anthropic, and according to Clarity a detected purchase does not mean the agent completed it alone: people may have taken over. Accertify covers only 27 November and only its own clients, explicitly not all online retail. **What is growing:** At Forter, agent orders from 26 November to 1 December were 205 times the 2025 season, with an average order of $223 against $99; the page is recalculated daily, and the press quotes 203 and 115 for the same week. About 70 percent of agent orders at Accertify came from Meta’s Muse. Forter and Accertify measure from fraud screening for merchants, and Clarity promotes its own agent-testing features in the same post. The entry on Uber shows the same picture for Halloween week.
+
+**Source:** Microsoft Clarity, “What AI Agents Did on Black Friday and Cyber Monday 2026”, 3 December 2026, 979 commerce projects across 1,047 domains, 18 to 30 November 2026 · [Adyen, Black Friday Cyber Monday 2026 report](https://bfcm.adyen.com/report) · [Accertify, press release of 28 November 2026](https://www.accertify.com/resource/accertify-black-friday-data-shows-dollar-volume-up-24-3-as-agentic-commerce-emerges/) · [Forter, continuously updated page, as of 13 December 2026](https://ai.forter.com/agentic-bfcm) · read on 14 December 2026 · [Source](https://clarity.microsoft.com/blog/ai-agents-black-friday-cyber-monday/)
+
+**Checked:** 14 December 2026
+
+**Grade:** Measurement · vendor · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
+
+**Permalink:** https://robert-haase.de/en/evidence.html#agenten-kaeufe-black-friday
+
+---
+
+End of file: 20 of 20 entries on Commerce. Last entry: agenten-kaeufe-black-friday.
