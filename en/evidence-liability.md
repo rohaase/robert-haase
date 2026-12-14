@@ -1,6 +1,6 @@
 # Evidence: Liability
 
-19 of 171 entries in the collection “Evidence” by Robert Haase, as of 13 December 2026.
+19 of 171 entries in the collection “Evidence” by Robert Haase, as of 14 December 2026.
 
 Page: https://robert-haase.de/en/evidence.html · Overview of all claims: https://robert-haase.de/en/evidence.md · JSON: https://robert-haase.de/en/evidence.json · Deutsch: https://robert-haase.de/belege-haftung.md
 
@@ -36,7 +36,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Moffatt v. Air Canada, 2024 BCCRT 149, Civil Resolution Tribunal of British Columbia · 14 February 2024 · [full decision](https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html) · [Source](https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/)
 
-**Checked:** 28 August 2026
+**Checked:** 14 December 2026
 
 **Grade:** Court case · tribunal · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
@@ -52,7 +52,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** The Register, 18 April 2025 (invented rule, apology) · [Fortune, 19 April 2025](https://fortune.com/article/customer-support-ai-cursor-went-rogue) (the name "Sam", cancellations) · [Source](https://www.theregister.com/2025/04/18/cursor_ai_support_bot_lies/)
 
-**Checked:** 28 August 2026
+**Checked:** 14 December 2026
 
 **Grade:** Case · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -84,7 +84,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Higher Regional Court of Hamm, judgment of 12 May 2026, case 4 UKl 3/25 (Verbraucherzentrale Nordrhein-Westfalen v. Aesthetify GmbH) · final since 21 June 2026 per the class action register of the Federal Office of Justice · [class action register](https://www.bundesjustizamt.de/DE/Themen/Verbraucherrechte/VerbandsklageregisterMusterfeststellungsklagenregister/Verbandsklagenregister/Unterlassungsklagen/Klagen/2025/172/UKlag_172_2025_node.html) · [Full judgment](https://nrwe.justiz.nrw.de/olgs/hamm/j2026/4_UKl_3_25_Urteil_20260512.html)
 
-**Checked:** 28 August 2026
+**Checked:** 14 December 2026
 
 **Grade:** Court case · judgment, final · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
@@ -112,11 +112,11 @@ The collection does not map the state of the research, only the figures I needed
 
 **Claim:** The Regional Court Munich I barred Google in summary proceedings from spreading eight claims about a publishing house and seven about a company belonging to it in its AI Overview, which the court treated as Google’s own attributable content rather than mere search results. After Google appealed, the parties settled.
 
-**What the case is and is not:** The settlement removed the judgment before any higher court could review it; it binds no one, and the legal question stays open. The standard was prima facie evidence, not a full hearing: in part the claimants substantiated the falsity by sworn declaration, in part Google could not substantiate the truth. Of ten and nine points sought, eight and seven were granted; the rest was dismissed. Damages were neither sought nor available in summary proceedings. **Where that status appears:** as an editorial note in the case-law database, not in the judgment; it points to a practitioner comment (Veelken, GRUR-Prax 2026, 426) that was not checked. **In detail:** Among the claims were fraud scheme and subscription trap. The court held Google directly liable as the interferer (unmittelbare Störerin) and denied the liability exemptions for hosting providers and for search engines.
+**What the case is and is not:** The settlement removed the judgment before any higher court could review it; it binds no one, and the legal question stays open. Two other regional courts have since ruled in opposite directions, both in summary proceedings: the Regional Court Berlin II did not treat AI Overview and AI Mode as Google’s own content (judgment of 1 June 2026, case 52 O 62/26); the Regional Court Aachen followed Munich for AI Mode (order of 24 September 2026, case 8 O 268/26). The standard was prima facie evidence, not a full hearing: in part the claimants substantiated the falsity by sworn declaration, in part Google could not substantiate the truth. Of ten and nine points sought, eight and seven were granted; the rest was dismissed. Damages were neither sought nor available in summary proceedings. **Where that status appears:** as an editorial note in the case-law database, not in the judgment; it points to a practitioner comment (Veelken, GRUR-Prax 2026, 426) that was not checked. **In detail:** Among the claims were fraud scheme and subscription trap. The court held Google directly liable as the interferer (unmittelbare Störerin) and denied the liability exemptions for hosting providers and for search engines.
 
-**Source:** Regional Court Munich I, final judgment of 28 May 2026, case 26 O 869/26, preliminary injunction proceedings, injunction based on corporate personality rights · Appeal at Higher Regional Court Munich, case 18 U 1744/26 Pre e, ended by settlement, judgment void per the editorial note at BAYERN.RECHT · citations include NJW 2026, 2271 and MMR 2026, 814 · checked 10 September 2026 · [Source](https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2026-N-11860)
+**Source:** Regional Court Munich I, final judgment of 28 May 2026, case 26 O 869/26, preliminary injunction proceedings, injunction based on corporate personality rights · Appeal at Higher Regional Court Munich, case 18 U 1744/26 Pre e, ended by settlement, judgment void per the editorial note at BAYERN.RECHT · citations include NJW 2026, 2271 and MMR 2026, 814 · checked 10 September 2026, procedural status read 14 December 2026 · contrary: Regional Court Berlin II, judgment of 1 June 2026, case 52 O 62/26 · following: Regional Court Aachen, order of 24 September 2026, case 8 O 268/26, per beck-aktuell of 8 October 2026 · [Judgment Berlin II](https://www.itm.nrw/wp-content/uploads/2026/06/LG-Berlin-II-52-O-62_26-eV.pdf) · [beck-aktuell on Aachen](https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/lg-aachen-8o26826-haftung-falsche-ki-aussage-google-stoererin-chefarzt-sexualstraftaeter-2026-10-08) · [Source](https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2026-N-11860)
 
-**Checked:** 10 September 2026
+**Checked:** 14 December 2026
 
 **Grade:** Court case · interim injunction, settled · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 
@@ -180,7 +180,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Colin Lecher, The Markup, copublished with Documented and THE CITY · spot-check testing of New York City’s MyCity chatbot · March 29, 2024 · shutdown confirmed in the February 4, 2026 update to the follow-up article “Mamdani to kill the NYC AI chatbot we caught telling businesses to break the law” by Colin Lecher and Katie Honan, The Markup with THE CITY, January 30, 2026; chat.nyc.gov has redirected since February 3, 2026 to a city page headed “The Chatbot beta test has ended.” · [Follow-up article of January 30, 2026](https://themarkup.org/artificial-intelligence/2026/01/30/mamdani-to-kill-the-nyc-ai-chatbot-we-caught-telling-businesses-to-break-the-law) · [Source](https://themarkup.org/artificial-intelligence/2024/03/29/nycs-ai-chatbot-tells-businesses-to-break-the-law)
 
-**Checked:** 10 September 2026
+**Checked:** 14 December 2026
 
 **Grade:** Case · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 

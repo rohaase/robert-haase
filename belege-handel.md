@@ -1,6 +1,6 @@
 # Belege: Handel
 
-19 von 171 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 13. Dezember 2026.
+19 von 171 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 14. Dezember 2026.
 
 Seite: https://robert-haase.de/belege.html · Übersicht aller Aussagen: https://robert-haase.de/belege.md · JSON: https://robert-haase.de/belege.json · English: https://robert-haase.de/en/evidence-commerce.md
 
@@ -52,7 +52,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Bain & Company, Test mit drei Fluggesellschaften, drei Sprachmodellen und 60 Anfragen · 16. März 2026 · [Zur Quelle](https://www.bain.com/insights/is-the-airline-industry-ready-for-agent-led-bookings/)
 
-**Geprüft am:** 28. August 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Experiment · Beratung · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -62,13 +62,13 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## walmart-verhandlung
 
-**Aussage:** Nach eigener Angabe des Anbieters Pactum lässt Walmart Lieferantenverhandlungen von einem KI-System führen: 2.000 Verhandlungen gleichzeitig, rund drei Prozent durchschnittliche Einsparung, drei von vier Lieferanten verhandeln lieber mit der Maschine als mit einem Menschen.
+**Aussage:** Walmart lässt Lieferantenverhandlungen von einem KI-System führen: laut dem Anbieter Pactum 2.000 Verhandlungen gleichzeitig und rund drei Prozent durchschnittliche Einsparung; laut Walmart verhandeln rund drei von vier Lieferanten lieber mit der Maschine als mit einem Menschen.
 
-**Woher die Zahlen stammen:** vom Anbieter des Systems und von Walmart selbst, berichtet über Bloomberg. Es gibt keine unabhängige Prüfung. Die häufig mitzitierte Abschlussquote von 68 Prozent stammt aus einer älteren Fallstudie in der Harvard Business Review. **Bemerkenswert bleibt die dritte Zahl:** Die Präferenz für die Maschine kommt von der Gegenseite, nicht vom Betreiber. Das ist Vollmacht im Einkauf, beziffert und im Betrieb.
+**Woher die Zahlen stammen:** 2.000 Verhandlungen und drei Prozent aus einer Pressemitteilung des Anbieters vom Januar 2023, die Präferenz der Lieferanten von Walmart selbst, berichtet über Bloomberg. Es gibt keine unabhängige Prüfung. Die häufig mitzitierte Abschlussquote von 68 Prozent stammt aus einer älteren Fallstudie in der Harvard Business Review. **Bemerkenswert bleibt die dritte Zahl:** Die Präferenz für die Maschine äußerte die Gegenseite; berichtet hat sie allerdings Walmart, der Betreiber. Das ist Vollmacht im Einkauf, beziffert und im Betrieb.
 
-**Quelle:** Pactum-Angaben via Bloomberg, April 2023 · Abschlussquote: Harvard Business Review, November 2022 · [Zur Quelle](https://www.engadget.com/walmarts-suppliers-would-rather-negotiate-with-ai-than-a-human-162131831.html)
+**Quelle:** Pactum-Pressemitteilung, 11. Januar 2023 · Walmart-Angaben via Bloomberg, April 2023 · Abschlussquote: Harvard Business Review, November 2022 · [Zur Quelle](https://www.engadget.com/walmarts-suppliers-would-rather-negotiate-with-ai-than-a-human-162131831.html)
 
-**Geprüft am:** 28. August 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Selbstauskunft · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
@@ -196,7 +196,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Yuxuan Li, Will Epperson, Wesley Deng und Zezhou Huang, „CAVEAT: Towards Robust Computer-Use Agents in Incentive-Misaligned Environments“, arXiv 2609.27273, Fassung 2 vom 27. September 2026 (Fassung 1 vom 23. September), Preprint ohne Begutachtung · Kurzfassung gelesen am 30. September 2026 · [Zur Quelle](https://arxiv.org/abs/2609.27273)
 
-**Geprüft am:** 30. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Experiment · nicht begutachtet · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 

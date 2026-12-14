@@ -1,6 +1,6 @@
 # Evidence: Commerce
 
-19 of 171 entries in the collection “Evidence” by Robert Haase, as of 13 December 2026.
+19 of 171 entries in the collection “Evidence” by Robert Haase, as of 14 December 2026.
 
 Page: https://robert-haase.de/en/evidence.html · Overview of all claims: https://robert-haase.de/en/evidence.md · JSON: https://robert-haase.de/en/evidence.json · Deutsch: https://robert-haase.de/belege-handel.md
 
@@ -52,7 +52,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Bain & Company, test across three carriers, three language models, and 60 prompts · 16 March 2026 · [Source](https://www.bain.com/insights/is-the-airline-industry-ready-for-agent-led-bookings/)
 
-**Checked:** 28 August 2026
+**Checked:** 14 December 2026
 
 **Grade:** Experiment · consultancy · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -62,13 +62,13 @@ The collection does not map the state of the research, only the figures I needed
 
 ## walmart-verhandlung
 
-**Claim:** According to the vendor Pactum itself, Walmart has supplier negotiations run by an AI system: 2,000 negotiations at once, around three percent average savings, and three out of four suppliers preferring to negotiate with the machine over a person.
+**Claim:** Walmart has supplier negotiations run by an AI system: according to the vendor Pactum, 2,000 negotiations at once and around three percent average savings; according to Walmart, around three out of four suppliers prefer negotiating with the machine over a person.
 
-**Where the numbers come from:** the system’s vendor and Walmart itself, reported via Bloomberg. There is no independent audit. The closing rate of 68 percent often quoted alongside comes from an earlier Harvard Business Review case study. **The third number remains the striking one:** the preference for the machine comes from the other side of the table, not from the operator. That is mandate in procurement, quantified and in production.
+**Where the numbers come from:** 2,000 negotiations and three percent from a vendor press release of January 2023, the suppliers’ preference from Walmart itself, reported via Bloomberg. There is no independent audit. The closing rate of 68 percent often quoted alongside comes from an earlier Harvard Business Review case study. **The third number remains the striking one:** the preference for the machine was expressed by the other side of the table, though it was Walmart, the operator, that reported it. That is mandate in procurement, quantified and in production.
 
-**Source:** Pactum figures via Bloomberg, April 2023 · closing rate: Harvard Business Review, November 2022 · [Source](https://www.engadget.com/walmarts-suppliers-would-rather-negotiate-with-ai-than-a-human-162131831.html)
+**Source:** Pactum press release, 11 January 2023 · Walmart figures via Bloomberg, April 2023 · closing rate: Harvard Business Review, November 2022 · [Source](https://www.engadget.com/walmarts-suppliers-would-rather-negotiate-with-ai-than-a-human-162131831.html)
 
-**Checked:** 28 August 2026
+**Checked:** 14 December 2026
 
 **Grade:** Self-reported · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 
@@ -196,7 +196,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Yuxuan Li, Will Epperson, Wesley Deng and Zezhou Huang, “CAVEAT: Towards Robust Computer-Use Agents in Incentive-Misaligned Environments”, arXiv 2609.27273, version 2 of 27 September 2026 (version 1 of 23 September), preprint without peer review · abstract read 30 September 2026 · [Source](https://arxiv.org/abs/2609.27273)
 
-**Checked:** 30 September 2026
+**Checked:** 14 December 2026
 
 **Grade:** Experiment · not peer-reviewed · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 

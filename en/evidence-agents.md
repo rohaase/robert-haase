@@ -1,6 +1,6 @@
 # Evidence: Agents
 
-27 of 171 entries in the collection “Evidence” by Robert Haase, as of 13 December 2026.
+27 of 171 entries in the collection “Evidence” by Robert Haase, as of 14 December 2026.
 
 Page: https://robert-haase.de/en/evidence.html · Overview of all claims: https://robert-haase.de/en/evidence.md · JSON: https://robert-haase.de/en/evidence.json · Deutsch: https://robert-haase.de/belege-agenten.md
 
@@ -22,8 +22,8 @@ The collection does not map the state of the research, only the figures I needed
 
 ## Grades in this topic
 
-+ Peer-reviewed study, independent institute, official statistics, court or vendor documentation (6) → leere-buttons, lighthouse, a11y-tree, lighthouse-agent-discovery, agenten-wissensarbeit, dots-freigaberegeln
-+ Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (8) → agent-ready, a11y-cua, klarna-700, abruf-kuerzung, robots-sperre-chatbots, crawler-zweck-gemischt, agenten-eskalation-erstattung, agenten-firmen-echtes-geld
++ Peer-reviewed study, independent institute, official statistics, court or vendor documentation (7) → leere-buttons, lighthouse, a11y-tree, lighthouse-agent-discovery, robots-sperre-chatbots, agenten-wissensarbeit, dots-freigaberegeln
++ Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (7) → agent-ready, a11y-cua, klarna-700, abruf-kuerzung, crawler-zweck-gemischt, agenten-eskalation-erstattung, agenten-firmen-echtes-geld
 + Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (13) → javascript, aipref, dax-zutritt, dax-benennung, dax-landmarken, dax-bilder, verlage-robots, marken-robots, agenten-erfolg, rechtsvorbehalt-kommentar, content-signal-selten, agenten-zeithorizont, agenten-governance-reife
 
 ---
@@ -36,7 +36,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** WebAIM Million, eighth edition: WAVE evaluation of one million home pages from the Tranco ranking · data from February 2026, page last changed 30 March 2026 · previous year 29.6 percent for buttons and 48.2 percent for form fields · [Source](https://webaim.org/projects/million/)
 
-**Checked:** 28 August 2026
+**Checked:** 14 December 2026
 
 **Grade:** Measurement · research institute · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
@@ -52,7 +52,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Elnaffar and Rashidi, Designing Agent-Ready Websites, arXiv 2607.12056, 300 runs across three models · July 2026 · [Source](https://arxiv.org/abs/2607.12056)
 
-**Checked:** 28 August 2026
+**Checked:** 14 December 2026
 
 **Grade:** Experiment · not peer-reviewed · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 
@@ -64,11 +64,11 @@ The collection does not map the state of the research, only the figures I needed
 
 **Claim:** The widely cited drop in agent success from 78 to 42 percent comes from the A11y-CUA study, which changed no website at all.
 
-**What actually varied:** how the agent operates, not the accessibility of the pages. The study took the agent’s mouse away, restricting it to the keyboard. As evidence that accessible websites help agents it does not hold, although it is cited for exactly that everywhere. A clean comparison of accessible against inaccessible is still missing. **The numbers are narrower than their citations too:** they describe a single model (Claude Sonnet 4.5, precisely 78.33 to 41.67 percent), and the tasks span desktop applications, not only websites. A second, open model fell from 20 to 0 percent.
+**What actually varied:** how the agent operates, not the accessibility of the pages. The study took the agent’s mouse away, restricting it to the keyboard. As evidence that accessible websites help agents it does not hold, although it is cited for exactly that everywhere. An independent comparison of accessible against inaccessible is still missing. Since September 2026 there is one from the vendor AudioEye, which itself sells the fixes being compared: six websites with and without its fixes, according to AudioEye up to 68 percent fewer completed tasks without them, models and five of the websites not named, no peer review. **The numbers are narrower than their citations too:** they describe a single model (Claude Sonnet 4.5, precisely 78.33 to 41.67 percent), and the tasks span desktop applications, not only websites. A second, open model fell from 20 to 0 percent.
 
-**Source:** A11y-CUA, arXiv 2602.09310, presented at CHI 2026 · February 2026 · [Source](https://arxiv.org/abs/2602.09310)
+**Source:** A11y-CUA, arXiv 2602.09310, presented at CHI 2026 · February 2026 · comparison with and without fixes: AudioEye, “AI Readiness Starts with an Accessible Website”, vendor study, 24 September 2026, read 14 December 2026 · [AudioEye](https://www.audioeye.com/post/ai-readiness-starts-with-an-accessible-website/) · [Source](https://arxiv.org/abs/2602.09310)
 
-**Checked:** 28 August 2026
+**Checked:** 14 December 2026
 
 **Grade:** Experiment · peer-reviewed, usually miscited · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 
@@ -80,11 +80,11 @@ The collection does not map the state of the research, only the figures I needed
 
 **Claim:** According to Search Engine World, seven widely used US AI assistants execute no JavaScript on a user-triggered fetch and read only the raw HTML. Five others do execute it.
 
-**What the test shows and what it does not:** The setup put a decoy value in the raw HTML and the real value behind JavaScript. ChatGPT, Claude, Gemini, Perplexity, Meta AI, Copilot, and Grok returned the decoy; DeepSeek, ERNIE, Qwen, Kimi, and Mistral returned the real value. **The dividing line runs by vendor, not by technology**: it is a decision, not a limit. The finding covers the direct fetch, not content that reaches an answer through the Google index. An earlier test in December 2025 still measured Gemini as the only system that rendered, so the picture moves.
+**What the test shows and what it does not:** The setup put a decoy value in the raw HTML and the real value behind JavaScript. ChatGPT, Claude, Gemini, Perplexity, Meta AI, Copilot, and Grok returned the decoy; DeepSeek, ERNIE, Qwen, Kimi, and Mistral returned the real value. **The dividing line runs by vendor, not by technology**: it is a decision, not a limit. The finding covers the direct fetch, not content that reaches an answer through the Google index. An earlier test by searchVIU, published in December 2025, still measured Gemini as the only system that rendered, so the picture moves.
 
 **Source:** Search Engine World, 12 assistants compared · June 2026 · earlier test: searchVIU, December 2025 · [Source](https://www.searchengineworld.com/do-ai-assistants-actually-render-your-javascript-when-grounding-we-put-it-to-the-test)
 
-**Checked:** 28 August 2026
+**Checked:** 14 December 2026
 
 **Grade:** Experiment · trade publication · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -148,7 +148,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Own measurement, 30 August 2026 · cause checked per site at HTTP level, with an ordinary and with an automated browser string · same response on 18 of 22 pages
 
-**Checked:** 29 August 2026
+**Checked:** 30 August 2026
 
 **Grade:** Measurement · own, reproducible · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -164,7 +164,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Own measurement, 30 August 2026 · 160 home pages from DAX, MDAX and SDAX requested, selection and address taken from Wikidata · Chrome's own accessibility tree · two passes, 135 of 136 pages with identical results
 
-**Checked:** 29 August 2026
+**Checked:** 30 August 2026
 
 **Grade:** Measurement · own, reproducible · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -196,7 +196,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Own measurement, 30 August 2026 · 160 home pages from DAX, MDAX and SDAX requested, 135 evaluable, selection and address from Wikidata · Chrome’s own accessibility tree, counting non-ignored nodes of role “image” without a name · breakdown by element type capped at 80 nodes per page · two runs, 135 of 136 pages with identical results
 
-**Checked:** 10 September 2026
+**Checked:** 30 August 2026
 
 **Grade:** Measurement · own, reproducible · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -228,7 +228,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Own survey, 12 September 2026 · the same list as the survey of 30 August, 160 home pages from DAX, MDAX and SDAX, index membership from Wikipedia, address from Wikidata · evaluated per RFC 9309 against 51 bot names documented by their operators, what counts is access to the home page · requested first with an own user agent, on rejection with an ordinary browser string, needed for 2 pages · two runs, 160 of 160 pages with identical verdicts · DAX re-measured on 28 November 2026, the same 40 home pages, two runs with identical files · cross-check: Unicorn Factory, Florian Konrad, “ChatGPT Suchanfragen: Was ChatGPT sucht, bevor es Software empfiehlt”, section 7, 19 October 2026 ([Unicorn Factory](https://www.unicorn-factory.net/chatgpt-suchanfragen-studie/))
 
-**Checked:** 12 September 2026
+**Checked:** 28 November 2026
 
 **Grade:** Measurement · own, reproducible · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -260,7 +260,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Klarna Group plc, company statements in a press release, the IPO prospectus (Form F-1/A) and the annual report (Form 20-F) filed with the SEC · 27 February 2024 to 26 February 2026 · [Source](https://www.sec.gov/Archives/edgar/data/2003292/000200329226000007/klar-20251231.htm)
 
-**Checked:** 10 September 2026
+**Checked:** 14 December 2026
 
 **Grade:** Self-reported · usually miscited · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 
@@ -292,7 +292,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Own measurement, 11 September 2026, 08:10 and 11:05 · fetch tool of a Claude agent on robert-haase.de/belege.html, 128,000 characters of visible text without scripts · ten questions fixed in advance, each asked twice, stopping rules set before the run · evaluated by a second agent with no knowledge of the build
 
-**Checked:** 17 September 2026
+**Checked:** 11 September 2026
 
 **Grade:** Measurement · own, single test · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 
@@ -324,7 +324,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Own survey, 17 September 2026 · the same files as the entry on the reservation of rights in robots.txt: 77 media titles, all with a robots.txt, and 160 home pages from DAX, MDAX and SDAX, 139 of them with a robots.txt · searched for a Content-Signal line in any spelling · on the declaration itself: Cloudflare, “Giving users choice with Cloudflare’s new Content Signals Policy”, 24 September 2025 ([to the declaration](https://blog.cloudflare.com/content-signals-policy/))
 
-**Checked:** 21 September 2026
+**Checked:** 17 September 2026
 
 **Grade:** Measurement · own, reproducible · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -336,13 +336,13 @@ The collection does not map the state of the research, only the figures I needed
 
 **Claim:** A block in robots.txt does little to stop chatbots from serving content they have already collected: in an experiment by Seiden and colleagues with 20 websites of their own, 12 of 18 chatbots that could be evaluated went on returning the content, both for sites that had been taken offline and for sites whose robots.txt blocked all bots.
 
-**What the experiment does not establish:** whether a block prevents new collection. The block came only after two months of crawling; what is measured is whether content already collected keeps being served, not where the chatbot gets it from. It is a preprint without peer review with 20 websites, and four of the 22 chatbots returned too few tokens to be evaluated. **What follows for robots.txt:** it asks, it does not forbid. This collection’s own surveys of media and DAX companies count who makes that request; this experiment shows how little it achieves for content already collected. And whoever gives a search crawler access may be giving it to a chatbot as well. **In detail:** The researchers gave every scraper its own canary tokens and queried 22 chatbots. Only Duck.ai stopped in both cases. 10 of the 18 chatbots that could be evaluated returned tokens that only the search crawlers of Google, Bing or Brave had received.
+**What the experiment does not establish:** whether a block prevents new collection. The block came only after two months of crawling; what is measured is whether content already collected keeps being served, not where the chatbot gets it from. It covers 20 websites, ten for each of the two blocking conditions, and four of the 22 chatbots returned no information on the websites at all and so no tokens. **What follows for robots.txt:** it asks, it does not forbid. This collection’s own surveys of media and DAX companies count who makes that request; this experiment shows how little it achieves for content already collected. And whoever gives a search crawler access may be giving it to a chatbot as well. **In detail:** The researchers gave every scraper its own canary tokens and queried 22 chatbots. Only Duck.ai stopped in both cases. 10 of the 18 chatbots that could be evaluated returned tokens that only the search crawlers of Google, Bing or Brave had received.
 
-**Source:** Seiden, Ren, Zhang, Kim, Liu and Wenger (Duke University, University of Pittsburgh, Carnegie Mellon University), “Identifying AI Web Scrapers Using Canary Tokens”, arXiv 2605.13706, version 2 of 3 September 2026, first version of 13 May 2026, preprint without peer review · 20 websites, two months of crawling before the block, 22 chatbots, 18 of them evaluable · full text read 23 September 2026 · [Source](https://arxiv.org/abs/2605.13706)
+**Source:** Seiden, Ren, Zhang, Kim, Liu and Wenger (Duke University, University of Pittsburgh, Carnegie Mellon University), “Identifying AI Web Scrapers Using Canary Tokens”, arXiv 2605.13706, version 2 of 3 September 2026, first version of 13 May 2026, accepted for the ACM conference CCS 2026 according to its list of accepted papers, retrieved 14 December 2026; publisher version not read · 20 websites, two months of crawling before the block, 22 chatbots, 18 of them evaluable · full text read 23 September 2026 · [Source](https://arxiv.org/abs/2605.13706)
 
-**Checked:** 23 September 2026
+**Checked:** 14 December 2026
 
-**Grade:** Experiment · not peer-reviewed · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
+**Grade:** Experiment · peer-reviewed · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
 **Permalink:** https://robert-haase.de/en/evidence.html#robots-sperre-chatbots
 
@@ -368,11 +368,11 @@ The collection does not map the state of the research, only the figures I needed
 
 **Claim:** Crawlers that collect content both for a search index and for AI training account for 36.6 percent of verified crawler traffic on Cloudflare’s network, according to the company, the single largest category. Fewer than 1 percent of website owners block search crawlers; 17 percent restrict AI training.
 
-**What the number does not say:** these are vendor figures with no disclosed method or period, measured on its own network, and the default applies only to newly added websites. **A second series measures differently:** in Cloudflare Radar the share of mixed-purpose crawlers in AI crawler traffic lies between 37.0 and 40.6 percent per month from June to October 2026, at 39.3 in October; that is a different base from the verified crawler traffic in the press release. **What follows for robots.txt:** a website can only allow or block a mixed-use crawler as a whole there; the Content-Signal line expresses the purpose only as a request, and the entry on it shows how rarely it is used. Cloudflare’s four demands on crawlers address this gap: an opt-out for training and one for AI summaries in search, URL-level visibility, and a public commitment that opting out does not affect ranking. **In detail:** Since 15 September 2026, Cloudflare has been proposing settings by business model to new websites; for ad-supported sites: search allowed, AI training disallowed, AI agents blocked on pages that carry ads.
+**What the number does not say:** these are vendor figures with no disclosed method or period, measured on its own network, and the default applies only to newly added websites. **A second series measures differently:** in Cloudflare Radar the share of mixed-purpose crawlers in AI crawler traffic lies between 37.0 and 40.6 percent per month from June to October 2026, at 39.3 in October; that is a different base from the verified crawler traffic in the press release. **What follows for robots.txt:** a website can only allow or block a mixed-use crawler as a whole there; it can control the purpose there only where the operator offers a separate token, as Google does with Google-Extended for training, and otherwise the Content-Signal line expresses the purpose only as a request, and the entry on it shows how rarely it is used. Cloudflare’s four demands on crawlers address this gap: an opt-out for training and one for AI summaries in search, URL-level visibility, and a public commitment that opting out does not affect ranking. **In detail:** Since 15 September 2026, Cloudflare has been proposing settings by business model to new websites; for ad-supported sites: search allowed, AI training disallowed, AI agents blocked on pages that carry ads.
 
-**Source:** Cloudflare, press release “Cloudflare Helps End the Search-or-AI-Training Tradeoff”, 15 September 2026 · retrieved 28 September 2026 · Cloudflare Radar, AI Insights, series “Crawl purpose”, monthly values June to October 2026, queried through the page’s data interface on 1 November 2026 ([Cloudflare Radar](https://radar.cloudflare.com/ai-insights)) · [Source](https://www.cloudflare.com/press/press-releases/2026/cloudflare-helps-end-the-search-or-ai-training-tradeoff/)
+**Source:** Cloudflare, press release “Cloudflare Helps End the Search-or-AI-Training Tradeoff”, 15 September 2026 · retrieved 28 September 2026 · Cloudflare Radar, AI Insights, series “Crawl purpose”, monthly values June to October 2026, queried through the page’s data interface on 1 November 2026 ([Cloudflare Radar](https://radar.cloudflare.com/ai-insights)) · Google, overview of its own crawlers including Google-Extended, read 14 December 2026 · [Google on Google-Extended](https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers) · [Source](https://www.cloudflare.com/press/press-releases/2026/cloudflare-helps-end-the-search-or-ai-training-tradeoff/)
 
-**Checked:** 28 September 2026
+**Checked:** 14 December 2026
 
 **Grade:** Self-reported · method not disclosed · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 

@@ -1,6 +1,6 @@
 # Belege: Marktgröße
 
-26 von 171 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 13. Dezember 2026.
+26 von 171 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 14. Dezember 2026.
 
 Seite: https://robert-haase.de/belege.html · Übersicht aller Aussagen: https://robert-haase.de/belege.md · JSON: https://robert-haase.de/belege.json · English: https://robert-haase.de/en/evidence-market.md
 
@@ -62,13 +62,13 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## ki-nutzung-deutschland
 
-**Aussage:** Laut Statistischem Bundesamt nutzten 26 Prozent der deutschen Unternehmen ab zehn Beschäftigten 2025 KI-Technologien. Bei den großen Unternehmen ab 250 Beschäftigten sind es 57 Prozent, bei den kleinen 23 Prozent.
+**Aussage:** Laut Statistischem Bundesamt nutzten 37 Prozent der deutschen Unternehmen ab zehn Beschäftigten 2026 KI-Technologien, nach 26 Prozent 2025. Bei den großen Unternehmen ab 250 Beschäftigten sind es 73 Prozent (2025: 57), bei den kleinen mit 10 bis 49 Beschäftigten 33 Prozent (2025: 23).
 
-**Was die Zahl nicht sagt:** Sie ist binär erhoben und sagt nichts über Intensität, Reifegrad oder Wirkung, und sie ist nicht nach Funktionsbereichen aufgeschlüsselt. Ein Beleg für Marketing oder Markenführung ist sie also nicht. **Warum sie trotzdem hier steht:** Sie ist die methodisch strengste verfügbare deutsche Zahl und ein nüchterner Anker gegen Verbandsumfragen, die für dasselbe Jahr deutlich höhere Werte melden. Wenn zwei Zahlen zur selben Frage weit auseinanderliegen, liegt es an Grundgesamtheit und Verfahren, nicht an der Wirklichkeit.
+**Was die Zahl nicht sagt:** Sie ist binär erhoben und sagt nichts über Intensität, Reifegrad oder Wirkung. Als häufigsten Einsatzzweck nennt die Pressemitteilung Marketing oder Vertrieb (35 Prozent der KI nutzenden Unternehmen), ohne Angabe, wie viel der Arbeit dort auf KI läuft. Ein Beleg für Markenführung ist die Zahl also nicht. Beide Jahre zählen Unternehmen nach dem EU-Unternehmensbegriff, der ab dem Berichtsjahr 2025 gilt. **Warum sie trotzdem hier steht:** Sie ist die methodisch strengste verfügbare deutsche Zahl und ein nüchterner Anker gegen Verbandsumfragen, die für dasselbe Jahr deutlich höhere Werte melden. Wenn zwei Zahlen zur selben Frage weit auseinanderliegen, liegt es an Grundgesamtheit und Verfahren, nicht an der Wirklichkeit.
 
-**Quelle:** Statistisches Bundesamt, Erhebung zur Nutzung von IKT in Unternehmen, Unternehmen ab 10 Beschäftigten · November 2025 · [Zur Quelle](https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Unternehmen/IKT-in-Unternehmen-IKT-Branche/Tabellen/ikti-unternehmen-kuenstliche-intelligenz.html)
+**Quelle:** Statistisches Bundesamt, Erhebung zur Nutzung von IKT in Unternehmen, Unternehmen ab 10 Beschäftigten · Berichtsjahr 2026, Tabelle und Pressemitteilung Nr. 408 vom 24. November 2026, abgerufen am 14. Dezember 2026; Vorjahreswerte aus der Ausgabe vom November 2025 · [Pressemitteilung](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html) · [Zur Quelle](https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Unternehmen/IKT-in-Unternehmen-IKT-Branche/Tabellen/ikti-unternehmen-kuenstliche-intelligenz.html)
 
-**Geprüft am:** 28. August 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Amtliche Statistik · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
@@ -114,9 +114,9 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Warum die Überlappung keine Übereinstimmung ist:** Bain zählt Käufe, die Agenten „initiated, influenced, or completed“ haben, und nimmt nur Kaufreisen mit reiner KI-gestützter Suche oder Entdeckung aus. Morgan Stanley nennt keine Regel, seine Assistenten suchen, vergleichen Preise und nehmen Wiederkäufe vorweg, bei minimalem Eingreifen des Nutzers. Nachgerechnet: Beide unterstellen rund zwei Billionen Dollar Onlinehandel, der Unterschied sitzt weitgehend im Zähler. **Was keine Zahl sagt:** wie viel der Agent selbst abschließt. Bains Schlusssatz nennt für KI „bis zu ein Viertel der Transaktionen“, dieselbe Obergrenze wie der Anteilswert, nur auf Transaktionen statt Umsatz. Beide verkaufen Beratung dazu, keines nennt Bezugsgröße oder Rechenweg für 2030, belegt sind nur Adoptionswerte, beide Zahlen gelten nur für die USA. **Im Einzelnen:** Als Marktanteil sind das bei Morgan Stanley 10 Prozent im wahrscheinlichen, bis zu 20 Prozent im optimistischen Fall, bei Bain rund 15 bis 25 Prozent. Bain nannte seine Zahl neun Tage nach Morgan Stanley.
 
-**Quelle:** Morgan Stanley Research, „Here Come the Shopping Bots“, Hausprognose zum US-Onlinehandel · 8. Dezember 2025 · Bain & Company, Snap Chart „2030 Forecast: How Agentic AI Will Reshape US Retail“ von Aaron Cheris, Mikey Vu, Stephanie Koszyk und Katherine Hall, Hausprognose zum US-Onlinehandel · 17. Dezember 2025 · bain.com weist automatisierte Abrufe ab, am 10. September 2026 mit HTTP 403, gelesen in der Archivfassung vom 17. Dezember 2025 · [Archivfassung](https://web.archive.org/web/20251217213656/https://www.bain.com/insights/2030-forecast-how-agentic-ai-will-reshape-us-retail-snap-chart/) · [Zur Quelle](https://www.morganstanley.com/insights/articles/agentic-commerce-market-impact-outlook)
+**Quelle:** Morgan Stanley Research, „Here Come the Shopping Bots“, Hausprognose zum US-Onlinehandel · 8. Dezember 2025 · Bain & Company, Snap Chart „2030 Forecast: How Agentic AI Will Reshape US Retail“ von Aaron Cheris, Mikey Vu, Stephanie Koszyk und Katherine Hall, Hausprognose zum US-Onlinehandel · 17. Dezember 2025 · am 10. September 2026 in der Archivfassung vom 17. Dezember 2025 gelesen, weil bain.com den Abruf mit HTTP 403 abwies; am 14. Dezember 2026 direkt gelesen, unverändert · [Archivfassung](https://web.archive.org/web/20251217213656/https://www.bain.com/insights/2030-forecast-how-agentic-ai-will-reshape-us-retail-snap-chart/) · [Zur Quelle](https://www.morganstanley.com/insights/articles/agentic-commerce-market-impact-outlook)
 
-**Geprüft am:** 10. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Prognose · nicht vergleichbar · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
@@ -132,7 +132,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** The CMO Survey, 35. Ausgabe, erhoben von Christine Moorman an der Fuqua School of Business der Duke University, gesponsert von Duke, Deloitte und der American Marketing Association · 2.111 angeschriebene Marketingverantwortliche in gewinnorientierten US-Unternehmen, 308 Antworten, Rücklauf 14,6 Prozent, davon 191 zu dieser Frage, 97 Prozent ab VP-Ebene · Feldzeit 7. bis 29. Januar 2026, Bericht April 2026 · Highlights Report Seite 21 (KI und maschinelles Lernen) und Seite 23 (generative KI), Kennzahlen im Topline Report Seite 11, Fallzahlen der Branchenzellen im Firm and Industry Breakout Report Seite 35 und 44 · Werte für generative KI vom Frühjahr und Herbst 2024 (7,0 und 11,1 Prozent) im Highlights Report Fall 2024, Seite 34 · [Highlights Report Fall 2024](https://cmosurvey.org/wp-content/uploads/2024/11/The_CMO_Survey-Highlights_and_Insights_Report-Fall_2024.pdf) · [Breakout Report](https://cmosurvey.org/wp-content/uploads/2026/03/The_CMO_Survey-Firm_and_Industry_Breakout_Report-2026-1.pdf) · [Zur Quelle](https://cmosurvey.org/wp-content/uploads/2026/04/The_CMO_Survey-Highlights_and_Insights_Report-2026.pdf)
 
-**Geprüft am:** 10. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Befragung · Hochschule · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -148,7 +148,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** TRUE Global Intelligence (FleishmanHillard) im Auftrag von Splunk, The State of Dark Data, 1.357 Befragte aus IT und Fachbereich in sieben Ländern · erhoben Oktober 2018 bis Januar 2019, Bericht Mai 2019 · [Zur Quelle](https://www.splunk.com/content/dam/splunk2/en_us/gated/white-paper/the-state-of-dark-data.pdf)
 
-**Geprüft am:** 10. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Befragung · Anbieter, meist falsch zitiert · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
@@ -164,7 +164,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** The CMO Survey, 35. Ausgabe, erhoben an der Fuqua School of Business der Duke University, gesponsert von Duke, Deloitte und der American Marketing Association · Topline Report 2026, Seite 12, Antwortoption „GEO (i.e., Generative Engine Optimization to get content to appear in AI-generated search results)“: 78 von 188 Fällen, 41,5 Prozent, plus/minus 7,1 Prozentpunkte · 308 Antwortende von 2.111 angeschriebenen Marketingverantwortlichen US-amerikanischer For-Profit-Unternehmen · Feldzeit 7. bis 29. Januar 2026 · beim Nachschlagen aufpassen: Die Zeile darüber, „Predictive analytics for customer insights“, trägt denselben Wert von 41,5 Prozent bei ebenfalls 78 Fällen · [Zur Quelle](https://cmosurvey.org/wp-content/uploads/2026/03/The_CMO_Survey-Topline_Report-2026.pdf)
 
-**Geprüft am:** 10. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Befragung · Hochschule · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -180,7 +180,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Association of National Advertisers, Mitgliederbefragung „The Continued Rise of the In-House Agency: 2023 Edition“, 162 Antwortende, erhoben im Februar und März 2023 · Pressemitteilung vom 2. Mai 2023, der Bericht selbst liegt hinter der Mitgliederschranke · Vergleichswerte und Basisangaben aus dem Vorgängerbericht vom Oktober 2018, 412 Antwortende, 57 Seiten · [Vorgängerbericht](https://www.ana.net/content/show/id/pr-2018-inhouse-rising) · [Zur Quelle](https://www.ana.net/content/show/id/79185)
 
-**Geprüft am:** 10. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Befragung · Verband · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -196,7 +196,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Graphite, Wachstumsagentur · rund 55.400 zufällig aus Common Crawl gezogene englischsprachige Artikel mit Artikel-Markup und mindestens 100 Wörtern, veröffentlicht zwischen Januar 2020 und März 2026 · Klassifizierung als Mittelwert aus drei Detektoren (Pangram, Copyleaks, GPTZero), deren Falsch-Positiv-Raten von 1,844, 1,836 und 1,355 Prozent an rund 15.700 vor ChatGPT erschienenen Artikeln derselben Stichprobe gemessen wurden · Quartalsdaten offen einsehbar · Mai 2026 · [Zur Quelle](https://graphite.io/five-percent/research/ai-now-writes-as-many-online-articles-as-humans-do)
 
-**Geprüft am:** 10. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Messung · Anbieter · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -228,7 +228,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Netcraft, Leitfaden zu Erkennung und Störung von Phishing-Seiten, eigene Vorgänge des Anbieters von März 2024 bis März 2025 · 12. Dezember 2025, zuletzt geändert 12. März 2026 · [Zur Quelle](https://www.netcraft.com/guide/phishing-website-detection-disruption)
 
-**Geprüft am:** 10. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Selbstauskunft · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
@@ -238,13 +238,13 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## suchmarkt-wachstum
 
-**Aussage:** Laut einer Auswertung von Graphite ist zwischen dem ersten Quartal 2023 und dem vierten Quartal 2025 die Summe aus Suchmaschinen-Besuchen und suchähnlichen KI-Sitzungen weltweit um 26 Prozent gestiegen, von 82,0 auf 103,2 Milliarden im Monat. Googles Anteil fällt von 89 auf 71 Prozent, ChatGPT kommt auf 20 Prozent.
+**Aussage:** Laut Graphite ist zwischen dem ersten Quartal 2023 und dem vierten Quartal 2025 die Summe aus Suchmaschinen-Besuchen und suchähnlichen KI-Sitzungen weltweit um 26 Prozent gestiegen, von 82,0 auf 103,2 Milliarden im Monat. Googles Anteil fällt von 89 auf 71 Prozent. Im November 2026 nannte Graphite den Vergleich selbst nicht mehr verlässlich.
 
-**Was die Zahl nicht sagt:** Sie zählt keine Suchvorgänge, sondern Besuche und Sitzungen: ein Google-Besuch im Mittel 6,7 Seitenabrufe, eine App-Sitzung unbekannt viele Prompts. Und ungleich: Suchmaschinen nur Web, KI Web und App. Such-Apps schließt sie ohne Zahl als „relatively low“ aus, obwohl 83 Prozent der KI-Nutzung in Apps liegen. Von der KI zählen nur 52 Prozent „Asking“, laut Autoren eine Obergrenze. Die 71 Prozent sind Google Search und Gemini zusammen; je Tag sind es statt 26 nur 23,1. Dieselben 26 Prozent nennt sie anderswo für 2025 gegen 2024, wo ihre offenen Rohdaten 17,3 ergeben. **Woher die Daten kommen:** Similarweb-Schätzungen ohne Servermessung, gegengeprüft nur die Suchmaschinen-Zahlen an acht Websites, nur als Trendkorrelation; die KI-Zahlen gar nicht gegen Erstdaten. Der Autor verkauft Sichtbarkeit in Suchmaschinen und KI-Antworten und legt offen: beides groß zu nennen nützt ihm.
+**Was die Zahl nicht sagt:** Sie zählt keine Suchvorgänge, sondern Besuche und Sitzungen: ein Google-Besuch im Mittel 6,7 Seitenabrufe, eine App-Sitzung unbekannt viele Prompts. Und ungleich: Suchmaschinen nur Web, KI Web und App. Such-Apps schließt sie ohne Zahl als „relatively low“ aus, obwohl 83 Prozent der KI-Nutzung in Apps liegen. Das räumt Graphite in der Folgestudie vom 9. November 2026 ein: Die Google-Suche über die Android-App sei wohl untererfasst („likely undercounted“), allein in den USA geschätzt 11,8 Milliarden Sitzungen im Monat, nicht alle davon Suche. KI und Suchmaschinen ließen sich nicht mehr verlässlich vergleichen; das betrifft auch die 20 Prozent, die die Märzstudie ChatGPT gibt. Korrigierte Zahlen nennt die Folgestudie nicht. Von der KI zählen nur 52 Prozent „Asking“, laut Autoren eine Obergrenze. Die 71 Prozent sind Google Search und Gemini zusammen; je Tag sind es statt 26 nur 23,1. Dieselben 26 Prozent nennt sie anderswo für 2025 gegen 2024, wo ihre offenen Rohdaten 17,3 ergeben. **Woher die Daten kommen:** Similarweb-Schätzungen ohne Servermessung, gegengeprüft nur die Suchmaschinen-Zahlen an acht Websites, nur als Trendkorrelation; die KI-Zahlen gar nicht gegen Erstdaten. Der Autor verkauft Sichtbarkeit in Suchmaschinen und KI-Antworten und legt offen: beides groß zu nennen nützt ihm.
 
-**Quelle:** Graphite (Ethan Smith) · Auswertung von Similarweb-Schätzdaten zu Web-Besuchen und App-Sitzungen weltweit, Juli 2020 bis Dezember 2025, Rohdaten offen · März 2026 · [Zur Quelle](https://graphite.io/five-percent/research/ai-is-much-bigger-than-you-think)
+**Quelle:** Graphite (Ethan Smith) · Auswertung von Similarweb-Schätzdaten zu Web-Besuchen und App-Sitzungen weltweit, Juli 2020 bis Dezember 2025, Rohdaten offen · März 2026 · Folgestudie „The State of Gen AI“ von Ethan Smith und José Luis Paredes, 9. November 2026, gelesen am 14. Dezember 2026 · [Folgestudie](https://graphite.io/research/the-state-of-genai) · [Zur Quelle](https://graphite.io/five-percent/research/ai-is-much-bigger-than-you-think)
 
-**Geprüft am:** 10. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Messung · Anbieter, Schätzdaten · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
@@ -260,7 +260,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** GWA KI-Whitepaper 2026, Teil „KI-Studien“, Frage 6 · 170 Führungskräfte aus deutschen Unternehmen mit Budget- und Entscheidungsverantwortung · 1. bis 9. April 2026 · deskriptive Online-Befragung mit Selbstauskünften · Durchführung Handelsblatt Research Institute und techconsult in Zusammenarbeit mit dem GWA · [Zur Quelle](https://www.gwa.de/content/uploads/2026/09/GWA-KI-Whitepaper-2026-KI-Studien.pdf)
 
-**Geprüft am:** 17. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Befragung · Verband · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -276,7 +276,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** GWA KI-Whitepaper 2026, Teil „KI-Studien“ · 78 Führungskräfte aus GWA-Mitgliedsagenturen · 12. Februar bis 6. März 2026 · deskriptive Online-Befragung mit Selbstauskünften · Herausgeber GWA Tech & Innovation Forum · Fragen: „Wie würden Sie den aktuellen Reifegrad Ihrer Agentur in Bezug auf KI einstufen?“ und „Wie schätzen Sie den aktuellen durchschnittlichen Wissensstand zu KI-Anwendungen in der gesamten Agenturbranche im DACH-Raum ein?“ · [Zur Quelle](https://www.gwa.de/content/uploads/2026/09/GWA-KI-Whitepaper-2026-KI-Studien.pdf)
 
-**Geprüft am:** 17. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Befragung · Verband · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -292,7 +292,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Forrester, Ian Bruce, „New Analysis Suggests The CMO’s Role In The Fortune 500 Is At A Crossroads“, Blogbeitrag vom 7. Juli 2026, dritte jährliche Auswertung · vollständiger Bericht „The Representation And Tenure Of Fortune 500 CMOs in 2026“ nur für Kunden · abgerufen am 23. September 2026 · [Zur Quelle](https://www.forrester.com/blogs/new-analysis-suggests-the-cmo-role-in-the-fortune-500-is-at-a-crossroads/)
 
-**Geprüft am:** 23. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Messung · Analysehaus, Methode nicht offen · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
@@ -304,11 +304,11 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Aussage:** Adobe erwartet für die Weihnachtssaison 2026, vom 1. November bis 31. Dezember, 130 Prozent mehr Besuche auf US-Händlerseiten, die über KI-Assistenten kommen, als im Vorjahr, gemessen an Klicks auf einen Link; an Thanksgiving 159 Prozent, am Black Friday 95 und am Cyber Monday 88 Prozent.
 
-**Was die Zahl nicht sagt:** Es ist eine Prognose des Anbieters, kein Messwert, und ein Wachstum von kleiner Basis. Welchen Anteil KI-Besuche am gesamten Verkehr haben, nennt die Meldung nicht; der Eintrag zum KI-Verkehrsanteil beziffert ihn auf Bruchteile eines Prozents bis gut ein Prozent. Die 69 Prozent sind eine Selbstauskunft, keine gemessene Retourenquote, und erfasst sind nur die USA. **Eigeninteresse:** Adobe verkauft mit dem LLM Optimizer selbst ein Werkzeug, das zeigen soll, wie eine Marke in KI-gestützter Suche erscheint. **Im Einzelnen:** In einer Befragung von 5.000 Verbrauchern im Juli 2026 gaben 77 Prozent derer, die KI beim Onlinekauf genutzt haben, an, sich ihres Kaufs sicherer zu sein; 69 Prozent sagen, sie schickten solche Käufe seltener zurück.
+**Was die Zahl nicht sagt:** Es ist eine Prognose des Anbieters, kein Messwert, und ein Wachstum von kleiner Basis. Erster Abgleich: Für den Cyber Monday meldete Adobe am 1. Dezember 2026 ein Plus von 91 Prozent, prognostiziert waren 88; die Zahl für die ganze Saison stand am 14. Dezember 2026 noch aus. Welchen Anteil KI-Besuche am gesamten Verkehr haben, nennt die Meldung nicht; der Eintrag zum KI-Verkehrsanteil beziffert ihn auf Bruchteile eines Prozents bis gut ein Prozent. Die 69 Prozent sind eine Selbstauskunft, keine gemessene Retourenquote, und erfasst sind nur die USA. **Eigeninteresse:** Adobe verkauft mit dem LLM Optimizer selbst ein Werkzeug, das zeigen soll, wie eine Marke in KI-gestützter Suche erscheint. **Im Einzelnen:** In einer Befragung von 5.000 Verbrauchern im Juli 2026 gaben 77 Prozent derer, die KI beim Onlinekauf genutzt haben, an, sich ihres Kaufs sicherer zu sein; 69 Prozent sagen, sie schickten solche Käufe seltener zurück.
 
-**Quelle:** Adobe, Pressemitteilung „Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY“, 28. September 2026 · Grundlage laut Adobe: Adobe Analytics mit mehr als einer Billion Besuchen auf US-Händlerseiten, 100 Millionen Artikelnummern und 18 Produktkategorien, dazu eine Befragung von 5.000 Verbrauchern im Juli 2026 · abgerufen am 28. September 2026 · [Adobe zum LLM Optimizer, 20. April 2026](https://news.adobe.com/news/2026/04/adobe-introduces-brand-visibility-solution) · [Zur Quelle](https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record)
+**Quelle:** Adobe, Pressemitteilung „Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY“, 28. September 2026 · Grundlage laut Adobe: Adobe Analytics mit mehr als einer Billion Besuchen auf US-Händlerseiten, 100 Millionen Artikelnummern und 18 Produktkategorien, dazu eine Befragung von 5.000 Verbrauchern im Juli 2026 · abgerufen am 28. September 2026, Ist-Zahl zum Cyber Monday gelesen am 14. Dezember 2026 · [Adobe zum LLM Optimizer, 20. April 2026](https://news.adobe.com/news/2026/04/adobe-introduces-brand-visibility-solution) · [Adobe zum Cyber Monday, 1. Dezember 2026](https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record) · [Zur Quelle](https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record)
 
-**Geprüft am:** 28. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Prognose · Anbieter · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 

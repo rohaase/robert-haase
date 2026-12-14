@@ -1,6 +1,6 @@
 # Belege: Haftung
 
-19 von 171 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 13. Dezember 2026.
+19 von 171 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 14. Dezember 2026.
 
 Seite: https://robert-haase.de/belege.html · Übersicht aller Aussagen: https://robert-haase.de/belege.md · JSON: https://robert-haase.de/belege.json · English: https://robert-haase.de/en/evidence-liability.md
 
@@ -36,7 +36,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Moffatt v. Air Canada, 2024 BCCRT 149, Civil Resolution Tribunal British Columbia · 14. Februar 2024 · [Entscheidung im Volltext](https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html) · [Zur Quelle](https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/)
 
-**Geprüft am:** 28. August 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Gerichtsverfahren · Tribunal · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
@@ -52,7 +52,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** The Register, 18. April 2025 (erfundene Regel, Entschuldigung) · [Fortune, 19. April 2025](https://fortune.com/article/customer-support-ai-cursor-went-rogue) (Name „Sam“, Kündigungen) · [Zur Quelle](https://www.theregister.com/2025/04/18/cursor_ai_support_bot_lies/)
 
-**Geprüft am:** 28. August 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Fallbeispiel · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -84,7 +84,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** OLG Hamm, Urteil vom 12. Mai 2026, Az. 4 UKl 3/25 (Verbraucherzentrale Nordrhein-Westfalen gegen Aesthetify GmbH) · Rechtskraft seit 21. Juni 2026 laut Verbandsklageregister des Bundesamts für Justiz · [Verbandsklageregister](https://www.bundesjustizamt.de/DE/Themen/Verbraucherrechte/VerbandsklageregisterMusterfeststellungsklagenregister/Verbandsklagenregister/Unterlassungsklagen/Klagen/2025/172/UKlag_172_2025_node.html) · [Urteil im Volltext](https://nrwe.justiz.nrw.de/olgs/hamm/j2026/4_UKl_3_25_Urteil_20260512.html)
 
-**Geprüft am:** 28. August 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Gerichtsverfahren · Urteil, rechtskräftig · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
@@ -112,11 +112,11 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Aussage:** Das Landgericht München I hat Google im Eilverfahren untersagt, in seiner KI-Übersicht acht Behauptungen über ein Verlagshaus und sieben über ein Unternehmen desselben Hauses zu verbreiten, und sah darin eigene, Google zurechenbare Inhalte statt bloßer Suchergebnisse. Nach Googles Berufung endete der Streit durch Vergleich.
 
-**Was der Fall ist und was nicht:** Der Vergleich beseitigte das Urteil, bevor eine höhere Instanz es prüfen konnte; es bindet niemanden, die Rechtsfrage bleibt offen. Maßstab war die Glaubhaftmachung, keine Beweisaufnahme: teils machten die Klägerinnen die Unwahrheit eidesstattlich glaubhaft, teils konnte Google den Wahrheitsgehalt nicht glaubhaft machen. Von zehn und neun beantragten Punkten wurden acht und sieben untersagt, der Rest zurückgewiesen. Schadenersatz war nicht beantragt und im Eilverfahren nicht zu erlangen. **Wo dieser Status steht:** als redaktionelle Anmerkung der Rechtsprechungsdatenbank, nicht im Urteil; sie verweist auf einen Praxishinweis (Veelken, GRUR-Prax 2026, 426), der nicht geprüft wurde. **Im Einzelnen:** Unter den Behauptungen waren Betrugsmasche und Abo-Falle. Das Gericht hielt Google für eine unmittelbare Störerin und verneinte die Haftungsprivilegien für Hostprovider und Suchmaschinen.
+**Was der Fall ist und was nicht:** Der Vergleich beseitigte das Urteil, bevor eine höhere Instanz es prüfen konnte; es bindet niemanden, die Rechtsfrage bleibt offen. Zwei andere Landgerichte entschieden seither gegensätzlich, beide im Eilverfahren: Das LG Berlin II sah KI-Übersicht und KI-Modus nicht als eigene Inhalte Googles (Urteil vom 1. Juni 2026, Az. 52 O 62/26), das LG Aachen folgte München für den KI-Modus (Beschluss vom 24. September 2026, Az. 8 O 268/26). Maßstab war die Glaubhaftmachung, keine Beweisaufnahme: teils machten die Klägerinnen die Unwahrheit eidesstattlich glaubhaft, teils konnte Google den Wahrheitsgehalt nicht glaubhaft machen. Von zehn und neun beantragten Punkten wurden acht und sieben untersagt, der Rest zurückgewiesen. Schadenersatz war nicht beantragt und im Eilverfahren nicht zu erlangen. **Wo dieser Status steht:** als redaktionelle Anmerkung der Rechtsprechungsdatenbank, nicht im Urteil; sie verweist auf einen Praxishinweis (Veelken, GRUR-Prax 2026, 426), der nicht geprüft wurde. **Im Einzelnen:** Unter den Behauptungen waren Betrugsmasche und Abo-Falle. Das Gericht hielt Google für eine unmittelbare Störerin und verneinte die Haftungsprivilegien für Hostprovider und Suchmaschinen.
 
-**Quelle:** LG München I, Endurteil vom 28. Mai 2026, Az. 26 O 869/26, einstweiliges Verfügungsverfahren, Unterlassung nach Unternehmenspersönlichkeitsrecht · Berufung OLG München, Az. 18 U 1744/26 Pre e, durch Vergleich beendet, Urteil gegenstandslos laut redaktioneller Anmerkung bei BAYERN.RECHT · Fundstellen u. a. NJW 2026, 2271 und MMR 2026, 814 · geprüft am 10. September 2026 · [Zur Quelle](https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2026-N-11860)
+**Quelle:** LG München I, Endurteil vom 28. Mai 2026, Az. 26 O 869/26, einstweiliges Verfügungsverfahren, Unterlassung nach Unternehmenspersönlichkeitsrecht · Berufung OLG München, Az. 18 U 1744/26 Pre e, durch Vergleich beendet, Urteil gegenstandslos laut redaktioneller Anmerkung bei BAYERN.RECHT · Fundstellen u. a. NJW 2026, 2271 und MMR 2026, 814 · geprüft am 10. September 2026, Verfahrensstand gelesen am 14. Dezember 2026 · Gegenläufig: LG Berlin II, Urteil vom 1. Juni 2026, Az. 52 O 62/26 · Folgend: LG Aachen, Beschluss vom 24. September 2026, Az. 8 O 268/26, laut beck-aktuell vom 8. Oktober 2026 · [Urteil LG Berlin II](https://www.itm.nrw/wp-content/uploads/2026/06/LG-Berlin-II-52-O-62_26-eV.pdf) · [beck-aktuell zu LG Aachen](https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/lg-aachen-8o26826-haftung-falsche-ki-aussage-google-stoererin-chefarzt-sexualstraftaeter-2026-10-08) · [Zur Quelle](https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2026-N-11860)
 
-**Geprüft am:** 10. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Gerichtsverfahren · Eilverfahren, erledigt · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
@@ -180,7 +180,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Colin Lecher, The Markup, copubliziert mit Documented und THE CITY · Stichprobentests am MyCity-Chatbot der Stadt New York · 29. März 2024 · Abschaltung bestätigt in der Aktualisierung vom 4. Februar 2026 zum Folgeartikel „Mamdani to kill the NYC AI chatbot we caught telling businesses to break the law“ von Colin Lecher und Katie Honan, The Markup mit THE CITY, 30. Januar 2026; chat.nyc.gov leitet seit dem 3. Februar 2026 auf eine Seite der Stadt weiter, Überschrift dort „The Chatbot beta test has ended.“ · [Folgeartikel vom 30. Januar 2026](https://themarkup.org/artificial-intelligence/2026/01/30/mamdani-to-kill-the-nyc-ai-chatbot-we-caught-telling-businesses-to-break-the-law) · [Zur Quelle](https://themarkup.org/artificial-intelligence/2024/03/29/nycs-ai-chatbot-tells-businesses-to-break-the-law)
 
-**Geprüft am:** 10. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Fallbeispiel · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 

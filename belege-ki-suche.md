@@ -1,6 +1,6 @@
 # Belege: KI-Suche
 
-30 von 171 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 13. Dezember 2026.
+30 von 171 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 14. Dezember 2026.
 
 Seite: https://robert-haase.de/belege.html · Übersicht aller Aussagen: https://robert-haase.de/belege.md · JSON: https://robert-haase.de/belege.json · English: https://robert-haase.de/en/evidence-ai-search.md
 
@@ -36,7 +36,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Ahrefs, 137.210 Domains, davon 28 Prozent mit llms.txt · Juni 2026 · [Zur Quelle](https://ahrefs.com/blog/llmstxt-study/)
 
-**Geprüft am:** 28. August 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Messung · Anbieter · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -50,9 +50,9 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Was die Zahl nicht sagt:** Kein Zusammenhang ist keine Wirkungsmessung. Die Studie vergleicht, sie experimentiert nicht, und sie schränkt selbst auf das getestete Modell und den getesteten Datensatz ein. Die Vergleichsgruppe ist zudem kleiner als die Gesamtzahl vermuten lässt: Nur 10,13 Prozent der Domains hatten überhaupt eine Datei. Belastbar ist sie als zweite unabhängige Erhebung mit demselben Ergebnis wie der Befund oben.
 
-**Quelle:** SE Ranking, knapp 300.000 Domains, davon 10,13 Prozent mit llms.txt · November 2025 · [Zur Quelle](https://seranking.com/blog/llms-txt/)
+**Quelle:** SE Ranking, knapp 300.000 Domains, davon 10,13 Prozent mit llms.txt · November 2025; die Seite trägt inzwischen das Datum 15. Oktober 2026 bei unveränderten Zahlen, abgerufen am 14. Dezember 2026 · [Zur Quelle](https://seranking.com/blog/llms-txt/)
 
-**Geprüft am:** 28. August 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Messung · Anbieter · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -84,7 +84,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Ahrefs, 1.885 Seiten gegen 4.000 gematchte Kontrollseiten, Ergänzungen zwischen August 2025 und März 2026 · Mai 2026 · [Zur Quelle](https://ahrefs.com/blog/schema-ai-citations/)
 
-**Geprüft am:** 28. August 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Messung · Anbieter · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -100,7 +100,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Ahrefs, Korrelationsanalyse über 75.000 Marken in ChatGPT, Google AI Mode und AI Overviews · Dezember 2025 · [Zur Quelle](https://ahrefs.com/blog/ai-brand-visibility-correlations/)
 
-**Geprüft am:** 28. August 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Messung · Anbieter · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -132,7 +132,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Pew Research Center, passives Browser-Tracking bei 900 US-Erwachsenen, 68.879 Google-Suchen im März 2025 · Juli 2025 · [Zur Quelle](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)
 
-**Geprüft am:** 28. August 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Messung · Institut · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
@@ -148,7 +148,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Ahrefs, Ryan Law, 300.000 Keywords, davon 150.000 mit und 150.000 ohne KI-Zusammenfassung, Daten aus Dezember 2025 · 4. Februar 2026 · [Zur Quelle](https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/)
 
-**Geprüft am:** 6. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Messung · Anbieter · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -158,13 +158,13 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## seer-klickrate
 
-**Aussage:** In Daten von Seer Interactive fiel die organische Klickrate bei informationsgetriebenen Anfragen mit KI-Zusammenfassung von 1,76 auf 0,61 Prozent, also um 61 Prozent. Bei Anfragen ohne Zusammenfassung fiel sie im selben Zeitraum von 2,74 auf 1,62 Prozent, also um 41 Prozent.
+**Aussage:** In Daten von Seer Interactive fiel die organische Klickrate bei informationsgetriebenen Anfragen, die im September 2025 eine KI-Zusammenfassung zeigten, von 1,76 auf 0,61 Prozent, also um 65 Prozent. Bei Anfragen ohne Zusammenfassung fiel sie im selben Zeitraum von 2,74 auf 1,62 Prozent, also um 41 Prozent.
 
-**Was die Zahl nicht sagt:** Der zweite Teil ist der wichtigere und wird beim Zitieren fast immer weggelassen. Auch ohne KI-Zusammenfassung brach die Klickrate um 41 Prozent ein. Der Rückgang lässt sich also nicht allein den Zusammenfassungen zuschreiben, das Suchverhalten verändert sich insgesamt. Seer schreibt selbst, ein Ursachenbeweis sei nicht möglich, und nennt Streuungen von 0,8 bis 1,2 Prozentpunkten zwischen den einzelnen Anfragen. Untersucht wurden ausschließlich informationsgetriebene Anfragen, keine kommerziellen; die bezahlte Stichprobe ist mit 1,1 Millionen Impressionen deutlich kleiner als die organische. **Neuere Ausgabe:** Seers dritte Auswertung vom April 2026 (53 Marken, 5,47 Millionen Suchbegriffe, neue Methode, mit den Werten oben nicht vergleichbar) sieht die organische Klickrate bei Anfragen mit KI-Zusammenfassung nach einem Tiefstand von 1,3 Prozent im Dezember 2025 im Februar 2026 wieder bei 2,4 Prozent, ohne Zusammenfassung bei 3,8 Prozent. Seer sieht darin eine Stabilisierung auf niedrigerem Niveau, keine Rückkehr zum Stand vor den Zusammenfassungen.
+**Was die Zahl nicht sagt:** Der zweite Teil ist der wichtigere und wird beim Zitieren fast immer weggelassen. Auch ohne KI-Zusammenfassung brach die Klickrate um 41 Prozent ein. Der Rückgang lässt sich also nicht allein den Zusammenfassungen zuschreiben, das Suchverhalten verändert sich insgesamt. Die Gruppen sind nach dem Stand im September 2025 gebildet, nicht Monat für Monat, und die Anfragen mit Zusammenfassung lagen schon im Juni 2024 deutlich unter den übrigen (1,76 gegen 2,74 Prozent); Seer schreibt selbst, das stelle eine der eigenen Annahmen zur Ursache in Frage, und nennt Standardabweichungen von 0,8 bis 1,2 Prozentpunkten zwischen den einzelnen Anfragen. Den ersten Rückgang gibt Seer mit 61 Prozent und im Text mit „fast zwei Drittel“ an; aus den beiden Werten ergeben sich 65. Untersucht wurden ausschließlich informationsgetriebene Anfragen, keine kommerziellen; die bezahlte Stichprobe ist mit 1,1 Millionen Impressionen deutlich kleiner als die organische. **Neuere Ausgabe:** Seers dritte Auswertung vom April 2026 (53 Marken, 5,47 Millionen Suchbegriffe, neue Methode, mit den Werten oben nicht vergleichbar) sieht die organische Klickrate bei Anfragen mit KI-Zusammenfassung nach einem Tiefstand von 1,3 Prozent im Dezember 2025 im Februar 2026 wieder bei 2,4 Prozent, ohne Zusammenfassung bei 3,8 Prozent. Seer sieht darin eine Stabilisierung auf niedrigerem Niveau, keine Rückkehr zum Stand vor den Zusammenfassungen.
 
 **Quelle:** Seer Interactive, 3.119 Suchbegriffe über 42 Organisationen, 25,1 Millionen organische und 1,1 Millionen bezahlte Impressionen, Juni 2024 bis September 2025 · 4. November 2025 · neuere Ausgabe: „AIO Impact on Google CTR: 2026 Update“, April 2026, 53 Marken, 5,47 Millionen Suchbegriffe, 2,43 Milliarden organische Impressionen, Januar 2025 bis Februar 2026, abgerufen am 21. September 2026 · [zur neueren Ausgabe](https://www.seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update) · [Zur Quelle](https://www.seerinteractive.com/insights/aio-impact-on-google-ctr-september-2025-update)
 
-**Geprüft am:** 21. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Messung · Anbieter · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -192,11 +192,11 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Aussage:** Die meistzitierte Zahl der KI-Sichtbarkeits-Branche, „bis zu 40 Prozent mehr Sichtbarkeit“, stammt aus einem Laboraufbau von Forschenden um Aggarwal mit einem inzwischen abgelösten Modell und misst eine eigens definierte Kennzahl.
 
-**Wofür die Zahl wirklich gilt:** Gemessen wurde ein positionsgewichteter Wortanteil, den eine Quelle in einer erzeugten Antwort einnimmt. Die „generative Suchmaschine“ war ein zweistufiger Eigenbau: die fünf besten Google-Treffer holen, dann mit GPT-3.5 eine Antwort erzeugen. Kein kommerzielles Produkt, kein heutiges Modell. „Bis zu 40 Prozent“ ist außerdem ein Maximalwert über die besten Methoden, kein Durchschnitt. Nicht belegt sind mehr Klicks, mehr Umsatz oder häufigere Nennung in ChatGPT oder Google. Die Arbeit selbst ist sauber und nennt ihre Grenzen; überdehnt wird sie beim Zitieren.
+**Wofür die Zahl wirklich gilt:** Gemessen wurde ein positionsgewichteter Wortanteil, den eine Quelle in einer erzeugten Antwort einnimmt. Die „generative Suchmaschine“ war ein zweistufiger Eigenbau: die fünf besten Google-Treffer holen, dann mit GPT-3.5 eine Antwort erzeugen. Kein kommerzielles Produkt, kein heutiges Modell; nur ein Zusatztest lief auf Perplexity, mit 200 Anfragen und Quelltexten, die die Autoren selbst als Dateien hochluden, und ergab beim Wortanteil höchstens 22 Prozent mehr. „Bis zu 40 Prozent“ ist außerdem ein Maximalwert über die besten Methoden, kein Durchschnitt. Nicht belegt sind mehr Klicks, mehr Umsatz oder häufigere Nennung in ChatGPT oder Google. Die Arbeit selbst ist sauber und nennt ihre Grenzen; überdehnt wird sie beim Zitieren.
 
 **Quelle:** Aggarwal u. a., GEO: Generative Engine Optimization, arXiv 2311.09735, KDD 2024 · eingereicht November 2023 · [Zur Quelle](https://arxiv.org/abs/2311.09735)
 
-**Geprüft am:** 28. August 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Experiment · begutachtet, meist falsch zitiert · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
@@ -208,11 +208,11 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Aussage:** In einer Untersuchung der European Broadcasting Union und der BBC hatten 45 Prozent der Antworten von vier KI-Assistenten zu Nachrichtenfragen mindestens einen erheblichen Mangel. Bei 31 Prozent lag er in der Quellenbehandlung.
 
-**Was die Zahl nicht sagt:** Geprüft wurden **Nachrichteninhalte, keine Marken**. Wer sie als Beleg dafür zitiert, wie oft KI Unternehmen falsch darstellt, überträgt sie unzulässig. Bewertet haben Journalisten der beteiligten Häuser, also keine unabhängige Instanz, und die Modellstände sind von Mitte 2025. **Markenrelevant ist trotzdem der Quellen-Befund:** Fast ein Drittel der Antworten schrieb Aussagen einer Quelle zu, die sie nicht deckt. Das ist genau die Mechanik, über die auch eine Marke falsch zitiert wird.
+**Was die Zahl nicht sagt:** Geprüft wurden **Nachrichteninhalte, keine Marken**. Wer sie als Beleg dafür zitiert, wie oft KI Unternehmen falsch darstellt, überträgt sie unzulässig. Bewertet haben Journalisten der beteiligten Häuser, also keine unabhängige Instanz, und die Modellstände sind von Mitte 2025. **Markenrelevant ist trotzdem der Quellen-Befund:** Bei fast einem Drittel der Antworten hatte die Quellenangabe einen erheblichen Mangel; dazu zählt der Bericht, dass die genannte Quelle die Aussage nicht deckt, dass jede Quelle fehlt oder dass die Angabe falsch oder nicht überprüfbar ist. Der erste Fall ist genau die Mechanik, über die auch eine Marke falsch zitiert wird.
 
-**Quelle:** European Broadcasting Union und BBC, 22 Medienhäuser in 18 Ländern und 14 Sprachen (darunter ARD, ZDF, Deutsche Welle und SRF), über 3.000 bewertete Antworten · Oktober 2025 · [Zur Quelle](https://www.ebu.ch/news/2025/10/ai-s-systemic-distortion-of-news-is-consistent-across-languages-and-territories-international-study-by-public-service-broadcaste)
+**Quelle:** European Broadcasting Union und BBC, 22 Medienhäuser in 18 Ländern und 14 Sprachen (darunter ARD, ZDF, Deutsche Welle und SRF), über 3.000 bewertete Antworten, die Prozentwerte beruhen auf 2.709 Antworten auf 30 gemeinsame Kernfragen, erzeugt Ende Mai und Anfang Juni 2025 · Oktober 2025 · [Zur Quelle](https://www.ebu.ch/news/2025/10/ai-s-systemic-distortion-of-news-is-consistent-across-languages-and-territories-international-study-by-public-service-broadcaste)
 
-**Geprüft am:** 28. August 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Messung · Verband · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -228,7 +228,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Ahrefs, Louise Linehan, 863.000 Keyword-SERPs und 4 Millionen zitierte Adressen, organisch 37,1 Prozent, Schlagzeile 37,9 Prozent einschließlich Anzeigen und SERP-Features, kein Erhebungszeitraum genannt · veröffentlicht 2. März 2026 · dieselbe Reihe, 1,9 Millionen Zitate aus 1 Million Übersichten, nur die drei sichtbarsten je Übersicht · veröffentlicht 21. Juli 2025 · BrightEdge, AI Catalyst und Generative Parser, wöchentliche Messung, Umfang nicht offengelegt, angegebener Erhebungszeitraum Februar 2025 bis Februar 2026, veröffentlichte Überschneidungstabelle nur Februar bis Juli 2025 · veröffentlicht 12. Februar 2026 · [Zur BrightEdge-Quelle](https://www.brightedge.com/resources/weekly-ai-search-insights/ai-overviews-one-year-presence-size-citing) · [Zur Ahrefs-Quelle](https://ahrefs.com/blog/ai-overview-citations-top-10/)
 
-**Geprüft am:** 10. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Messung · Anbieter, nicht vergleichbar · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
@@ -244,7 +244,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Mintlify, Docs URL Discovery Bench · 20 Doku-Websites, 5 Fragen je Website, 4 Auslieferungsvarianten, 2 Agenten, 3 Durchläufe, 2.400 gewertete Läufe bei n=300 je Zelle · Claude Code auf claude-sonnet-5, Codex CLI auf gpt-5.5 · Juli 2026 · [Zur Quelle](https://github.com/mintlify/docs-url-discovery-bench)
 
-**Geprüft am:** 10. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Experiment · Anbieter · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -260,7 +260,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Pratyush Kumar (Mitgründer von Ranqo), Generative Engine Optimization at Scale: Measuring Brand Visibility Across AI Search Engines, arXiv:2606.20065v1, Preprint ohne Begutachtung, 14 Seiten · 102 Marken, 3.508 abgeschlossene Messläufe, 102.025 Antworten von fünf Systemen (ChatGPT, Gemini, Perplexity, Claude, Grok), 149.912 Quellenangaben aus Antworten, in denen die Marke vorkam, erhoben auf der Plattform Ranqo zwischen März und Mai 2026 · eingereicht 18. Juni 2026 · [Zur Quelle](https://arxiv.org/abs/2606.20065)
 
-**Geprüft am:** 10. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Messung · Anbieter, nicht begutachtet · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
@@ -276,7 +276,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Kevin Indig, Growth Memo, Daten von Gauge · 18.012 Zitierungen für die Positionsanalyse, 11.022 für die Sprachanalyse, isoliert aus einem Bestand von 1,2 Millionen, den die Quelle an drei Stellen unterschiedlich bezeichnet (Suchergebnisse, ChatGPT-Antworten, verifizierte Zitierungen); Gauge lieferte rund 3 Millionen Antworten mit 30 Millionen Zitierungen · 16. Februar 2026 · Original hinter Bezahlschranke; Forschungsteil und Methodik im Internet Archive lesbar, das Zusatzmaterial für Bezahlabonnenten fehlt · [Zur Quelle](http://web.archive.org/web/20260218205224/https://www.growth-memo.com/p/the-science-of-how-ai-pays-attention)
 
-**Geprüft am:** 10. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Messung · Anbieter, vorläufig · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 

@@ -1,6 +1,6 @@
 # Evidence: AI search
 
-30 of 171 entries in the collection “Evidence” by Robert Haase, as of 13 December 2026.
+30 of 171 entries in the collection “Evidence” by Robert Haase, as of 14 December 2026.
 
 Page: https://robert-haase.de/en/evidence.html · Overview of all claims: https://robert-haase.de/en/evidence.md · JSON: https://robert-haase.de/en/evidence.json · Deutsch: https://robert-haase.de/belege-ki-suche.md
 
@@ -36,7 +36,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Ahrefs, 137,210 domains, 28 percent of them with an llms.txt · June 2026 · [Source](https://ahrefs.com/blog/llmstxt-study/)
 
-**Checked:** 28 August 2026
+**Checked:** 14 December 2026
 
 **Grade:** Measurement · vendor · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -50,9 +50,9 @@ The collection does not map the state of the research, only the figures I needed
 
 **What the number does not say:** No relationship is not a measurement of effect. The study compares, it does not experiment, and it limits itself to the model and dataset tested. The comparison group is also smaller than the headline number suggests: only 10.13 percent of the domains had a file at all. Its weight comes from being the second independent study with the same result as the finding above.
 
-**Source:** SE Ranking, nearly 300,000 domains, 10.13 percent of them with an llms.txt · November 2025 · [Source](https://seranking.com/blog/llms-txt/)
+**Source:** SE Ranking, nearly 300,000 domains, 10.13 percent of them with an llms.txt · November 2025; the page now carries the date 15 October 2026 with unchanged figures, retrieved 14 December 2026 · [Source](https://seranking.com/blog/llms-txt/)
 
-**Checked:** 28 August 2026
+**Checked:** 14 December 2026
 
 **Grade:** Measurement · vendor · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -84,7 +84,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Ahrefs, 1,885 pages against 4,000 matched controls, markup added between August 2025 and March 2026 · May 2026 · [Source](https://ahrefs.com/blog/schema-ai-citations/)
 
-**Checked:** 28 August 2026
+**Checked:** 14 December 2026
 
 **Grade:** Measurement · vendor · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -100,7 +100,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Ahrefs, correlation analysis across 75,000 brands in ChatGPT, Google AI Mode, and AI Overviews · December 2025 · [Source](https://ahrefs.com/blog/ai-brand-visibility-correlations/)
 
-**Checked:** 28 August 2026
+**Checked:** 14 December 2026
 
 **Grade:** Measurement · vendor · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -132,7 +132,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Pew Research Center, passive browser tracking of 900 US adults, 68,879 Google searches in March 2025 · July 2025 · [Source](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)
 
-**Checked:** 28 August 2026
+**Checked:** 14 December 2026
 
 **Grade:** Measurement · research institute · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
@@ -148,7 +148,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Ahrefs, Ryan Law, 300,000 keywords, 150,000 with and 150,000 without an AI summary, data from December 2025 · 4 February 2026 · [Source](https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/)
 
-**Checked:** 6 September 2026
+**Checked:** 14 December 2026
 
 **Grade:** Measurement · vendor · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -158,13 +158,13 @@ The collection does not map the state of the research, only the figures I needed
 
 ## seer-klickrate
 
-**Claim:** In Seer Interactive’s data, the organic click-through rate for informational queries carrying an AI summary fell from 1.76 to 0.61 percent, a drop of 61 percent. For queries without a summary it fell from 2.74 to 1.62 percent over the same period, a drop of 41 percent.
+**Claim:** In Seer Interactive’s data, the organic click-through rate for informational queries that showed an AI summary in September 2025 fell from 1.76 to 0.61 percent, a drop of 65 percent. For queries without a summary it fell from 2.74 to 1.62 percent over the same period, a drop of 41 percent.
 
-**What the number does not say:** The second half is the more important one and is almost always dropped when the figure is quoted. Even without an AI summary the click-through rate collapsed by 41 percent. The decline therefore cannot be attributed to the summaries alone; search behaviour is shifting as a whole. Seer itself writes that no proof of cause is possible, and reports standard deviations of 0.8 to 1.2 percentage points between individual queries. Only informational queries were studied, no commercial ones; the paid sample, at 1.1 million impressions, is much smaller than the organic one. **Newer edition:** Seer’s third analysis of April 2026 (53 brands, 5.47 million queries, new method, not comparable with the values above) puts organic click-through on queries with an AI summary at 2.4 percent in February 2026, up from a low of 1.3 percent in December 2025, and at 3.8 percent without one. Seer reads this as stabilisation at a lower level, not a return to the level before the summaries.
+**What the number does not say:** The second half is the more important one and is almost always dropped when the figure is quoted. Even without an AI summary the click-through rate collapsed by 41 percent. The decline therefore cannot be attributed to the summaries alone; search behaviour is shifting as a whole. The groups are defined by their state in September 2025, not month by month, and the queries with a summary were already well below the rest in June 2024 (1.76 against 2.74 percent); Seer itself writes that this challenges one of its own assumptions about cause, and reports standard deviations of 0.8 to 1.2 percentage points between individual queries. Seer gives the first drop as 61 percent and in its text as “nearly two-thirds”; the two values yield 65. Only informational queries were studied, no commercial ones; the paid sample, at 1.1 million impressions, is much smaller than the organic one. **Newer edition:** Seer’s third analysis of April 2026 (53 brands, 5.47 million queries, new method, not comparable with the values above) puts organic click-through on queries with an AI summary at 2.4 percent in February 2026, up from a low of 1.3 percent in December 2025, and at 3.8 percent without one. Seer reads this as stabilisation at a lower level, not a return to the level before the summaries.
 
 **Source:** Seer Interactive, 3,119 search terms across 42 organizations, 25.1 million organic and 1.1 million paid impressions, June 2024 to September 2025 · 4 November 2025 · newer edition: “AIO Impact on Google CTR: 2026 Update”, April 2026, 53 brands, 5.47 million queries, 2.43 billion organic impressions, January 2025 to February 2026, retrieved 21 September 2026 · [to the newer edition](https://www.seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update) · [Source](https://www.seerinteractive.com/insights/aio-impact-on-google-ctr-september-2025-update)
 
-**Checked:** 21 September 2026
+**Checked:** 14 December 2026
 
 **Grade:** Measurement · vendor · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -192,11 +192,11 @@ The collection does not map the state of the research, only the figures I needed
 
 **Claim:** The most quoted figure in the AI visibility business, “up to 40 percent more visibility”, comes from a lab setup by Aggarwal and colleagues running a since-retired model and measures a purpose-built metric.
 
-**What the number actually covers:** It measures a position-weighted share of words a source occupies in a generated answer. The "generative engine" was a two-stage build of the authors’ own: fetch the top five Google results, then generate an answer with GPT-3.5. No commercial product, no current model. "Up to 40 percent" is also a maximum across the best-performing methods, not an average. It does not evidence more clicks, more revenue, or more mentions in ChatGPT or Google. The paper itself is careful and states its limits; the overreach happens in the citing.
+**What the number actually covers:** It measures a position-weighted share of words a source occupies in a generated answer. The "generative engine" was a two-stage build of the authors’ own: fetch the top five Google results, then generate an answer with GPT-3.5. No commercial product, no current model; only an additional test ran on Perplexity, with 200 queries and source texts the authors uploaded themselves as files, and it showed a gain in word share of at most 22 percent. "Up to 40 percent" is also a maximum across the best-performing methods, not an average. It does not evidence more clicks, more revenue, or more mentions in ChatGPT or Google. The paper itself is careful and states its limits; the overreach happens in the citing.
 
 **Source:** Aggarwal et al., GEO: Generative Engine Optimization, arXiv 2311.09735, KDD 2024 · submitted November 2023 · [Source](https://arxiv.org/abs/2311.09735)
 
-**Checked:** 28 August 2026
+**Checked:** 14 December 2026
 
 **Grade:** Experiment · peer-reviewed, usually miscited · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 
@@ -208,11 +208,11 @@ The collection does not map the state of the research, only the figures I needed
 
 **Claim:** In a study by the European Broadcasting Union and the BBC, 45 percent of answers from four AI assistants to news questions had at least one significant issue. In 31 percent it concerned the handling of sources.
 
-**What the number does not say:** What was tested was **news content, not brands**. Citing it as evidence for how often AI misrepresents companies transfers it illegitimately. The assessments came from journalists at the participating organisations, so not an independent body, and the models date from mid-2025. **The sourcing finding is the brand-relevant part:** almost a third of answers attributed statements to a source that does not support them. That is precisely the mechanism by which a brand gets miscited too.
+**What the number does not say:** What was tested was **news content, not brands**. Citing it as evidence for how often AI misrepresents companies transfers it illegitimately. The assessments came from journalists at the participating organisations, so not an independent body, and the models date from mid-2025. **The sourcing finding is the brand-relevant part:** almost a third of answers had a significant sourcing issue; the report counts a cited source that does not support the claim, a missing source, and an incorrect or unverifiable attribution. The first case is precisely the mechanism by which a brand gets miscited too.
 
-**Source:** European Broadcasting Union and BBC, 22 media organisations across 18 countries and 14 languages (including ARD, ZDF, Deutsche Welle, and SRF), over 3,000 answers assessed · October 2025 · [Source](https://www.ebu.ch/news/2025/10/ai-s-systemic-distortion-of-news-is-consistent-across-languages-and-territories-international-study-by-public-service-broadcaste)
+**Source:** European Broadcasting Union and BBC, 22 media organisations across 18 countries and 14 languages (including ARD, ZDF, Deutsche Welle, and SRF), over 3,000 answers assessed, the percentages based on 2,709 answers to 30 shared core questions, generated in late May and early June 2025 · October 2025 · [Source](https://www.ebu.ch/news/2025/10/ai-s-systemic-distortion-of-news-is-consistent-across-languages-and-territories-international-study-by-public-service-broadcaste)
 
-**Checked:** 28 August 2026
+**Checked:** 14 December 2026
 
 **Grade:** Measurement · association · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -228,7 +228,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Ahrefs, Louise Linehan, 863,000 keyword SERPs and 4 million cited URLs, organic figure 37.1 percent, headline 37.9 percent including ads and SERP features, no collection period stated · published 2 March 2026 · same series, 1.9 million citations from 1 million overviews, top three most visible per overview only · published 21 July 2025 · BrightEdge, AI Catalyst and Generative Parser, weekly measurement, sample size not disclosed, stated tracking period February 2025 to February 2026, published overlap table only February to July 2025 · published 12 February 2026 · [BrightEdge source](https://www.brightedge.com/resources/weekly-ai-search-insights/ai-overviews-one-year-presence-size-citing) · [Ahrefs source](https://ahrefs.com/blog/ai-overview-citations-top-10/)
 
-**Checked:** 10 September 2026
+**Checked:** 14 December 2026
 
 **Grade:** Measurement · vendor, not comparable · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 
@@ -244,7 +244,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Mintlify, Docs URL Discovery Bench · 20 documentation sites, 5 questions each, 4 serving formats, 2 agents, 3 runs, 2,400 scored attempts at n=300 per cell · Claude Code on claude-sonnet-5, Codex CLI on gpt-5.5 · July 2026 · [Source](https://github.com/mintlify/docs-url-discovery-bench)
 
-**Checked:** 10 September 2026
+**Checked:** 14 December 2026
 
 **Grade:** Experiment · vendor · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -260,7 +260,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Pratyush Kumar (co-founder of Ranqo), Generative Engine Optimization at Scale: Measuring Brand Visibility Across AI Search Engines, arXiv:2606.20065v1, preprint without peer review, 14 pages · 102 brands, 3,508 completed tracking runs, 102,025 prompt responses from five engines (ChatGPT, Gemini, Perplexity, Claude, Grok), 149,912 citations drawn from mention-bearing prompts, collected on the Ranqo platform between March and May 2026 · submitted 18 June 2026 · [Source](https://arxiv.org/abs/2606.20065)
 
-**Checked:** 10 September 2026
+**Checked:** 14 December 2026
 
 **Grade:** Measurement · vendor, not peer-reviewed · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 
@@ -276,7 +276,7 @@ The collection does not map the state of the research, only the figures I needed
 
 **Source:** Kevin Indig, Growth Memo, data from Gauge · 18,012 citations for the positional analysis, 11,022 for the linguistic analysis, isolated from a body of 1.2 million that the source labels three different ways (search results, ChatGPT responses, verified citations); Gauge supplied roughly 3 million answers with 30 million citations · 16 February 2026 · original paywalled; the research section and methodology are readable in the Internet Archive, the extra material for paying subscribers is missing · [Source](http://web.archive.org/web/20260218205224/https://www.growth-memo.com/p/the-science-of-how-ai-pays-attention)
 
-**Checked:** 10 September 2026
+**Checked:** 14 December 2026
 
 **Grade:** Measurement · vendor, preliminary · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
 

@@ -1,6 +1,6 @@
 # Belege: Urteil
 
-24 von 171 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 13. Dezember 2026.
+24 von 171 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 14. Dezember 2026.
 
 Seite: https://robert-haase.de/belege.html · Übersicht aller Aussagen: https://robert-haase.de/belege.md · JSON: https://robert-haase.de/belege.json · English: https://robert-haase.de/en/evidence-judgement.md
 
@@ -22,9 +22,9 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## Einstufung in diesem Thema
 
-+ Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation (9) → metr-selbsteinschaetzung, jagged-frontier, homogenisierung, sykophanz, prognose-assistenz, boussioux-neuheit-wert, unverwechselbare-markenelemente, synthetische-befragte, bildschleifen-motive
++ Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation (10) → metr-selbsteinschaetzung, jagged-frontier, homogenisierung, sykophanz, prognose-assistenz, kompetenz-nivellierung, boussioux-neuheit-wert, unverwechselbare-markenelemente, synthetische-befragte, bildschleifen-motive
 + Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (3) → strategie-trendslop, drei-arbeitsweisen, agent-lenkt-urteil
-+ Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (12) → markenspezifikation-wirkung, cowan-standards, foresight-performance, prognose-mensch-maschine, abbott-zustaendigkeit, esposito-kommunikation, kompetenz-nivellierung, aufwand-statt-koennen, mintzberg-muster, wahrgenommene-differenzierung, de-skilling, bildmodelle-farbwerte
++ Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (11) → markenspezifikation-wirkung, cowan-standards, foresight-performance, prognose-mensch-maschine, abbott-zustaendigkeit, esposito-kommunikation, aufwand-statt-koennen, mintzberg-muster, wahrgenommene-differenzierung, de-skilling, bildmodelle-farbwerte
 
 ---
 
@@ -46,13 +46,13 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## jagged-frontier
 
-**Aussage:** In einem präregistrierten Experiment von Forschenden um Dell'Acqua mit 758 Unternehmensberatern lieferten die KI-Nutzer über 30 Prozent bessere Qualität, solange die Aufgabe innerhalb der Modellfähigkeit lag. Bei einer Aufgabe knapp außerhalb lagen sie 19 Prozentpunkte häufiger falsch als die Gruppe ohne KI.
+**Aussage:** In einem präregistrierten Experiment von Forschenden um Dell'Acqua mit 758 Unternehmensberatern lieferten die KI-Nutzer über 30 Prozent bessere Qualität, solange die Aufgabe innerhalb der Modellfähigkeit lag. Bei einer bewusst außerhalb gewählten Aufgabe lagen sie 19 Prozentpunkte häufiger falsch als die Gruppe ohne KI.
 
 **Was die Zahl nicht sagt:** Wo die Grenze verläuft, war den Teilnehmern nicht erkennbar. Die Aufgaben sahen einander ähnlich. Das ist der Kern des Befunds und zugleich seine Einschränkung: Gemessen wurde *eine* bewusst außerhalb platzierte Aufgabe, nicht die Häufigkeit solcher Fälle im Arbeitsalltag. Das Experiment lief mit GPT-4; wo die Grenze heute liegt, ist offen. Beratungsarbeit ist außerdem nicht jede Wissensarbeit. **Im Einzelnen:** Innerhalb der Modellfähigkeit erledigten die KI-Nutzer außerdem 12,2 Prozent mehr Aufgaben und arbeiteten 25,1 Prozent schneller.
 
 **Quelle:** Dell'Acqua u. a., „Navigating the Jagged Technological Frontier“, Feldexperiment mit der Boston Consulting Group · Organization Science, online seit 11. März 2026, DOI 10.1287/orsc.2025.21838 · 758 Berater, 18 realistische Aufgaben · das Arbeitspapier von 2023 nannte für die Qualität noch über 40 Prozent · [Zur begutachteten Fassung](https://www.hbs.edu/ris/Publication%20Files/dell-acqua-et-al-2026-navigating-the-jagged-technological-frontier_5c589c8c-fbb5-458f-b285-c944746cd717.pdf)
 
-**Geprüft am:** 4. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Experiment · begutachtet · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
@@ -68,7 +68,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Doshi und Hauser, „Generative AI enhances individual creativity but reduces the collective diversity of novel content“, Science Advances, Band 10, Ausgabe 28, eadn5290, 12. Juli 2024, DOI 10.1126/sciadv.adn5290 · präregistriert, 293 Schreibende und 600 Bewertende auf Prolific, 3.519 Einzelbewertungen, Ideen von GPT-4 · die Verlagsseite science.org wehrt automatisierte Abrufe ab, geprüft wurde am offenen Volltext bei Europe PMC · zweite Quelle: de Rooij und Biskjaer, „Generative AI Makes Creative Output More Homogeneous“, European Conference on Cognitive Ergonomics (ECCE 2026, Siena, 15. bis 18. September 2026), veröffentlicht am 14. September 2026, DOI 10.1145/3822301.3822304 · systematische Übersicht und Metaanalyse, 19 Studien, 61 Effektgrößen, Kurzfassung abgerufen am 28. September 2026 · Volltext bei der ACM nicht gelesen · [Metaanalyse](https://research.tilburguniversity.edu/en/publications/generative-ai-makes-creative-output-more-homogeneous/) · [Zum Volltext](https://europepmc.org/article/MED/38996021)
 
-**Geprüft am:** 28. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Experiment · begutachtet · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
@@ -100,7 +100,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Sharma, Tong u. a., „Towards Understanding Sycophancy in Language Models“, arXiv:2310.13548v4 vom 10. Mai 2025, erste Fassung 20. Oktober 2023, begutachtet und als Poster auf der ICLR 2024 angenommen · Kennzahl aus Abschnitt 4.1: 15.000 zufällig gezogene Antwortpaare aus der Helpfulness-Teilmenge von Anthropics hh-rlhf-Datensatz, 23 Merkmale, Bayessche logistische Regression, Holdout-Genauigkeit 71,3 Prozent · getestet wurden Claude 1.3, Claude 2, GPT-3.5, GPT-4 und LLaMA 2 · dazu OpenAI, „Sycophancy in GPT-4o“, 29. April 2025, und „Expanding on what we missed with sycophancy“, 2. Mai 2025; Update vom 25. April, Rücknahme ab dem 28. April ([OpenAI-Mitteilung](https://openai.com/index/sycophancy-in-gpt-4o/)) · [Zum Papier](https://arxiv.org/abs/2310.13548)
 
-**Geprüft am:** 10. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Experiment · begutachtet · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
@@ -116,7 +116,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Eigene Recherche, 10. September 2026: arXiv-Programmierschnittstelle mit 24 Phrasenabfragen, darunter brand voice, brand guidelines, brand consistency, brand compliance, machine-readable brand, brand book, style guide, tone of voice und corporate identity; dazu OpenAlex, allgemeine Websuche und die Anbieterseiten von Adobe, Frontify, Jasper und Writer · nächstliegende gemessene Arbeit zur Formfrage: „Instruction Stacking Collapse“, arXiv:2608.02639, 31. Juli 2026, 24 definierte Anweisungen, davon 22 deterministisch geprüft und getestet, drei Modelle ([zum Papier](https://arxiv.org/abs/2608.02639)) · nächstliegende Benchmarks zur Regeltreue: CompliBench, arXiv:2604.12312, 14. April 2026, Preprint, 318 maschinell erzeugte Dialoge ([CompliBench](https://arxiv.org/abs/2604.12312)), PluralisticBehaviorSuite, arXiv:2511.05018, 300 Verhaltensrichtlinien aus 30 Branchen, und JourneyBench, arXiv:2601.00596, 703 Gespräche · zum Vergleich Medizin: AMEGA, npj Digital Medicine 7:358, 12. Dezember 2024, und CPGBench, arXiv:2603.25196, 26. März 2026, 3.418 Leitliniendokumente
 
-**Geprüft am:** 10. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Fachliteratur · eigene Recherche · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -144,11 +144,11 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Aussage:** Laut Rohrbeck und Kum erreichten Konzerne, deren Zukunftsvorbereitung 2008 als ausgeprägt eingestuft wurde, 2015 eine Profitabilität von 16 Prozent gegenüber 12 Prozent im Branchenmittel, also 33 Prozent mehr; über dieselben sieben Jahre wuchs ihre Marktkapitalisierung um 75 Prozent gegenüber 25 Prozent im Mittel.
 
-**Was die vielzitierte Zahl verschweigt:** Von 83 befragten Konzernen blieben nach dem Abgleich mit Leistungsdaten **70 für die Profitabilität und nur 42 für das Marktkapitalisierungswachstum**. Die Autoren nennen das selbst eine wesentliche Einschränkung. Die „200 Prozent zusätzliches Wachstum“, die in der Foresight-Branche kursieren, stehen damit auf 42 Unternehmen. **Und es ist ein Zusammenhang, keine Ursache:** Konzerne, die sich Zukunftsarbeit leisten, unterscheiden sich auch sonst von denen, die es nicht tun. **Im Einzelnen:** Firmen mit erkannten Defiziten lagen 37 bis 44 Prozent unter dem Durchschnitt.
+**Was die vielzitierte Zahl verschweigt:** Von 83 befragten Konzernen blieben nach dem Abgleich mit Leistungsdaten **70 für die Profitabilität und nur 42 für das Marktkapitalisierungswachstum**. Die Autoren nennen das selbst eine wesentliche Einschränkung. Die „200 Prozent zusätzliches Wachstum“, die in der Foresight-Branche kursieren, stehen damit auf 42 Unternehmen. **Und es ist ein Zusammenhang, keine Ursache:** Konzerne, die sich Zukunftsarbeit leisten, unterscheiden sich auch sonst von denen, die es nicht tun. **Im Einzelnen:** Firmen mit erkannten Defiziten lagen in der Profitabilität 37 bis 44 Prozent unter den gut vorbereiteten Konzernen.
 
 **Quelle:** Rohrbeck und Kum, „Corporate foresight and its impact on firm performance: A longitudinal analysis“, Technological Forecasting & Social Change 129, 2018 · Vorbereitung 2008 erhoben, Leistung 2015 · [Zur Studie](https://www.sciencedirect.com/science/article/pii/S0040162517302287)
 
-**Geprüft am:** 4. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Befragung · begutachtet · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -158,13 +158,13 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## prognose-mensch-maschine
 
-**Aussage:** Auf der Turnier-Rangliste von ForecastBench steht der Median menschlicher Superforecaster mit 68,2 auf Rang acht; sieben Einreichungen liegen davor, mit 69,5 bis 68,3, keine davon signifikant besser. Auf der Basis-Rangliste ohne Werkzeuge führt der menschliche Median mit 67,2 vor dem besten Modell mit 61,2.
+**Aussage:** Auf der Turnier-Rangliste von ForecastBench steht der Median menschlicher Superforecaster mit 67,5 auf Rang drei, gleichauf mit einem Modell; vor ihm acht Einreichungen mit 68,7 bis 67,5, fünf ohne Rangnummer, keine signifikant besser. Auf der Basis-Rangliste ohne Werkzeuge führt der menschliche Median mit 66,9 vor dem besten Modell mit 61,0.
 
-**Was die Rangliste nicht sagt:** Sie erklärt den Vorsprung der Maschinen nicht für gesichert. Die eigene Signifikanzspalte verneint einen Unterschied für die Plätze vor und neben dem Median, die Vertrauensbereiche überlappen fast vollständig. Der Brier Index ist trotz Prozentzeichen keine Trefferquote, die Umrechnung nichtlinear. Die Werte verschieben sich mit jeder nächtlichen Neuberechnung um Zehntel. **Bestwert aus vielen Versuchen:** Viele Teilnehmer reichen Varianten ein: 55 der 463 Zeilen tragen Google DeepMind als Hersteller, die Plätze eins und zwei stellt ein anonymer Teilnehmer mit sechs Zeilen; der Mensch ist eine einzige Zeile. Es sind nicht dieselben Fragen: Menschen zuletzt befragt im Juli 2024, 578 Fragen gegen bis zu 851. **Zur Parität:** Die Betreiber führen den Gleichstand im Turnier als erreicht zum 7. Juni 2026 und projizieren ihn werkzeugfrei auf Juni 2028, Intervall Juli 2026 bis Dezember 2030; es bildet nur die Unsicherheit der Geradenanpassung ab. Prognosefragen zu datierten Ereignissen sind keine strategischen Urteile über eine Marke. **Im Einzelnen:** Das beste Modell der Basis-Rangliste ist am 12. November o3 von OpenAI mit Notizblock (61,2) vor Kimi K3 Max von Moonshot AI (60,8), das Mitte Oktober mit 61,9 führte. Im Turnier stand der menschliche Median Mitte Oktober noch gleichauf auf Rang drei, am 1. November auf Rang sieben.
+**Was die Rangliste nicht sagt:** Sie erklärt den Vorsprung der Maschinen nicht für gesichert. Die eigene Signifikanzspalte verneint einen Unterschied für die Plätze vor und neben dem Median, die Vertrauensbereiche überlappen fast vollständig. Der Brier Index ist trotz Prozentzeichen keine Trefferquote, die Umrechnung nichtlinear. Die Werte verschieben sich mit jeder nächtlichen Neuberechnung um Zehntel. **Bestwert aus vielen Versuchen:** Viele Teilnehmer reichen Varianten ein: 62 der 679 Zeilen tragen Google DeepMind als Hersteller, die Plätze eins und zwei hält NeuroFusion mit fünf Zeilen, und 266 Zeilen führt die Datei ohne Rangnummer; der Mensch ist eine einzige Zeile. Es sind nicht dieselben Fragen: Menschen zuletzt befragt im Juli 2024, 578 Fragen gegen 631 bis 1.110 bei den Einreichungen davor. **Zur Parität:** Die Betreiber führen den Gleichstand im Turnier als erreicht zum 7. Juni 2026 und projizieren ihn werkzeugfrei auf Juni 2028, Intervall Juli 2026 bis Dezember 2030; es bildet nur die Unsicherheit der Geradenanpassung ab. Prognosefragen zu datierten Ereignissen sind keine strategischen Urteile über eine Marke. **Im Einzelnen:** Das beste Modell der Basis-Rangliste ist o3 von OpenAI mit Notizblock (61,0) vor Kimi K3 Max von Moonshot AI (60,5), das Mitte Oktober mit 61,9 führte. Im Turnier stand der menschliche Median Mitte Oktober gleichauf auf Rang drei, am 1. November auf Rang sieben, am 12. November auf Rang acht; die Rangnummern lassen Zeilen ohne Nummer aus.
 
-**Quelle:** ForecastBench des Forecasting Research Institute, Turnier- und Basis-Rangliste nach den nächtlich aktualisierten Ranglisten-Dateien, Stand 12. November 2026; Paritätsprojektion auf der Explore-Seite, abgerufen am 21. September 2026 · Einreichungen erscheinen erst 50 Tage nach Abgabe, die Rangliste ist kein tagesaktueller Stand · [Ranglisten-Dateien](https://github.com/forecastingresearch/forecastbench-datasets/tree/main/leaderboards/csv) · [Zur Rangliste](https://www.forecastbench.org/leaderboards/)
+**Quelle:** ForecastBench des Forecasting Research Institute, Turnier- und Basis-Rangliste nach den nächtlich aktualisierten Ranglisten-Dateien, Turnier-Datei vom 14. Dezember 2026, Basis-Datei vom 17. November 2026, abgerufen am 14. Dezember 2026; Paritätsprojektion auf der Explore-Seite, abgerufen am 21. September 2026 · Einreichungen erscheinen erst 50 Tage nach Abgabe, die Rangliste ist kein tagesaktueller Stand · [Ranglisten-Dateien](https://github.com/forecastingresearch/forecastbench-datasets/tree/main/leaderboards/csv) · [Zur Rangliste](https://www.forecastbench.org/leaderboards/)
 
-**Geprüft am:** 21. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Messung · Institut, laufend · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -174,13 +174,13 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## prognose-assistenz
 
-**Aussage:** Forschende um Schoenegger ließen 991 Teilnehmende sechs Prognosefragen beantworten, teils mit Zugang zu einem Sprachmodell. Die Assistenz verbesserte die Treffsicherheit um 24 bis 28 Prozent gegenüber der Kontrollgruppe. Bemerkenswert ist der Vergleich in den Gruppen: Auch ein bewusst überkonfidenter und verrauschter Assistent half deutlich.
+**Aussage:** Forschende um Schoenegger ließen 991 Teilnehmende sechs Prognosefragen beantworten, alle mit einem Sprachmodell. Ein Assistent mit stärkerem Modell verbesserte die Treffsicherheit um 24 bis 28 Prozent gegenüber der Kontrollgruppe, deren schwächeres Modell keine Prognosen gab. Auch ein bewusst überkonfidenter, verrauschter Assistent half deutlich.
 
-**Was das Ergebnis nahelegt und nicht beweist:** Dass auch der schlechte Assistent wirkte, spricht dafür, dass ein Teil des Gewinns aus dem Vorgang des Befragens stammt und nicht aus der Güte der Maschinenantwort. Bewiesen ist das nicht. Die Autoren weisen selbst darauf hin, dass Ausreißer das Bild beeinflussen und die Robustheit zu prüfen bleibt. Sechs Fragen sind eine schmale Grundlage. Ohne die Ausreißerfrage lag der Gewinn bei 41 Prozent mit dem guten und 29 Prozent mit dem verrauschten Assistenten; diese Auswertung war nicht präregistriert.
+**Was das Ergebnis nahelegt und nicht beweist:** Dass auch der schlechte Assistent wirkte, spricht dafür, dass ein Teil des Gewinns daraus stammt, überhaupt Prognosehinweise zu bekommen, und nicht aus deren Güte; ein Modell befragen konnte auch die Kontrollgruppe, es nannte aber keine Prognosen. Bewiesen ist das nicht. Die Autoren weisen selbst darauf hin, dass Ausreißer das Bild beeinflussen und die Robustheit zu prüfen bleibt. Sechs Fragen sind eine schmale Grundlage. Ohne die Ausreißerfrage lag der Gewinn bei 41 Prozent mit dem guten und 29 Prozent mit dem verrauschten Assistenten; diese Auswertung war nicht präregistriert.
 
 **Quelle:** Schoenegger, Park, Karger, Trott und Tetlock, „AI-Augmented Predictions: LLM Assistants Improve Human Forecasting Accuracy“, ACM Transactions on Interactive Intelligent Systems 15 (1), Artikel 4, Februar 2025, begutachtet, präregistriert, Open Access unter CC BY 4.0 · Vorabfassung arXiv 2402.07862, Februar 2024 · 991 Teilnehmende · [Zur Studie](https://doi.org/10.1145/3707649)
 
-**Geprüft am:** 4. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Experiment · begutachtet · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
@@ -224,11 +224,11 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Aussage:** Eine Feldstudie von Randazzo u. a. unter 244 Unternehmensberatern fand drei Arbeitsweisen mit generativer KI: Wer KI durchgehend einbezieht, erwirbt KI-Kompetenz; wer sie gezielt für Einzelschritte einsetzt und die Problemstellung behält, vertieft seine Fachkompetenz; wer alles abgibt, baut **weder das eine noch das andere** auf.
 
-**Was die Studie nicht sagt:** Sie vergleicht *nicht* die Qualität der Ergebnisse. Im Abstract steht keine Aussage darüber, welche Arbeitsweise genauere Empfehlungen hervorbringt; **anderslautende Zusammenfassungen im Umlauf gehen über die Quelle hinaus.** Gemessen ist der Kompetenzaufbau, nicht das Ergebnis. Außerdem: ein Arbeitspapier in Entwurfsform, nicht begutachtet, und die Befragten kommen alle aus einer einzigen Beratung. **Im Einzelnen:** Die drei Arbeitsweisen unterscheiden sich nicht im Werkzeug, sondern darin, wer den Ablauf steuert.
+**Was die Studie nicht sagt:** Den Kompetenzaufbau erschließen die Autoren aus Gesprächsprotokollen und Interviews zu einer einzigen Aufgabe in einer Sitzung; über die Zeit gemessen ist er nicht. Zur Güte der Ergebnisse steht im Abstract nichts; im Text heißt es nur knapp und ohne Zahlen, wer KI gezielt einsetzte, habe die treffsichersten Empfehlungen abgegeben. Außerdem: ein Arbeitspapier in Entwurfsform, nicht begutachtet; die Befragten sind Nachwuchsberater einer einzigen Beratung, gearbeitet wurde mit GPT-4 vom April 2023. **Im Einzelnen:** Die drei Arbeitsweisen unterscheiden sich nicht im Werkzeug, sondern darin, wer den Ablauf steuert.
 
 **Quelle:** Randazzo, Lifshitz, Kellogg, Dell'Acqua, Mollick, Candelon und Lakhani, „Cyborgs, Centaurs and Self-Automators“, Harvard Business School Working Paper 26-036, 2025 · 244 Berater der Boston Consulting Group · [Zum Arbeitspapier](https://www.hbs.edu/ris/Publication%20Files/26-036_e7d0e59a-904c-49f1-b610-56eb2bdfe6f9.pdf)
 
-**Geprüft am:** 4. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Experiment · nicht begutachtet · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
 
@@ -238,15 +238,15 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## kompetenz-nivellierung
 
-**Aussage:** Laut Forschenden um Brynjolfsson stieg bei 5.179 Kundendienst-Mitarbeitenden eines Großunternehmens die Zahl gelöster Anliegen pro Stunde durch einen KI-Assistenten um 14 Prozent im Schnitt. **Anfänger und geringqualifizierte Kräfte legten um 34 Prozent zu, bei erfahrenen und hochqualifizierten war die Wirkung „minimal“.**
+**Aussage:** Laut Forschenden um Brynjolfsson stieg bei 5.172 Kundendienst-Mitarbeitenden eines Großunternehmens die Zahl gelöster Anliegen pro Stunde durch einen KI-Assistenten um 15 Prozent im Schnitt. **Weniger erfahrene und geringer qualifizierte Kräfte legten um 30 Prozent zu, bei erfahrenen und hochqualifizierten zeigte sich kaum eine Wirkung.**
 
-**Was die Zahl nicht sagt:** Kundendienst ist stark strukturierte Arbeit mit wiederkehrenden Fällen. Die Übertragung auf Strategie oder Gestaltung ist offen. **Und es ist ein Arbeitspapier**, laut Deckblatt ausdrücklich nicht begutachtet. Gemessen wurde außerdem Menge, nicht Güte: gelöste Anliegen pro Stunde, nicht wie gut sie gelöst wurden, auch wenn die Kundenstimmung sich mitverbesserte. **Im Einzelnen:** Die Autoren vermuten, das Modell verbreite die Praktiken der Fähigeren an die Neuen.
+**Was die Zahl nicht sagt:** Kundendienst ist stark strukturierte Arbeit mit wiederkehrenden Fällen. Die Übertragung auf Strategie oder Gestaltung ist offen. **Die Zahlen stammen aus der begutachteten Fassung von 2025**; das Arbeitspapier von 2023 nannte 5.179 Mitarbeitende, 14 Prozent im Schnitt und 34 Prozent bei Anfängern. Gemessen wurde außerdem Menge, nicht Güte: gelöste Anliegen pro Stunde, nicht wie gut sie gelöst wurden, auch wenn die Kundenstimmung sich mitverbesserte; bei den Fähigsten sank die Gesprächsqualität laut den Autoren leicht. **Im Einzelnen:** Die Autoren vermuten, das Modell verbreite die Praktiken der Fähigeren an die Neuen.
 
-**Quelle:** Brynjolfsson, Li und Raymond, „Generative AI at Work“, NBER Working Paper 31161, April 2023, überarbeitet November 2023 · 5.179 Kundendienst-Mitarbeitende · [Zum Arbeitspapier](https://www.nber.org/papers/w31161)
+**Quelle:** Brynjolfsson, Li und Raymond, „Generative AI at Work“, The Quarterly Journal of Economics 140 (2), 2025, S. 889–942, begutachtet, Open Access unter CC BY-NC 4.0, DOI 10.1093/qje/qjae044 · Vorfassung NBER Working Paper 31161, April 2023, überarbeitet November 2023 · 5.172 Kundendienst-Mitarbeitende · [zur Vorfassung](https://www.nber.org/papers/w31161) · [Zur begutachteten Fassung](https://doi.org/10.1093/qje/qjae044)
 
-**Geprüft am:** 4. September 2026
+**Geprüft am:** 14. Dezember 2026
 
-**Einstufung:** Experiment · Zahlen der Vorfassung · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
+**Einstufung:** Experiment · begutachtet · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
 **Direktlink:** https://robert-haase.de/belege.html#kompetenz-nivellierung
 
@@ -256,11 +256,11 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Aussage:** In einem präregistrierten Experiment von Noy und Zhang mit 444 studierten Fachkräften sank mit generativer KI die Bearbeitungszeit für Schreibaufgaben um 0,8 Standardabweichungen, die Qualität stieg um 0,4, und die Schwächeren gewannen mehr. Das Werkzeug ersetze laut den Autoren überwiegend *Anstrengung*, statt *Können* zu ergänzen.
 
-**Zur Zahl selbst:** Hier stehen die Werte der geprüften Arbeitspapier-Fassung vom März 2023, die ausdrücklich nicht begutachtet ist. **Die begutachtete Fassung erschien später in *Science* und trägt abweichende Angaben:** In Umlauf sind 453 Teilnehmende und „40 Prozent Zeitersparnis“; diese Fassung liegt hinter einer Bezahlschranke und wurde nicht im Original eingesehen. **Was die Zahl nicht sagt:** Es waren kurze, isolierte Schreibaufgaben, keine Projekte über Wochen. **Im Einzelnen:** Das Werkzeug verschiebe laut den Autoren die Arbeit weg vom Rohentwurf hin zu Ideenfindung und Überarbeitung.
+**Zur Zahl selbst:** Hier stehen die Werte der geprüften Arbeitspapier-Fassung vom März 2023, die ausdrücklich nicht begutachtet ist. **Die begutachtete Fassung erschien später in *Science* und nennt im Abstract abweichende Angaben:** 453 Teilnehmende, 40 Prozent weniger Zeit und 18 Prozent höhere Qualität; ihr Volltext liegt hinter einer Bezahlschranke und wurde nicht im Original eingesehen. **Was die Zahl nicht sagt:** Es waren kurze, isolierte Schreibaufgaben, keine Projekte über Wochen. **Im Einzelnen:** Das Werkzeug verschiebe laut den Autoren die Arbeit weg vom Rohentwurf hin zu Ideenfindung und Überarbeitung.
 
 **Quelle:** Noy und Zhang, „Experimental Evidence on the Productivity Effects of Generative Artificial Intelligence“, MIT, Arbeitspapier vom 2. März 2023 · begutachtete Fassung in Science 381, 2023, S. 187–192 · [Zur Veröffentlichung](https://www.science.org/doi/10.1126/science.adh2586)
 
-**Geprüft am:** 4. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Experiment · Zahlen der Vorfassung · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -276,7 +276,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Boussioux, Lane, Zhang, Jacimovic und Lakhani, „The Crowdless Future? Generative AI and Creative Problem-Solving“, Organization Science 35(5), S. 1589 bis 1607 · 234 bewertete Lösungen, 300 Bewerter, 3.900 Bewertungen, Wettbewerb 30. Januar bis 15. Mai 2023 · eingereicht 30. November 2023, überarbeitet 23. Januar, 14. Mai und 20. Juni 2024, angenommen 26. Juni 2024, online 16. August 2024, Heft September/Oktober 2024 · [Zur Quelle](https://doi.org/10.1287/orsc.2023.18430)
 
-**Geprüft am:** 10. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Experiment · begutachtet · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
@@ -292,7 +292,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Henry Mintzberg, „Patterns in Strategy Formation“, Management Science, Vol. 24, No. 9, S. 934 bis 948 · vier vom Canada Council finanzierte Hauptstudien und über zwanzig studentische Arbeiten, davon zwei vorgeführt: Volkswagenwerk 1934 bis 1974 laut Abstract und 1920 bis 1974 laut Abschnittsüberschrift, USA in Vietnam 1950 bis 1973 · Manuskript eingegangen am 19. April 1976, gedruckt Mai 1978 · [Zur Quelle](https://doi.org/10.1287/mnsc.24.9.934)
 
-**Geprüft am:** 10. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Fallbeispiel · begutachtet · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -324,7 +324,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Quelle:** Sagar Goel, David Martin, Charikleia Kaffe: „When Everyone Uses AI, Companies Risk Losing Critical Skills“, Boston Consulting Group, BCG Institute, 17. Juni 2026 · weltweite Befragung von 70 Führungskräften aus C-Suite und oberer Leitungsebene, dazu Gespräche mit einem Dutzend weiterer Führungskräfte · [Zur Quelle](https://www.bcg.com/publications/2026/when-everyone-uses-ai-companies-risk-critical-skills)
 
-**Geprüft am:** 17. September 2026
+**Geprüft am:** 14. Dezember 2026
 
 **Einstufung:** Befragung · Beratung · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
