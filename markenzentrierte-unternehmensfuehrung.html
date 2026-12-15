@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Markenzentrierte Unternehmensführung | Robert Haase</title>
+  <meta name="description" content="Markenzentriert geführt ist ein Unternehmen, wenn das Versprechen an seine Kunden ein von der Spitze beschlossenes Gewicht hat und in jeder Abteilung zählt. Warum KI-Assistenten das möglich machen und warum sich dann auch die Strategie daran messen lassen muss.">
+  <meta name="author" content="Robert Haase, Lars Krüger">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="canonical" href="https://tbobm.com/8518/markenzentrierte-unternehmensfuehrung-wenn-das-versprechen-an-die-kunden-auch-die-strategie-bindet/">
+  <link rel="alternate" hreflang="de" href="https://robert-haase.de/markenzentrierte-unternehmensfuehrung.html">
+  <link rel="alternate" hreflang="en" href="https://robert-haase.de/en/brand-centric-management.html">
+  <link rel="alternate" hreflang="x-default" href="https://robert-haase.de/markenzentrierte-unternehmensfuehrung.html">
+  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Robert Haase | Artikel">
+  <link rel="alternate" type="text/markdown" href="https://robert-haase.de/markenzentrierte-unternehmensfuehrung.html.md" title="Dieser Artikel als Markdown">
+  <link rel="stylesheet" href="stylesheet.css">
+  <!-- Theme: gespeicherte Präferenz vor dem ersten Paint anwenden (kein Flash) -->
+  <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+  <script src="/theme.js" defer></script>
+  <style>
+    /* Auf sehr schmalen Schirmen kleiner, damit „Unternehmensführung“ ungetrennt in die Zeile passt. */
+    @media (max-width: 420px) { .hero h1 { font-size: 7.7vw; } }
+    /* Grafik „Ring um die Strategie“: zwei Räder nebeneinander, auf schmalen Schirmen untereinander.
+       Farben nur über die Variablen der Seite, damit der Schalter data-theme greift. */
+    .mzu-figure { margin: 2.5rem 0; display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem 2.5rem; align-items: start; }
+    .mzu-figure .mzu-titel { grid-column: 1 / -1; font-weight: 600; margin: 0; max-width: none; }
+    .mzu-figure svg { width: 100%; height: auto; display: block; }
+    .mzu-figure figcaption { grid-column: 1 / -1; font-size: 0.8rem; color: var(--gray); max-width: 640px; }
+    @media (max-width: 640px) {
+      .mzu-figure { grid-template-columns: 1fr; gap: 1.5rem; }
+      .mzu-figure svg { max-width: 440px; }
+    }
+    .mz-svg text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mz-svg .mz-t { fill: var(--white); }
+    .mz-svg .mz-b { font-weight: 700; }
+    .mz-svg .mz-m { fill: var(--gray); }
+    .mz-svg .mz-wheel { fill: none; stroke: var(--gray); stroke-opacity: 0.6; stroke-width: 2; }
+    .mz-svg .mz-line { stroke: var(--gray); stroke-opacity: 0.6; stroke-width: 2; fill: none; }
+    .mz-svg .mz-core { fill: var(--black); stroke: var(--gray); stroke-opacity: 0.6; stroke-width: 2; }
+    .mz-svg .mz-acc { fill: var(--white); fill-opacity: 0.13; stroke: var(--white); stroke-width: 3.5; stroke-linejoin: round; }
+    .mz-svg .mz-plakette { fill: var(--black); stroke: var(--white); stroke-width: 3; }
+    .mz-svg .mz-ring { fill: none; stroke: var(--white); stroke-opacity: 0.13; }
+    .mz-svg .mz-ring-edge { fill: none; stroke: var(--white); stroke-width: 3.5; }
+    .mz-svg .mz-core-strong { fill: var(--black); stroke: var(--white); stroke-width: 5; }
+    .mz-svg .mz-pf { stroke: var(--white); stroke-width: 2.75; fill: none; }
+    .mz-svg .mz-pfk { fill: var(--white); stroke: none; }
+  </style>
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Markenzentrierte Unternehmensführung: Wenn das Versprechen an die Kunden auch die Strategie bindet.">
+  <meta property="og:description" content="Markenzentriert geführt ist ein Unternehmen, wenn das Versprechen an seine Kunden ein von der Spitze beschlossenes Gewicht hat und in jeder Abteilung zählt. Warum KI-Assistenten das möglich machen und warum sich dann auch die Strategie daran messen lassen muss.">
+  <meta property="og:url" content="https://robert-haase.de/markenzentrierte-unternehmensfuehrung.html">
+  <meta property="og:image" content="https://robert-haase.de/og-mzu-de.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:site_name" content="Robert Haase">
+  <meta property="article:author" content="https://www.linkedin.com/in/rohaase/">
+  <meta property="article:published_time" content="2026-12-15">
+  <meta property="article:modified_time" content="2026-12-15">
+
+  <!-- Twitter/X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Markenzentrierte Unternehmensführung: Wenn das Versprechen an die Kunden auch die Strategie bindet.">
+  <meta name="twitter:description" content="Markenzentriert geführt ist ein Unternehmen, wenn das Versprechen an seine Kunden ein von der Spitze beschlossenes Gewicht hat und in jeder Abteilung zählt. Warum KI-Assistenten das möglich machen und warum sich dann auch die Strategie daran messen lassen muss.">
+  <meta name="twitter:image" content="https://robert-haase.de/og-mzu-de.png">
+
+  <!-- Structured Data: BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://robert-haase.de/" },
+      { "@type": "ListItem", "position": 2, "name": "Markenzentrierte Unternehmensführung", "item": "https://robert-haase.de/markenzentrierte-unternehmensfuehrung.html" }
+    ]
+  }
+  </script>
+
+  <!-- Structured Data: Article (Erstveröffentlichung: tbobm.com, dort liegt auch der Canonical) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://robert-haase.de/markenzentrierte-unternehmensfuehrung.html#article",
+  "headline": "Markenzentrierte Unternehmensführung: Wenn das Versprechen an die Kunden auch die Strategie bindet.",
+  "description": "Markenzentriert geführt ist ein Unternehmen, wenn das Versprechen an seine Kunden ein von der Spitze beschlossenes Gewicht hat und in jeder Abteilung zählt. Warum KI-Assistenten das möglich machen und warum sich dann auch die Strategie daran messen lassen muss.",
+  "author": [
+    {
+      "@id": "https://robert-haase.de/#person"
+    },
+    {
+      "@type": "Person",
+      "name": "Lars Krüger",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "MetaDesign"
+      },
+      "sameAs": "https://www.linkedin.com/in/lakrue"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "The Business of Brand Management",
+    "url": "https://tbobm.com/"
+  },
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15T14:40:04+01:00",
+  "mainEntityOfPage": "https://tbobm.com/8518/markenzentrierte-unternehmensfuehrung-wenn-das-versprechen-an-die-kunden-auch-die-strategie-bindet/",
+  "encoding": {"@type": "MediaObject", "contentUrl": "https://robert-haase.de/markenzentrierte-unternehmensfuehrung.html.md", "encodingFormat": "text/markdown"},
+  "sameAs": "https://tbobm.com/8518/markenzentrierte-unternehmensfuehrung-wenn-das-versprechen-an-die-kunden-auch-die-strategie-bindet/",
+  "image": "https://robert-haase.de/og-mzu-de.png",
+  "inLanguage": "de",
+  "keywords": [
+    "Markenführung",
+    "Markenzentrierte Unternehmensführung",
+    "Unternehmensstrategie",
+    "KI-Assistenten",
+    "KI-Governance",
+    "Brand Governance",
+    "Markenversprechen",
+    "Positionierung",
+    "Markenorientierung"
+  ],
+  "articleSection": "Brand Strategy",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".hero h1",
+      ".article-body h2",
+      ".article-body blockquote"
+    ]
+  },
+  "about": {
+    "@type": "Thing",
+    "name": "Markenzentrierte Unternehmensführung",
+    "description": "Markenzentriert geführt ist ein Unternehmen, wenn das Versprechen an seine Kunden ein Gewicht hat, das der Vorstand oder die Geschäftsführung beschlossen hat, und wenn es damit in jeder Abteilung zählt, auch wenn es etwas kostet."
+  }
+}
+  </script>
+  <!-- Strip query parameters (prevents duplicate URLs like ?source=post_page) -->
+  <script>if(location.search)history.replaceState(null,'',location.pathname+location.hash);</script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <header role="banner">
+    <nav aria-label="Hauptnavigation">
+      <a href="/" class="name">Robert Haase</a>
+      <a href="artikel.html">Artikel</a>
+      <a href="begriffe.html">Begriffe</a>
+      <a href="belege.html">Belege</a>
+      <a href="about.html">Über</a>
+      <a href="/en/brand-centric-management.html" hreflang="en" lang="en">EN</a>
+      <button class="theme-toggle" type="button" aria-label="Farbschema wechseln" title="Farbschema wechseln">◐</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <article>
+      <section class="hero">
+        <h1>Markenzentrierte Unternehmensführung:<br>Wenn das Versprechen an die Kunden auch die Strategie bindet.</h1>
+        <p class="subtitle">Dezember 2026 · <a href="about.html" rel="author" style="color: inherit; border-bottom: 1px solid var(--gray); text-decoration: none; padding-bottom: 1px;">Robert Haase</a> und Lars Krüger</p>
+        <p class="subtitle">Zuerst erschienen bei <a href="https://tbobm.com/8518/markenzentrierte-unternehmensfuehrung-wenn-das-versprechen-an-die-kunden-auch-die-strategie-bindet/" style="color: var(--white); border-bottom: 1px solid var(--gray); text-decoration: none; padding-bottom: 1px;">The Business of Brand Management</a> am 15. Dezember 2026.</p>
+      </section>
+
+      <section class="article-body">
+
+        <p>Ein Kärtchen fürs Portemonnaie, dazu die wichtigsten Punkte zum Auswendiglernen. Das empfahl <a href="https://news.gallup.com/businessjournal/156197/Employees-Don-Brand.aspx" target="_blank" rel="noopener" aria-label="Gallup zur Markenkenntnis von Mitarbeitenden (öffnet in neuem Tab)">Gallup</a> 2012 unter anderem, damit Mitarbeitende ihre Marke kennen. Das Institut hatte mehr als 3.000 von ihnen in den USA gefragt, ob sie wissen, wofür ihr Unternehmen steht und was seine Marken von anderen unterscheidet. Ein klares Ja gaben 41 Prozent, also weniger als die Hälfte.</p>
+
+        <p>Das Kärtchen zeigt, wie Markenarbeit im Unternehmen lange funktioniert hat. In der Mitte stand die Unternehmensstrategie. Um sie herum saßen die Abteilungen wie Kuchenstücke: Fertigung, Einkauf, Personal, Vertrieb, Entwicklung und Marketing. Die Marke lag in einem dieser Stücke, oft im Marketing, und das war nicht größer als die anderen. Was dort über die Marke festgelegt war, stand in gedruckten Handbüchern, später in PDFs und Portalen. Ob es in der Arbeit der anderen ankam, hing davon ab, ob dort jemand nachlas und sich daran hielt.</p>
+
+        <p>Selbst die Unternehmensstrategie kommt auf solchen Wegen kaum an. Forschende der MIT Sloan School haben <a href="https://sloanreview.mit.edu/article/no-one-knows-your-strategy-not-even-your-top-leaders/" target="_blank" rel="noopener" aria-label="MIT Sloan Management Review: Kaum jemand kennt die Strategie (öffnet in neuem Tab)">4.012 Führungskräfte und Manager in 124 Organisationen</a> gefragt, welche Prioritäten ihr Unternehmen verfolgt. Von denen, die die Strategie umsetzen sollten, konnten 28 Prozent drei dieser Prioritäten nennen. Bei der Marke behelfen sich Unternehmen mit einer Kontrolle am Ende. Eine Freigabestelle oder eine Agentur prüft, ob die fertige Anzeige zur Marke passt. Geprüft wird dabei, was nach außen geht. Die Ausschreibung im Einkauf und das Lastenheft in der Entwicklung sieht in aller Regel niemand.</p>
+
+        <p>Seit etwa drei Jahren gibt es einen zweiten Weg. Große Unternehmen statten ihre Mitarbeitenden mit KI-Assistenten aus, etwa mit Microsoft Copilot oder ChatGPT Enterprise. Wer dort eine Stellenanzeige, ein Angebot oder ein Lastenheft schreiben lässt, bekommt mehr als die Antwort eines Sprachmodells. Das Unternehmen hat dem KI-Assistenten zwei Dinge mitgegeben: eine Wissensbasis mit dem, was es über sich weiß, und eine Grundanweisung mit Regeln, die für jede Antwort gelten. Beides liest der KI-Assistent bei jedem Auftrag mit, ohne dass jemand daran denken muss. Auch Gestaltungsprogramme wie Canva und die Systeme, in denen Anzeigen, Kataloge und Webseiten entstehen, arbeiten inzwischen mit KI und mit dem, was das Unternehmen dort hinterlegt. Wenn in diesem Text von Werkzeugen die Rede ist, sind sie alle gemeint: KI-Assistenten, Gestaltungsprogramme und Produktionssysteme.</p>
+
+        <p>Was dort steht, kommt also in jeder Arbeit an, in jeder Abteilung. Jemand muss festlegen, was dort für alle gilt, und es pflegen und widerrufen können. Diese Arbeit heißt Governance. Für KI liegt sie heute vor allem bei der Datenschutz- und der Rechtsabteilung und bei der IT. Wir behaupten zwei Dinge. Erstens kommt ein Teil dieser Arbeit in Zukunft aus der Marke. Es ist der Teil, der die Unternehmensstrategie in die tägliche Arbeit bringt. Zweitens ändert sich damit, was eine Marke im Unternehmen ist. Was das Unternehmen seinen Kunden verspricht, bekommt ein Gewicht, und daran muss sich auch die Strategie messen lassen. Das nennen wir markenzentrierte Unternehmensführung.</p>
+
+        <h2>Was markenzentrierte Unternehmensführung heißt</h2>
+
+        <p>Markenzentriert geführt ist ein Unternehmen, wenn das Versprechen an seine Kunden ein Gewicht hat, das der Vorstand oder die Geschäftsführung beschlossen hat, und wenn es damit in jeder Abteilung zählt, auch wenn es etwas kostet. Möglich wird das, weil Versprechen und Gewicht jetzt in den Werkzeugen stecken können, mit denen alle arbeiten. Wer im Namen des Unternehmens und seiner Marke etwas erstellt, berücksichtigt beides dann automatisch.</p>
+
+        <p>Ein Versprechen an die Kunden haben Marken schon lange. In vielen Markenmodellen gibt es dafür ein eigenes Feld, das Markenversprechen oder Brand Promise. Gemeint ist hier eine Zusage, die der Kunde nachprüfen kann, etwa zehn Jahre Ersatzteile oder Lieferung am nächsten Tag. In der Markenarbeit gehört sie zur Positionierung: was das Unternehmen verspricht, für wen das gilt und womit es belegt ist. Zwei Dinge fehlten. Das Versprechen kam in der Arbeit der anderen Abteilungen kaum an. Und es hatte kein Gewicht. Kaum irgendwo stand, wie viel es zählt, wenn es gegen den Preis oder den Umsatz steht. Nach unserer Erfahrung verliert es im Alltag dann gegen das, was gemessen wird.</p>
+
+        <p>Ein Purpose ist etwas anderes. Er sagt, warum es das Unternehmen gibt. Ob er eingehalten ist, lässt sich kaum prüfen. Ein Versprechen sagt, was der Kunde bekommt, und der Kunde kann es nachprüfen.</p>
+
+        <p>Was ein Gewicht bewirkt, zeigt FRoSTA. 2003 brachte der Tiefkühlhersteller alle Produkte der Marke in Deutschland nach seinem <a href="https://www.frosta.de/reinheitsgebot" target="_blank" rel="noopener" aria-label="FRoSTA zum Reinheitsgebot (öffnet in neuem Tab)">Reinheitsgebot</a> in den Handel, ohne Farbstoffe, Aromazusätze und Geschmacksverstärker. Nachprüfen kann das jeder Kunde an der Zutatenliste. Die Produkte wurden teurer. Im selben Jahr brach der Umsatz der Marke nach <a href="https://www.frosta-ag.com/unternehmen/firmengeschichte/" target="_blank" rel="noopener" aria-label="Firmengeschichte der FRoSTA AG (öffnet in neuem Tab)">Angaben des Unternehmens</a> um 40 Prozent ein, am Ende standen acht Millionen Euro Verlust. Jeder zehnte Arbeitsplatz fiel weg, <a href="https://lebensmittelpraxis.de/industrie-aktuell/sortiment/47745-so-entstehen-tiefkuehlgerichte-ohne-zusatzstoffe-wie-das-reinheitsgebot-die-marke-frosta-neu-erfand.html" target="_blank" rel="noopener" aria-label="Lebensmittel Praxis über das Reinheitsgebot von FRoSTA (öffnet in neuem Tab)">berichtet die Fachzeitschrift Lebensmittel Praxis</a>. FRoSTA blieb dabei. Damit war entschieden, wie viel das Versprechen zählt, wenn es gegen den Umsatz steht. Im Werk gilt es bis heute im Kleinen. Die Gewürzmischungen wiegt FRoSTA selbst ab, das Salz kommt ohne Rieselhilfe.</p>
+
+        <p>In den meisten Unternehmen fällt diese Entscheidung jeden Tag ohne Vorgabe, etwa wenn der Einkauf zwischen dem günstigeren Lieferanten und der zugesagten Reparierbarkeit wählt. Dann entscheidet die Abteilung, die den Auftrag bearbeitet. Ist das Versprechen mit seinem Gewicht hinterlegt, zählt es in jeder dieser Entscheidungen mit. Abnehmen kann das Gewicht dem Einkauf die Entscheidung nicht. Es sagt, was Vorrang hat, wenn zwei Ziele gegeneinander stehen.</p>
+
+        <p>Wir sprechen seit einigen Jahren von markenzentrierter Unternehmensführung. Der Gedanke dahinter ist älter. Der schwedische Forscher Mats Urde hat <a href="https://lup.lub.lu.se/record/1785090" target="_blank" rel="noopener" aria-label="Mats Urde, 1999, zur Markenorientierung (öffnet in neuem Tab)">1999</a> Unternehmen beschrieben, deren Abläufe um den Aufbau und den Schutz der Markenidentität kreisen, und das Markenorientierung genannt. <a href="https://lup.lub.lu.se/record/3408962" target="_blank" rel="noopener" aria-label="Urde und Kollegen, 2013, zur Markenorientierung (öffnet in neuem Tab)">2013</a> nannte er die Marke mit zwei Kollegen einen Drehpunkt für die Organisation und ihre Strategie. In der Praxis wurde daraus Internal Branding, also Schulungen und Vorbilder. Die Marke sollte in jeden Kopf. Neu ist, dass sie jetzt auch dann in der Arbeit ankommt, wenn sie nicht in jedem Kopf ist.</p>
+
+        <h2>Der Ring um die Unternehmensstrategie</h2>
+
+        <p>Im alten Bild lag die Marke in einem Kuchenstück, dem Marketing. Im neuen legt sie sich wie ein Ring um die Unternehmensstrategie. Gemeint ist immer die Strategie des ganzen Unternehmens, nicht die Markenstrategie. Der Ring besteht aus dem Versprechen an die Kunden und seinem Gewicht. Zur Strategie hin wirkt er wie eine Verfassung. Die Strategie entscheidet frei, in welchen Geschäften das Unternehmen arbeitet und wohin Geld und Leute gehen. Was sie beschließt, muss aber zum Versprechen passen. Über der Strategie steht damit keine Abteilung. Vorstand oder Geschäftsführung binden sich selbst. Sie beschließen das Versprechen und sein Gewicht und messen daran, was sie später entscheiden. Wer das Versprechen oder sein Gewicht ändern will, kann das tun, aber offen, mit Namen und Datum.</p>
+
+        <p>Wie das aussieht, zeigt Southwest Airlines. Dort flogen für jeden Kunden zwei aufgegebene Gepäckstücke kostenlos mit. Im September 2024 <a href="https://www.sec.gov/Archives/edgar/data/92380/000009238024000121/a20240926_luvinvestorday.htm" target="_blank" rel="noopener" aria-label="Southwest Airlines, Investorentag September 2024 (öffnet in neuem Tab)">rechnete das Unternehmen seinen Investoren vor</a>, was dieses Versprechen wert ist. Gebühren brächten höchstens 1 bis 1,5 Milliarden Dollar im Jahr, der verlorene Marktanteil koste rund 1,8 Milliarden. Southwest blieb dabei. Im März 2025 <a href="https://investors.southwest.com/news-events/press-releases/detail/1864/southwest-airlines-outlines-changes-to-drive-revenue-growth-and-reward-its-most-loyal-customers" target="_blank" rel="noopener" aria-label="Southwest Airlines, Mitteilung vom März 2025 (öffnet in neuem Tab)">nahm das Unternehmen das Versprechen zurück</a>, für Buchungen ab dem 28. Mai, und begründete das unter anderem mit den Ergebnissen, die es selbst und seine Aktionäre erwarten. Beide Male fiel die Entscheidung an der Spitze, öffentlich und mit Datum.</p>
+
+        <p>Zu den Abteilungen hin ist der Ring durchlässig. Alles, was aus der Strategie in die Abteilungen geht, geht durch ihn hindurch. Ein eigenes System ist er nicht. Er ist ein Teil dessen, was ein Unternehmen in seinen Werkzeugen hinterlegt. Das Marketing gibt es weiterhin. Was die Marke festlegt, bleibt aber nicht mehr dort.</p>
+
+<figure class="mzu-figure">
+<p class="mzu-titel">Die Marke rückt aus dem Marketing in einen Ring um die Unternehmensstrategie</p>
+<svg class="mz-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 792" role="img" aria-labelledby="mzu-l-title mzu-l-desc">
+<title id="mzu-l-title">Bisher: Die Marke liegt im Marketing, einer Abteilung unter vielen</title>
+<desc id="mzu-l-desc">Ein Rad mit sechs Abteilungen um die Unternehmensstrategie: Marketing, Vertrieb, Fertigung, Einkauf, Personal und Entwicklung. Die Marke liegt im Marketing, einer Abteilung unter vielen. Wer Handbuch und Portal nicht liest, arbeitet ohne sie.</desc>
+<text class="mz-t mz-b" x="300" y="30" font-size="28" text-anchor="middle" dominant-baseline="central">Bisher</text>
+<circle class="mz-wheel" cx="300" cy="342" r="282"/>
+<line class="mz-line" x1="392.0" y1="342.0" x2="582.0" y2="342.0"/>
+<line class="mz-line" x1="346.0" y1="262.3" x2="441.0" y2="97.8"/>
+<line class="mz-line" x1="254.0" y1="262.3" x2="159.0" y2="97.8"/>
+<line class="mz-line" x1="208.0" y1="342.0" x2="18.0" y2="342.0"/>
+<line class="mz-line" x1="254.0" y1="421.7" x2="159.0" y2="586.2"/>
+<line class="mz-line" x1="346.0" y1="421.7" x2="441.0" y2="586.2"/>
+<path class="mz-acc" d="M 346.0 262.3 L 441.0 97.8 A 282 282 0 0 0 159.0 97.8 L 254.0 262.3 A 92 92 0 0 1 346.0 262.3 Z"/>
+<circle class="mz-core" cx="300" cy="342" r="92"/>
+<text class="mz-t mz-b" x="300" y="330" font-size="21" text-anchor="middle" dominant-baseline="central">Unternehmens-</text>
+<text class="mz-t mz-b" x="300" y="354" font-size="21" text-anchor="middle" dominant-baseline="central">strategie</text>
+<text class="mz-t mz-b" x="300" y="112" font-size="22" text-anchor="middle" dominant-baseline="central">Marketing</text>
+<text class="mz-t" x="462" y="187" font-size="22" text-anchor="middle" dominant-baseline="central">Vertrieb</text>
+<text class="mz-t" x="462" y="497" font-size="22" text-anchor="middle" dominant-baseline="central">Fertigung</text>
+<text class="mz-t" x="300" y="572" font-size="22" text-anchor="middle" dominant-baseline="central">Einkauf</text>
+<text class="mz-t" x="138" y="497" font-size="22" text-anchor="middle" dominant-baseline="central">Personal</text>
+<text class="mz-t" x="138" y="187" font-size="22" text-anchor="middle" dominant-baseline="central">Entwicklung</text>
+<rect class="mz-plakette" x="244" y="188" width="112" height="44" rx="10"/>
+<text class="mz-t mz-b" x="300" y="210" font-size="26" text-anchor="middle" dominant-baseline="central">Marke</text>
+<text class="mz-m" x="300" y="668" font-size="21" text-anchor="middle" dominant-baseline="central">Die Marke liegt im Marketing,</text>
+<text class="mz-m" x="300" y="698" font-size="21" text-anchor="middle" dominant-baseline="central">einer Abteilung unter vielen.</text>
+<text class="mz-m" x="300" y="740" font-size="21" text-anchor="middle" dominant-baseline="central">Wer Handbuch und Portal nicht liest,</text>
+<text class="mz-m" x="300" y="770" font-size="21" text-anchor="middle" dominant-baseline="central">arbeitet ohne sie.</text>
+</svg>
+<svg class="mz-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 792" role="img" aria-labelledby="mzu-r-title mzu-r-desc">
+<title id="mzu-r-title">Markenzentriert: Die Marke liegt als Ring um die Unternehmensstrategie</title>
+<desc id="mzu-r-desc">Dasselbe Rad mit sechs Abteilungen. Die Marke liegt als Ring um die Unternehmensstrategie. Der Ring besteht aus dem Versprechen an die Kunden und seinem Gewicht; in jedem Segment führt ein Pfeil von der Unternehmensstrategie durch den Ring in die Abteilung und ein gestrichelter Pfeil zurück: was die Aufträge der Abteilungen zeigen.</desc>
+<text class="mz-t mz-b" x="300" y="30" font-size="28" text-anchor="middle" dominant-baseline="central">Markenzentriert</text>
+<circle class="mz-wheel" cx="300" cy="342" r="282"/>
+<line class="mz-line" x1="472.0" y1="342.0" x2="582.0" y2="342.0"/>
+<line class="mz-line" x1="386.0" y1="193.0" x2="441.0" y2="97.8"/>
+<line class="mz-line" x1="214.0" y1="193.0" x2="159.0" y2="97.8"/>
+<line class="mz-line" x1="128.0" y1="342.0" x2="18.0" y2="342.0"/>
+<line class="mz-line" x1="214.0" y1="491.0" x2="159.0" y2="586.2"/>
+<line class="mz-line" x1="386.0" y1="491.0" x2="441.0" y2="586.2"/>
+<circle class="mz-ring" cx="300" cy="342" r="132" stroke-width="80"/>
+<circle class="mz-ring-edge" cx="300" cy="342" r="172"/>
+<circle class="mz-core-strong" cx="300" cy="342" r="92"/>
+<line class="mz-pf" x1="312.0" y1="244.0" x2="312.0" y2="155.0"/>
+<polygon class="mz-pfk" points="312.0,142.0 318.5,155.0 305.5,155.0"/>
+<line class="mz-pf" x1="288.0" y1="148.0" x2="288.0" y2="229.0" stroke-dasharray="7 5"/>
+<polygon class="mz-pfk" points="288.0,242.0 294.5,229.0 281.5,229.0"/>
+<line class="mz-pf" x1="390.9" y1="303.4" x2="467.9" y2="258.9"/>
+<polygon class="mz-pfk" points="479.2,252.4 471.2,264.5 464.7,253.3"/>
+<line class="mz-pf" x1="462.0" y1="234.6" x2="391.9" y2="275.1" stroke-dasharray="7 5"/>
+<polygon class="mz-pfk" points="380.6,281.6 395.1,280.7 388.6,269.5"/>
+<line class="mz-pf" x1="378.9" y1="401.4" x2="455.9" y2="445.9"/>
+<polygon class="mz-pfk" points="467.2,452.4 452.7,451.5 459.2,440.3"/>
+<line class="mz-pf" x1="474.0" y1="428.6" x2="403.9" y2="388.1" stroke-dasharray="7 5"/>
+<polygon class="mz-pfk" points="392.6,381.6 400.6,393.7 407.1,382.5"/>
+<line class="mz-pf" x1="288.0" y1="440.0" x2="288.0" y2="529.0"/>
+<polygon class="mz-pfk" points="288.0,542.0 281.5,529.0 294.5,529.0"/>
+<line class="mz-pf" x1="312.0" y1="536.0" x2="312.0" y2="455.0" stroke-dasharray="7 5"/>
+<polygon class="mz-pfk" points="312.0,442.0 305.5,455.0 318.5,455.0"/>
+<line class="mz-pf" x1="209.1" y1="380.6" x2="132.1" y2="425.1"/>
+<polygon class="mz-pfk" points="120.8,431.6 128.8,419.5 135.3,430.7"/>
+<line class="mz-pf" x1="138.0" y1="449.4" x2="208.1" y2="408.9" stroke-dasharray="7 5"/>
+<polygon class="mz-pfk" points="219.4,402.4 204.9,403.3 211.4,414.5"/>
+<line class="mz-pf" x1="221.1" y1="282.6" x2="144.1" y2="238.1"/>
+<polygon class="mz-pfk" points="132.8,231.6 147.3,232.5 140.8,243.7"/>
+<line class="mz-pf" x1="126.0" y1="255.4" x2="196.1" y2="295.9" stroke-dasharray="7 5"/>
+<polygon class="mz-pfk" points="207.4,302.4 199.4,290.3 192.9,301.5"/>
+<text class="mz-t mz-b" x="300" y="330" font-size="21" text-anchor="middle" dominant-baseline="central">Unternehmens-</text>
+<text class="mz-t mz-b" x="300" y="354" font-size="21" text-anchor="middle" dominant-baseline="central">strategie</text>
+<text class="mz-t mz-b" x="432" y="342" font-size="24" text-anchor="middle" dominant-baseline="central">Marke</text>
+<text class="mz-t" x="300" y="112" font-size="22" text-anchor="middle" dominant-baseline="central">Marketing</text>
+<text class="mz-t" x="462" y="187" font-size="22" text-anchor="middle" dominant-baseline="central">Vertrieb</text>
+<text class="mz-t" x="462" y="497" font-size="22" text-anchor="middle" dominant-baseline="central">Fertigung</text>
+<text class="mz-t" x="300" y="572" font-size="22" text-anchor="middle" dominant-baseline="central">Einkauf</text>
+<text class="mz-t" x="138" y="497" font-size="22" text-anchor="middle" dominant-baseline="central">Personal</text>
+<text class="mz-t" x="138" y="187" font-size="22" text-anchor="middle" dominant-baseline="central">Entwicklung</text>
+<line class="mz-pf" x1="34" y1="683.0" x2="79" y2="683.0"/>
+<polygon class="mz-pfk" points="92,683.0 79,676.5 79,689.5"/>
+<text class="mz-m" x="108" y="668" font-size="21" dominant-baseline="central">von der Strategie durch die Marke</text>
+<text class="mz-m" x="108" y="698" font-size="21" dominant-baseline="central">in jede Abteilung</text>
+<line class="mz-pf" x1="92" y1="755.0" x2="47" y2="755.0" stroke-dasharray="7 5"/>
+<polygon class="mz-pfk" points="34,755.0 47,748.5 47,761.5"/>
+<text class="mz-m" x="108" y="740" font-size="21" dominant-baseline="central">zurück: was die Aufträge</text>
+<text class="mz-m" x="108" y="770" font-size="21" dominant-baseline="central">der Abteilungen zeigen</text>
+</svg>
+<figcaption>Die Marke im Unternehmen, bisher und markenzentriert geführt. Der Ring ist das Versprechen an die Kunden mit seinem Gewicht, beschlossen von Vorstand oder Geschäftsführung.</figcaption>
+</figure>
+
+        <p>Ein Beispiel. Eine Kollegin aus dem Vertrieb öffnet Canva und tippt: „Erstell mir eine LinkedIn-Anzeige für unser neues Wartungspaket.“ Mehr schreibt sie nicht. Für wen die Anzeige gedacht ist, welcher Markt gerade der wichtigste ist und was das Unternehmen dieses Jahr erreichen will, hat sie im Kopf, weil sie dort arbeitet. Canva kennt Logo, Farben und Schriften, dafür gibt es eigene Felder. Die wichtigste Zielgruppe kennt Canva nicht. Es muss raten.</p>
+
+        <p>Wir haben in 15 öffentlichen Markenrichtlinien großer Marken nachgesehen und in der Dokumentation von fünf Anbietern: Microsoft, Google, Canva, Figma und Adobe. Fünf der 15 Richtlinien nennen eine Zielgruppe. Welche die wichtigste ist, steht in keiner. Und keine der fünf Dokumentationen beschreibt ein Feld, in das man eintragen könnte, welche Zielgruppe die wichtigste ist.</p>
+
+        <p>Steht die Antwort dort, wo Canva sie abrufen kann, muss niemand raten und niemand nachfragen. Die Anzeige entsteht für die richtige Zielgruppe und den richtigen Markt. Dasselbe gilt für die Stellenanzeige der Personalabteilung und die Ausschreibung im Einkauf. Was das Unternehmen seinen Kunden verspricht, ist dann in der Arbeit jeder Abteilung enthalten, bevor sie beginnt. Wir haben bisher kein Unternehmen gefunden, das öffentlich beschreibt, dass es so arbeitet. Fehlt das Versprechen, legt jede Abteilung die Strategie selbst aus, und die KI rät mit. Dasselbe Unternehmen klingt dann in jeder Anzeige ein wenig anders.</p>
+
+        <p>Damit Versprechen und Gewicht hinterlegt sind, muss jemand sie festlegen, pflegen und widerrufen können. Das ist die Arbeit, die oben Governance hieß. Der Inhalt kommt aus der Marke. Marke und Governance rücken damit zusammen.</p>
+
+        <h2>Vorher festlegen statt hinterher freigeben</h2>
+
+        <p>Solange wenige Menschen wenige Anzeigen bauten, ließ sich jede einzeln freigeben. Das hat sich geändert. Bei McKinsey nutzten Mitte 2025 <a href="https://fortune.com/2025/06/02/mckinsey-ai-consulting-powerpoints-proposal-technology/" target="_blank" rel="noopener" aria-label="Fortune über den KI-Assistenten von McKinsey (öffnet in neuem Tab)">laut Fortune</a> mehr als drei Viertel der Mitarbeitenden jeden Monat den firmeneigenen KI-Assistenten. Bei der spanischen Bank BBVA hatten die Inhaber von 3.000 Lizenzen <a href="https://www.bbva.com/en/innovation/bbva-sparks-a-wave-of-innovation-among-its-employees-with-the-deployment-of-chatgpt-enterprise/" target="_blank" rel="noopener" aria-label="BBVA zum Einsatz von ChatGPT Enterprise (öffnet in neuem Tab)">nach fünf Monaten</a> fast 3.000 eigene Assistenten gebaut. Dass dort noch jemand jedes Ergebnis einzeln freigibt, ist schwer vorstellbar.</p>
+
+        <p>Das Marketing hält trotzdem an der Freigabe fest. Der Weltverband der Werbungtreibenden hat im September 2026 <a href="https://wfanet.org/knowledge/item/2026/09/30/96-of-major-brands-now-use-ai-in-marketing-wfa-research-finds" target="_blank" rel="noopener" aria-label="Befragung des Weltverbands der Werbungtreibenden (öffnet in neuem Tab)">eine Befragung</a> veröffentlicht. Geantwortet haben 54 Verantwortliche bei 46 großen Markenartiklern. Drei Viertel verlangen menschliche Aufsicht über das, was KI erzeugt, 57 Prozent Prüfung und Freigabe. Großen Einblick, wie ihre Agenturen KI nutzen, haben 13 Prozent.</p>
+
+        <p>Ein Vorbild liefert die Datenwelt. Zhamak Dehghani von der Technologieberatung Thoughtworks hat <a href="https://martinfowler.com/articles/data-mesh-principles.html" target="_blank" rel="noopener" aria-label="Zhamak Dehghani zu den Prinzipien von Data Mesh (öffnet in neuem Tab)">Ende 2020</a> vorgeschlagen, wie Unternehmen Ordnung halten können, in denen jede Abteilung ihre Daten selbst verantwortet. Es bleiben wenige Regeln für alle, und die werden in die Plattform eingebaut und dort automatisch ausgeführt. Alles andere entscheiden die Abteilungen selbst. Wir übertragen das auf die Marke. Wenige Regeln gelten für alle und sind hinterlegt, bevor etwas entsteht.</p>
+
+        <blockquote>Freigabe skaliert nicht, Festlegung schon.</blockquote>
+
+        <p>Geprüft wird weiterhin, aber etwas anderes, nämlich ob die KI die Regeln richtig anwendet.</p>
+
+        <h2>Wer heute festlegt, was im KI-Assistenten steht</h2>
+
+        <p>Den Betrieb verantworten technische Abteilungen. Für 15 große Unternehmen aus Europa und den USA, fünf davon aus dem DAX, haben wir ausgewertet, was über Aufbau und Zuständigkeit ihrer KI-Assistenten veröffentlicht ist. In 13 liegt der Betrieb bei der IT, einem Datenteam oder einer Digitaleinheit, soweit die Quellen es erkennen lassen. Keines nennt eine Stelle, die verantwortet, was im KI-Assistenten steht.</p>
+
+        <p>Bei den Regeln reden die Datenschutz- und die Rechtsabteilung mit, oft führen sie sogar. Der Datenschutz-Berufsverband IAPP fragte im Frühjahr 2024 mehr als 670 Personen aus 45 Ländern, <a href="https://iapp.org/resources/article/ai-governance-profession-report" target="_blank" rel="noopener" aria-label="IAPP-Bericht zur KI-Governance (öffnet in neuem Tab)">welche Funktion die Hauptverantwortung für KI-Governance trägt</a>. Vorn liegen Datenschutz sowie Recht und Compliance mit je 22 Prozent, dann folgt die IT mit 17. Marketing und Marke werden in der öffentlichen Zusammenfassung nicht erwähnt. Dass ein Datenschutzverband fragt, dürfte die Reihenfolge färben.</p>
+
+        <p>Deloitte nennt in seiner <a href="https://www.deloitte.com/de/de/Industries/technology/research/ki-studie.html" target="_blank" rel="noopener" aria-label="Deloittes deutsche KI-Studie (öffnet in neuem Tab)">deutschen Auswertung vom Mai 2026</a> für sechs grundlegende Entscheidungen zur KI die Führungsrollen, die sich abstimmen sollen, vom Vorstandsvorsitz über IT, Recht, Risiko, Finanzen und Einkauf bis zum Personal. Marketing und Marke sind auch dort nicht dabei. Allerdings geht es dort um Technik, Anbieter und Kontrolle.</p>
+
+        <p>Für die 40 Konzerne im DAX haben wir am 23. November 2026 ausgewertet, was sie öffentlich über einen eigenen KI-Assistenten für ihre Mitarbeitenden sagen. 15 von ihnen beschreiben einen. Sieben nennen, was er weiß oder woran er sich hält: internes Wissen und Regeln zu Datenschutz, Sicherheit und Compliance. Marke, Sprache oder Tonalität nennt keiner. Das zeigt nur, was die Unternehmen öffentlich sagen. Intern kann mehr geregelt sein.</p>
+
+        <p>Zwei Dinge sind also hinterlegt, das Wissen des Unternehmens und die Grenzen, die Recht und Sicherheit ziehen. Ein drittes fehlt, die Prioritäten. Welche Zielgruppe ist die wichtigste? Welcher Markt kommt zuerst? Und wie viel zählt das Versprechen an die Kunden, wenn es gegen den Preis steht? Öffentlich ist dafür in keinem der 15 Unternehmen aus Europa und den USA jemand benannt. Das ist die Lücke.</p>
+
+        <p>Wo niemand zuständig ist, entscheidet die Voreinstellung. Deloitte warnt für KI-Agenten: Wo keine Führungskraft die Kontrolle verantwortet, legen Voreinstellungen der Plattform und lokale Einzellösungen fest, wie die Agenten ihre Befugnisse ausüben. 47 Prozent der deutschen Befragten setzen Standard-Agenten ein, die auf den Plattformen großer Cloud-Anbieter laufen. Wir schließen daraus: Wer seine Prioritäten nicht selbst hinterlegt, überlässt auch sie der Voreinstellung.</p>
+
+        <p>Deshalb lohnt es sich, jetzt anzufangen. Die KI-Assistenten werden gerade eingerichtet, und was in dieser Phase hinterlegt wird, fließt danach in jede Arbeit ein. Wer die Marke später nachrüsten will, muss gegen eingespielte Voreinstellungen arbeiten.</p>
+
+        <p>Wir meinen, dass die Prioritäten nicht in die IT gehören. Den Betrieb kann sie übernehmen.</p>
+
+        <h2>Warum die Marke diese Lücke füllt</h2>
+
+        <p>Die Prioritäten kommen aus der Strategie, und die beschließt der Vorstand oder die Geschäftsführung. Das gilt auch für das Gewicht des Versprechens. Jemand muss die Prioritäten aber so festhalten, dass alle Abteilungen und ihre KI-Assistenten danach arbeiten können. Dafür bringt die Markenführung zwei Dinge mit. Gemeint sind die Menschen, die im Unternehmen die Marke verantworten, oft im Marketing.</p>
+
+        <p>Das erste ist der Inhalt. Ein Versprechen mit Zielgruppe und Beleg hat die Markenführung meist schon, als Positionierung. Oft steht es dort in weichen Worten, und die Zusage, die ein Kunde nachprüfen kann, steht in den Garantiebedingungen oder im Vertrieb. Sie gehört in die Marke. Hinzukommen muss das Gewicht. Erst dann kann ein KI-Assistent im einzelnen Fall danach entscheiden. Wo das Gewicht noch niemand festgelegt hat, bringt die Markenführung die Frage vor den Vorstand oder die Geschäftsführung. Solange sie dort offen bleibt, bringt die Marke nur die Strategie in die Werkzeuge. Markenzentriert geführt ist das Unternehmen erst, wenn das Gewicht beschlossen ist.</p>
+
+        <p>Das zweite ist die Übung. Die Markenführung schreibt seit Jahrzehnten Regeln für Menschen, denen sie nichts vorschreiben kann: für andere Abteilungen, für Landesgesellschaften und für Agenturen. Die Rechtsabteilung und die IT legen fest, was nicht sein darf. Die Markenführung beschreibt, wofür das Unternehmen stehen will, und zwar so, dass andere danach arbeiten können. Für die Markensprache hat <a href="https://tbobm.com/7143/die-bedeutung-von-markensprache-in-zeiten-von-ki-und-agenten/" target="_blank" rel="noopener" aria-label="Christian Daul auf tbobm.com zur Markensprache (öffnet in neuem Tab)">Christian Daul</a> im April 2026 auf tbobm.com beschrieben, dass Unternehmen sie teils schon in ihrer eigenen KI hinterlegen. Er nennt das eine Führungsaufgabe.</p>
+
+        <p>Von allein fällt der Markenführung die Aufgabe nicht zu. Werte, Purpose und Gestaltungsregeln sagen einem KI-Assistenten nicht, welche Zielgruppe die wichtigste ist. In keiner der 15 öffentlichen Markenrichtlinien, die wir durchgesehen haben, stand es. Auch Brand Governance, wie die Markenführung sie heute betreibt, ist für diese Aufgabe zu klein. Sie regelt Logo, Farben und Ton und gibt am Ende frei. Die neue Governance regelt, woran sich die Arbeit aller Abteilungen ausrichtet, und sie legt vorher fest, statt am Ende freizugeben.</p>
+
+        <h2>Was sich für die Markenführung ändert</h2>
+
+        <p>Bisher hat die Markenführung geschult und am Ende freigegeben. Wo KI mitarbeitet, sieht am Ende niemand mehr jedes Ergebnis. Was fehlt oder sich widerspricht, fällt dann bei keiner Freigabe mehr auf. Aus der Freigabe am Ende wird ein Abgleich vorher. Die Markenführung stellt vier Fragen. Ist alles da, was für die Aufträge aus den Abteilungen gebraucht wird, von der Anzeige bis zur Ausschreibung? Stimmt es noch? Widerspricht sich etwas? Und kann die KI es lesen und anwenden?</p>
+
+        <p>Aus Handbuch und Portal wird dabei ein einziger Ort, an dem steht, was gilt. Wir nennen ihn das aussagesichere Zentrum. Jede Angabe dort hat eine Quelle, ein Datum und eine Person, die sie verantwortet. Mitarbeitende, KI-Assistenten und Programme wie Canva können sich darauf berufen und holen sich dort, was sie für einen Auftrag brauchen. Dafür muss die Markenführung enger mit der IT zusammenarbeiten als bisher. Die IT baut und betreibt das Zentrum und schließt die Werkzeuge an. Das Ablegen und Ordnen kann zunehmend KI übernehmen. Was gilt, entscheiden Menschen.</p>
+
+        <p>Daraus ergeben sich vier Rollen. Ein Knowledge Strategist hält aktuell, was gilt. Den Titel gibt es im Wissensmanagement seit Längerem, wir übertragen ihn auf die Marke. Dazu kommen drei weitere: Jemand entscheidet die Fälle, die keine Regel abdeckt, jemand bringt die Regeln mit der IT in die Werkzeuge, und jemand wertet aus, was aus den Abteilungen zurückkommt. Nachgewiesen sind diese Rollen noch nicht, wir leiten sie aus den Aufgaben ab. In einem kleineren Unternehmen trägt ein Team alle vier.</p>
+
+        <p>Die Markenführung entscheidet dabei nicht allein. Über jede Regel, die für alle gilt, beschließt der Vorstand oder die Geschäftsführung und steht mit Namen und Datum dahinter. Die Rechts- und die Datenschutzabteilung setzen die Grenzen, die IT betreibt die Technik. Die Markenführung formuliert die Regeln, hält sie aktuell und ist ansprechbar, wenn eine Regel nicht mehr stimmt. Im Bild von oben hütet sie die Verfassung.</p>
+
+        <h2>Der Rückweg von den Abteilungen zur Strategie</h2>
+
+        <p>Bisher ging es um den Weg von der Strategie zu den Abteilungen. Der Ring ist aber durchlässig wie eine Membran, in beide Richtungen.</p>
+
+        <p>Aus den Aufträgen an den KI-Assistenten lässt sich ablesen, wo eine Regel fehlt. Angenommen, der Vertrieb bittet den KI-Assistenten dreißigmal im Monat um ein Angebot für eine Kundengruppe, die in der Strategie nicht vorkommt. Dann fehlt entweder eine Regel, oder der Vertrieb hat einen Markt entdeckt, den die Zentrale noch nicht sieht. Beides sollte die Markenführung wissen. Darauf, dass Mitarbeitende es von selbst melden, würden wir uns nicht verlassen. Wer das auswertet, sucht Muster und keine einzelnen Personen, und Datenschutz und Betriebsrat entscheiden von Anfang an mit.</p>
+
+        <p>Wie viel am Rückweg hängt, zeigt ein alter Fall. Die Harvard-Forscher Joseph Bower und Clark Gilbert erzählen ihn <a href="https://www.library.hbs.edu/working-knowledge/what-really-drives-your-strategy" target="_blank" rel="noopener" aria-label="Gespräch mit Joseph Bower und Clark Gilbert (öffnet in neuem Tab)">in einem Gespräch von 2006</a>. In der Fertigung von Intel galt die Regel, möglichst viel Marge je Scheibe Silizium zu erzielen. Sie verschob die Kapazität nach und nach von den Speicherchips zu den Prozessoren. Die Zentrale hielt Intel noch für einen Hersteller von Speicherchips, als die Fertigung das Unternehmen schon zum Prozessorhersteller gemacht hatte. Was ein Unternehmen tut, entscheiden demnach die Regeln, die in seiner Arbeit stecken, und nicht das Papier. Bei Intel lag die Fertigung richtig. Eine hinterlegte Regel der Zentrale hätte das Unternehmen womöglich bei den Speicherchips gehalten. Wer Regeln für alle hinterlegt, muss deshalb merken können, wenn eine Abteilung es besser weiß.</p>
+
+        <p>Am stabilsten ist das Versprechen selbst. Sein Gewicht und die übrigen Prioritäten tragen ein Datum und gelten, bis jemand sie widerruft. Häufen sich Aufträge, die nicht dazu passen, gehören sie wieder auf den Tisch von Vorstand oder Geschäftsführung.</p>
+
+        <h2>Die Einwände</h2>
+
+        <p>Der erste Einwand betrifft die Reichweite. Die Regeln erreichen nur, wer den KI-Assistenten des Unternehmens benutzt. Von denen, die KI im Beruf nutzen, arbeiten aber 29 Prozent mit Anwendungen, die ihr Arbeitgeber nicht stellt. Das ergab eine <a href="https://www.iwkoeln.de/studien/barbara-engels-andrea-hammermann-schatten-ki-beschaeftigte-sind-schneller-als-ihre-betriebe.html" target="_blank" rel="noopener" aria-label="Studie des Instituts der deutschen Wirtschaft zu Schatten-KI (öffnet in neuem Tab)">Befragung des Instituts der deutschen Wirtschaft</a> vom Frühjahr 2026. <a href="https://www.deloitte.com/content/dam/assets-shared/docs/about/2025/state-of-ai-2026-global.pdf" target="_blank" rel="noopener" aria-label="Deloitte, State of AI in the Enterprise 2026, PDF (öffnet in neuem Tab)">Deloitte</a> hat im Spätsommer 2025 3.235 Führungskräfte befragt. Nach deren Angaben haben knapp 60 Prozent der Mitarbeitenden Zugang zu freigegebenen KI-Anwendungen, und weniger als 60 Prozent von ihnen nutzen sie täglich. Im Alltag erreicht eine hinterlegte Regel demnach höchstens gut ein Drittel der Mitarbeitenden.</p>
+
+        <p>Eine Voraussetzung lässt sich schaffen. Die Regeln gehören dem Unternehmen und nicht einem Anbieter. Das Unternehmen hält sie einmal fest und legt sie so ab, dass jedes Werkzeug sie abrufen kann. Sonst hängen sie an einem Anbieter. In Deloittes deutscher Auswertung hält ein Drittel der Befragten einen Wechsel des KI-Anbieters für sehr oder extrem schwer. Ob die Mitarbeitenden dann auch den KI-Assistenten ihres Unternehmens benutzen, ist damit nicht gesagt.</p>
+
+        <p>Der zweite Einwand betrifft den Einfluss. Wer die Grundanweisung schreibt, bestimmt mit, was in allen Abteilungen zählt. Man kann das Befähigung nennen, es bleibt eine Form von Kontrolle. Das sollte man offen aussprechen und nicht nebenbei über die Technik einführen. Ganz neu ist die Lage nicht. Wo Unternehmen KI-Agenten geordnet einführen, prüfen nach unserer Erfahrung Compliance und IT, bevor einer in Betrieb geht. Für die Regeln der Marke sollte dasselbe gelten. Die Markenführung schreibt und pflegt sie, abgestimmt werden sie gemeinsam. So sieht es auch Dehghani für Daten vor. Dort beschließt eine Runde aus Vertretern der Abteilungen und der Plattform die wenigen Regeln für alle, kein zentrales Team.</p>
+
+        <p>Der dritte Einwand betrifft das Wort. Viele verbinden mit Marke Logo und Werbung. Was wir beschreiben, klingt für sie nach Unternehmensstrategie. Die Prioritäten kommen auch von dort. Die Strategie sagt aber, was das Unternehmen erreichen will, und selten, wonach eine Abteilung im einzelnen Auftrag entscheiden soll. Diese Fassung muss jemand schreiben und pflegen, für Menschen in allen Abteilungen, denen er nichts vorschreiben kann. Darin hat die Markenführung die meiste Übung, und der Maßstab, das Versprechen an die Kunden, liegt bei ihr. Ein treffenderes Wort als Marke haben wir nicht. Es nennt den Ort, an dem Inhalt und Übung heute liegen.</p>
+
+        <p>Bleibt die Sorge, eine Marke werde glatt, wenn alles ausformuliert ist. Sie ist berechtigt, denn ein hinterlegter Satz kehrt in jedem Entwurf wieder. Festlegen würden wir deshalb nur, was überall gleich sein soll: das Versprechen, für wen es gilt, womit es belegt ist und wie viel es zählt. Alles andere bleibt Sache der Abteilungen.</p>
+
+        <h2>Wo man anfängt</h2>
+
+        <p>Mit zehn gewöhnlichen Aufträgen. Man nimmt, was das Unternehmen über sich aufgeschrieben hat, also Werte, Purpose, Strategie und Garantien, und gibt es dem KI-Assistenten als Vorgabe. Dann lässt man ihn zehn Aufträge erledigen, wie sie im Einkauf, in der Personalabteilung oder im Vertrieb jeden Tag anfallen. Anschließend zählt man, in wie vielen Ergebnissen etwas von der Marke zu erkennen ist. Nebenbei zeigt sich, was nirgends steht, zum Beispiel welche Zielgruppe die wichtigste ist.</p>
+
+        <p>Danach schreibt man in einem Satz auf, was das Unternehmen seinen Kunden verspricht. Dazu kommt, wer den Satz verantwortet und seit wann er gilt, für wen er gilt, womit er belegt ist und, als Vorschlag, wie viel er zählt, wenn er gegen den Preis steht. Dann laufen dieselben zehn Aufträge noch einmal.</p>
+
+        <p>Eine Markenführung, die mit diesem einen Satz und zwanzig Ergebnissen zum Vorstand oder zur Geschäftsführung geht, hat mehr in der Hand als ein Leitbild. Sie kann dort zeigen, was das Gewicht in der Arbeit ändert, und es beschließen lassen. In jeden Kopf muss die Marke dann nicht mehr. Sie muss nur noch in zwei Köpfe: in den Kopf dessen, der den Satz schreibt, und in den Kopf dessen, der nachsieht, was die KI daraus macht. Das Kärtchen fürs Portemonnaie braucht dann niemand mehr.</p>
+
+        <p><em>Dieser Text ist im Dialog mit KI entstanden. Recherche und Zählungen hat ein Sprachmodell nach unseren Vorgaben durchgeführt, Zahlen aus Studien sind mit ihrer Quelle verlinkt. Belegt haben wir die Lücke. Dass die Marke sie füllt und dass ihr Versprechen dann auch die Strategie bindet, ist unsere These.</em></p>
+
+        <p>Weiterlesen: <a href="die-luecke-die-nicht-antwortet.html" style="color: var(--white); border-bottom: 1px solid var(--gray); text-decoration: none; padding-bottom: 1px;">Die Lücke, die nicht antwortet</a> zur Freigabe, die nur funktioniert, solange sie Zeit hat; <a href="open-brand-repo.html" style="color: var(--white); border-bottom: 1px solid var(--gray); text-decoration: none; padding-bottom: 1px;">Open Brand Repo</a> zu Regeln mit Absender und Datum; <a href="marke-als-mcp-server.html" style="color: var(--white); border-bottom: 1px solid var(--gray); text-decoration: none; padding-bottom: 1px;">Marke als MCP-Server</a> zur Marke, die sich abfragen lässt.</p>
+
+        <p>Begriffe aus diesem Text: <a href="/begriffe.html" style="color: var(--white); border-bottom: 1px solid var(--gray); text-decoration: none; padding-bottom: 1px;">Zur Übersicht →</a></p>
+
+      </section>
+
+      <section class="connect">
+        <h2>Kontakt</h2>
+        <p>
+          <a href="https://www.linkedin.com/in/rohaase/" target="_blank" rel="noopener" aria-label="LinkedIn (öffnet in neuem Tab)">LinkedIn</a> ·
+          <a href="mailto:hallo@robert-haase.de">E-Mail</a> ·
+          <a href="/">Startseite</a>
+        </p>
+      </section>
+    </article>
+  </main>
+
+  <footer role="contentinfo">
+    <p><a href="impressum.html">Impressum &amp; Datenschutz</a></p>
+  </footer>
+
+</body>
+</html>
