@@ -1,6 +1,6 @@
-# Evidence: all 176 claims
+# Evidence: all 177 claims
 
-Overview of the collection “Evidence” by Robert Haase, as of 14 December 2026: every claim on one line, with its grade and a link to its topic file.
+Overview of the collection “Evidence” by Robert Haase, as of 17 December 2026: every claim on one line, with its grade and a link to its topic file.
 
 A claim holds only together with its limit (“What the number does not say”). Limit and source are given in full in the topic file named on each line.
 
@@ -24,7 +24,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## Topic files
 
-- AI search, 32 entries: https://robert-haase.de/en/evidence-ai-search.md
+- AI search, 33 entries: https://robert-haase.de/en/evidence-ai-search.md
 - Agents, 27 entries: https://robert-haase.de/en/evidence-agents.md
 - Interfaces, 26 entries: https://robert-haase.de/en/evidence-interfaces.md
 - Commerce, 20 entries: https://robert-haase.de/en/evidence-commerce.md
@@ -32,11 +32,11 @@ The collection does not map the state of the research, only the figures I needed
 - Market size, 26 entries: https://robert-haase.de/en/evidence-market.md
 - Judgement, 26 entries: https://robert-haase.de/en/evidence-judgement.md
 
-## AI search (32)
+## AI search (33)
 
 + Peer-reviewed study, independent institute, official statistics, court or vendor documentation (2) → google-leitfaden, pew-klicks
 + Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (13) → reddit-zitate, geo-40-prozent, aio-top10-uneinig, markenstatur-sichtbarkeit, zitier-position, eigene-seite-selten-zitiert, ki-modus-klicks, abruf-vor-inhalt, ki-suche-vielfalt, agenten-ueberschriften, govuk-chat, aio-klicks-feldexperiment, wikipedia-aio-rueckgang
-+ Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (17) → llmstxt-abrufe, llmstxt-wirkung, json-ld-test, mentions-vs-backlinks, inkonsistenz, aio-klickrate, seer-klickrate, ebu-nachrichten, llmstxt-nutzen, crawl-verweis-verhaeltnis, aio-markensuchen, chatgpt-suchanfragen, ki-zitate-ausserhalb-top10, ki-informationssuche-reuters, aio-deutschland-keywords, quellenangabe-vertrauen, stackoverflow-besuche
++ Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (18) → llmstxt-abrufe, llmstxt-wirkung, json-ld-test, mentions-vs-backlinks, inkonsistenz, aio-klickrate, seer-klickrate, ebu-nachrichten, llmstxt-nutzen, crawl-verweis-verhaeltnis, aio-markensuchen, chatgpt-suchanfragen, ki-zitate-ausserhalb-top10, ki-informationssuche-reuters, aio-deutschland-keywords, quellenangabe-vertrauen, stackoverflow-besuche, veraltete-empfehlungen
 
 - **llmstxt-abrufe** · Measurement · vendor · According to Ahrefs, of roughly 38,000 domains that have an llms.txt, 97 percent saw no request for the file at all in May 2026. → https://robert-haase.de/en/evidence-ai-search.md
 - **llmstxt-wirkung** · Measurement · vendor · Across nearly 300,000 domains studied by SE Ranking, no relationship was found between having an llms.txt and how often a domain appeared as a source in AI answers. → https://robert-haase.de/en/evidence-ai-search.md
@@ -70,6 +70,7 @@ The collection does not map the state of the research, only the figures I needed
 - **aio-deutschland-keywords** · Measurement · vendor · In Germany, Google shows an AI Overview for more than half of all keywords: 57.9 percent on 6 November 2026 according to SISTRIX, against 20 percent in mid-November 2025. The last ten percentage points up to half took 52 days. → https://robert-haase.de/en/evidence-ai-search.md
 - **quellenangabe-vertrauen** · Survey · vendor · In Stack Overflow’s 2026 developer survey, 78.6 percent call source attribution important or very important when deciding whether to trust an AI-generated answer to a technical question. For 52.1 percent it is very important. → https://robert-haase.de/en/evidence-ai-search.md
 - **stackoverflow-besuche** · Survey · vendor · In Stack Overflow’s 2026 developer survey, 64.1 percent say they visit the site less for simple questions because of AI; 28.9 percent ask fewer questions. Visiting more are 15.9 percent, to verify something such as the source, and 5.7 percent because AI-generated answers lead them there. → https://robert-haase.de/en/evidence-ai-search.md
+- **veraltete-empfehlungen** · Measurement · vendor · Asked about mattresses and running shoes for Germany, ChatGPT, Gemini, Google’s AI Mode and Perplexity named Casper in 93 of 1,600 mattress answers in a measurement by the agency SCM, although the brand has not sold in Europe since 2020, and the running-shoe chain Runners Point, closed in 2020, in 40 running-shoe answers. → https://robert-haase.de/en/evidence-ai-search.md
 
 ## Agents (27)
 
@@ -163,7 +164,7 @@ The collection does not map the state of the research, only the figures I needed
 - **walmart-chatkauf-neukunden** · Self-reported · method not disclosed · Daniel Danker, who oversees product and design at Walmart, told Wired in March 2026 that items sold directly inside ChatGPT reached one third of the purchase rate of items requiring a click through to Walmart’s website. A different measure, not a purchase rate: ChatGPT brings Walmart new customers at about twice the rate of search engines. → https://robert-haase.de/en/evidence-commerce.md
 - **target-chatgpt-verkehr** · Self-reported · method not disclosed · According to Target, traffic from ChatGPT to Target is growing 40 percent per month on average. The figure appears without baseline, period or method in Target’s announcement of an advertising pilot with OpenAI dated 9 February 2026. → https://robert-haase.de/en/evidence-commerce.md
 - **ki-verweisanteil-haendler** · Measurement · vendor, estimated data · According to Bain’s analysis of estimates from the data vendor Similarweb, AI accounts for up to 25 percent of referral traffic at some retailers, yet still for less than one percent of their total traffic. The 25 percent is a maximum, not an average. → https://robert-haase.de/en/evidence-commerce.md
-- **agenten-kaeufe-black-friday** · Measurement · vendor · Around Black Friday 2026, fewer than 0.5 percent of online retail transactions went through AI agents, according to payment processor Adyen. At fraud-prevention firm Accertify, agent purchases reached 55 percent of merchants but well under 1 percent of purchases. Microsoft Clarity found a purchase in about 1 in 500 agent sessions across 979 shops. → https://robert-haase.de/en/evidence-commerce.md
+- **agenten-kaeufe-black-friday** · Measurement · vendor · Around Black Friday 2026, AI agents placed 6,288 of the 35.1 million orders at analytics firm Triple Whale’s clients, 0.018 percent. At fraud-prevention firm Accertify, agent purchases reached 55 percent of merchants but well under 1 percent of purchases. Microsoft Clarity found a purchase in about 1 in 500 agent sessions. → https://robert-haase.de/en/evidence-commerce.md
 
 ## Liability (19)
 
@@ -257,4 +258,4 @@ The collection does not map the state of the research, only the figures I needed
 - **vertrauen-nur-pruefbar** · Survey · vendor · In Stack Overflow’s 2026 developer survey, 48 percent trust AI output when they can easily verify the result, and 6.6 percent trust it for important work decisions. Before using an AI-generated answer, 76.5 percent run it locally; 9.6 percent use it as-is. → https://robert-haase.de/en/evidence-judgement.md
 - **ki-selbst-andere** · Survey · vendor · In Anthropic’s interviews with 490,074 Claude users, 76 percent of accounts of their own economic situation described AI as helpful, and 82 percent of accounts about others’ situation described it as harmful. Students described their own use positively in 74 percent of accounts, teachers their students’ use in 14 percent. → https://robert-haase.de/en/evidence-judgement.md
 
-End of overview: 176 of 176 claims in 7 topics.
+End of overview: 177 of 177 claims in 7 topics.

@@ -1,6 +1,6 @@
-# Belege: alle 176 Aussagen
+# Belege: alle 177 Aussagen
 
-Übersicht der Sammlung „Belege“ von Robert Haase, Stand 14. Dezember 2026: jede Aussage in einer Zeile, mit Einstufung und Link zur Themendatei.
+Übersicht der Sammlung „Belege“ von Robert Haase, Stand 17. Dezember 2026: jede Aussage in einer Zeile, mit Einstufung und Link zur Themendatei.
 
 Eine Aussage gilt nur mit ihrer Grenze („Was die Zahl nicht sagt“). Grenze und Quelle stehen vollständig in der Themendatei, die jede Zeile nennt.
 
@@ -24,7 +24,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## Themendateien
 
-- KI-Suche, 32 Einträge: https://robert-haase.de/belege-ki-suche.md
+- KI-Suche, 33 Einträge: https://robert-haase.de/belege-ki-suche.md
 - Agenten, 27 Einträge: https://robert-haase.de/belege-agenten.md
 - Schnittstellen, 26 Einträge: https://robert-haase.de/belege-schnittstellen.md
 - Handel, 20 Einträge: https://robert-haase.de/belege-handel.md
@@ -32,11 +32,11 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - Marktgröße, 26 Einträge: https://robert-haase.de/belege-markt.md
 - Urteil, 26 Einträge: https://robert-haase.de/belege-urteil.md
 
-## KI-Suche (32)
+## KI-Suche (33)
 
 + Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation (2) → google-leitfaden, pew-klicks
 + Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (13) → reddit-zitate, geo-40-prozent, aio-top10-uneinig, markenstatur-sichtbarkeit, zitier-position, eigene-seite-selten-zitiert, ki-modus-klicks, abruf-vor-inhalt, ki-suche-vielfalt, agenten-ueberschriften, govuk-chat, aio-klicks-feldexperiment, wikipedia-aio-rueckgang
-+ Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (17) → llmstxt-abrufe, llmstxt-wirkung, json-ld-test, mentions-vs-backlinks, inkonsistenz, aio-klickrate, seer-klickrate, ebu-nachrichten, llmstxt-nutzen, crawl-verweis-verhaeltnis, aio-markensuchen, chatgpt-suchanfragen, ki-zitate-ausserhalb-top10, ki-informationssuche-reuters, aio-deutschland-keywords, quellenangabe-vertrauen, stackoverflow-besuche
++ Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (18) → llmstxt-abrufe, llmstxt-wirkung, json-ld-test, mentions-vs-backlinks, inkonsistenz, aio-klickrate, seer-klickrate, ebu-nachrichten, llmstxt-nutzen, crawl-verweis-verhaeltnis, aio-markensuchen, chatgpt-suchanfragen, ki-zitate-ausserhalb-top10, ki-informationssuche-reuters, aio-deutschland-keywords, quellenangabe-vertrauen, stackoverflow-besuche, veraltete-empfehlungen
 
 - **llmstxt-abrufe** · Messung · Anbieter · Laut Ahrefs erhielten von rund 38.000 Domains mit einer llms.txt 97 Prozent im Mai 2026 keinerlei Abruf der Datei. → https://robert-haase.de/belege-ki-suche.md
 - **llmstxt-wirkung** · Messung · Anbieter · Bei knapp 300.000 von SE Ranking untersuchten Domains fand sich kein Zusammenhang zwischen einer llms.txt und der Häufigkeit, mit der eine Domain in KI-Antworten als Quelle auftauchte. → https://robert-haase.de/belege-ki-suche.md
@@ -70,6 +70,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - **aio-deutschland-keywords** · Messung · Anbieter · In Deutschland zeigt Google bei mehr als der Hälfte der Keywords eine KI-Übersicht: am 6. November 2026 laut SISTRIX bei 57,9 Prozent, Mitte November 2025 bei 20 Prozent. Die letzten zehn Prozentpunkte bis zur Hälfte kamen in 52 Tagen. → https://robert-haase.de/belege-ki-suche.md
 - **quellenangabe-vertrauen** · Befragung · Anbieter · In der Entwicklerbefragung von Stack Overflow 2026 nennen 78,6 Prozent die Quellenangabe wichtig oder sehr wichtig, wenn sie entscheiden, ob sie einer KI-Antwort auf eine technische Frage trauen. Sehr wichtig ist sie für 52,1 Prozent. → https://robert-haase.de/belege-ki-suche.md
 - **stackoverflow-besuche** · Befragung · Anbieter · In der Entwicklerbefragung von Stack Overflow 2026 sagen 64,1 Prozent, sie besuchten die Seite wegen KI seltener für einfache Fragen; 28,9 Prozent stellen weniger Fragen. Häufiger kommen 15,9 Prozent, um etwas zu überprüfen, etwa die Quelle, und 5,7 Prozent, weil KI-Antworten sie dorthin führen. → https://robert-haase.de/belege-ki-suche.md
+- **veraltete-empfehlungen** · Messung · Anbieter · Nach Matratzen und Laufschuhen für Deutschland gefragt, nannten ChatGPT, Gemini, der KI-Modus der Google-Suche und Perplexity in einer Messung der Agentur SCM Casper in 93 von 1.600 Matratzen-Antworten, obwohl die Marke seit 2020 nicht mehr in Europa verkauft, und die 2020 geschlossene Kette Runners Point in 40 Laufschuh-Antworten. → https://robert-haase.de/belege-ki-suche.md
 
 ## Agenten (27)
 
@@ -163,7 +164,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - **walmart-chatkauf-neukunden** · Selbstauskunft · Methode nicht offen · Daniel Danker, der bei Walmart Produkt und Design verantwortet, sagte im März 2026 zu Wired: Artikel, die direkt im Chat von ChatGPT kaufbar waren, erreichten ein Drittel der Kaufquote von Artikeln mit Klick auf Walmarts Website. Eine andere Größe, keine Kaufquote: ChatGPT bringe Walmart etwa doppelt so häufig Neukunden wie Suchmaschinen. → https://robert-haase.de/belege-handel.md
 - **target-chatgpt-verkehr** · Selbstauskunft · Methode nicht offen · Laut Target wächst der Verkehr von ChatGPT zu Target im Schnitt um 40 Prozent pro Monat. Die Zahl steht ohne Ausgangsgröße, Zeitraum und Messweise in Targets Ankündigung eines Werbe-Pilotprojekts mit OpenAI vom 9. Februar 2026. → https://robert-haase.de/belege-handel.md
 - **ki-verweisanteil-haendler** · Messung · Anbieter, Schätzdaten · Nach Bains Auswertung von Schätzdaten des Anbieters Similarweb kommen bei einzelnen Händlern bis zu 25 Prozent des Verweis-Verkehrs aus KI, aber weiterhin weniger als ein Prozent ihres gesamten Verkehrs. Die 25 Prozent sind ein Höchstwert, kein Durchschnitt. → https://robert-haase.de/belege-handel.md
-- **agenten-kaeufe-black-friday** · Messung · Anbieter · Um Black Friday 2026 liefen laut Zahlungsdienstleister Adyen weniger als 0,5 Prozent der Transaktionen im Onlinehandel über KI-Agenten. Beim Betrugsprüfer Accertify kamen Agenten-Käufe bei 55 Prozent der Händler vor, aber in deutlich unter einem Prozent der Käufe. Microsoft Clarity fand in 979 Shops in etwa jeder 500. Agenten-Sitzung einen Kauf. → https://robert-haase.de/belege-handel.md
+- **agenten-kaeufe-black-friday** · Messung · Anbieter · Um Black Friday 2026 gaben KI-Agenten laut Analyseanbieter Triple Whale 6.288 von 35,1 Millionen Bestellungen seiner Kunden auf, 0,018 Prozent. Beim Betrugsprüfer Accertify kamen Agenten-Käufe bei 55 Prozent der Händler vor, aber in deutlich unter einem Prozent der Käufe. Microsoft Clarity fand in etwa jeder 500. Agenten-Sitzung einen Kauf. → https://robert-haase.de/belege-handel.md
 
 ## Haftung (19)
 
@@ -257,4 +258,4 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - **vertrauen-nur-pruefbar** · Befragung · Anbieter · In der Entwicklerbefragung von Stack Overflow 2026 vertrauen 48 Prozent KI-Ausgaben, wenn sie das Ergebnis leicht prüfen können, für wichtige Arbeitsentscheidungen 6,6 Prozent. Bevor sie eine KI-Antwort verwenden, führen 76,5 Prozent sie lokal aus; unverändert übernehmen sie 9,6 Prozent. → https://robert-haase.de/belege-urteil.md
 - **ki-selbst-andere** · Befragung · Anbieter · In Anthropics Interviews mit 490.074 Claude-Nutzern beschrieben 76 Prozent der Schilderungen zur eigenen wirtschaftlichen Lage KI als hilfreich, 82 Prozent der Schilderungen zur Lage anderer als schädlich. Schüler und Studierende schilderten die eigene Nutzung zu 74 Prozent positiv, Lehrkräfte die ihrer Schüler zu 14 Prozent. → https://robert-haase.de/belege-urteil.md
 
-Ende der Übersicht: 176 von 176 Aussagen in 7 Themen.
+Ende der Übersicht: 177 von 177 Aussagen in 7 Themen.

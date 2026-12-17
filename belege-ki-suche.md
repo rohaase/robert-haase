@@ -1,6 +1,6 @@
 # Belege: KI-Suche
 
-32 von 176 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 14. Dezember 2026.
+33 von 177 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 17. Dezember 2026.
 
 Seite: https://robert-haase.de/belege.html · Übersicht aller Aussagen: https://robert-haase.de/belege.md · JSON: https://robert-haase.de/belege.json · English: https://robert-haase.de/en/evidence-ai-search.md
 
@@ -24,7 +24,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 + Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation (2) → google-leitfaden, pew-klicks
 + Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (13) → reddit-zitate, geo-40-prozent, aio-top10-uneinig, markenstatur-sichtbarkeit, zitier-position, eigene-seite-selten-zitiert, ki-modus-klicks, abruf-vor-inhalt, ki-suche-vielfalt, agenten-ueberschriften, govuk-chat, aio-klicks-feldexperiment, wikipedia-aio-rueckgang
-+ Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (17) → llmstxt-abrufe, llmstxt-wirkung, json-ld-test, mentions-vs-backlinks, inkonsistenz, aio-klickrate, seer-klickrate, ebu-nachrichten, llmstxt-nutzen, crawl-verweis-verhaeltnis, aio-markensuchen, chatgpt-suchanfragen, ki-zitate-ausserhalb-top10, ki-informationssuche-reuters, aio-deutschland-keywords, quellenangabe-vertrauen, stackoverflow-besuche
++ Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (18) → llmstxt-abrufe, llmstxt-wirkung, json-ld-test, mentions-vs-backlinks, inkonsistenz, aio-klickrate, seer-klickrate, ebu-nachrichten, llmstxt-nutzen, crawl-verweis-verhaeltnis, aio-markensuchen, chatgpt-suchanfragen, ki-zitate-ausserhalb-top10, ki-informationssuche-reuters, aio-deutschland-keywords, quellenangabe-vertrauen, stackoverflow-besuche, veraltete-empfehlungen
 
 ---
 
@@ -112,11 +112,11 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Aussage:** In einem Versuch von SparkToro und Gumshoe.ai lag die Wahrscheinlichkeit, auf dieselbe Frage zweimal dieselbe Markenliste zu bekommen, unter eins zu hundert.
 
-**Was daraus folgt und was nicht:** Wer KI-Sichtbarkeit mit einem einzigen Durchlauf misst, misst vor allem Zufall. Die Studie zieht daraus aber ausdrücklich nicht den Schluss, Messen sei sinnlos: Über Dutzende bis Hunderte Abfragen, mehrfach ausgeführt, hält sie einen Sichtbarkeitsanteil für eine vernünftige Kennzahl. Wer sie als „Tracking bringt nichts“ zitiert, geht weiter als der Beleg. **Über Monate stabiler als von Lauf zu Lauf:** Laut einem Preprint von Dmitrij Żatuchin blieb der Empfehlungsanteil von 50 Marken aus fünf Branchen zwischen Februar und September 2026 fast gleich (Rangkorrelation 0,994), alle Branchenführer unverändert; befragt wurden GPT-5.2, Gemini 3 Flash und Perplexity, jede Frage fünfmal. Die Arbeit ist nicht begutachtet, die Marken sind ausgewählt, nicht gezogen, und ob im Februar dieselben Modellfassungen antworteten, ist nicht protokolliert. Der Autor arbeitet für einen Anbieter von Werkzeugen zur KI-Sichtbarkeit.
+**Was daraus folgt und was nicht:** Wer KI-Sichtbarkeit mit einem einzigen Durchlauf misst, misst vor allem Zufall. Die Studie zieht daraus aber ausdrücklich nicht den Schluss, Messen sei sinnlos: Über Dutzende bis Hunderte Abfragen, mehrfach ausgeführt, hält sie einen Sichtbarkeitsanteil für eine vernünftige Kennzahl. Wer sie als „Tracking bringt nichts“ zitiert, geht weiter als der Beleg. **Über Monate stabiler als von Lauf zu Lauf:** Laut einem Preprint von Dmitrij Żatuchin blieb der Empfehlungsanteil von 50 Marken aus fünf Branchen zwischen Februar und September 2026 fast gleich (Rangkorrelation 0,994), alle Branchenführer unverändert; befragt wurden GPT-5.2, Gemini 3 Flash und Perplexity, jede Frage fünfmal. Die Arbeit ist nicht begutachtet, die Marken sind ausgewählt, nicht gezogen, und ob im Februar dieselben Modellfassungen antworteten, ist nicht protokolliert. Der Autor arbeitet für einen Anbieter von Werkzeugen zur KI-Sichtbarkeit. **Dasselbe Muster auf Deutsch:** Die Berliner Agentur SCM stellte am 26. November 2026 ChatGPT, Gemini, dem KI-Modus der Google-Suche und Perplexity 200 Kauffragen je 10-mal. Bei den ersten drei teilten zwei Wiederholungen derselben Frage im Schnitt weniger als die Hälfte der genannten Namen (Jaccard-Index 0,45 bis 0,47), bei Perplexity 0,75. Über alle Antworten blieb der Anteil stabil: Bett1 kam im Vorlauf am Vortag auf 56,5 und am Stichtag auf 55,7 Prozent der Matratzen-Antworten. SCM verkauft Optimierung für KI-Antworten.
 
-**Quelle:** SparkToro mit Gumshoe.ai, 600 Teilnehmende, 12 Fragestellungen, 2.961 Durchläufe in ChatGPT, Claude und Google AI · Januar 2026 · Dmitrij Żatuchin, „Who Owns the AI Recommendation? A Multi-Industry Empirical Map of Brand Category Ownership Across Large Language Models“, arXiv:2606.23057, Fassung 2 vom 23. September 2026, zwei Wellen am 23. und 24. Februar und am 9. und 10. September 2026, gelesen am 13. Dezember 2026 ([zum Preprint](https://arxiv.org/abs/2606.23057)) · [Zur Quelle](https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/)
+**Quelle:** SparkToro mit Gumshoe.ai, 600 Teilnehmende, 12 Fragestellungen, 2.961 Durchläufe in ChatGPT, Claude und Google AI · Januar 2026 · Dmitrij Żatuchin, „Who Owns the AI Recommendation? A Multi-Industry Empirical Map of Brand Category Ownership Across Large Language Models“, arXiv:2606.23057, Fassung 2 vom 23. September 2026, zwei Wellen am 23. und 24. Februar und am 9. und 10. September 2026, gelesen am 13. Dezember 2026 ([zum Preprint](https://arxiv.org/abs/2606.23057)) · [SCM Creative Management, Studie zur KI-Sichtbarkeit von Marken und Shops, Stichtag 26. November 2026, 8.000 Antworten, gelesen am 17. Dezember 2026](https://scm-creative.net/studien/ki-sichtbarkeit-marken-2026-11.html) · [Zur Quelle](https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/)
 
-**Geprüft am:** 13. Dezember 2026
+**Geprüft am:** 17. Dezember 2026
 
 **Einstufung:** Experiment · Anbieter · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
 
@@ -540,4 +540,20 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ---
 
-Ende der Datei: 32 von 32 Einträgen zum Thema KI-Suche. Letzter Eintrag: stackoverflow-besuche.
+## veraltete-empfehlungen
+
+**Aussage:** Nach Matratzen und Laufschuhen für Deutschland gefragt, nannten ChatGPT, Gemini, der KI-Modus der Google-Suche und Perplexity in einer Messung der Agentur SCM Casper in 93 von 1.600 Matratzen-Antworten, obwohl die Marke seit 2020 nicht mehr in Europa verkauft, und die 2020 geschlossene Kette Runners Point in 40 Laufschuh-Antworten.
+
+**Was die Zahl nicht sagt:** Es ist die Momentaufnahme eines Tages, mit selbst formulierten Fragen und ohne Anmeldung; andere Fragen und angemeldete Nutzer können andere Namen bekommen. Gezählt ist die Nennung, nicht ob eine Antwort dazusagte, dass es Marke oder Kette nicht mehr gibt. Eve Sleep, seit 2018 nicht mehr in Deutschland aktiv, kam auf 40 Antworten. **Woher das Bild kommt:** Die Antworten verlinken vor allem Testportale und Medien, test.de in 15,3 Prozent aller Antworten, faz.net in 13,3 Prozent. Die Sichtbarkeit einer Marke hängt am engsten an ihrem Google-Suchvolumen (Rangkorrelation 0,64 über 195 Marken), ein Zusammenhang, keine Ursache. SCM ist eine Agentur für Sichtbarkeit in KI-Antworten und verkauft genau diese Optimierung; die Pressemitteilung zur Studie ist als KI-generiert gekennzeichnet, die Zahlen hier stammen von der Studienseite mit Methode und Grenzen.
+
+**Quelle:** SCM Creative Management, „Welche Marken empfehlen ChatGPT, Gemini und Co.?“, Stichtag 26. November 2026, 200 Fragen zu fünf Produktkategorien, je 10-mal an vier Plattformen, 8.000 Antworten, auf Deutsch für den Markt Deutschland · Pressemitteilung vom 8. Dezember 2026 · gelesen am 17. Dezember 2026 · [Zur Quelle](https://scm-creative.net/studien/ki-sichtbarkeit-marken-2026-11.html)
+
+**Geprüft am:** 17. Dezember 2026
+
+**Einstufung:** Messung · Anbieter · Gruppe: Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung
+
+**Direktlink:** https://robert-haase.de/belege.html#veraltete-empfehlungen
+
+---
+
+Ende der Datei: 33 von 33 Einträgen zum Thema KI-Suche. Letzter Eintrag: veraltete-empfehlungen.

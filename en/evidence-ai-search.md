@@ -1,6 +1,6 @@
 # Evidence: AI search
 
-32 of 176 entries in the collection “Evidence” by Robert Haase, as of 14 December 2026.
+33 of 177 entries in the collection “Evidence” by Robert Haase, as of 17 December 2026.
 
 Page: https://robert-haase.de/en/evidence.html · Overview of all claims: https://robert-haase.de/en/evidence.md · JSON: https://robert-haase.de/en/evidence.json · Deutsch: https://robert-haase.de/belege-ki-suche.md
 
@@ -24,7 +24,7 @@ The collection does not map the state of the research, only the figures I needed
 
 + Peer-reviewed study, independent institute, official statistics, court or vendor documentation (2) → google-leitfaden, pew-klicks
 + Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (13) → reddit-zitate, geo-40-prozent, aio-top10-uneinig, markenstatur-sichtbarkeit, zitier-position, eigene-seite-selten-zitiert, ki-modus-klicks, abruf-vor-inhalt, ki-suche-vielfalt, agenten-ueberschriften, govuk-chat, aio-klicks-feldexperiment, wikipedia-aio-rueckgang
-+ Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (17) → llmstxt-abrufe, llmstxt-wirkung, json-ld-test, mentions-vs-backlinks, inkonsistenz, aio-klickrate, seer-klickrate, ebu-nachrichten, llmstxt-nutzen, crawl-verweis-verhaeltnis, aio-markensuchen, chatgpt-suchanfragen, ki-zitate-ausserhalb-top10, ki-informationssuche-reuters, aio-deutschland-keywords, quellenangabe-vertrauen, stackoverflow-besuche
++ Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (18) → llmstxt-abrufe, llmstxt-wirkung, json-ld-test, mentions-vs-backlinks, inkonsistenz, aio-klickrate, seer-klickrate, ebu-nachrichten, llmstxt-nutzen, crawl-verweis-verhaeltnis, aio-markensuchen, chatgpt-suchanfragen, ki-zitate-ausserhalb-top10, ki-informationssuche-reuters, aio-deutschland-keywords, quellenangabe-vertrauen, stackoverflow-besuche, veraltete-empfehlungen
 
 ---
 
@@ -112,11 +112,11 @@ The collection does not map the state of the research, only the figures I needed
 
 **Claim:** In a test by SparkToro and Gumshoe.ai, the chance of getting the same list of brands when asking the identical question twice was under one in a hundred.
 
-**What follows and what does not:** Anyone measuring AI visibility with a single run is mostly measuring noise. The study explicitly does not conclude that measuring is pointless: across dozens to hundreds of prompts, run repeatedly, it considers a visibility share a reasonable metric. Citing it as "tracking is useless" goes further than the evidence. **More stable over months than from run to run:** according to a preprint by Dmitrij Żatuchin, the recommendation share of 50 brands from five industries barely changed between February and September 2026 (rank correlation 0.994), with every industry leader unchanged; GPT-5.2, Gemini 3 Flash and Perplexity were asked each question five times. The paper is not peer-reviewed, the brands were chosen rather than sampled, and whether the same model versions answered in February was not logged. The author works for a vendor of AI visibility tools.
+**What follows and what does not:** Anyone measuring AI visibility with a single run is mostly measuring noise. The study explicitly does not conclude that measuring is pointless: across dozens to hundreds of prompts, run repeatedly, it considers a visibility share a reasonable metric. Citing it as "tracking is useless" goes further than the evidence. **More stable over months than from run to run:** according to a preprint by Dmitrij Żatuchin, the recommendation share of 50 brands from five industries barely changed between February and September 2026 (rank correlation 0.994), with every industry leader unchanged; GPT-5.2, Gemini 3 Flash and Perplexity were asked each question five times. The paper is not peer-reviewed, the brands were chosen rather than sampled, and whether the same model versions answered in February was not logged. The author works for a vendor of AI visibility tools. **The same pattern in German:** on 26 November 2026, the Berlin agency SCM put 200 shopping questions 10 times each to ChatGPT, Gemini, Google’s AI Mode and Perplexity. For the first three, two repetitions of the same question shared on average less than half of the names mentioned (Jaccard index 0.45 to 0.47), for Perplexity 0.75. Across all answers the share held steady: Bett1 reached 56.5 percent of mattress answers in a trial run the day before and 55.7 percent on the measurement day. SCM sells optimisation for AI answers.
 
-**Source:** SparkToro with Gumshoe.ai, 600 participants, 12 prompts, 2,961 runs across ChatGPT, Claude, and Google AI · January 2026 · Dmitrij Żatuchin, “Who Owns the AI Recommendation? A Multi-Industry Empirical Map of Brand Category Ownership Across Large Language Models”, arXiv:2606.23057, version 2 of 23 September 2026, two waves on 23 and 24 February and 9 and 10 September 2026, read on 13 December 2026 ([the preprint](https://arxiv.org/abs/2606.23057)) · [Source](https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/)
+**Source:** SparkToro with Gumshoe.ai, 600 participants, 12 prompts, 2,961 runs across ChatGPT, Claude, and Google AI · January 2026 · Dmitrij Żatuchin, “Who Owns the AI Recommendation? A Multi-Industry Empirical Map of Brand Category Ownership Across Large Language Models”, arXiv:2606.23057, version 2 of 23 September 2026, two waves on 23 and 24 February and 9 and 10 September 2026, read on 13 December 2026 ([the preprint](https://arxiv.org/abs/2606.23057)) · [SCM Creative Management, study on the AI visibility of brands and shops (German), measured 26 November 2026, 8,000 answers, read on 17 December 2026](https://scm-creative.net/studien/ki-sichtbarkeit-marken-2026-11.html) · [Source](https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/)
 
-**Checked:** 13 December 2026
+**Checked:** 17 December 2026
 
 **Grade:** Experiment · vendor · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
 
@@ -540,4 +540,20 @@ The collection does not map the state of the research, only the figures I needed
 
 ---
 
-End of file: 32 of 32 entries on AI search. Last entry: stackoverflow-besuche.
+## veraltete-empfehlungen
+
+**Claim:** Asked about mattresses and running shoes for Germany, ChatGPT, Gemini, Google’s AI Mode and Perplexity named Casper in 93 of 1,600 mattress answers in a measurement by the agency SCM, although the brand has not sold in Europe since 2020, and the running-shoe chain Runners Point, closed in 2020, in 40 running-shoe answers.
+
+**What the number does not say:** It is a snapshot of a single day, with self-written questions and without logging in; other questions and logged-in users may get other names. What was counted is the mention, not whether an answer said that the brand or chain no longer exists. Eve Sleep, no longer active in Germany since 2018, appeared in 40 answers. **Where the picture comes from:** The answers mostly link to testing sites and media, test.de in 15.3 percent of all answers, faz.net in 13.3 percent. A brand’s visibility tracks its Google search volume most closely (rank correlation 0.64 across 195 brands), a correlation, not a cause. SCM is an agency for visibility in AI answers and sells exactly this optimisation; the press release on the study is labelled as AI-generated, and the numbers here come from the study page with its method and limits.
+
+**Source:** SCM Creative Management, “Welche Marken empfehlen ChatGPT, Gemini und Co.?” (German), measured 26 November 2026, 200 questions on five product categories, 10 times each on four platforms, 8,000 answers, in German for the German market · press release of 8 December 2026 · read on 17 December 2026 · [Source](https://scm-creative.net/studien/ki-sichtbarkeit-marken-2026-11.html)
+
+**Checked:** 17 December 2026
+
+**Grade:** Measurement · vendor · Group: Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards
+
+**Permalink:** https://robert-haase.de/en/evidence.html#veraltete-empfehlungen
+
+---
+
+End of file: 33 of 33 entries on AI search. Last entry: veraltete-empfehlungen.
