@@ -1,6 +1,6 @@
 # Belege: KI-Suche
 
-33 von 177 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 17. Dezember 2026.
+34 von 179 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 22. Dezember 2026.
 
 Seite: https://robert-haase.de/belege.html · Übersicht aller Aussagen: https://robert-haase.de/belege.md · JSON: https://robert-haase.de/belege.json · English: https://robert-haase.de/en/evidence-ai-search.md
 
@@ -23,7 +23,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 ## Einstufung in diesem Thema
 
 + Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation (2) → google-leitfaden, pew-klicks
-+ Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (13) → reddit-zitate, geo-40-prozent, aio-top10-uneinig, markenstatur-sichtbarkeit, zitier-position, eigene-seite-selten-zitiert, ki-modus-klicks, abruf-vor-inhalt, ki-suche-vielfalt, agenten-ueberschriften, govuk-chat, aio-klicks-feldexperiment, wikipedia-aio-rueckgang
++ Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (14) → reddit-zitate, geo-40-prozent, aio-top10-uneinig, markenstatur-sichtbarkeit, zitier-position, eigene-seite-selten-zitiert, ki-modus-klicks, abruf-vor-inhalt, ki-suche-vielfalt, agenten-ueberschriften, govuk-chat, aio-klicks-feldexperiment, wikipedia-aio-rueckgang, bekannte-marken-bevorzugt
 + Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (18) → llmstxt-abrufe, llmstxt-wirkung, json-ld-test, mentions-vs-backlinks, inkonsistenz, aio-klickrate, seer-klickrate, ebu-nachrichten, llmstxt-nutzen, crawl-verweis-verhaeltnis, aio-markensuchen, chatgpt-suchanfragen, ki-zitate-ausserhalb-top10, ki-informationssuche-reuters, aio-deutschland-keywords, quellenangabe-vertrauen, stackoverflow-besuche, veraltete-empfehlungen
 
 ---
@@ -556,4 +556,20 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ---
 
-Ende der Datei: 33 von 33 Einträgen zum Thema KI-Suche. Letzter Eintrag: veraltete-empfehlungen.
+## bekannte-marken-bevorzugt
+
+**Aussage:** KI-Suche nennt bekannte Marken häufiger: In einer Messung des Politecnico di Milano kommt das meistgesuchte Fünftel der Marken 1,4- bis 2,8-mal so oft vor wie der Durchschnitt. Im Experiment steht dieselbe Produktseite mit echter Marke im Mittel auf Rang 3,21 von 5, mit erfundener auf 3,65. Den Text für KI umzuschreiben, bringt 0,02 Ränge.
+
+**Was die Zahlen nicht sagen:** Die Messung zeigt einen Zusammenhang, keine Ursache. Bekanntheit heißt hier: Google-Suchen nach dem Markennamen in Italien; eine Marke kann auch öfter genannt werden, weil sie mehr verkauft oder besser passt. Gezählt sind nur Marken, die mindestens ein System 5-mal nannte; der Faktor gilt für Nennungen und Quellenangaben mit eingeschalteter Websuche, bei den 683 Marken mit bekannter Website. Gefragt wurde an einem Tag, auf Italienisch und mit Standort Rom, über die Programmierschnittstellen und nicht über die Apps, die Menschen nutzen. Einen Vergleich mit klassischer Suche gibt es nicht. **Die Websuche ändert am Muster nichts:** Wird eine Marke 10-mal so oft gegoogelt, kommt sie ohne Websuche in 0,87 und mit Websuche in 0,89 von 100 Antworten mehr vor. **Was das Experiment zeigt:** Vier Modelle ordnen ohne Websuche fünf Produktseiten, geändert werden auf einer Seite nur die Namen oder die Formulierung. Es zählt, ob das Modell die Marke kennt, nicht wie bekannt sie ist: Auch eine weniger bekannte echte Marke liegt 0,19 Ränge vor der erfundenen, zwischen zwei echten Marken gibt es keinen gesicherten Unterschied. Der Gewinn durch das Umschreiben ist statistisch nicht von null zu unterscheiden. Umgeschrieben wurde ohne neue Fakten, zwei der drei Varianten nach Methoden aus der Arbeit hinter der oft zitierten 40-Prozent-Zahl; ob zusätzliche Zahlen oder Quellen helfen, hat die Studie nicht geprüft. **Ein besseres Angebot kann den Vorteil kippen:** In einem Versuch von Chu und Hou, ebenfalls ein Preprint, empfehlen drei Modelle bei gleichen Angaben immer die echte Hautpflegemarke und nie eine erfundene; mit rund 0,075 Sternen besserer Bewertung gewinnt die erfundene in der Hälfte der Fälle. **Im Einzelnen:** 19.200 Antworten von GPT-5.5, Gemini 3.6 Flash und Perplexity Sonar auf 80 Kauffragen zu Versicherung, Reise, Mode und Beauty sowie Sport, 1.176 Marken; das Experiment umfasst 38.400 Ranglisten zu 24 Fragen, dazu DeepSeek V3.2. Das 95-Prozent-Intervall des Rangunterschieds reicht von 0,23 bis 0,69. In dieselbe Richtung zeigen zwei Anbieter-Messungen, in den Einträgen zur Markenstatur und zu veralteten Empfehlungen; dass die Seite selbst wenig erklärt, fand auch die University of Toronto, wie der Eintrag zum Abruf zeigt.
+
+**Quelle:** Giorgio Monaco, Jacopo Lenti und Francesco Pierri (Politecnico di Milano), „The Popular Get More Popular: Auditing Brand Bias in Generative Search“, arXiv 2611.07614, Fassung 1 vom 5. November 2026, Preprint ohne Begutachtung · Zahlen aus den Abschnitten 3 und 4 und Anhang B; Messung am 14. Oktober 2026, Experiment vom 28. Oktober bis 3. November 2026 · Xi Chu und YuPeng Hou, „Incumbent Advantage: Brand Bias and Cognitive Manipulation Dynamics in LLM Recommendation Systems“, arXiv 2606.17443, Fassung 3 vom 10. Oktober 2026, Abschnitte 2.1 und 2.3 ([zum Preprint von Chu und Hou](https://arxiv.org/abs/2606.17443)) · beide gelesen am 22. Dezember 2026 · [Zur Quelle](https://arxiv.org/abs/2611.07614)
+
+**Geprüft am:** 22. Dezember 2026
+
+**Einstufung:** Messung · nicht begutachtet · Gruppe: Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert
+
+**Direktlink:** https://robert-haase.de/belege.html#bekannte-marken-bevorzugt
+
+---
+
+Ende der Datei: 34 von 34 Einträgen zum Thema KI-Suche. Letzter Eintrag: bekannte-marken-bevorzugt.

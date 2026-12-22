@@ -1,6 +1,6 @@
 # Belege: Marktgröße
 
-26 von 177 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 17. Dezember 2026.
+27 von 179 Einträgen der Sammlung „Belege“ von Robert Haase, Stand 22. Dezember 2026.
 
 Seite: https://robert-haase.de/belege.html · Übersicht aller Aussagen: https://robert-haase.de/belege.md · JSON: https://robert-haase.de/belege.json · English: https://robert-haase.de/en/evidence-market.md
 
@@ -22,7 +22,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## Einstufung in diesem Thema
 
-+ Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation (2) → ki-nutzung-deutschland, reddit-lizenzerloese
++ Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation (3) → ki-nutzung-deutschland, reddit-lizenzerloese, ki-nutzung-bevoelkerung
 + Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (12) → machine-customers, marktgroesse, mcp-verbreitung, agentenhandel-2030, dark-data-55, markenklone, suchmarkt-wachstum, cmo-titel-schwindet, ki-verkehr-handel-prognose, trainingsdaten-vorrat, block-brand-hub, sichtbarkeitswerkzeuge
 + Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (12) → nicht-menschlicher-verkehr, cmo-ki-anteil, geo-verbreitung, in-house-verlagerung, ki-anteil-artikel, ki-verkehrsanteil, insourcing-absicht, agentur-selbstbild, chatbot-nichtnutzung, cmo-ki-budget, marketing-prioritaeten, ki-zugang-nutzung
 
@@ -64,11 +64,11 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 **Aussage:** Laut Statistischem Bundesamt nutzten 37 Prozent der deutschen Unternehmen ab zehn Beschäftigten 2026 KI-Technologien, nach 26 Prozent 2025. Bei den großen Unternehmen ab 250 Beschäftigten sind es 73 Prozent (2025: 57), bei den kleinen mit 10 bis 49 Beschäftigten 33 Prozent (2025: 23).
 
-**Was die Zahl nicht sagt:** Sie ist binär erhoben und sagt nichts über Intensität, Reifegrad oder Wirkung. Als häufigsten Einsatzzweck nennt die Pressemitteilung Marketing oder Vertrieb (35 Prozent der KI nutzenden Unternehmen), ohne Angabe, wie viel der Arbeit dort auf KI läuft. Ein Beleg für Markenführung ist die Zahl also nicht. Beide Jahre zählen Unternehmen nach dem EU-Unternehmensbegriff, der ab dem Berichtsjahr 2025 gilt. **Warum sie trotzdem hier steht:** Sie ist die methodisch strengste verfügbare deutsche Zahl und ein nüchterner Anker gegen Verbandsumfragen, die für dasselbe Jahr deutlich höhere Werte melden. Wenn zwei Zahlen zur selben Frage weit auseinanderliegen, liegt es an Grundgesamtheit und Verfahren, nicht an der Wirklichkeit.
+**Was die Zahl nicht sagt:** Sie ist binär erhoben und sagt nichts über Intensität, Reifegrad oder Wirkung. Als häufigsten Einsatzzweck nennt die Pressemitteilung Marketing oder Vertrieb (35 Prozent der KI nutzenden Unternehmen), ohne Angabe, wie viel der Arbeit dort auf KI läuft. Ein Beleg für Markenführung ist die Zahl also nicht. Beide Jahre zählen Unternehmen nach dem EU-Unternehmensbegriff, der ab dem Berichtsjahr 2025 gilt. **Im EU-Vergleich:** Laut Eurostat nutzten 2026 EU-weit 32,5 Prozent der Unternehmen ab zehn Beschäftigten KI-Technologien, nach 20 Prozent 2025. Deutschland liegt mit 36,9 Prozent darüber, vorn stehen Dänemark und die Niederlande mit je 58,8 Prozent. Bei der Bevölkerung liegt Deutschland dagegen unter dem EU-Wert, wie der Eintrag zur KI-Nutzung der Bevölkerung zeigt. **Warum sie trotzdem hier steht:** Sie ist die methodisch strengste verfügbare deutsche Zahl und ein nüchterner Anker gegen Verbandsumfragen, die für dasselbe Jahr deutlich höhere Werte melden. Wenn zwei Zahlen zur selben Frage weit auseinanderliegen, liegt es an Grundgesamtheit und Verfahren, nicht an der Wirklichkeit.
 
-**Quelle:** Statistisches Bundesamt, Erhebung zur Nutzung von IKT in Unternehmen, Unternehmen ab 10 Beschäftigten · Berichtsjahr 2026, Tabelle und Pressemitteilung Nr. 408 vom 24. November 2026, abgerufen am 14. Dezember 2026; Vorjahreswerte aus der Ausgabe vom November 2025 · [Pressemitteilung](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html) · [Zur Quelle](https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Unternehmen/IKT-in-Unternehmen-IKT-Branche/Tabellen/ikti-unternehmen-kuenstliche-intelligenz.html)
+**Quelle:** Statistisches Bundesamt, Erhebung zur Nutzung von IKT in Unternehmen, Unternehmen ab 10 Beschäftigten · Berichtsjahr 2026, Tabelle und Pressemitteilung Nr. 408 vom 24. November 2026, abgerufen am 14. Dezember 2026; Vorjahreswerte aus der Ausgabe vom November 2025 · [Pressemitteilung](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html) · Eurostat, „1 in 3 EU businesses used AI in 2026“, 15. Dezember 2026, und Datensatz isoc_e_aits, abgefragt am 22. Dezember 2026 ([zu Eurostat](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2)) · [Zur Quelle](https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Unternehmen/IKT-in-Unternehmen-IKT-Branche/Tabellen/ikti-unternehmen-kuenstliche-intelligenz.html)
 
-**Geprüft am:** 14. Dezember 2026
+**Geprüft am:** 22. Dezember 2026
 
 **Einstufung:** Amtliche Statistik · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
 
@@ -444,4 +444,20 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ---
 
-Ende der Datei: 26 von 26 Einträgen zum Thema Marktgröße. Letzter Eintrag: sichtbarkeitswerkzeuge.
+## ki-nutzung-bevoelkerung
+
+**Aussage:** Laut Statistischem Bundesamt haben 42 Prozent der 16- bis 74-Jährigen in Deutschland 2026 generative KI genutzt, nach 32 Prozent 2025. Bei den 16- bis 44-Jährigen sind es rund 60 Prozent, bei den 65- bis 74-Jährigen 12. EU-weit sind es laut Eurostat 47,9 Prozent (2025: 32,7).
+
+**Was die Zahl nicht sagt:** Gefragt ist, ob jemand in den drei Monaten vor der Befragung generative KI genutzt hat, um etwa Texte, Bilder oder Code zu erzeugen, nicht wie oft. Wer es einmal ausprobiert hat, zählt so viel wie jemand, der täglich damit arbeitet. Ob es mitzählt, eine KI-Antwort in der Suche nur zu lesen, sagt die Mitteilung nicht. **Warum sie hier steht:** Sie ist die amtliche Zahl zur Bevölkerung und nach einheitlichen Vorgaben in allen EU-Staaten erhoben; die Befragung des Reuters Institute zur KI-Suche lässt Deutschland aus. **Im EU-Vergleich:** Vorn liegen Dänemark (67,7 Prozent), Finnland (65,1) und Zypern (65,0), hinten Italien (31,2), Polen (39,8) und Rumänien (40,1). Deutschland bleibt mit 41,9 Prozent unter dem EU-Wert, bei den Unternehmen liegt es darüber, wie der Eintrag zur KI-Nutzung deutscher Unternehmen zeigt. **Im Einzelnen:** 38 Prozent nutzen generative KI privat, 19 Prozent beruflich, 7 Prozent für Bildung (EU: 41,0, 22,6 und 11,6). Bei den 45- bis 64-Jährigen stieg der Anteil binnen eines Jahres von 22 auf 33 Prozent. Der häufigste Grund, keine KI zu nutzen, ist fehlender Bedarf: Ihn nennen 42 Prozent aller 16- bis 74-Jährigen, Sicherheitsbedenken 5 Prozent.
+
+**Quelle:** Statistisches Bundesamt, Erhebung zur Nutzung von Informations- und Kommunikationstechnologien in privaten Haushalten, Personen von 16 bis 74 Jahren, befragt von Anfang März bis Mitte Juni 2026 · Pressemitteilung Nr. 418 vom 2. Dezember 2026 · Eurostat, „Nearly half of the people in the EU use generative AI“, 17. Dezember 2026, Datensatz isoc_ai_iaiu ([zu Eurostat](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261217-3)) · beide gelesen am 22. Dezember 2026 · [Zur Quelle](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_418_63.html)
+
+**Geprüft am:** 22. Dezember 2026
+
+**Einstufung:** Amtliche Statistik · Gruppe: Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation
+
+**Direktlink:** https://robert-haase.de/belege.html#ki-nutzung-bevoelkerung
+
+---
+
+Ende der Datei: 27 von 27 Einträgen zum Thema Marktgröße. Letzter Eintrag: ki-nutzung-bevoelkerung.

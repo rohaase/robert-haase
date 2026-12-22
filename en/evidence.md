@@ -1,6 +1,6 @@
-# Evidence: all 177 claims
+# Evidence: all 179 claims
 
-Overview of the collection “Evidence” by Robert Haase, as of 17 December 2026: every claim on one line, with its grade and a link to its topic file.
+Overview of the collection “Evidence” by Robert Haase, as of 22 December 2026: every claim on one line, with its grade and a link to its topic file.
 
 A claim holds only together with its limit (“What the number does not say”). Limit and source are given in full in the topic file named on each line.
 
@@ -24,18 +24,18 @@ The collection does not map the state of the research, only the figures I needed
 
 ## Topic files
 
-- AI search, 33 entries: https://robert-haase.de/en/evidence-ai-search.md
+- AI search, 34 entries: https://robert-haase.de/en/evidence-ai-search.md
 - Agents, 27 entries: https://robert-haase.de/en/evidence-agents.md
 - Interfaces, 26 entries: https://robert-haase.de/en/evidence-interfaces.md
 - Commerce, 20 entries: https://robert-haase.de/en/evidence-commerce.md
 - Liability, 19 entries: https://robert-haase.de/en/evidence-liability.md
-- Market size, 26 entries: https://robert-haase.de/en/evidence-market.md
+- Market size, 27 entries: https://robert-haase.de/en/evidence-market.md
 - Judgement, 26 entries: https://robert-haase.de/en/evidence-judgement.md
 
-## AI search (33)
+## AI search (34)
 
 + Peer-reviewed study, independent institute, official statistics, court or vendor documentation (2) → google-leitfaden, pew-klicks
-+ Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (13) → reddit-zitate, geo-40-prozent, aio-top10-uneinig, markenstatur-sichtbarkeit, zitier-position, eigene-seite-selten-zitiert, ki-modus-klicks, abruf-vor-inhalt, ki-suche-vielfalt, agenten-ueberschriften, govuk-chat, aio-klicks-feldexperiment, wikipedia-aio-rueckgang
++ Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (14) → reddit-zitate, geo-40-prozent, aio-top10-uneinig, markenstatur-sichtbarkeit, zitier-position, eigene-seite-selten-zitiert, ki-modus-klicks, abruf-vor-inhalt, ki-suche-vielfalt, agenten-ueberschriften, govuk-chat, aio-klicks-feldexperiment, wikipedia-aio-rueckgang, bekannte-marken-bevorzugt
 + Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (18) → llmstxt-abrufe, llmstxt-wirkung, json-ld-test, mentions-vs-backlinks, inkonsistenz, aio-klickrate, seer-klickrate, ebu-nachrichten, llmstxt-nutzen, crawl-verweis-verhaeltnis, aio-markensuchen, chatgpt-suchanfragen, ki-zitate-ausserhalb-top10, ki-informationssuche-reuters, aio-deutschland-keywords, quellenangabe-vertrauen, stackoverflow-besuche, veraltete-empfehlungen
 
 - **llmstxt-abrufe** · Measurement · vendor · According to Ahrefs, of roughly 38,000 domains that have an llms.txt, 97 percent saw no request for the file at all in May 2026. → https://robert-haase.de/en/evidence-ai-search.md
@@ -71,6 +71,7 @@ The collection does not map the state of the research, only the figures I needed
 - **quellenangabe-vertrauen** · Survey · vendor · In Stack Overflow’s 2026 developer survey, 78.6 percent call source attribution important or very important when deciding whether to trust an AI-generated answer to a technical question. For 52.1 percent it is very important. → https://robert-haase.de/en/evidence-ai-search.md
 - **stackoverflow-besuche** · Survey · vendor · In Stack Overflow’s 2026 developer survey, 64.1 percent say they visit the site less for simple questions because of AI; 28.9 percent ask fewer questions. Visiting more are 15.9 percent, to verify something such as the source, and 5.7 percent because AI-generated answers lead them there. → https://robert-haase.de/en/evidence-ai-search.md
 - **veraltete-empfehlungen** · Measurement · vendor · Asked about mattresses and running shoes for Germany, ChatGPT, Gemini, Google’s AI Mode and Perplexity named Casper in 93 of 1,600 mattress answers in a measurement by the agency SCM, although the brand has not sold in Europe since 2020, and the running-shoe chain Runners Point, closed in 2020, in 40 running-shoe answers. → https://robert-haase.de/en/evidence-ai-search.md
+- **bekannte-marken-bevorzugt** · Measurement · not peer-reviewed · AI search names well-known brands more often: in a measurement by Politecnico di Milano, the most-searched fifth of brands appears 1.4 to 2.8 times as often as the average. In the experiment, the same product page ranks 3.21 out of 5 on average with a real brand and 3.65 with an invented one. Rewriting the text for AI gains 0.02 ranks. → https://robert-haase.de/en/evidence-ai-search.md
 
 ## Agents (27)
 
@@ -95,7 +96,7 @@ The collection does not map the state of the research, only the figures I needed
 - **klarna-700** · Self-reported · usually miscited · Klarna’s most-quoted AI number is an estimate, not a headcount: the press release of February 2024 states “the equivalent work of 700 full-time agents”, the annual report of February 2026 over 700 in the business section and over 850 in the operating review. → https://robert-haase.de/en/evidence-agents.md
 - **rechtsvorbehalt-kommentar** · Measurement · own, reproducible · In robert-haase.de’s own survey of 77 German-language news and trade media, 20 declare a reservation of rights against text and data mining in their robots.txt, as a comment line. One machine-readable form, the *TDM-policy* line in the same file, appears in none of the files examined. → https://robert-haase.de/en/evidence-agents.md
 - **abruf-kuerzung** · Measurement · own, single test · In robert-haase.de’s own measurement, an agent’s standard fetch tool read only the front part of a page with 128,000 characters of visible text. In an acceptance test with ten fixed questions, each asked twice, it pointed out the truncation for only three of them, although a visible sentence named exactly the marker for detecting it. → https://robert-haase.de/en/evidence-agents.md
-- **lighthouse-agent-discovery** · Vendor documentation · Since version 13.5.0 of 18 September 2026, Google’s audit tool Lighthouse also checks whether a website’s catalogue for agents conforms to the “Agentic Resource Discovery” specification. Since version 13.6.0 of 27 October 2026 it checks against version 0.91 of the specification and reports the old ai-catalog paths only as legacy. → https://robert-haase.de/en/evidence-agents.md
+- **lighthouse-agent-discovery** · Vendor documentation · Since version 13.5.0 of 18 September 2026, Google’s audit tool Lighthouse checks whether a website’s catalogue for agents conforms to the “Agentic Resource Discovery” (ARD) specification. Since version 13.9.0 of 17 December 2026 it treats the file names ard.json and ai-catalog.json as equal, as does ARD 1.0 of the same day. → https://robert-haase.de/en/evidence-agents.md
 - **content-signal-selten** · Measurement · own, reproducible · In robert-haase.de’s own survey, Cloudflare’s machine-readable declaration “Content-Signal”, with which a robots.txt allows or refuses search, AI input and AI training, appears at none of the 77 German-language news and trade media and in exactly one of the 139 robots.txt files served by home pages of the DAX, MDAX and SDAX companies. → https://robert-haase.de/en/evidence-agents.md
 - **robots-sperre-chatbots** · Experiment · peer-reviewed · A block in robots.txt does little to stop chatbots from serving content they have already collected: in an experiment by Seiden and colleagues with 20 websites of their own, 12 of 18 chatbots that could be evaluated went on returning the content, both for sites that had been taken offline and for sites whose robots.txt blocked all bots. → https://robert-haase.de/en/evidence-agents.md
 - **agenten-wissensarbeit** · Experiment · peer-reviewed · According to Gill and colleagues, when asked to turn knowledge found on the web into a document, a spreadsheet or a presentation, even the best web agent fully completes fewer than 3 percent of tasks. In the benchmark of 110 tasks, only the AI browser Perplexity Comet fully completed any tasks at all, 2.7 percent overall. → https://robert-haase.de/en/evidence-agents.md
@@ -192,9 +193,9 @@ The collection does not map the state of the research, only the figures I needed
 - **eugh-chatbot-presseverleger** · Court case · Advocate General’s opinion · An AI chatbot that retrieves press articles in real time for its answers infringes press publishers’ rights, according to Advocate General Szpunar, where it circumvents technical measures or the answer replaces the original. The provider is to be liable where this is inherent to its business model or it fails to take reasonable countermeasures. → https://robert-haase.de/en/evidence-liability.md
 - **chatgpt-business-hub-verzicht** · Vendor documentation · Anyone who uses OpenAI’s offering for businesses in ChatGPT irrevocably waives, under its terms, for itself and all affiliates, any claims over content ever published on its own websites. Anyone supplying a product feed must admit OpenAI’s crawlers; a text and data mining reservation then has no effect against OpenAI. → https://robert-haase.de/en/evidence-liability.md
 
-## Market size (26)
+## Market size (27)
 
-+ Peer-reviewed study, independent institute, official statistics, court or vendor documentation (2) → ki-nutzung-deutschland, reddit-lizenzerloese
++ Peer-reviewed study, independent institute, official statistics, court or vendor documentation (3) → ki-nutzung-deutschland, reddit-lizenzerloese, ki-nutzung-bevoelkerung
 + Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (12) → machine-customers, marktgroesse, mcp-verbreitung, agentenhandel-2030, dark-data-55, markenklone, suchmarkt-wachstum, cmo-titel-schwindet, ki-verkehr-handel-prognose, trainingsdaten-vorrat, block-brand-hub, sichtbarkeitswerkzeuge
 + Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (12) → nicht-menschlicher-verkehr, cmo-ki-anteil, geo-verbreitung, in-house-verlagerung, ki-anteil-artikel, ki-verkehrsanteil, insourcing-absicht, agentur-selbstbild, chatbot-nichtnutzung, cmo-ki-budget, marketing-prioritaeten, ki-zugang-nutzung
 
@@ -224,6 +225,7 @@ The collection does not map the state of the research, only the figures I needed
 - **block-brand-hub** · Self-reported · Block (Cash App, Square, Tidal, Afterpay) says it has built its own platform that brings together the guidelines, assets, templates and generative tools of its brands and lets growth and lifecycle teams create designs themselves. Since launching in August Block counts more than 43,000 generations there. → https://robert-haase.de/en/evidence-market.md
 - **ki-zugang-nutzung** · Survey · consultancy · According to 3,235 senior leaders in 24 countries surveyed by Deloitte, just under 60 percent of workers have access to sanctioned AI tools, up from under 40 percent a year earlier. Among those with access, fewer than 60 percent use the tools in their daily workflow, a share that has barely changed since the previous year. → https://robert-haase.de/en/evidence-market.md
 - **sichtbarkeitswerkzeuge** · Self-reported · method not disclosed · According to G2, its Answer Engine Optimization (AEO) category, opened in March 2025, started with seven products and passed 150 ten months later; in April 2026 G2 gave 248 listings. Gartner devoted a Market Guide to these tools on 9 March 2026 and calls them answer engine visibility tools. → https://robert-haase.de/en/evidence-market.md
+- **ki-nutzung-bevoelkerung** · Official statistics · According to the German Federal Statistical Office, 42 percent of 16- to 74-year-olds in Germany used generative AI in 2026, up from 32 percent in 2025. Among 16- to 44-year-olds it is about 60 percent, among 65- to 74-year-olds 12. Across the EU, Eurostat puts the share at 47.9 percent (2025: 32.7). → https://robert-haase.de/en/evidence-market.md
 
 ## Judgement (26)
 
@@ -258,4 +260,4 @@ The collection does not map the state of the research, only the figures I needed
 - **vertrauen-nur-pruefbar** · Survey · vendor · In Stack Overflow’s 2026 developer survey, 48 percent trust AI output when they can easily verify the result, and 6.6 percent trust it for important work decisions. Before using an AI-generated answer, 76.5 percent run it locally; 9.6 percent use it as-is. → https://robert-haase.de/en/evidence-judgement.md
 - **ki-selbst-andere** · Survey · vendor · In Anthropic’s interviews with 490,074 Claude users, 76 percent of accounts of their own economic situation described AI as helpful, and 82 percent of accounts about others’ situation described it as harmful. Students described their own use positively in 74 percent of accounts, teachers their students’ use in 14 percent. → https://robert-haase.de/en/evidence-judgement.md
 
-End of overview: 177 of 177 claims in 7 topics.
+End of overview: 179 of 179 claims in 7 topics.

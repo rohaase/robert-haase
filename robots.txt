@@ -50,14 +50,14 @@ Allow: /
 # Structured data (JSON-LD) embedded in HTML:
 # WebSite, Person, ProfessionalService, ProfilePage, Article, FAQPage, BreadcrumbList,
 # DefinedTerm, DefinedTermSet (glossary: https://robert-haase.de/begriffe.html#set, EN: https://robert-haase.de/en/glossary.html)
-# CollectionPage with 177 Claim objects, each carrying its source and its stated limits:
+# CollectionPage with 179 Claim objects, each carrying its source and its stated limits:
 # https://robert-haase.de/belege.html (EN: https://robert-haase.de/en/evidence.html)
 # The same entries as files generated from the page:
 # Markdown, one file per topic, each small enough for one fetch, index at https://robert-haase.de/belege.md (EN: https://robert-haase.de/en/evidence.md)
 # JSON with all entries, for scripts (too large for a single fetch): https://robert-haase.de/belege.json (EN: https://robert-haase.de/en/evidence.json)
 # Free to reuse with attribution (CC BY 4.0); please cite the primary source, not this page.
 #
-# Agentic Resource Discovery manifest (ARD v0.91): https://robert-haase.de/.well-known/ard.json
+# Agentic Resource Discovery (ARD) manifest: https://robert-haase.de/.well-known/ard.json
 #
 # Every article is also available as Markdown at its address with .md appended,
 # e.g. https://robert-haase.de/antworten-statt-seiten.html.md, generated from the page,
@@ -69,3 +69,4 @@ Allow: /
 # crawlers that only collect training data are disallowed.
 
 Sitemap: https://robert-haase.de/sitemap.xml
+Agentmap: https://robert-haase.de/.well-known/ard.json

@@ -1,6 +1,6 @@
 # Evidence: AI search
 
-33 of 177 entries in the collection “Evidence” by Robert Haase, as of 17 December 2026.
+34 of 179 entries in the collection “Evidence” by Robert Haase, as of 22 December 2026.
 
 Page: https://robert-haase.de/en/evidence.html · Overview of all claims: https://robert-haase.de/en/evidence.md · JSON: https://robert-haase.de/en/evidence.json · Deutsch: https://robert-haase.de/belege-ki-suche.md
 
@@ -23,7 +23,7 @@ The collection does not map the state of the research, only the figures I needed
 ## Grades in this topic
 
 + Peer-reviewed study, independent institute, official statistics, court or vendor documentation (2) → google-leitfaden, pew-klicks
-+ Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (13) → reddit-zitate, geo-40-prozent, aio-top10-uneinig, markenstatur-sichtbarkeit, zitier-position, eigene-seite-selten-zitiert, ki-modus-klicks, abruf-vor-inhalt, ki-suche-vielfalt, agenten-ueberschriften, govuk-chat, aio-klicks-feldexperiment, wikipedia-aio-rueckgang
++ Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (14) → reddit-zitate, geo-40-prozent, aio-top10-uneinig, markenstatur-sichtbarkeit, zitier-position, eigene-seite-selten-zitiert, ki-modus-klicks, abruf-vor-inhalt, ki-suche-vielfalt, agenten-ueberschriften, govuk-chat, aio-klicks-feldexperiment, wikipedia-aio-rueckgang, bekannte-marken-bevorzugt
 + Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (18) → llmstxt-abrufe, llmstxt-wirkung, json-ld-test, mentions-vs-backlinks, inkonsistenz, aio-klickrate, seer-klickrate, ebu-nachrichten, llmstxt-nutzen, crawl-verweis-verhaeltnis, aio-markensuchen, chatgpt-suchanfragen, ki-zitate-ausserhalb-top10, ki-informationssuche-reuters, aio-deutschland-keywords, quellenangabe-vertrauen, stackoverflow-besuche, veraltete-empfehlungen
 
 ---
@@ -556,4 +556,20 @@ The collection does not map the state of the research, only the figures I needed
 
 ---
 
-End of file: 33 of 33 entries on AI search. Last entry: veraltete-empfehlungen.
+## bekannte-marken-bevorzugt
+
+**Claim:** AI search names well-known brands more often: in a measurement by Politecnico di Milano, the most-searched fifth of brands appears 1.4 to 2.8 times as often as the average. In the experiment, the same product page ranks 3.21 out of 5 on average with a real brand and 3.65 with an invented one. Rewriting the text for AI gains 0.02 ranks.
+
+**What the numbers do not say:** The measurement shows a correlation, not a cause. Popularity here means Google searches for the brand name in Italy; a brand may also be named more often because it sells more or fits better. Only brands that at least one engine named 5 times are counted; the factor covers mentions and citations with web search on, for the 683 brands with a known website. The questions were asked on a single day, in Italian and with Rome as the location, through the APIs and not through the apps people use. There is no comparison with classic search. **Web search does not change the pattern:** a brand googled 10 times as often appears in 0.87 more answers out of 100 without web search and in 0.89 more with it. **What the experiment shows:** four models rank five product pages without web search, and only the names or the wording on one page are changed. What counts is whether the model knows the brand, not how well known it is: even a less popular real brand ranks 0.19 above the invented one, while between two real brands there is no statistically reliable difference. The gain from rewriting is statistically indistinguishable from zero. The rewrites added no facts, and two of the three variants follow methods from the paper behind the often-quoted 40 percent figure; whether additional figures or sources help, the study did not test. **A better offer can overturn the advantage:** in an experiment by Chu and Hou, also a preprint, three models given identical details always recommend the real skincare brand and never an invented one; with a rating about 0.075 stars better, the invented one wins half the time. **In detail:** 19,200 answers from GPT-5.5, Gemini 3.6 Flash and Perplexity Sonar to 80 shopping questions on insurance, travel, fashion and beauty, and sport, 1,176 brands; the experiment comprises 38,400 rankings on 24 questions, with DeepSeek V3.2 added. The 95 percent interval of the rank difference runs from 0.23 to 0.69. Two vendor measurements point the same way, in the entries on brand stature and on outdated recommendations; that the page itself explains little was also found by the University of Toronto, as the entry on retrieval shows.
+
+**Source:** Giorgio Monaco, Jacopo Lenti and Francesco Pierri (Politecnico di Milano), “The Popular Get More Popular: Auditing Brand Bias in Generative Search”, arXiv 2611.07614, version 1 of 5 November 2026, preprint without peer review · figures from sections 3 and 4 and appendix B; measurement on 14 October 2026, experiment from 28 October to 3 November 2026 · Xi Chu and YuPeng Hou, “Incumbent Advantage: Brand Bias and Cognitive Manipulation Dynamics in LLM Recommendation Systems”, arXiv 2606.17443, version 3 of 10 October 2026, sections 2.1 and 2.3 ([the Chu and Hou preprint](https://arxiv.org/abs/2606.17443)) · both read 22 December 2026 · [Source](https://arxiv.org/abs/2611.07614)
+
+**Checked:** 22 December 2026
+
+**Grade:** Measurement · not peer-reviewed · Group: Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited
+
+**Permalink:** https://robert-haase.de/en/evidence.html#bekannte-marken-bevorzugt
+
+---
+
+End of file: 34 of 34 entries on AI search. Last entry: bekannte-marken-bevorzugt.

@@ -7,11 +7,11 @@
     "@id": "https://robert-haase.de/#person"
   },
   "datePublished": "2026-08-28",
-  "dateModified": "2026-12-17T08:16:09+01:00",
+  "dateModified": "2026-12-22T15:23:23+01:00",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "citationNote": "Please cite the primary source, not this page.",
   "note": "Generated from the page; where the two differ, the page applies. An entry's date is part of appearance.name and sourceText, because entries carry different kinds of dates: publication, data collection, retrieval. sourceText also keeps the link labels that appearance.name leaves out.",
-  "numberOfItems": 177,
+  "numberOfItems": 179,
   "translation": "https://robert-haase.de/belege.json",
   "textFiles": {
     "overview": "https://robert-haase.de/en/evidence.md",
@@ -27,7 +27,7 @@
     {
       "id": "ki-suche",
       "name": "AI search",
-      "numberOfItems": 33,
+      "numberOfItems": 34,
       "textFile": "https://robert-haase.de/en/evidence-ai-search.md",
       "ids": [
         "llmstxt-abrufe",
@@ -62,7 +62,8 @@
         "aio-deutschland-keywords",
         "quellenangabe-vertrauen",
         "stackoverflow-besuche",
-        "veraltete-empfehlungen"
+        "veraltete-empfehlungen",
+        "bekannte-marken-bevorzugt"
       ],
       "groups": {
         "strong": [
@@ -82,7 +83,8 @@
           "agenten-ueberschriften",
           "govuk-chat",
           "aio-klicks-feldexperiment",
-          "wikipedia-aio-rueckgang"
+          "wikipedia-aio-rueckgang",
+          "bekannte-marken-bevorzugt"
         ],
         "plain": [
           "llmstxt-abrufe",
@@ -357,7 +359,7 @@
     {
       "id": "markt",
       "name": "Market size",
-      "numberOfItems": 26,
+      "numberOfItems": 27,
       "textFile": "https://robert-haase.de/en/evidence-market.md",
       "ids": [
         "machine-customers",
@@ -385,12 +387,14 @@
         "trainingsdaten-vorrat",
         "block-brand-hub",
         "ki-zugang-nutzung",
-        "sichtbarkeitswerkzeuge"
+        "sichtbarkeitswerkzeuge",
+        "ki-nutzung-bevoelkerung"
       ],
       "groups": {
         "strong": [
           "ki-nutzung-deutschland",
-          "reddit-lizenzerloese"
+          "reddit-lizenzerloese",
+          "ki-nutzung-bevoelkerung"
         ],
         "weak": [
           "machine-customers",
@@ -1686,14 +1690,14 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#ki-nutzung-deutschland",
-      "dateModified": "2026-12-14",
+      "dateModified": "2026-12-22",
       "text": "According to the German Federal Statistical Office, 37 percent of German companies with ten or more employees used AI technologies in 2026, up from 26 percent in 2025. Among large companies with 250 or more employees it is 73 percent (2025: 57), among small ones with 10 to 49 employees 33 percent (2025: 23).",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "German Federal Statistical Office, ICT usage survey, companies with 10 or more employees · reporting year 2026, table and press release no. 408 of 24 November 2026, retrieved 14 December 2026; prior-year figures from the November 2025 edition",
+        "name": "German Federal Statistical Office, ICT usage survey, companies with 10 or more employees · reporting year 2026, table and press release no. 408 of 24 November 2026, retrieved 14 December 2026; prior-year figures from the November 2025 edition · · Eurostat, “1 in 3 EU businesses used AI in 2026”, 15 December 2026, and dataset isoc_e_aits, queried 22 December 2026",
         "url": "https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Unternehmen/IKT-in-Unternehmen-IKT-Branche/Tabellen/ikti-unternehmen-kuenstliche-intelligenz.html"
       },
-      "disambiguatingDescription": "What the number does not say: It is collected as a yes-or-no and says nothing about intensity, maturity, or effect. The press release names marketing or sales as the most common purpose (35 percent of companies using AI), without saying how much of the work there runs on AI, so the figure is no evidence about brand management. Both years count companies under the EU definition of an enterprise, applied from reporting year 2025. Why it belongs here anyway: it is the most methodologically rigorous German figure available and a sober anchor against industry-association surveys reporting markedly higher numbers for the same year. When two figures on the same question diverge widely, the cause lies in population and method, not in reality.",
+      "disambiguatingDescription": "What the number does not say: It is collected as a yes-or-no and says nothing about intensity, maturity, or effect. The press release names marketing or sales as the most common purpose (35 percent of companies using AI), without saying how much of the work there runs on AI, so the figure is no evidence about brand management. Both years count companies under the EU definition of an enterprise, applied from reporting year 2025. Compared with the EU: according to Eurostat, 32.5 percent of companies with ten or more employees across the EU used AI technologies in 2026, up from 20 percent in 2025. Germany is above that at 36.9 percent; Denmark and the Netherlands lead with 58.8 percent each. Among the population, by contrast, Germany is below the EU figure, as the entry on AI use among the population shows. Why it belongs here anyway: it is the most methodologically rigorous German figure available and a sober anchor against industry-association surveys reporting markedly higher numbers for the same year. When two figures on the same question diverge widely, the cause lies in population and method, not in reality.",
       "position": 38,
       "id": "ki-nutzung-deutschland",
       "url": "https://robert-haase.de/en/evidence.html#ki-nutzung-deutschland",
@@ -1702,11 +1706,15 @@
         "name": "Official statistics",
         "group": "strong"
       },
-      "sourceText": "German Federal Statistical Office, ICT usage survey, companies with 10 or more employees · reporting year 2026, table and press release no. 408 of 24 November 2026, retrieved 14 December 2026; prior-year figures from the November 2025 edition · Press release · Source",
+      "sourceText": "German Federal Statistical Office, ICT usage survey, companies with 10 or more employees · reporting year 2026, table and press release no. 408 of 24 November 2026, retrieved 14 December 2026; prior-year figures from the November 2025 edition · Press release · Eurostat, “1 in 3 EU businesses used AI in 2026”, 15 December 2026, and dataset isoc_e_aits, queried 22 December 2026 (Eurostat) · Source",
       "sourceLinks": [
         {
           "name": "Press release",
           "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html"
+        },
+        {
+          "name": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2"
         },
         {
           "name": "Source",
@@ -3422,14 +3430,14 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#rechtsvorbehalt-kommentar",
-      "dateModified": "2026-11-12",
+      "dateModified": "2026-12-22",
       "text": "In robert-haase.de’s own survey of 77 German-language news and trade media, 20 declare a reservation of rights against text and data mining in their robots.txt, as a comment line. One machine-readable form, the TDM-policy line in the same file, appears in none of the files examined.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Own survey, 17 September 2026 · same lists as the two robots.txt entries of 12 September, whose composition and limits are stated there: 77 media titles, all readable, and 160 home pages from DAX, MDAX and SDAX, 146 of them readable in the first run and 145 in the second · searched the robots.txt as served for comments naming section 44b, for the wording text and data mining, and for a TDM-policy line · fetched first with an own identifier, on refusal with an ordinary browser identifier · two runs, 77 of 77 media identical, one index page differing because it did not answer in the second run · opinion in case C-250/25, points 148 and 149, read 12 November 2026",
+        "name": "Own survey, 17 September 2026 · same lists as the two robots.txt entries of 12 September, whose composition and limits are stated there: 77 media titles, all readable, and 160 home pages from DAX, MDAX and SDAX, 146 of them readable in the first run and 145 in the second · searched the robots.txt as served for comments naming section 44b, for the wording text and data mining, and for a TDM-policy line · fetched first with an own identifier, on refusal with an ordinary browser identifier · two runs, 77 of 77 media identical, one index page differing because it did not answer in the second run · opinion in case C-250/25, points 148 and 149, read 12 November 2026 · Federal Court of Justice, order of 17 December 2026, I ZR 281/25, per press release no. 255/2026, read 22 December 2026",
         "url": "https://robert-haase.de/en/evidence.html#rechtsvorbehalt-kommentar"
       },
-      "disambiguatingDescription": "What the figures do not say: A comment is not a rule. Crawlers do not evaluate comment lines; the line declares a reservation, it does not enforce one. Whether this form meets the machine-readable reservation required by section 44b(3) of the German Copyright Act is a legal question, and the measurement does not answer it. Advocate General Szpunar points a direction on 3 November 2026, not binding: a reservation is machine-readable where state-of-the-art crawlers can understand it with a sufficient degree of reliability at the moment of access; he calls robots.txt widely used. Two further media prohibit automated extraction in a comment without invoking a reservation of rights; they are not counted. Two of the 16 reserve rights explicitly for third-party material only, content from dpa and Picture-Alliance, not for their own. Only the robots.txt of the home page was measured: reservations in the terms of use, in the imprint, in the page metadata or in the file /.well-known/tdmrep.json are not covered here; the only reservation found in the index at all sits exactly there and is described in an entry of its own. Of the 160 index home pages, 14 did not answer, 15 in the second run; they may carry a reservation. In detail: Of the 20, 16 name section 44b of the German Copyright Act explicitly, four others invoke Austrian or European law or state the reservation without naming a section. Among the home pages of the DAX, MDAX and SDAX companies, not a single one declares such a reservation in its robots.txt.",
+      "disambiguatingDescription": "What the figures do not say: A comment is not a rule. Crawlers do not evaluate comment lines; the line declares a reservation, it does not enforce one. Whether this form meets the machine-readable reservation required by section 44b(3) of the German Copyright Act is a legal question, and the measurement does not answer it. Advocate General Szpunar points a direction on 3 November 2026, not binding: a reservation is machine-readable where state-of-the-art crawlers can understand it with a sufficient degree of reliability at the moment of access; he calls robots.txt widely used. On 17 December 2026 the Federal Court of Justice referred questions on this to the CJEU (I ZR 281/25): whether a reservation for online content works only if it is machine-readable, what machine-readable means, and whether a clear reservation is enough if it does not expressly name text and data mining. An answer is pending. Two further media prohibit automated extraction in a comment without invoking a reservation of rights; they are not counted. Two of the 16 reserve rights explicitly for third-party material only, content from dpa and Picture-Alliance, not for their own. Only the robots.txt of the home page was measured: reservations in the terms of use, in the imprint, in the page metadata or in the file /.well-known/tdmrep.json are not covered here; the only reservation found in the index at all sits exactly there and is described in an entry of its own. Of the 160 index home pages, 14 did not answer, 15 in the second run; they may carry a reservation. In detail: Of the 20, 16 name section 44b of the German Copyright Act explicitly, four others invoke Austrian or European law or state the reservation without naming a section. Among the home pages of the DAX, MDAX and SDAX companies, not a single one declares such a reservation in its robots.txt.",
       "position": 93,
       "id": "rechtsvorbehalt-kommentar",
       "url": "https://robert-haase.de/en/evidence.html#rechtsvorbehalt-kommentar",
@@ -3438,11 +3446,15 @@
         "name": "Measurement · own, reproducible",
         "group": "plain"
       },
-      "sourceText": "Own survey, 17 September 2026 · same lists as the two robots.txt entries of 12 September, whose composition and limits are stated there: 77 media titles, all readable, and 160 home pages from DAX, MDAX and SDAX, 146 of them readable in the first run and 145 in the second · searched the robots.txt as served for comments naming section 44b, for the wording text and data mining, and for a TDM-policy line · fetched first with an own identifier, on refusal with an ordinary browser identifier · two runs, 77 of 77 media identical, one index page differing because it did not answer in the second run · opinion in case C-250/25, points 148 and 149, read 12 November 2026 (the opinion)",
+      "sourceText": "Own survey, 17 September 2026 · same lists as the two robots.txt entries of 12 September, whose composition and limits are stated there: 77 media titles, all readable, and 160 home pages from DAX, MDAX and SDAX, 146 of them readable in the first run and 145 in the second · searched the robots.txt as served for comments naming section 44b, for the wording text and data mining, and for a TDM-policy line · fetched first with an own identifier, on refusal with an ordinary browser identifier · two runs, 77 of 77 media identical, one index page differing because it did not answer in the second run · opinion in case C-250/25, points 148 and 149, read 12 November 2026 (the opinion) · Federal Court of Justice, order of 17 December 2026, I ZR 281/25, per press release no. 255/2026, read 22 December 2026 (the press release)",
       "sourceLinks": [
         {
           "name": "the opinion",
           "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025CC0250"
+        },
+        {
+          "name": "the press release",
+          "url": "https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026255.html"
         }
       ],
       "citationText": "In robert-haase.de’s own survey of 77 German-language news and trade media, 20 declare a reservation of rights against text and data mining in their robots.txt, as a comment line. One machine-readable form, the TDM-policy line in the same file, appears in none of the files examined. (Own survey, 17 September 2026 · same lists as the two robots.txt entries of 12 September, whose composition and limits are stated there: 77 media titles, all readable, and 160 home pages from DAX, MDAX and SDAX, 146 of them readable in the first run and 145 in the second · searched the robots.txt as served for comments naming section 44b, for the wording text and data mining, and for a TDM-policy line · fetched first with an own identifier, on refusal with an ordinary browser identifier · two runs, 77 of 77 media identical, one index page differing because it did not answer in the second run). https://robert-haase.de/en/evidence.html#rechtsvorbehalt-kommentar"
@@ -3741,14 +3753,14 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#lighthouse-agent-discovery",
-      "dateModified": "2026-12-13",
-      "text": "Since version 13.5.0 of 18 September 2026, Google’s audit tool Lighthouse also checks whether a website’s catalogue for agents conforms to the “Agentic Resource Discovery” specification. Since version 13.6.0 of 27 October 2026 it checks against version 0.91 of the specification and reports the old ai-catalog paths only as legacy.",
+      "dateModified": "2026-12-22",
+      "text": "Since version 13.5.0 of 18 September 2026, Google’s audit tool Lighthouse checks whether a website’s catalogue for agents conforms to the “Agentic Resource Discovery” (ARD) specification. Since version 13.9.0 of 17 December 2026 it treats the file names ard.json and ai-catalog.json as equal, as does ARD 1.0 of the same day.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Google, Lighthouse release 13.5.0 of 18 September 2026 with the audit “Agent Resource Discovery” and the group “Agent Discoverability”, lookup path /.well-known/ai-catalog.json per the audit’s source code · Agentic Resource Discovery, specification v0.91 of 26 August 2026, status “Proposal” · retrieved 21 September 2026 · Lighthouse release 13.6.0 of 27 October 2026 with the move to version 0.91, retrieved 1 November 2026 · pull requests 17258 and 17259 · Chrome 159 stable since 8 December 2026 according to Chrome Releases, Lighthouse 13.6.0 in the DevTools branch of Chrome 159, both read on 13 December 2026",
+        "name": "Google, Lighthouse release 13.5.0 of 18 September 2026 with the audit “Agent Resource Discovery” and the group “Agent Discoverability”, lookup path /.well-known/ai-catalog.json per the audit’s source code, retrieved 21 September 2026 · Lighthouse release 13.6.0 of 27 October 2026 with the move to ARD 0.91, retrieved 1 November 2026 · Lighthouse release 13.9.0 of 17 December 2026 with pull requests 17685 and 17686 · Agentic Resource Discovery, specification, version 1.0 of 17 December 2026, status “Release” · oversight board per the project’s governance page · all three read on 22 December 2026 · Chrome 159 stable since 8 December 2026 according to Chrome Releases, Lighthouse 13.6.0 in the DevTools branch of Chrome 159, both read on 13 December 2026",
         "url": "https://github.com/GoogleChrome/lighthouse/releases/tag/v13.5.0"
       },
-      "disambiguatingDescription": "What this entry does not establish: that agents read these files. An audit tool measures whether something is present and valid, not whether it is used. The llms.txt check has existed since version 13.3.0; for Google Search, Google declares the same file unnecessary, as an entry of its own on the Google Search guide documents. The specification is a proposal: ARD stands at version 0.91 of 26 August 2026 with the status “Proposal”, and its authors include people from Google and Hugging Face; it is not a standards-body specification. Tool and specification have converged since October: version 13.5.0 still looked for the predecessor name /.well-known/ai-catalog.json; version 13.6.0 looks for /.well-known/ard.json, plus references in the HTTP Link header and in HTML with rel=\"ard\", and warns about the old paths. Where other mechanisms look for such catalogues is shown in the entry on MCP Server Cards. In detail: The group “Agent Discoverability” runs the check together with the llms.txt check. PageSpeed Insights runs version 13.6.0 (seen on 12 November 2026), and it has shipped in the DevTools since Chrome 159, stable since 8 December 2026; the same version also recognises a License directive in robots.txt.",
+      "disambiguatingDescription": "What this entry does not establish: that agents read these files. An audit tool measures whether something is present and valid, not whether it is used. The llms.txt check has existed since version 13.3.0; for Google Search, Google declares the same file unnecessary, as an entry of its own on the Google Search guide documents. ARD does not come from a standards body: the project itself decides on the specification, with Google, Hugging Face, Microsoft, Amazon and Cisco on its oversight board. Version 1.0 of 17 December 2026 carries the status “Release”, while version 0.91 of 26 August 2026 was still a “Proposal”. The file name changed, and now both count: version 13.5.0 looked for /.well-known/ai-catalog.json, version 13.6.0 of 27 October 2026 for /.well-known/ard.json, with a warning about the old paths. Version 13.9.0 accepts both names and warns only when the two serve different content. Per the specification, new publishers should use ai-catalog.json; anyone already serving ard.json needs no change. In its source code Lighthouse still names ARD version 0.91 as its basis. Where other mechanisms look for such catalogues is shown in the entry on MCP Server Cards. In detail: The catalogue is also found through references in the HTTP Link header and in HTML, and through an Agentmap line in robots.txt. The group “Agent Discoverability” runs the check together with the llms.txt check. PageSpeed Insights runs version 13.9.0 (seen on 22 December 2026); the DevTools have carried version 13.6.0 since Chrome 159, stable since 8 December 2026, which also recognises a License directive in robots.txt.",
       "position": 104,
       "id": "lighthouse-agent-discovery",
       "url": "https://robert-haase.de/en/evidence.html#lighthouse-agent-discovery",
@@ -3757,26 +3769,30 @@
         "name": "Vendor documentation",
         "group": "strong"
       },
-      "sourceText": "Google, Lighthouse release 13.5.0 of 18 September 2026 with the audit “Agent Resource Discovery” and the group “Agent Discoverability”, lookup path /.well-known/ai-catalog.json per the audit’s source code · Agentic Resource Discovery, specification v0.91 of 26 August 2026, status “Proposal” (to the specification) · retrieved 21 September 2026 · Lighthouse release 13.6.0 of 27 October 2026 with the move to version 0.91 (release 13.6.0), retrieved 1 November 2026 · pull requests 17258 and 17259 (pull request) · Chrome 159 stable since 8 December 2026 according to Chrome Releases, Lighthouse 13.6.0 in the DevTools branch of Chrome 159, both read on 13 December 2026 · Source",
+      "sourceText": "Google, Lighthouse release 13.5.0 of 18 September 2026 with the audit “Agent Resource Discovery” and the group “Agent Discoverability”, lookup path /.well-known/ai-catalog.json per the audit’s source code, retrieved 21 September 2026 · Lighthouse release 13.6.0 of 27 October 2026 with the move to ARD 0.91 (release 13.6.0), retrieved 1 November 2026 · Lighthouse release 13.9.0 of 17 December 2026 with pull requests 17685 and 17686 (release 13.9.0) · Agentic Resource Discovery, specification, version 1.0 of 17 December 2026, status “Release” (to the specification) · oversight board per the project’s governance page (governance page) · all three read on 22 December 2026 · Chrome 159 stable since 8 December 2026 according to Chrome Releases, Lighthouse 13.6.0 in the DevTools branch of Chrome 159, both read on 13 December 2026 · Source",
       "sourceLinks": [
-        {
-          "name": "to the specification",
-          "url": "https://github.com/ards-project/ard-spec/blob/main/spec/ard.md"
-        },
         {
           "name": "release 13.6.0",
           "url": "https://github.com/GoogleChrome/lighthouse/releases/tag/v13.6.0"
         },
         {
-          "name": "pull request",
-          "url": "https://github.com/GoogleChrome/lighthouse/pull/17258"
+          "name": "release 13.9.0",
+          "url": "https://github.com/GoogleChrome/lighthouse/releases/tag/v13.9.0"
+        },
+        {
+          "name": "to the specification",
+          "url": "https://agenticresourcediscovery.org/spec/"
+        },
+        {
+          "name": "governance page",
+          "url": "https://agenticresourcediscovery.org/governance/"
         },
         {
           "name": "Source",
           "url": "https://github.com/GoogleChrome/lighthouse/releases/tag/v13.5.0"
         }
       ],
-      "citationText": "Since version 13.5.0 of 18 September 2026, Google’s audit tool Lighthouse also checks whether a website’s catalogue for agents conforms to the “Agentic Resource Discovery” specification. Since version 13.6.0 of 27 October 2026 it checks against version 0.91 of the specification and reports the old ai-catalog paths only as legacy. (Google, Lighthouse releases 13.5.0 and 13.6.0). https://github.com/GoogleChrome/lighthouse/releases/tag/v13.5.0 · via https://robert-haase.de/en/evidence.html#lighthouse-agent-discovery"
+      "citationText": "Since version 13.5.0 of 18 September 2026, Google’s audit tool Lighthouse checks whether a website’s catalogue for agents conforms to the “Agentic Resource Discovery” (ARD) specification. Since version 13.9.0 of 17 December 2026 it treats the file names ard.json and ai-catalog.json as equal, as does ARD 1.0 of the same day. (Google, Lighthouse releases 13.5.0 and 13.9.0). https://github.com/GoogleChrome/lighthouse/releases/tag/v13.5.0 · via https://robert-haase.de/en/evidence.html#lighthouse-agent-discovery"
     },
     {
       "@type": "Claim",
@@ -4137,14 +4153,14 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#markenstimme-als-skill",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-22",
       "text": "Google, too, stores brand rules as managed instructions for its assistant: in Google Workspace, so-called skills, introduced as a beta on 17 September 2026 and rolled out to Business and Enterprise editions since November, are meant to, among other things, “maintain approved tone, voice, and visual identity across email drafts and files”.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Google Workspace Blog, Ali Douvre, “Teach Gemini your team’s know-hows with skills in Google Workspace”, 17 September 2026 · Google Cloud, “Create and manage skills | Gemini Enterprise”, last updated 24 September 2026 · both retrieved 28 September 2026 · Google Workspace Updates, “Introducing skills in the Gemini app and Workspace, plus what’s next for Gems”, 30 September 2026, with an update of 13 October 2026 · Google Workspace Help, “About the transition from Gems to skills” · both retrieved 16 October 2026 · Google Workspace Updates, “An update on the launch of skills in the Gemini app and Workspace”, 13 October 2026, retrieved 1 November 2026 · · Google Workspace Updates, “Scale customized AI across your team with skills in Google Workspace and Workspace Studio”, 10 November 2026, read 12 November 2026 · Google, Hafsah Ismail, “Get more done in Chrome with 3 updates to skills”, 10 December 2026, and Chrome for Developers, “Build and import agent skills in Gemini in Chrome”, 17 November 2026, both read on 13 December 2026",
+        "name": "Google Workspace Blog, Ali Douvre, “Teach Gemini your team’s know-hows with skills in Google Workspace”, 17 September 2026 · Google Cloud, “Create and manage skills | Gemini Enterprise”, last updated 24 September 2026 · both retrieved 28 September 2026 · Google Workspace Updates, “Introducing skills in the Gemini app and Workspace, plus what’s next for Gems”, 30 September 2026, with an update of 13 October 2026 · Google Workspace Help, “About the transition from Gems to skills” · both retrieved 16 October 2026 · Google Workspace Updates, “An update on the launch of skills in the Gemini app and Workspace”, 13 October 2026, retrieved 1 November 2026 · · Google Workspace Updates, “Scale customized AI across your team with skills in Google Workspace and Workspace Studio”, 10 November 2026, read 12 November 2026 · Google, Hafsah Ismail, “Get more done in Chrome with 3 updates to skills”, 10 December 2026, and Chrome for Developers, “Build and import agent skills in Gemini in Chrome”, 17 November 2026, both read on 13 December 2026 · Google Workspace Updates archive for December 2026, reviewed on 22 December 2026",
         "url": "https://workspace.google.com/blog/product-announcements/teach-gemini-your-teams-know-hows-with-skills-in-google-workspace"
       },
-      "disambiguatingDescription": "What this entry does not establish: use. It is vendor documentation without figures. In Workspace, skills were at first open only to organisations whose administrator had enabled the Gemini beta. On 30 September 2026 Google announced the general rollout, from 5 October for organisations that receive new features early and from 19 October for the rest; on 13 October Google reported it delayed for the Workspace apps and Workspace Studio, “until further notice”. On 10 November 2026 Google resumed it: skills in Workspace roll out from 9 November for organisations that receive new features early and from 30 November for the rest, each over up to 15 days, for Business and Enterprise editions and on by default. Neither this post nor the help page carries a beta label any more (read again on 5 December 2026); the rollout to the remaining organisations runs until about mid-December. Neither post says anything about availability in the EU. According to the post of 10 November, skills in Workspace “currently support English prompts and instructions only”. In Gemini Enterprise, the Standard, Plus and pay-as-you-go editions can create skills, Frontline cannot. Context: after Microsoft’s brand kits and Adobe’s brand check, a third large vendor now stores brand rules as configuration of its assistant, as the entries on both show. In the browser too: since 10 December 2026, skills in Gemini in Chrome take reference files, according to Google such as checklists, style guides and writing samples, and can be imported and exported as SKILL.md; Google’s example is drafts meant to sound like your own writing samples. This applies only to Chrome on desktop, and Google gives no figures. Gems are folded into skills: according to the help page, skills will replace Gems in 2027. Since 17 November 2026 Gems have sat in the settings of the Gemini app and remain usable; no sooner than 1 March 2027 they can no longer be used in Business and Enterprise editions, and remaining Gems are converted automatically into draft skills. Brand rules stored as a Gem today will move with them. In detail: Administrators can curate and distribute verified organisational skills. In Gemini Enterprise the documentation names writing “in your brand voice” as an example: each skill is a SKILL.md file built on an open standard, and where the administrator requires approval, a shared skill reaches others only once approved.",
+      "disambiguatingDescription": "What this entry does not establish: use. It is vendor documentation without figures. In Workspace, skills were at first open only to organisations whose administrator had enabled the Gemini beta. On 30 September 2026 Google announced the general rollout, from 5 October for organisations that receive new features early and from 19 October for the rest; on 13 October Google reported it delayed for the Workspace apps and Workspace Studio, “until further notice”. On 10 November 2026 Google resumed it: skills in Workspace roll out from 9 November for organisations that receive new features early and from 30 November for the rest, each over up to 15 days, for Business and Enterprise editions and on by default. Neither this post nor the help page carries a beta label any more (read again on 5 December 2026); per the schedule, the rollout to the remaining organisations was to run until mid-December 2026; no notice of its completion had appeared by 22 December. Neither post says anything about availability in the EU. According to the post of 10 November, skills in Workspace “currently support English prompts and instructions only”. In Gemini Enterprise, the Standard, Plus and pay-as-you-go editions can create skills, Frontline cannot. Context: after Microsoft’s brand kits and Adobe’s brand check, a third large vendor now stores brand rules as configuration of its assistant, as the entries on both show. In the browser too: since 10 December 2026, skills in Gemini in Chrome take reference files, according to Google such as checklists, style guides and writing samples, and can be imported and exported as SKILL.md; Google’s example is drafts meant to sound like your own writing samples. This applies only to Chrome on desktop, and Google gives no figures. Gems are folded into skills: according to the help page, skills will replace Gems in 2027. Since 17 November 2026 Gems have sat in the settings of the Gemini app and remain usable; no sooner than 1 March 2027 they can no longer be used in Business and Enterprise editions, and remaining Gems are converted automatically into draft skills. Brand rules stored as a Gem today will move with them. In detail: Administrators can curate and distribute verified organisational skills. In Gemini Enterprise the documentation names writing “in your brand voice” as an example: each skill is a SKILL.md file built on an open standard, and where the administrator requires approval, a shared skill reaches others only once approved.",
       "position": 116,
       "id": "markenstimme-als-skill",
       "url": "https://robert-haase.de/en/evidence.html#markenstimme-als-skill",
@@ -4153,7 +4169,7 @@
         "name": "Vendor documentation",
         "group": "strong"
       },
-      "sourceText": "Google Workspace Blog, Ali Douvre, “Teach Gemini your team’s know-hows with skills in Google Workspace”, 17 September 2026 · Google Cloud, “Create and manage skills | Gemini Enterprise”, last updated 24 September 2026 · both retrieved 28 September 2026 · Google Workspace Updates, “Introducing skills in the Gemini app and Workspace, plus what’s next for Gems”, 30 September 2026, with an update of 13 October 2026 (announcement) · Google Workspace Help, “About the transition from Gems to skills” (help page) · both retrieved 16 October 2026 · Google Workspace Updates, “An update on the launch of skills in the Gemini app and Workspace”, 13 October 2026 (rollout status), retrieved 1 November 2026 · Gemini Enterprise documentation · Google Workspace Updates, “Scale customized AI across your team with skills in Google Workspace and Workspace Studio”, 10 November 2026, read 12 November 2026 (rollout) · Google, Hafsah Ismail, “Get more done in Chrome with 3 updates to skills”, 10 December 2026, and Chrome for Developers, “Build and import agent skills in Gemini in Chrome”, 17 November 2026, both read on 13 December 2026 (skills in Chrome) · Source",
+      "sourceText": "Google Workspace Blog, Ali Douvre, “Teach Gemini your team’s know-hows with skills in Google Workspace”, 17 September 2026 · Google Cloud, “Create and manage skills | Gemini Enterprise”, last updated 24 September 2026 · both retrieved 28 September 2026 · Google Workspace Updates, “Introducing skills in the Gemini app and Workspace, plus what’s next for Gems”, 30 September 2026, with an update of 13 October 2026 (announcement) · Google Workspace Help, “About the transition from Gems to skills” (help page) · both retrieved 16 October 2026 · Google Workspace Updates, “An update on the launch of skills in the Gemini app and Workspace”, 13 October 2026 (rollout status), retrieved 1 November 2026 · Gemini Enterprise documentation · Google Workspace Updates, “Scale customized AI across your team with skills in Google Workspace and Workspace Studio”, 10 November 2026, read 12 November 2026 (rollout) · Google, Hafsah Ismail, “Get more done in Chrome with 3 updates to skills”, 10 December 2026, and Chrome for Developers, “Build and import agent skills in Gemini in Chrome”, 17 November 2026, both read on 13 December 2026 (skills in Chrome) · Google Workspace Updates archive for December 2026, reviewed on 22 December 2026 · Source",
       "sourceLinks": [
         {
           "name": "announcement",
@@ -4545,14 +4561,14 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#gema-openai",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-22",
       "text": "According to the Munich Regional Court I (11 November 2025), OpenAI infringes the rights to nine song lyrics with its models and ChatGPT: lyrics memorised in a model are a reproduction that no text and data mining exception covers. The operators are liable for the outputs, not the users who call them up with simple prompts.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Munich Regional Court I, final judgment of 11 November 2025, case no. 42 O 14139/24, GEMA v two companies of the OpenAI group · full text at Bayern.Recht, paragraphs 181 (reproduction in the model), 191 to 193 (exceptions), 277 (liability for outputs) and 301 to 304 (dismissed part) · appeal: GEMA in its press release of 31 July 2026, date and case number according to Initiative Urheberrecht of 10 December 2025 · full text read on 2 October 2026 · CJEU, opinion of Advocate General Szpunar of 3 November 2026 in case C-250/25, points 58, 89 to 92, 99 and 152 with footnote 80, provisional English text read on 12 November 2026 · Federal Court of Justice, hearing notice for I ZR 281/25, checked on 12 November 2026 · · · · · · Court of Appeal of England and Wales, Getty Images (US) Inc & Ors v Stability AI Limited, [2026] EWCA Civ 1599, judgment of 10 December 2026, paragraphs 2, 110, 167 and 182, full text read on 13 December 2026",
+        "name": "Munich Regional Court I, final judgment of 11 November 2025, case no. 42 O 14139/24, GEMA v two companies of the OpenAI group · full text at Bayern.Recht, paragraphs 181 (reproduction in the model), 191 to 193 (exceptions), 277 (liability for outputs) and 301 to 304 (dismissed part) · appeal: GEMA in its press release of 31 July 2026, date and case number according to Initiative Urheberrecht of 10 December 2025 · full text read on 2 October 2026 · CJEU, opinion of Advocate General Szpunar of 3 November 2026 in case C-250/25, points 58, 89 to 92, 99 and 152 with footnote 80, provisional English text read on 12 November 2026 · Federal Court of Justice, order of 17 December 2026, I ZR 281/25, per press release no. 255/2026, read on 22 December 2026 · · · · · · Court of Appeal of England and Wales, Getty Images (US) Inc & Ors v Stability AI Limited, [2026] EWCA Civ 1599, judgment of 10 December 2026, paragraphs 2, 110, 167 and 182, full text read on 13 December 2026",
         "url": "https://www.gesetze-bayern.de/Content/Document/Y-300-Z-GRURRS-B-2025-N-30204"
       },
-      "disambiguatingDescription": "What the ruling does not say: It is a first-instance ruling and not final. OpenAI appealed to the Munich Higher Regional Court on 8 December 2025 (case no. 6 U 3662/25 e); no hearing date or decision is known as of 12 November 2026. The dispute concerned nine song lyrics in the models GPT-4 and GPT-4o. The court dismissed the claim under personality rights to stop attributing distorted lyrics to their lyricists, and it declined to refer questions to the CJEU. For outputs a user deliberately provokes, responsibility could lie differently, the court itself writes. At the CJEU, Advocate General Szpunar contradicts exactly this core in Like Company v Google (C-250/25) on 3 November 2026: he considers it “far-fetched” that a model stores memorised works inside it, citing this ruling; a near-verbatim output, however, may itself be a reproduction. He sees training as covered in principle by the text and data mining exception. He says both only for completeness, because he considers the questions on training inadmissible; an opinion does not bind the Court, and a judgment is pending. England rules on a different question, not against it: in Getty Images v Stability AI, the Court of Appeal of England and Wales unanimously dismissed Getty’s appeal on 10 December 2026. Getty had itself conceded there that the model contains no copy of the images; memorisation was not alleged. What the court mainly decided is that downloaded model weights are not a tangible article under the UK copyright act; the training took place outside the United Kingdom and was no longer at issue. In detail: According to the ruling, compiling the training data set is covered, the reproduction in the model is not; nor do the lyrics count as incidental inclusion under Section 57 of the German Copyright Act. The same chamber ruled along the same lines against Suno on 31 July 2026 (42 O 763/25). The Federal Court of Justice will deliver a decision on creating a data set for AI training on 17 December 2026 (I ZR 281/25).",
+      "disambiguatingDescription": "What the ruling does not say: It is a first-instance ruling and not final. OpenAI appealed to the Munich Higher Regional Court on 8 December 2025 (case no. 6 U 3662/25 e); no hearing date or decision is known as of 22 December 2026. The dispute concerned nine song lyrics in the models GPT-4 and GPT-4o. The court dismissed the claim under personality rights to stop attributing distorted lyrics to their lyricists, and it declined to refer questions to the CJEU. For outputs a user deliberately provokes, responsibility could lie differently, the court itself writes. At the CJEU, Advocate General Szpunar contradicts exactly this core in Like Company v Google (C-250/25) on 3 November 2026: he considers it “far-fetched” that a model stores memorised works inside it, citing this ruling; a near-verbatim output, however, may itself be a reproduction. He sees training as covered in principle by the text and data mining exception. He says both only for completeness, because he considers the questions on training inadmissible; an opinion does not bind the Court, and a judgment is pending. England rules on a different question, not against it: in Getty Images v Stability AI, the Court of Appeal of England and Wales unanimously dismissed Getty’s appeal on 10 December 2026. Getty had itself conceded there that the model contains no copy of the images; memorisation was not alleged. What the court mainly decided is that downloaded model weights are not a tangible article under the UK copyright act; the training took place outside the United Kingdom and was no longer at issue. In detail: According to the ruling, compiling the training data set is covered, the reproduction in the model is not; nor do the lyrics count as incidental inclusion under Section 57 of the German Copyright Act. The same chamber ruled along the same lines against Suno on 31 July 2026 (42 O 763/25). There is still no supreme court ruling on creating a data set for AI training: in a case between a photographer and the non-profit LAION, both lower courts had dismissed the photographer’s claim; the Federal Court of Justice stayed the proceedings on 17 December 2026 and referred questions to the CJEU (I ZR 281/25), among them whether automatically matching an image with its description is text and data mining, whether it counts as scientific research, and whether a reservation online has to be machine-readable.",
       "position": 127,
       "id": "gema-openai",
       "url": "https://robert-haase.de/en/evidence.html#gema-openai",
@@ -4561,7 +4577,7 @@
         "name": "Court case · judgment, not final",
         "group": "strong"
       },
-      "sourceText": "Munich Regional Court I, final judgment of 11 November 2025, case no. 42 O 14139/24, GEMA v two companies of the OpenAI group · full text at Bayern.Recht, paragraphs 181 (reproduction in the model), 191 to 193 (exceptions), 277 (liability for outputs) and 301 to 304 (dismissed part) · appeal: GEMA in its press release of 31 July 2026, date and case number according to Initiative Urheberrecht of 10 December 2025 · full text read on 2 October 2026 · CJEU, opinion of Advocate General Szpunar of 3 November 2026 in case C-250/25, points 58, 89 to 92, 99 and 152 with footnote 80, provisional English text read on 12 November 2026 (the opinion) · Federal Court of Justice, hearing notice for I ZR 281/25, checked on 12 November 2026 · Court press release · GEMA on the appeal · Initiative Urheberrecht · Case file C-250/25 · Federal Court of Justice notice · Court of Appeal of England and Wales, Getty Images (US) Inc & Ors v Stability AI Limited, [2026] EWCA Civ 1599, judgment of 10 December 2026, paragraphs 2, 110, 167 and 182, full text read on 13 December 2026 (the judgment) · Source",
+      "sourceText": "Munich Regional Court I, final judgment of 11 November 2025, case no. 42 O 14139/24, GEMA v two companies of the OpenAI group · full text at Bayern.Recht, paragraphs 181 (reproduction in the model), 191 to 193 (exceptions), 277 (liability for outputs) and 301 to 304 (dismissed part) · appeal: GEMA in its press release of 31 July 2026, date and case number according to Initiative Urheberrecht of 10 December 2025 · full text read on 2 October 2026 · CJEU, opinion of Advocate General Szpunar of 3 November 2026 in case C-250/25, points 58, 89 to 92, 99 and 152 with footnote 80, provisional English text read on 12 November 2026 (the opinion) · Federal Court of Justice, order of 17 December 2026, I ZR 281/25, per press release no. 255/2026, read on 22 December 2026 · Court press release · GEMA on the appeal · Initiative Urheberrecht · Case file C-250/25 · Federal Court of Justice press release · Court of Appeal of England and Wales, Getty Images (US) Inc & Ors v Stability AI Limited, [2026] EWCA Civ 1599, judgment of 10 December 2026, paragraphs 2, 110, 167 and 182, full text read on 13 December 2026 (the judgment) · Source",
       "sourceLinks": [
         {
           "name": "the opinion",
@@ -4584,8 +4600,8 @@
           "url": "https://curia.europa.eu/juris/liste.jsf?num=C-250/25&language=en"
         },
         {
-          "name": "Federal Court of Justice notice",
-          "url": "https://www.bundesgerichtshof.de/SharedDocs/Termine/DE/Termine/IZR281-25.html"
+          "name": "Federal Court of Justice press release",
+          "url": "https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026255.html"
         },
         {
           "name": "the judgment",
@@ -4689,14 +4705,14 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#mcp-server-cards",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-22",
       "text": "The Model Context Protocol has finalised an extension that lets an agent recognise a remote MCP server before connecting: a Server Card describes identity, endpoints and protocol versions. It deliberately leaves out tools, resources and prompts.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Model Context Protocol, SEP-2127 “MCP Server Cards”, Extensions Track, status Final, created 21 January 2026, last substantive revision in pull request 3242 of 20 August 2026 · retrieved 15 October 2026 · Lighthouse: pull requests 17258 and 17259 moving to Agentic Resource Discovery v0.91, merged 9 October 2026, shipped in release 13.6.0 of 27 October 2026, retrieved 13 December 2026",
+        "name": "Model Context Protocol, SEP-2127 “MCP Server Cards”, Extensions Track, status Final, created 21 January 2026, last substantive revision in pull request 3242 of 20 August 2026 · retrieved 15 October 2026 · Lighthouse: pull requests 17258 and 17259 moving to Agentic Resource Discovery v0.91, merged 9 October 2026, shipped in release 13.6.0 of 27 October 2026, retrieved 13 December 2026 · Lighthouse release 13.9.0 of 17 December 2026 and Agentic Resource Discovery, version 1.0 of 17 December 2026, both read 22 December 2026",
         "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/seps/2127-mcp-server-cards.md"
       },
-      "disambiguatingDescription": "What this entry does not establish: spread and use. The extension is optional; according to Cloudflare, 0.51 percent of scanned domains carried a Server Card on 12 October 2026, as the entry on the adoption of agent standards shows. Where it lives is not settled: the extension recommends the server’s own address with the suffix /server-card and allows a website to list its cards in a catalogue at /.well-known/ai-catalog.json. Cloudflare’s count looks under /.well-known/mcp/server-card.json, and Google’s audit tool Lighthouse has checked a third format since version 13.6.0 of 27 October 2026, Agentic Resource Discovery with the file /.well-known/ard.json, and warns about catalogues under the old name ai-catalog.json, that is, at the address the extension names. What follows for brands: a Server Card tells an agent that a brand server exists and where; what the brand permits through it is not in it.",
+      "disambiguatingDescription": "What this entry does not establish: spread and use. The extension is optional; according to Cloudflare, 0.51 percent of scanned domains carried a Server Card on 12 October 2026, as the entry on the adoption of agent standards shows. Where it lives is not settled: the extension recommends the server’s own address with the suffix /server-card and allows a website to list its cards in a catalogue at /.well-known/ai-catalog.json. Cloudflare’s count looks under /.well-known/mcp/server-card.json, and Google’s audit tool Lighthouse checks a third format, Agentic Resource Discovery. Its version 1.0 of 17 December 2026 treats /.well-known/ard.json and /.well-known/ai-catalog.json as equal; the second address is the one the extension names too. Lighthouse had warned about ai-catalog.json since version 13.6.0 and no longer does since version 13.9.0 of 17 December 2026. What follows for brands: a Server Card tells an agent that a brand server exists and where; what the brand permits through it is not in it.",
       "position": 131,
       "id": "mcp-server-cards",
       "url": "https://robert-haase.de/en/evidence.html#mcp-server-cards",
@@ -4705,11 +4721,19 @@
         "name": "Standardisation",
         "group": "plain"
       },
-      "sourceText": "Model Context Protocol, SEP-2127 “MCP Server Cards”, Extensions Track, status Final, created 21 January 2026, last substantive revision in pull request 3242 of 20 August 2026 · retrieved 15 October 2026 · Lighthouse: pull requests 17258 and 17259 moving to Agentic Resource Discovery v0.91, merged 9 October 2026, shipped in release 13.6.0 of 27 October 2026, retrieved 13 December 2026 (to the pull request) · Source",
+      "sourceText": "Model Context Protocol, SEP-2127 “MCP Server Cards”, Extensions Track, status Final, created 21 January 2026, last substantive revision in pull request 3242 of 20 August 2026 · retrieved 15 October 2026 · Lighthouse: pull requests 17258 and 17259 moving to Agentic Resource Discovery v0.91, merged 9 October 2026, shipped in release 13.6.0 of 27 October 2026, retrieved 13 December 2026 (to the pull request) · Lighthouse release 13.9.0 of 17 December 2026 (release 13.9.0) and Agentic Resource Discovery, version 1.0 of 17 December 2026 (to the specification), both read 22 December 2026 · Source",
       "sourceLinks": [
         {
           "name": "to the pull request",
           "url": "https://github.com/GoogleChrome/lighthouse/pull/17259"
+        },
+        {
+          "name": "release 13.9.0",
+          "url": "https://github.com/GoogleChrome/lighthouse/releases/tag/v13.9.0"
+        },
+        {
+          "name": "to the specification",
+          "url": "https://agenticresourcediscovery.org/spec/"
         },
         {
           "name": "Source",
@@ -5517,14 +5541,14 @@
     {
       "@type": "Claim",
       "@id": "https://robert-haase.de/en/evidence.html#webmcp-angeboten-kaum-abgefragt",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-22",
       "text": "According to figures from the Chrome team, tools for AI agents via WebMCP are registered in Chrome on about 0.51 percent of all page loads; according to a public Chrome counter they are queried on 0.01 percent. According to the WebMCP team, they are executed orders of magnitude less often than they are registered.",
       "appearance": {
         "@type": "CreativeWork",
-        "name": "Chromium, blink-dev list, thread “Intent to Extend Experiment: WebMCP”: request by the Chrome WebMCP team of 28 October 2026, reply by Rick Byers of 2 November 2026, approvals on 28 October, 2 and 4 November 2026 · ModelContextGetTools counter on Chrome Platform Status · read 12 November 2026",
+        "name": "Chromium, blink-dev list, thread “Intent to Extend Experiment: WebMCP”: request by the Chrome WebMCP team of 28 October 2026, reply by Rick Byers of 2 November 2026, approvals on 28 October, 2 and 4 November 2026 · ModelContextGetTools counter on Chrome Platform Status · read 12 November 2026 · second extension request of 11 December 2026 and approval by Mike Taylor of 16 December 2026, read 22 December 2026, counter read again on the same day",
         "url": "https://groups.google.com/a/chromium.org/g/blink-dev/c/lkdLdy5VPoA/m/w-_Sgf06CQAJ"
       },
-      "disambiguatingDescription": "What the numbers do not say: Both appear in a request by the WebMCP team for an exception from the trial’s usage limit and in a reply to it on the public blink-dev list; they are not a published statistic. They count different things: pages that register tools through a trial token, and queries of the tool list, including those that return nothing. It is a trial with registered partners; WebMCP has not shipped, and the trial runs until Chrome 162, stable on 2 February 2027 per the schedule. According to the request, partner registrations have plateaued for months. In detail: three API owners approved the exception up to 2.0 percent between 28 October and 4 November 2026. How many websites offer WebMCP is counted in the entry on the adoption of agent standards.",
+      "disambiguatingDescription": "What the numbers do not say: Both appear in a request by the WebMCP team for an exception from the trial’s usage limit and in a reply to it on the public blink-dev list; they are not a published statistic. They count different things: pages that register tools through a trial token, and queries of the tool list, including those that return nothing. It is a trial with registered partners; WebMCP has not shipped. The trial runs until Chrome 162, stable on 2 February 2027 per the schedule. On 11 December 2026 the team asked to extend it to Chrome 166, stable on 30 March 2027: the interface is changing after work with Mozilla, and per the request the new version is planned to ship before Chrome 166. One API owner approved on 16 December. According to the October request, partner registrations had plateaued for months. The 0.01 percent is as of 2 November 2026 (counter: 0.012 percent); in mid-December the counter stands at about 0.02 percent. In detail: three API owners approved the exception up to 2.0 percent between 28 October and 4 November 2026. How many websites offer WebMCP is counted in the entry on the adoption of agent standards.",
       "position": 159,
       "id": "webmcp-angeboten-kaum-abgefragt",
       "url": "https://robert-haase.de/en/evidence.html#webmcp-angeboten-kaum-abgefragt",
@@ -5533,11 +5557,15 @@
         "name": "Self-reported · beta",
         "group": "weak"
       },
-      "sourceText": "Chromium, blink-dev list, thread “Intent to Extend Experiment: WebMCP”: request by the Chrome WebMCP team of 28 October 2026, reply by Rick Byers of 2 November 2026, approvals on 28 October, 2 and 4 November 2026 · ModelContextGetTools counter on Chrome Platform Status (counter) · read 12 November 2026 · Source",
+      "sourceText": "Chromium, blink-dev list, thread “Intent to Extend Experiment: WebMCP”: request by the Chrome WebMCP team of 28 October 2026, reply by Rick Byers of 2 November 2026, approvals on 28 October, 2 and 4 November 2026 · ModelContextGetTools counter on Chrome Platform Status (counter) · read 12 November 2026 · second extension request of 11 December 2026 and approval by Mike Taylor of 16 December 2026, read 22 December 2026 (the second request), counter read again on the same day · Source",
       "sourceLinks": [
         {
           "name": "counter",
           "url": "https://chromestatus.com/metrics/feature/timeline/popularity/5904"
+        },
+        {
+          "name": "the second request",
+          "url": "https://groups.google.com/a/chromium.org/g/blink-dev/c/OMJgebyjV8E/m/UmAmFdVpAgAJ"
         },
         {
           "name": "Source",
@@ -6141,6 +6169,70 @@
         }
       ],
       "citationText": "Asked about mattresses and running shoes for Germany, ChatGPT, Gemini, Google’s AI Mode and Perplexity named Casper in 93 of 1,600 mattress answers in a measurement by the agency SCM, although the brand has not sold in Europe since 2020, and the running-shoe chain Runners Point, closed in 2020, in 40 running-shoe answers. (SCM Creative Management, measurement of 8,000 AI answers to shopping questions, 26 November 2026). https://scm-creative.net/studien/ki-sichtbarkeit-marken-2026-11.html · via https://robert-haase.de/en/evidence.html#veraltete-empfehlungen"
+    },
+    {
+      "@type": "Claim",
+      "@id": "https://robert-haase.de/en/evidence.html#bekannte-marken-bevorzugt",
+      "dateModified": "2026-12-22",
+      "text": "AI search names well-known brands more often: in a measurement by Politecnico di Milano, the most-searched fifth of brands appears 1.4 to 2.8 times as often as the average. In the experiment, the same product page ranks 3.21 out of 5 on average with a real brand and 3.65 with an invented one. Rewriting the text for AI gains 0.02 ranks.",
+      "appearance": {
+        "@type": "CreativeWork",
+        "name": "Giorgio Monaco, Jacopo Lenti and Francesco Pierri (Politecnico di Milano), “The Popular Get More Popular: Auditing Brand Bias in Generative Search”, arXiv 2611.07614, version 1 of 5 November 2026, preprint without peer review · figures from sections 3 and 4 and appendix B; measurement on 14 October 2026, experiment from 28 October to 3 November 2026 · Xi Chu and YuPeng Hou, “Incumbent Advantage: Brand Bias and Cognitive Manipulation Dynamics in LLM Recommendation Systems”, arXiv 2606.17443, version 3 of 10 October 2026, sections 2.1 and 2.3 · both read 22 December 2026",
+        "url": "https://arxiv.org/abs/2611.07614"
+      },
+      "disambiguatingDescription": "What the numbers do not say: The measurement shows a correlation, not a cause. Popularity here means Google searches for the brand name in Italy; a brand may also be named more often because it sells more or fits better. Only brands that at least one engine named 5 times are counted; the factor covers mentions and citations with web search on, for the 683 brands with a known website. The questions were asked on a single day, in Italian and with Rome as the location, through the APIs and not through the apps people use. There is no comparison with classic search. Web search does not change the pattern: a brand googled 10 times as often appears in 0.87 more answers out of 100 without web search and in 0.89 more with it. What the experiment shows: four models rank five product pages without web search, and only the names or the wording on one page are changed. What counts is whether the model knows the brand, not how well known it is: even a less popular real brand ranks 0.19 above the invented one, while between two real brands there is no statistically reliable difference. The gain from rewriting is statistically indistinguishable from zero. The rewrites added no facts, and two of the three variants follow methods from the paper behind the often-quoted 40 percent figure; whether additional figures or sources help, the study did not test. A better offer can overturn the advantage: in an experiment by Chu and Hou, also a preprint, three models given identical details always recommend the real skincare brand and never an invented one; with a rating about 0.075 stars better, the invented one wins half the time. In detail: 19,200 answers from GPT-5.5, Gemini 3.6 Flash and Perplexity Sonar to 80 shopping questions on insurance, travel, fashion and beauty, and sport, 1,176 brands; the experiment comprises 38,400 rankings on 24 questions, with DeepSeek V3.2 added. The 95 percent interval of the rank difference runs from 0.23 to 0.69. Two vendor measurements point the same way, in the entries on brand stature and on outdated recommendations; that the page itself explains little was also found by the University of Toronto, as the entry on retrieval shows.",
+      "position": 178,
+      "id": "bekannte-marken-bevorzugt",
+      "url": "https://robert-haase.de/en/evidence.html#bekannte-marken-bevorzugt",
+      "topic": "ki-suche",
+      "grade": {
+        "name": "Measurement · not peer-reviewed",
+        "group": "weak"
+      },
+      "sourceText": "Giorgio Monaco, Jacopo Lenti and Francesco Pierri (Politecnico di Milano), “The Popular Get More Popular: Auditing Brand Bias in Generative Search”, arXiv 2611.07614, version 1 of 5 November 2026, preprint without peer review · figures from sections 3 and 4 and appendix B; measurement on 14 October 2026, experiment from 28 October to 3 November 2026 · Xi Chu and YuPeng Hou, “Incumbent Advantage: Brand Bias and Cognitive Manipulation Dynamics in LLM Recommendation Systems”, arXiv 2606.17443, version 3 of 10 October 2026, sections 2.1 and 2.3 (the Chu and Hou preprint) · both read 22 December 2026 · Source",
+      "sourceLinks": [
+        {
+          "name": "the Chu and Hou preprint",
+          "url": "https://arxiv.org/abs/2606.17443"
+        },
+        {
+          "name": "Source",
+          "url": "https://arxiv.org/abs/2611.07614"
+        }
+      ],
+      "citationText": "AI search names well-known brands more often: in a measurement by Politecnico di Milano, the most-searched fifth of brands appears 1.4 to 2.8 times as often as the average. In the experiment, the same product page ranks 3.21 out of 5 on average with a real brand and 3.65 with an invented one. Rewriting the text for AI gains 0.02 ranks. (Monaco, Lenti and Pierri, Politecnico di Milano, arXiv 2611.07614, version of 5 November 2026, preprint). https://arxiv.org/abs/2611.07614 · via https://robert-haase.de/en/evidence.html#bekannte-marken-bevorzugt"
+    },
+    {
+      "@type": "Claim",
+      "@id": "https://robert-haase.de/en/evidence.html#ki-nutzung-bevoelkerung",
+      "dateModified": "2026-12-22",
+      "text": "According to the German Federal Statistical Office, 42 percent of 16- to 74-year-olds in Germany used generative AI in 2026, up from 32 percent in 2025. Among 16- to 44-year-olds it is about 60 percent, among 65- to 74-year-olds 12. Across the EU, Eurostat puts the share at 47.9 percent (2025: 32.7).",
+      "appearance": {
+        "@type": "CreativeWork",
+        "name": "German Federal Statistical Office, survey on the use of information and communication technologies in private households, people aged 16 to 74, surveyed from early March to mid-June 2026 · press release no. 418 of 2 December 2026 (in German) · Eurostat, “Nearly half of the people in the EU use generative AI”, 17 December 2026, dataset isoc_ai_iaiu · both read 22 December 2026",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_418_63.html"
+      },
+      "disambiguatingDescription": "What the number does not say: The question is whether someone used generative AI in the three months before the survey, for example to produce text, images or code, not how often. Someone who tried it once counts as much as someone who works with it daily. Whether merely reading an AI answer in a search engine counts, the release does not say. Why it belongs here: it is the official figure for the population, collected under uniform rules in all EU member states; the Reuters Institute survey on AI search leaves Germany out. Compared with the EU: Denmark (67.7 percent), Finland (65.1) and Cyprus (65.0) lead; Italy (31.2), Poland (39.8) and Romania (40.1) are at the bottom. At 41.9 percent Germany stays below the EU figure; among companies it is above it, as the entry on AI use in German companies shows. In detail: 38 percent use generative AI privately, 19 percent for work, 7 percent for education (EU: 41.0, 22.6 and 11.6). Among 45- to 64-year-olds the share rose from 22 to 33 percent within a year. The most common reason for not using AI is having no need for it: 42 percent of all 16- to 74-year-olds say so, 5 percent cite security concerns.",
+      "position": 179,
+      "id": "ki-nutzung-bevoelkerung",
+      "url": "https://robert-haase.de/en/evidence.html#ki-nutzung-bevoelkerung",
+      "topic": "markt",
+      "grade": {
+        "name": "Official statistics",
+        "group": "strong"
+      },
+      "sourceText": "German Federal Statistical Office, survey on the use of information and communication technologies in private households, people aged 16 to 74, surveyed from early March to mid-June 2026 · press release no. 418 of 2 December 2026 (in German) · Eurostat, “Nearly half of the people in the EU use generative AI”, 17 December 2026, dataset isoc_ai_iaiu (Eurostat) · both read 22 December 2026 · Source",
+      "sourceLinks": [
+        {
+          "name": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261217-3"
+        },
+        {
+          "name": "Source",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_418_63.html"
+        }
+      ],
+      "citationText": "According to the German Federal Statistical Office, 42 percent of 16- to 74-year-olds in Germany used generative AI in 2026, up from 32 percent in 2025. Among 16- to 44-year-olds it is about 60 percent, among 65- to 74-year-olds 12. Across the EU, Eurostat puts the share at 47.9 percent (2025: 32.7). (German Federal Statistical Office, press release no. 418 of 2 December 2026; Eurostat, 17 December 2026). https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_418_63.html · via https://robert-haase.de/en/evidence.html#ki-nutzung-bevoelkerung"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Evidence: Market size
 
-26 of 177 entries in the collection “Evidence” by Robert Haase, as of 17 December 2026.
+27 of 179 entries in the collection “Evidence” by Robert Haase, as of 22 December 2026.
 
 Page: https://robert-haase.de/en/evidence.html · Overview of all claims: https://robert-haase.de/en/evidence.md · JSON: https://robert-haase.de/en/evidence.json · Deutsch: https://robert-haase.de/belege-markt.md
 
@@ -22,7 +22,7 @@ The collection does not map the state of the research, only the figures I needed
 
 ## Grades in this topic
 
-+ Peer-reviewed study, independent institute, official statistics, court or vendor documentation (2) → ki-nutzung-deutschland, reddit-lizenzerloese
++ Peer-reviewed study, independent institute, official statistics, court or vendor documentation (3) → ki-nutzung-deutschland, reddit-lizenzerloese, ki-nutzung-bevoelkerung
 + Preliminary: not peer-reviewed, single test, forecast, self-reported, beta, or usually miscited (12) → machine-customers, marktgroesse, mcp-verbreitung, agentenhandel-2030, dark-data-55, markenklone, suchmarkt-wachstum, cmo-titel-schwindet, ki-verkehr-handel-prognose, trainingsdaten-vorrat, block-brand-hub, sichtbarkeitswerkzeuge
 + Open method, not independently checked: vendor and own measurements, surveys, cases, law, standards (12) → nicht-menschlicher-verkehr, cmo-ki-anteil, geo-verbreitung, in-house-verlagerung, ki-anteil-artikel, ki-verkehrsanteil, insourcing-absicht, agentur-selbstbild, chatbot-nichtnutzung, cmo-ki-budget, marketing-prioritaeten, ki-zugang-nutzung
 
@@ -64,11 +64,11 @@ The collection does not map the state of the research, only the figures I needed
 
 **Claim:** According to the German Federal Statistical Office, 37 percent of German companies with ten or more employees used AI technologies in 2026, up from 26 percent in 2025. Among large companies with 250 or more employees it is 73 percent (2025: 57), among small ones with 10 to 49 employees 33 percent (2025: 23).
 
-**What the number does not say:** It is collected as a yes-or-no and says nothing about intensity, maturity, or effect. The press release names marketing or sales as the most common purpose (35 percent of companies using AI), without saying how much of the work there runs on AI, so the figure is no evidence about brand management. Both years count companies under the EU definition of an enterprise, applied from reporting year 2025. **Why it belongs here anyway:** it is the most methodologically rigorous German figure available and a sober anchor against industry-association surveys reporting markedly higher numbers for the same year. When two figures on the same question diverge widely, the cause lies in population and method, not in reality.
+**What the number does not say:** It is collected as a yes-or-no and says nothing about intensity, maturity, or effect. The press release names marketing or sales as the most common purpose (35 percent of companies using AI), without saying how much of the work there runs on AI, so the figure is no evidence about brand management. Both years count companies under the EU definition of an enterprise, applied from reporting year 2025. **Compared with the EU:** according to Eurostat, 32.5 percent of companies with ten or more employees across the EU used AI technologies in 2026, up from 20 percent in 2025. Germany is above that at 36.9 percent; Denmark and the Netherlands lead with 58.8 percent each. Among the population, by contrast, Germany is below the EU figure, as the entry on AI use among the population shows. **Why it belongs here anyway:** it is the most methodologically rigorous German figure available and a sober anchor against industry-association surveys reporting markedly higher numbers for the same year. When two figures on the same question diverge widely, the cause lies in population and method, not in reality.
 
-**Source:** German Federal Statistical Office, ICT usage survey, companies with 10 or more employees · reporting year 2026, table and press release no. 408 of 24 November 2026, retrieved 14 December 2026; prior-year figures from the November 2025 edition · [Press release](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html) · [Source](https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Unternehmen/IKT-in-Unternehmen-IKT-Branche/Tabellen/ikti-unternehmen-kuenstliche-intelligenz.html)
+**Source:** German Federal Statistical Office, ICT usage survey, companies with 10 or more employees · reporting year 2026, table and press release no. 408 of 24 November 2026, retrieved 14 December 2026; prior-year figures from the November 2025 edition · [Press release](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html) · Eurostat, “1 in 3 EU businesses used AI in 2026”, 15 December 2026, and dataset isoc_e_aits, queried 22 December 2026 ([Eurostat](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2)) · [Source](https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Unternehmen/IKT-in-Unternehmen-IKT-Branche/Tabellen/ikti-unternehmen-kuenstliche-intelligenz.html)
 
-**Checked:** 14 December 2026
+**Checked:** 22 December 2026
 
 **Grade:** Official statistics · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
 
@@ -444,4 +444,20 @@ The collection does not map the state of the research, only the figures I needed
 
 ---
 
-End of file: 26 of 26 entries on Market size. Last entry: sichtbarkeitswerkzeuge.
+## ki-nutzung-bevoelkerung
+
+**Claim:** According to the German Federal Statistical Office, 42 percent of 16- to 74-year-olds in Germany used generative AI in 2026, up from 32 percent in 2025. Among 16- to 44-year-olds it is about 60 percent, among 65- to 74-year-olds 12. Across the EU, Eurostat puts the share at 47.9 percent (2025: 32.7).
+
+**What the number does not say:** The question is whether someone used generative AI in the three months before the survey, for example to produce text, images or code, not how often. Someone who tried it once counts as much as someone who works with it daily. Whether merely reading an AI answer in a search engine counts, the release does not say. **Why it belongs here:** it is the official figure for the population, collected under uniform rules in all EU member states; the Reuters Institute survey on AI search leaves Germany out. **Compared with the EU:** Denmark (67.7 percent), Finland (65.1) and Cyprus (65.0) lead; Italy (31.2), Poland (39.8) and Romania (40.1) are at the bottom. At 41.9 percent Germany stays below the EU figure; among companies it is above it, as the entry on AI use in German companies shows. **In detail:** 38 percent use generative AI privately, 19 percent for work, 7 percent for education (EU: 41.0, 22.6 and 11.6). Among 45- to 64-year-olds the share rose from 22 to 33 percent within a year. The most common reason for not using AI is having no need for it: 42 percent of all 16- to 74-year-olds say so, 5 percent cite security concerns.
+
+**Source:** German Federal Statistical Office, survey on the use of information and communication technologies in private households, people aged 16 to 74, surveyed from early March to mid-June 2026 · press release no. 418 of 2 December 2026 (in German) · Eurostat, “Nearly half of the people in the EU use generative AI”, 17 December 2026, dataset isoc_ai_iaiu ([Eurostat](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261217-3)) · both read 22 December 2026 · [Source](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_418_63.html)
+
+**Checked:** 22 December 2026
+
+**Grade:** Official statistics · Group: Peer-reviewed study, independent institute, official statistics, court or vendor documentation
+
+**Permalink:** https://robert-haase.de/en/evidence.html#ki-nutzung-bevoelkerung
+
+---
+
+End of file: 27 of 27 entries on Market size. Last entry: ki-nutzung-bevoelkerung.

@@ -1,6 +1,6 @@
 # Evidence: Commerce
 
-20 of 177 entries in the collection “Evidence” by Robert Haase, as of 17 December 2026.
+20 of 179 entries in the collection “Evidence” by Robert Haase, as of 22 December 2026.
 
 Page: https://robert-haase.de/en/evidence.html · Overview of all claims: https://robert-haase.de/en/evidence.md · JSON: https://robert-haase.de/en/evidence.json · Deutsch: https://robert-haase.de/belege-handel.md
 

@@ -1,6 +1,6 @@
-# Belege: alle 177 Aussagen
+# Belege: alle 179 Aussagen
 
-Übersicht der Sammlung „Belege“ von Robert Haase, Stand 17. Dezember 2026: jede Aussage in einer Zeile, mit Einstufung und Link zur Themendatei.
+Übersicht der Sammlung „Belege“ von Robert Haase, Stand 22. Dezember 2026: jede Aussage in einer Zeile, mit Einstufung und Link zur Themendatei.
 
 Eine Aussage gilt nur mit ihrer Grenze („Was die Zahl nicht sagt“). Grenze und Quelle stehen vollständig in der Themendatei, die jede Zeile nennt.
 
@@ -24,18 +24,18 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 
 ## Themendateien
 
-- KI-Suche, 33 Einträge: https://robert-haase.de/belege-ki-suche.md
+- KI-Suche, 34 Einträge: https://robert-haase.de/belege-ki-suche.md
 - Agenten, 27 Einträge: https://robert-haase.de/belege-agenten.md
 - Schnittstellen, 26 Einträge: https://robert-haase.de/belege-schnittstellen.md
 - Handel, 20 Einträge: https://robert-haase.de/belege-handel.md
 - Haftung, 19 Einträge: https://robert-haase.de/belege-haftung.md
-- Marktgröße, 26 Einträge: https://robert-haase.de/belege-markt.md
+- Marktgröße, 27 Einträge: https://robert-haase.de/belege-markt.md
 - Urteil, 26 Einträge: https://robert-haase.de/belege-urteil.md
 
-## KI-Suche (33)
+## KI-Suche (34)
 
 + Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation (2) → google-leitfaden, pew-klicks
-+ Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (13) → reddit-zitate, geo-40-prozent, aio-top10-uneinig, markenstatur-sichtbarkeit, zitier-position, eigene-seite-selten-zitiert, ki-modus-klicks, abruf-vor-inhalt, ki-suche-vielfalt, agenten-ueberschriften, govuk-chat, aio-klicks-feldexperiment, wikipedia-aio-rueckgang
++ Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (14) → reddit-zitate, geo-40-prozent, aio-top10-uneinig, markenstatur-sichtbarkeit, zitier-position, eigene-seite-selten-zitiert, ki-modus-klicks, abruf-vor-inhalt, ki-suche-vielfalt, agenten-ueberschriften, govuk-chat, aio-klicks-feldexperiment, wikipedia-aio-rueckgang, bekannte-marken-bevorzugt
 + Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (18) → llmstxt-abrufe, llmstxt-wirkung, json-ld-test, mentions-vs-backlinks, inkonsistenz, aio-klickrate, seer-klickrate, ebu-nachrichten, llmstxt-nutzen, crawl-verweis-verhaeltnis, aio-markensuchen, chatgpt-suchanfragen, ki-zitate-ausserhalb-top10, ki-informationssuche-reuters, aio-deutschland-keywords, quellenangabe-vertrauen, stackoverflow-besuche, veraltete-empfehlungen
 
 - **llmstxt-abrufe** · Messung · Anbieter · Laut Ahrefs erhielten von rund 38.000 Domains mit einer llms.txt 97 Prozent im Mai 2026 keinerlei Abruf der Datei. → https://robert-haase.de/belege-ki-suche.md
@@ -71,6 +71,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - **quellenangabe-vertrauen** · Befragung · Anbieter · In der Entwicklerbefragung von Stack Overflow 2026 nennen 78,6 Prozent die Quellenangabe wichtig oder sehr wichtig, wenn sie entscheiden, ob sie einer KI-Antwort auf eine technische Frage trauen. Sehr wichtig ist sie für 52,1 Prozent. → https://robert-haase.de/belege-ki-suche.md
 - **stackoverflow-besuche** · Befragung · Anbieter · In der Entwicklerbefragung von Stack Overflow 2026 sagen 64,1 Prozent, sie besuchten die Seite wegen KI seltener für einfache Fragen; 28,9 Prozent stellen weniger Fragen. Häufiger kommen 15,9 Prozent, um etwas zu überprüfen, etwa die Quelle, und 5,7 Prozent, weil KI-Antworten sie dorthin führen. → https://robert-haase.de/belege-ki-suche.md
 - **veraltete-empfehlungen** · Messung · Anbieter · Nach Matratzen und Laufschuhen für Deutschland gefragt, nannten ChatGPT, Gemini, der KI-Modus der Google-Suche und Perplexity in einer Messung der Agentur SCM Casper in 93 von 1.600 Matratzen-Antworten, obwohl die Marke seit 2020 nicht mehr in Europa verkauft, und die 2020 geschlossene Kette Runners Point in 40 Laufschuh-Antworten. → https://robert-haase.de/belege-ki-suche.md
+- **bekannte-marken-bevorzugt** · Messung · nicht begutachtet · KI-Suche nennt bekannte Marken häufiger: In einer Messung des Politecnico di Milano kommt das meistgesuchte Fünftel der Marken 1,4- bis 2,8-mal so oft vor wie der Durchschnitt. Im Experiment steht dieselbe Produktseite mit echter Marke im Mittel auf Rang 3,21 von 5, mit erfundener auf 3,65. Den Text für KI umzuschreiben, bringt 0,02 Ränge. → https://robert-haase.de/belege-ki-suche.md
 
 ## Agenten (27)
 
@@ -95,7 +96,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - **klarna-700** · Selbstauskunft · meist falsch zitiert · Klarnas meistzitierte KI-Zahl ist eine Schätzung, kein Personalstand: Die Pressemitteilung von Februar 2024 nennt „the equivalent work of 700 full-time agents“, der Geschäftsbericht von Februar 2026 in der Unternehmensbeschreibung über 700, im Lagebericht über 850. → https://robert-haase.de/belege-agenten.md
 - **rechtsvorbehalt-kommentar** · Messung · eigene, reproduzierbar · Nach eigener Erhebung von robert-haase.de erklären 20 von 77 deutschsprachigen Nachrichten- und Fachmedien in ihrer robots.txt einen Rechtsvorbehalt gegen Text und Data Mining, und zwar als Kommentarzeile. Eine maschinell auswertbare Form, die *TDM-policy*-Zeile in derselben Datei, steht in keiner der geprüften Dateien. → https://robert-haase.de/belege-agenten.md
 - **abruf-kuerzung** · Messung · eigene, Einzeltest · Laut eigener Messung von robert-haase.de las das Standard-Abrufwerkzeug eines Agenten von einer Seite mit 128.000 Zeichen sichtbarem Text nur den vorderen Teil. In einem Abnahmetest mit zehn festen Fragen, jede zweimal gestellt, wies es nur bei dreien auf die Kürzung hin, obwohl ein sichtbarer Satz genau dafür das Erkennungsmerkmal nannte. → https://robert-haase.de/belege-agenten.md
-- **lighthouse-agent-discovery** · Herstellerdokumentation · Seit Version 13.5.0 vom 18. September 2026 prüft Googles Werkzeug Lighthouse auch, ob der Agenten-Katalog einer Website der Spezifikation „Agentic Resource Discovery“ entspricht. Seit Version 13.6.0 vom 27. Oktober 2026 prüft es gegen deren Fassung 0.91 und meldet die alten ai-catalog-Pfade nur noch als Altlast. → https://robert-haase.de/belege-agenten.md
+- **lighthouse-agent-discovery** · Herstellerdokumentation · Seit Version 13.5.0 vom 18. September 2026 prüft Googles Werkzeug Lighthouse, ob der Agenten-Katalog einer Website der Spezifikation „Agentic Resource Discovery“ (ARD) entspricht. Seit Version 13.9.0 vom 17. Dezember 2026 gelten dabei die Dateinamen ard.json und ai-catalog.json gleich, wie in ARD 1.0 vom selben Tag. → https://robert-haase.de/belege-agenten.md
 - **content-signal-selten** · Messung · eigene, reproduzierbar · Nach eigener Erhebung von robert-haase.de steht Cloudflares maschinenlesbare Erklärung „Content-Signal“, mit der eine robots.txt Suche, KI-Eingabe und KI-Training erlaubt oder untersagt, bei keinem der 77 deutschsprachigen Nachrichten- und Fachmedien und in genau einer der 139 robots.txt, die Startseiten aus DAX, MDAX und SDAX ausliefern. → https://robert-haase.de/belege-agenten.md
 - **robots-sperre-chatbots** · Experiment · begutachtet · Eine Sperre in der robots.txt hält Chatbots kaum davon ab, Inhalte auszugeben, die schon gesammelt sind: In einem Versuch von Forschenden um Seiden mit 20 eigenen Websites gaben 12 von 18 auswertbaren Chatbots die Inhalte weiter wieder, sowohl bei Seiten, die offline genommen waren, als auch bei Seiten, deren robots.txt alle Bots sperrte. → https://robert-haase.de/belege-agenten.md
 - **agenten-wissensarbeit** · Experiment · begutachtet · Sollen Web-Agenten im Netz gefundenes Wissen zu einem Dokument, einer Tabelle oder einer Präsentation verarbeiten, schafft laut Forschenden um Gill selbst der beste weniger als 3 Prozent der Aufgaben vollständig. Im Test mit 110 Aufgaben hat überhaupt nur der KI-Browser Perplexity Comet Aufgaben vollständig gelöst, 2,7 Prozent insgesamt. → https://robert-haase.de/belege-agenten.md
@@ -192,9 +193,9 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - **eugh-chatbot-presseverleger** · Gerichtsverfahren · Schlussanträge · Ein KI-Chatbot, der Presseartikel in Echtzeit abruft und für Antworten nutzt, verletzt nach Generalanwalt Szpunar das Recht der Presseverleger, wenn er technische Sperren umgeht oder die Antwort das Original ersetzt. Haften soll der Anbieter, wenn das zum Geschäftsmodell gehört oder er zumutbare Gegenmaßnahmen unterlässt. → https://robert-haase.de/belege-haftung.md
 - **chatgpt-business-hub-verzicht** · Herstellerdokumentation · Wer OpenAIs Angebot für Unternehmen in ChatGPT nutzt, verzichtet laut dessen Bedingungen für sich und alle verbundenen Unternehmen unwiderruflich auf Klagen wegen Inhalten, die je auf den eigenen Websites standen. Wer einen Produkt-Feed liefert, muss OpenAIs Crawler zulassen; ein Vorbehalt gegen Text- und Data-Mining gilt gegenüber OpenAI nicht. → https://robert-haase.de/belege-haftung.md
 
-## Marktgröße (26)
+## Marktgröße (27)
 
-+ Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation (2) → ki-nutzung-deutschland, reddit-lizenzerloese
++ Begutachtete Studie, unabhängiges Institut, amtliche Statistik, Gericht oder Herstellerdokumentation (3) → ki-nutzung-deutschland, reddit-lizenzerloese, ki-nutzung-bevoelkerung
 + Vorläufig: nicht begutachtet, Einzeltest, Prognose, Selbstauskunft, Beta oder meist falsch zitiert (12) → machine-customers, marktgroesse, mcp-verbreitung, agentenhandel-2030, dark-data-55, markenklone, suchmarkt-wachstum, cmo-titel-schwindet, ki-verkehr-handel-prognose, trainingsdaten-vorrat, block-brand-hub, sichtbarkeitswerkzeuge
 + Offene Methode, nicht unabhängig geprüft: Messungen von Anbietern und eigene, Befragungen, Fälle, Recht, Normung (12) → nicht-menschlicher-verkehr, cmo-ki-anteil, geo-verbreitung, in-house-verlagerung, ki-anteil-artikel, ki-verkehrsanteil, insourcing-absicht, agentur-selbstbild, chatbot-nichtnutzung, cmo-ki-budget, marketing-prioritaeten, ki-zugang-nutzung
 
@@ -224,6 +225,7 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - **block-brand-hub** · Selbstauskunft · Block (Cash App, Square, Tidal, Afterpay) hat nach eigenen Angaben selbst eine Plattform gebaut, die Guidelines, Assets, Vorlagen und generative Werkzeuge seiner Marken bündelt und mit der Growth- und Lifecycle-Teams selbst gestalten. Seit dem Start im August zählt Block dort über 43.000 Generierungen. → https://robert-haase.de/belege-markt.md
 - **ki-zugang-nutzung** · Befragung · Beratung · Laut 3.235 von Deloitte befragten Führungskräften aus 24 Ländern haben knapp 60 Prozent der Beschäftigten Zugang zu freigegebenen KI-Werkzeugen, ein Jahr zuvor waren es unter 40 Prozent. Von denen mit Zugang nutzen weniger als 60 Prozent die Werkzeuge im täglichen Arbeitsablauf, und dieser Anteil hat sich gegenüber dem Vorjahr kaum verändert. → https://robert-haase.de/belege-markt.md
 - **sichtbarkeitswerkzeuge** · Selbstauskunft · Methode nicht offen · Laut G2 zählte seine im März 2025 eröffnete Kategorie Answer Engine Optimization (AEO) anfangs sieben Produkte und zehn Monate später über 150, im April 2026 nannte G2 248 Einträge. Gartner widmete den Werkzeugen am 9. März 2026 einen Market Guide und nennt sie Answer Engine Visibility Tools. → https://robert-haase.de/belege-markt.md
+- **ki-nutzung-bevoelkerung** · Amtliche Statistik · Laut Statistischem Bundesamt haben 42 Prozent der 16- bis 74-Jährigen in Deutschland 2026 generative KI genutzt, nach 32 Prozent 2025. Bei den 16- bis 44-Jährigen sind es rund 60 Prozent, bei den 65- bis 74-Jährigen 12. EU-weit sind es laut Eurostat 47,9 Prozent (2025: 32,7). → https://robert-haase.de/belege-markt.md
 
 ## Urteil (26)
 
@@ -258,4 +260,4 @@ Die Sammlung bildet nicht den Forschungsstand ab, sondern die Zahlen, die ich f�
 - **vertrauen-nur-pruefbar** · Befragung · Anbieter · In der Entwicklerbefragung von Stack Overflow 2026 vertrauen 48 Prozent KI-Ausgaben, wenn sie das Ergebnis leicht prüfen können, für wichtige Arbeitsentscheidungen 6,6 Prozent. Bevor sie eine KI-Antwort verwenden, führen 76,5 Prozent sie lokal aus; unverändert übernehmen sie 9,6 Prozent. → https://robert-haase.de/belege-urteil.md
 - **ki-selbst-andere** · Befragung · Anbieter · In Anthropics Interviews mit 490.074 Claude-Nutzern beschrieben 76 Prozent der Schilderungen zur eigenen wirtschaftlichen Lage KI als hilfreich, 82 Prozent der Schilderungen zur Lage anderer als schädlich. Schüler und Studierende schilderten die eigene Nutzung zu 74 Prozent positiv, Lehrkräfte die ihrer Schüler zu 14 Prozent. → https://robert-haase.de/belege-urteil.md
 
-Ende der Übersicht: 177 von 177 Aussagen in 7 Themen.
+Ende der Übersicht: 179 von 179 Aussagen in 7 Themen.
