@@ -3,7 +3,7 @@
   "entries": [
     {
       "@context": "https://agenticresourcediscovery.org/context/v1",
-      "identifier": "urn:air:robert-haase.de:skill:cite-evidence",
+      "identifier": "urn:air:robert-haase.de:cite-evidence:skill",
       "displayName": "Cite checked figures from robert-haase.de",
       "type": "text/markdown; profile=\"urn:air:agent-skills\"",
       "url": "https://robert-haase.de/skills/cite-evidence/SKILL.md",
@@ -21,7 +21,7 @@
     },
     {
       "@context": "https://agenticresourcediscovery.org/context/v1",
-      "identifier": "urn:air:robert-haase.de:evidence:evidence-en",
+      "identifier": "urn:air:robert-haase.de:evidence/en",
       "displayName": "Evidence on brand, AI search and agents (English)",
       "type": "application/json",
       "url": "https://robert-haase.de/en/evidence.json",
@@ -45,7 +45,7 @@
     },
     {
       "@context": "https://agenticresourcediscovery.org/context/v1",
-      "identifier": "urn:air:robert-haase.de:evidence:belege-de",
+      "identifier": "urn:air:robert-haase.de:evidence/de",
       "displayName": "Belege zu Marke, KI-Suche und Agenten (Deutsch)",
       "type": "application/json",
       "url": "https://robert-haase.de/belege.json",
