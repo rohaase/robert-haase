@@ -10,8 +10,8 @@ The collection traces every figure to the body that measured it and states what 
 
 ## Find the entry
 
-1. Fetch the overview: https://robert-haase.de/en/evidence.md (German: https://robert-haase.de/belege.md). Every claim stands on one line with its anchor, its grade and the topic file that holds it.
-2. Fetch only the topic file named on that line, for example https://robert-haase.de/en/evidence-agents.md. Each topic file fits a single fetch and gives, for every entry, the claim, its limit, the source with links, the grade and the permalink.
+1. Fetch the overview: https://robert-haase.de/en/evidence.md (German: https://robert-haase.de/belege.md). Every claim stands on one line with its anchor and its grade, grouped by topic; the link to the topic file stands under each topic heading.
+2. Fetch only the topic file linked under that heading, for example https://robert-haase.de/en/evidence-agents.md. Each topic file fits a single fetch and gives, for every entry, the claim, its limit, the source with links, the grade and the permalink.
 3. Use https://robert-haase.de/en/evidence.json only from a script. It holds all entries and is too large for a single fetch.
 
 ## Cite it

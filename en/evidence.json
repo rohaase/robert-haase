@@ -7,7 +7,7 @@
     "@id": "https://robert-haase.de/#person"
   },
   "datePublished": "2026-08-28",
-  "dateModified": "2026-12-22T15:23:23+01:00",
+  "dateModified": "2026-12-22T15:27:50+01:00",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "citationNote": "Please cite the primary source, not this page.",
   "note": "Generated from the page; where the two differ, the page applies. An entry's date is part of appearance.name and sourceText, because entries carry different kinds of dates: publication, data collection, retrieval. sourceText also keeps the link labels that appearance.name leaves out.",
@@ -4712,7 +4712,7 @@
         "name": "Model Context Protocol, SEP-2127 “MCP Server Cards”, Extensions Track, status Final, created 21 January 2026, last substantive revision in pull request 3242 of 20 August 2026 · retrieved 15 October 2026 · Lighthouse: pull requests 17258 and 17259 moving to Agentic Resource Discovery v0.91, merged 9 October 2026, shipped in release 13.6.0 of 27 October 2026, retrieved 13 December 2026 · Lighthouse release 13.9.0 of 17 December 2026 and Agentic Resource Discovery, version 1.0 of 17 December 2026, both read 22 December 2026",
         "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/seps/2127-mcp-server-cards.md"
       },
-      "disambiguatingDescription": "What this entry does not establish: spread and use. The extension is optional; according to Cloudflare, 0.51 percent of scanned domains carried a Server Card on 12 October 2026, as the entry on the adoption of agent standards shows. Where it lives is not settled: the extension recommends the server’s own address with the suffix /server-card and allows a website to list its cards in a catalogue at /.well-known/ai-catalog.json. Cloudflare’s count looks under /.well-known/mcp/server-card.json, and Google’s audit tool Lighthouse checks a third format, Agentic Resource Discovery. Its version 1.0 of 17 December 2026 treats /.well-known/ard.json and /.well-known/ai-catalog.json as equal; the second address is the one the extension names too. Lighthouse had warned about ai-catalog.json since version 13.6.0 and no longer does since version 13.9.0 of 17 December 2026. What follows for brands: a Server Card tells an agent that a brand server exists and where; what the brand permits through it is not in it.",
+      "disambiguatingDescription": "What this entry does not establish: spread and use. The extension is optional; according to Cloudflare, 0.64 percent of scanned domains carried a Server Card on 9 November 2026, as the entry on the adoption of agent standards shows. Where it lives is not settled: the extension recommends the server’s own address with the suffix /server-card and allows a website to list its cards in a catalogue at /.well-known/ai-catalog.json. Cloudflare’s count looks under /.well-known/mcp/server-card.json, and Google’s audit tool Lighthouse checks a third format, Agentic Resource Discovery. Its version 1.0 of 17 December 2026 treats /.well-known/ard.json and /.well-known/ai-catalog.json as equal; the second address is the one the extension names too. Lighthouse had warned about ai-catalog.json since version 13.6.0 and no longer does since version 13.9.0 of 17 December 2026. What follows for brands: a Server Card tells an agent that a brand server exists and where; what the brand permits through it is not in it.",
       "position": 131,
       "id": "mcp-server-cards",
       "url": "https://robert-haase.de/en/evidence.html#mcp-server-cards",
